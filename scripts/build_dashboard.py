@@ -181,7 +181,9 @@ def main():
             .replace("__WITHVENUE__", f'{w["with_venue"]:,}')
             .replace("__LATEST__", str(dn["count"])))
     write_text(ROOT / "dashboard.html", html)
-    log("  dashboard.html")
+    # GitHub Pages 从根目录托管时以 index.html 为入口
+    write_text(ROOT / "index.html", html)
+    log("  dashboard.html + index.html")
 
 
 if __name__ == "__main__":

@@ -2,7 +2,8 @@
 
 <p align="center">
   <b>全量追踪 20 个 AI 研究方向 · 24 个顶会顶刊 · 每日 10:00 自动更新</b><br>
-  <sub>数据：arXiv 全量元数据 + DBLP 会议论文索引 · 分类：可复现的规则化多标签 · 每篇论文可回溯到原文</sub>
+  <sub>数据：arXiv 全量元数据 + DBLP 会议论文索引 · 分类：可复现的规则化多标签 · 每篇论文可回溯到原文</sub><br>
+  <sub>📊 <a href="https://hhxpoint.github.io/ai-venue-radar/">在线仪表盘</a>（可搜索 / 可筛选）</sub>
 </p>
 
 ![各方向热度排行](assets/charts/01_direction_heat.svg)
