@@ -109,6 +109,7 @@ def store(rows: list[dict]) -> int:
     n = 0
     for month, rs in by_month.items():
         path = RAW / "arxiv" / f"{month}.jsonl"
+        path.parent.mkdir(parents=True, exist_ok=True)
         seen = set()
         if path.exists():
             with open(path, "r", encoding="utf-8") as f:
