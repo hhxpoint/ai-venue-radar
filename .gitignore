@@ -1,0 +1,19 @@
+# 本地原始缓存不入库（体积大、可随时重抓）
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp

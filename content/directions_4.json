@@ -1,0 +1,230 @@
+[
+  {
+    "id": "d16",
+    "name_cn": "语音与音频大模型",
+    "name_en": "Speech & Audio LLMs",
+    "tagline": "把语音当成另一种 token：识别、合成与全双工对话的统一建模。",
+    "why_hot": "Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM（Qwen2-Audio、GPT-4o audio）与全双工对话（Moshi、StreamingTalk）；TTS 侧 CosyVoice/VALL-E 让零样本音色克隆可用；音频理解（环境声、音乐）成为多模态的新增长点。ICASSP/Interspeech 与 ACL/NeurIPS 交叉。",
+    "core_question": "如何在低延迟流式设置下同时保证识别准确率与对话自然度？语音 token 与文本如何对齐才不丢信息？",
+    "baselines": [
+      { "name": "Whisper large-v3", "org": "OpenAI 2022 (2212.04356)", "code": "https://github.com/openai/whisper", "note": "ASR 事实基线，多语言强" },
+      { "name": "wav2vec 2.0", "org": "2020 (2006.11477)", "code": "https://github.com/facebookresearch/fairseq", "note": "自监督语音表示" },
+      { "name": "CosyVoice 2", "org": "2024-2025", "code": "https://github.com/FunAudioLLM/CosyVoice", "note": "开源 TTS/零样本克隆" },
+      { "name": "VALL-E 2", "org": "Microsoft 2024", "code": "", "note": "神经编解码 TTS 代表" },
+      { "name": "Qwen2-Audio", "org": "2024", "code": "https://github.com/QwenLM/Qwen2-Audio", "note": "开源音频理解 LLM" },
+      { "name": "Moshi", "org": "Kyutai 2024", "code": "https://github.com/kyutai-labs/moshi", "note": "全双工语音对话" }
+    ],
+    "benchmarks": [
+      { "name": "LibriSpeech (test-clean/other)", "task": "英文 ASR", "scale": "2.6K/2.9K", "metric": "WER", "link": "https://www.openslr.org/12", "note": "速度与精度基线" },
+      { "name": "Common Voice / MLS / GigaSpeech", "task": "多语言 ASR", "scale": "大规模", "metric": "WER", "link": "https://commonvoice.mozilla.org/", "note": "多语种泛化" },
+      { "name": "UTMOS / SECS", "task": "TTS 质量", "scale": "—", "metric": "MOS 预测 / 音色相似度", "link": "https://github.com/sarulab-speech/UTMOS22", "note": "主观指标代理" },
+      { "name": "VoiceBench / AIR-Bench", "task": "语音助手能力", "scale": "多任务", "metric": "accuracy", "link": "https://github.com/MatthewCYM/VoiceBench", "note": "语音 LLM 综合评测" },
+      { "name": "FLEURS", "task": "多语言", "scale": "102 语言", "metric": "WER", "link": "https://huggingface.co/datasets/google/fleurs", "note": "低资源语言" }
+    ],
+    "representatives": [
+      { "title": "Robust Speech Recognition via Large-Scale Weak Supervision (Whisper)", "venue": "ICML 2023", "link": "https://arxiv.org/abs/2212.04356", "why": "弱监督 ASR 规模化" },
+      { "title": "wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations", "venue": "NeurIPS 2020", "link": "https://arxiv.org/abs/2006.11477", "why": "自监督语音表示奠基" },
+      { "title": "Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers (VALL-E)", "venue": "2023", "link": "https://arxiv.org/abs/2301.02111", "why": "TTS 的 LLM 化" },
+      { "title": "Moshi: a speech-text foundation model for real-time dialogue", "venue": "2024", "link": "https://arxiv.org/abs/2410.00037", "why": "全双工对话的开源实现" }
+    ],
+    "reproduction": [
+      "ASR：用 faster-whisper 在 LibriSpeech test-clean 上跑，报告 WER（统一文本归一化）",
+      "多语言：FLEURS 抽 10 种语言，注意语言标签设置",
+      "TTS：CosyVoice 零样本克隆 10 条参考音频，用 UTMOS + SECS 评估",
+      "语音 LLM：Qwen2-Audio 跑 VoiceBench 子集，固定采样率与提示模板",
+      "流式：测首包延迟（TTFT）与 RTF，真实对话体验的关键",
+      "音频前处理（重采样、VAD）必须固定"
+    ],
+    "open_problems": [
+      "全双工与低延迟（<300ms）",
+      "语音 token 的信息损失与语义-声学解耦",
+      "多说话人、噪声与远场",
+      "副语言信息（情感、语气）建模",
+      "版权与声音克隆滥用"
+    ],
+    "compute": "Whisper large-v3 推理 1×24GB；TTS 训练需 8×A100；语音 LLM 微调 1-4×80GB。",
+    "pitfalls": "WER 对文本归一化（大小写、标点、数字）极敏感，跨论文比较前必须统一；TTS 的 MOS 预测模型本身有偏。"
+  },
+  {
+    "id": "d17",
+    "name_cn": "推荐与信息检索",
+    "name_en": "Recommendation & Retrieval",
+    "tagline": "从协同过滤到生成式推荐：LLM 语义与用户行为的融合。",
+    "why_hot": "生成式推荐（TIGER、HSTU、LLM2Rec）把推荐重构成序列生成任务，工业界（Meta HSTU、快手 OneRec）已验证可替代传统召回-排序链路；LLM 作为特征增强与冷启动方案广泛落地。SIGIR/KDD/WWW/RecSys 中「LLM+推荐」占比快速上升。",
+    "core_question": "语义 ID 与行为序列如何统一？生成式推荐如何满足工业级延迟与多样性约束？",
+    "baselines": [
+      { "name": "SASRec / BERT4Rec", "org": "2018-2019", "code": "https://github.com/pmixer/SASRec.pytorch", "note": "序列推荐基础基线" },
+      { "name": "LightGCN", "org": "SIGIR 2020 (2002.02126)", "code": "https://github.com/gusye1234/LightGCN-PyTorch", "note": "图协同过滤基线" },
+      { "name": "DIN / DLRM", "org": "2018 / 2019", "code": "https://github.com/facebookresearch/dlrm", "note": "CTR 工业基线" },
+      { "name": "TIGER", "org": "NeurIPS 2023 (2305.05065)", "code": "https://github.com/EdoardoBotta/RQ-VAE-Recommender", "note": "生成式检索推荐起点" },
+      { "name": "HSTU", "org": "ICML 2024 (2402.17152)", "code": "", "note": "Meta 的生成式推荐主干" },
+      { "name": "LLM2Rec", "org": "KDD 2024", "code": "", "note": "LLM 嵌入增强序列推荐" }
+    ],
+    "benchmarks": [
+      { "name": "Amazon Reviews 2023 (Beauty/Toys/Sports)", "task": "序列推荐", "scale": "百万级", "metric": "HR@10 / NDCG@10", "link": "https://amazon-reviews-2023.github.io/", "note": "当前主流，注意 5-core 过滤" },
+      { "name": "MovieLens-1M / 32M", "task": "协同过滤", "scale": "1M/32M", "metric": "HR / NDCG", "link": "https://grouplens.org/datasets/movielens/", "note": "经典对照" },
+      { "name": "KuaiRec / Taobao", "task": "工业推荐", "scale": "—", "metric": "Recall / NDCG", "link": "https://kuairand.com/", "note": "密集反馈" },
+      { "name": "Criteo / Avazu", "task": "CTR 预估", "scale": "亿级", "metric": "AUC / LogLoss", "link": "https://www.kaggle.com/c/criteo-display-ad-challenge", "note": "传统 CTR 标准" },
+      { "name": "MIND", "task": "新闻推荐", "scale": "—", "metric": "AUC / MRR", "link": "https://msnews.github.io/", "note": "冷启动与时效性" },
+      { "name": "BEIR (检索)", "task": "零样本检索", "scale": "18 数据集", "metric": "nDCG@10", "link": "https://arxiv.org/abs/2104.08663", "note": "检索侧标准" }
+    ],
+    "representatives": [
+      { "title": "Self-Attentive Sequential Recommendation (SASRec)", "venue": "ICDM 2018", "link": "https://arxiv.org/abs/1808.09781", "why": "序列推荐奠基" },
+      { "title": "LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation", "venue": "SIGIR 2020", "link": "https://arxiv.org/abs/2002.02126", "why": "图推荐极简强基线" },
+      { "title": "Recommender Systems with Generative Retrieval (TIGER)", "venue": "NeurIPS 2023", "link": "https://arxiv.org/abs/2305.05065", "why": "语义 ID 生成式检索" },
+      { "title": "Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers (HSTU)", "venue": "ICML 2024", "link": "https://arxiv.org/abs/2402.17152", "why": "工业级生成式推荐" }
+    ],
+    "reproduction": [
+      "用 RecBole 或 SASRec 官方实现，跑 Amazon Beauty 的 leave-one-out 划分",
+      "固定负采样策略（1:1 vs 全排序），两者结果差 10+ 点",
+      "复现 SASRec → 加 LLM 语义向量 → 对比 HR@10/NDCG@10",
+      "生成式：用 TIGER 的 RQ-VAE 语义 ID，在小数据集上跑通",
+      "CTR：DLRM on Criteo，报告 AUC 与训练吞吐",
+      "必须报告参数量与推理延迟，工业约束下才可比"
+    ],
+    "open_problems": [
+      "语义 ID 的构造与冲突",
+      "长序列建模的效率",
+      "生成式推荐的多样性与可控性",
+      "冷启动与跨域迁移",
+      "评测与线上指标（CTR/时长）的脱节"
+    ],
+    "compute": "SASRec/LightGCN 单卡即可；HSTU 级别需多卡；LLM 微调推荐需 8×A100。",
+    "pitfalls": "负采样与划分协议不统一是最常见的「虚假提升」来源；Amazon 2023 数据集的 5-core 过滤版本很多，必须写明。"
+  },
+  {
+    "id": "d18",
+    "name_cn": "可解释性与机制分析",
+    "name_en": "Interpretability & Mechanistic Analysis",
+    "tagline": "打开黑箱：用电路、稀疏自编码器与干预实验解释模型内部在做什么。",
+    "why_hot": "稀疏自编码器（SAE）让「特征」变得可枚举与可操控，Anthropic/OpenAI 均投入；可解释性从「注意力可视化」走向「因果干预 + 电路级解释」。同时它是安全（欺骗检测、拒绝方向）与对齐的工具，NeurIPS/ICLR 相关 workshop 与主会论文增长迅速。",
+    "core_question": "模型内部特征是否可被分解为稀疏、可解释、可因果验证的单元？如何规模化地验证解释的正确性？",
+    "baselines": [
+      { "name": "Logit Lens / Tuned Lens", "org": "2020 / 2023", "code": "https://github.com/AlignmentResearch/tuned-lens", "note": "逐层解码，最轻量基线" },
+      { "name": "Activation Patching", "org": "2020-2022", "code": "https://github.com/neelnanda-io/TransformerLens", "note": "因果干预标准工具" },
+      { "name": "Sparse Autoencoder (Cunningham)", "org": "2023 (2309.08600)", "code": "https://github.com/saprmarks/dictionary_learning", "note": "SAE 开源实现" },
+      { "name": "TransformerLens", "org": "Neel Nanda", "code": "https://github.com/neelnanda-io/TransformerLens", "note": "机制可解释性的实验框架" },
+      { "name": "Gemma Scope", "org": "DeepMind 2024", "code": "https://huggingface.co/google/gemma-scope", "note": "预训练好的 SAE 套件" }
+    ],
+    "benchmarks": [
+      { "name": "Indirect Object Identification (IOI)", "task": "电路分析", "scale": "—", "metric": "logit diff / 电路完整度", "link": "https://arxiv.org/abs/2211.00593", "note": "机制可解释性经典任务" },
+      { "name": "SAEBench", "task": "SAE 质量评测", "scale": "8 指标", "metric": "多指标", "link": "https://www.neuronpedia.org/sae-bench/info", "note": "SAE 的标准擂台" },
+      { "name": "RAVEL", "task": "属性 disentanglement", "scale": "—", "metric": "disentanglement / causality", "link": "https://github.com/explanare/ravel", "note": "特征分离度" },
+      { "name": "MMLU / 事实探针", "task": "知识定位", "scale": "—", "metric": "probe accuracy", "link": "", "note": "表征可解码性" },
+      { "name": "TruthfulQA + 探针", "task": "真实性内部信号", "scale": "—", "metric": "AUROC", "link": "https://arxiv.org/abs/2109.07958", "note": "用于欺骗检测" }
+    ],
+    "representatives": [
+      { "title": "Toy Models of Superposition", "venue": "2022", "link": "https://arxiv.org/abs/2209.10652", "why": "叠加现象的理论基础" },
+      { "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning", "venue": "Transformer Circuits 2023", "link": "https://transformer-circuits.pub/2023/monosemantic-features", "why": "SAE 分解特征的开创" },
+      { "title": "Sparse Autoencoders Find Highly Interpretable Features in Language Models", "venue": "ICLR 2024", "link": "https://arxiv.org/abs/2309.08600", "why": "可复现的 SAE 配方" },
+      { "title": "Interpretability at Scale: Identifying Causal Mechanisms in Alpaca", "venue": "NeurIPS 2023", "link": "https://arxiv.org/abs/2305.08809", "why": "规模化因果分析" }
+    ],
+    "reproduction": [
+      "TransformerLens 加载 GPT-2 small / Pythia-160M，复现 induction head",
+      "IOI 任务：跑 activation patching，画出各层各头的重要性热力图",
+      "SAE：在 Pythia-160M 的残差流上训 SAE（字典宽度 8-32x），用 SAEBench 子集评估",
+      "特征操控：找到「拒绝方向」或「情感方向」，做 steering 并测行为变化",
+      "因果验证：必须做干预实验，而不是只看相关性",
+      "报告随机种子与 SAE 超参（L1 系数、学习率）"
+    ],
+    "open_problems": [
+      "SAE 特征的真实性与完备性",
+      "跨模型、跨层的特征可比性",
+      "从特征到行为的因果链路",
+      "规模化到 70B+ 模型的成本",
+      "解释的可用性：能否指导安全与调试"
+    ],
+    "compute": "GPT-2/Pythia 单卡 24GB 足够；70B 的 SAE 训练需多卡数周。",
+    "pitfalls": "SAE 结果对 L1 系数与字典宽度极敏感；很多「可解释」结论缺乏因果验证，复现时应强制做干预实验。"
+  },
+  {
+    "id": "d19",
+    "name_cn": "隐私、遗忘与联邦学习",
+    "name_en": "Privacy, Unlearning & Federated Learning",
+    "tagline": "数据不出域、模型可遗忘：合规驱动下的隐私计算与机器遗忘。",
+    "why_hot": "GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需求；LLM 训练数据版权争议推动「去学习」研究；联邦学习在医疗/金融跨机构场景落地。NeurIPS/ICML/S&P 相关论文增长明显，且与安全、对齐交叉。",
+    "core_question": "如何在不重训的前提下可靠地移除知识，同时保持模型能力？隐私预算如何与实际风险对应？",
+    "baselines": [
+      { "name": "DP-SGD (Opacus)", "org": "2016 / Opacus", "code": "https://github.com/pytorch/opacus", "note": "差分隐私训练标准实现" },
+      { "name": "FedAvg / FedProx", "org": "2016-2018", "code": "https://github.com/adap/flower", "note": "联邦学习基线（Flower 框架）" },
+      { "name": "RMU / NPO / GA", "org": "2024", "code": "https://github.com/centerforaisafety/wmdp", "note": "LLM 遗忘代表方法" },
+      { "name": "SISA", "org": "2021", "code": "", "note": "分片-隔离-切片-聚合的精确遗忘" },
+      { "name": "Kirchenbauer 水印", "org": "ICML 2023", "code": "https://github.com/jwkirchenbauer/lm-watermarking", "note": "LLM 文本水印基线" }
+    ],
+    "benchmarks": [
+      { "name": "MUSE (News/Wiki/Books)", "task": "LLM 遗忘", "scale": "—", "metric": "forget quality / retain utility", "link": "https://muse-bench.github.io/", "note": "遗忘双指标" },
+      { "name": "TOFU", "task": "虚构作者遗忘", "scale": "200 作者", "metric": "forget acc / model utility", "link": "https://github.com/locuslab/tofu", "note": "细粒度遗忘" },
+      { "name": "WMDP", "task": "危险知识移除", "scale": "3.7K", "metric": "accuracy 下降 + MMLU 保持", "link": "https://www.wmdp.ai/", "note": "生物/网络/化学" },
+      { "name": "LEAF / FEMNIST", "task": "联邦学习", "scale": "—", "metric": "accuracy vs 通信轮次", "link": "https://github.com/TalwalkarLab/leaf", "note": "Non-IID 标准" },
+      { "name": "MIA (membership inference)", "task": "隐私攻击", "scale": "—", "metric": "AUC / TPR@FPR", "link": "", "note": "评估隐私泄漏" }
+    ],
+    "representatives": [
+      { "title": "Deep Learning with Differential Privacy", "venue": "CCS 2016", "link": "https://arxiv.org/abs/1607.00133", "why": "DP-SGD 奠基" },
+      { "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data (FedAvg)", "venue": "AISTATS 2017", "link": "https://arxiv.org/abs/1602.05629", "why": "联邦学习奠基" },
+      { "title": "The WMDP Benchmark: Measuring and Reducing Malicious Use", "venue": "ICML 2024", "link": "https://arxiv.org/abs/2404.09723", "why": "危险知识遗忘评测" },
+      { "title": "TOFU: A Task of Fictitious Unlearning for LLMs", "venue": "2024", "link": "https://arxiv.org/abs/2401.06121", "why": "可控遗忘基准" }
+    ],
+    "reproduction": [
+      "DP：用 Opacus 在 MNIST/CIFAR-10 上跑 DP-SGD，扫描 ε∈{1,3,8}，画隐私-精度曲线",
+      "联邦：Flower + FEMNIST，模拟 100 客户端 10% 采样，记录收敛轮次",
+      "遗忘：TOFU 上用 NPO/RMU 遗忘 1% 作者，报告 forget 与 retain 两组指标",
+      "MIA：训练 shadow model，报告 TPR@FPR=1%",
+      "水印：Kirchenbauer 方案，测检出率与文本质量（PPL）",
+      "隐私预算核算必须用标准 accountant，并注明 δ"
+    ],
+    "open_problems": [
+      "遗忘的「真正删除」难以验证",
+      "隐私-效用-公平三角",
+      "联邦学习的通信与异构性",
+      "LLM 训练数据的版权与溯源",
+      "水印的鲁棒性（改写、翻译后仍可检）"
+    ],
+    "compute": "DP/联邦实验 CPU 或单卡即可；LLM 遗忘需 1-8×A100。",
+    "pitfalls": "ε 的报告口径（RDP vs zCDP）不同会导致数字不可比；遗忘评测若只用 loss 上升，容易「假遗忘」。"
+  },
+  {
+    "id": "d20",
+    "name_cn": "AI for Math 与形式化证明",
+    "name_en": "AI for Mathematics & Formal Proof",
+    "tagline": "让模型写可机器验证的证明：数学是推理能力的终极试金石。",
+    "why_hot": "DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean 生态（Mathlib）提供可验证反馈，天然适合 RL；IMO 级题目成为新靶点。该方向同时是「可验证奖励」的最佳试验场，与推理方向强耦合。NeurIPS/ICLR 与数学期刊交叉。",
+    "core_question": "如何在高维、稀疏奖励的证明搜索中高效探索？自然语言数学与形式化数学如何互相增强？",
+    "baselines": [
+      { "name": "LeanDojo ReProver", "org": "NeurIPS 2023 (2306.15626)", "code": "https://github.com/lean-dojo/LeanDojo", "note": "检索增强的 tactic 预测基线" },
+      { "name": "DeepSeek-Prover-V2", "org": "2025", "code": "https://github.com/deepseek-ai/DeepSeek-Prover-V2", "note": "开源强基线" },
+      { "name": "Goedel-Prover", "org": "2025", "code": "https://github.com/Goedel-LM/Goedel-Prover", "note": "开源 SOTA 之一" },
+      { "name": "GPT-f / COPRA", "org": "2020-2024", "code": "", "note": "早期与交互式证明代表" },
+      { "name": "AlphaProof", "org": "DeepMind 2024", "code": "", "note": "IMO 银牌级，闭源" }
+    ],
+    "benchmarks": [
+      { "name": "miniF2F", "task": "奥赛级形式化证明", "scale": "488", "metric": "pass@k", "link": "https://arxiv.org/abs/2109.00187", "note": "最常用，注意 valid/test 划分" },
+      { "name": "ProofNet", "task": "本科教材定理", "scale": "371", "metric": "pass@1", "link": "https://github.com/zhangir-azerbayev/ProofNet", "note": "更贴近教学" },
+      { "name": "PutnamBench", "task": "Putnam 竞赛", "scale": "600+", "metric": "pass@k", "link": "https://github.com/trishullab/PutnamBench", "note": "极难" },
+      { "name": "LeanWorkbook", "task": "大规模自动形式化", "scale": "57K", "metric": "pass rate", "link": "https://github.com/lean-dojo/LeanWorkbook", "note": "训练数据来源" },
+      { "name": "Mathlib", "task": "库级证明", "scale": "150K+ 定理", "metric": "编译通过", "link": "https://leanprover-community.github.io/", "note": "真实工程规模" }
+    ],
+    "representatives": [
+      { "title": "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models", "venue": "NeurIPS 2023", "link": "https://arxiv.org/abs/2306.15626", "why": "开源可复现的形式化证明框架" },
+      { "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via RL", "venue": "2025", "link": "https://arxiv.org/abs/2504.21801", "why": "子目标分解 + RL" },
+      { "title": "MiniF2F: a Cross-System Benchmark for Formal Olympiad-Level Mathematics", "venue": "ICLR 2022", "link": "https://arxiv.org/abs/2109.00187", "why": "标准基准" },
+      { "title": "Solving olympiad geometry without human demonstrations (AlphaGeometry)", "venue": "Nature 2024", "link": "https://www.nature.com/articles/s41586-023-06747-5", "why": "神经符号结合" }
+    ],
+    "reproduction": [
+      "装 Lean 4 + Mathlib（首次编译需 30-60 分钟，版本必须锁定）",
+      "用 LeanDojo 跑 ReProver 在 miniF2F-test 的 244 题上，报告 pass@1 与搜索预算",
+      "固定 tactic 搜索策略（best-first，节点预算 2K-8K）",
+      "微调：用 LeanWorkbook 子集做 SFT，再上 RL（可验证奖励天然存在）",
+      "对比：检索增强 vs 纯模型，量化检索的贡献",
+      "记录 Lean/Mathlib 的 commit，跨论文不可比的头号原因"
+    ],
+    "open_problems": [
+      "稀疏奖励下的搜索效率",
+      "自然语言到形式化的自动翻译质量",
+      "长证明的规划与引理复用",
+      "Mathlib 版本漂移导致复现困难",
+      "从竞赛题到研究级数学"
+    ],
+    "compute": "Lean 编译 CPU 为主（内存 16-32GB）；7B 模型推理 1×24GB；RL 训练 8×A100。",
+    "pitfalls": "Lean/Mathlib 版本是第一大坑，不同 commit 下同一证明可能不通过；miniF2F 的 pass@k 与搜索预算必须同时报告。"
+  }
+]

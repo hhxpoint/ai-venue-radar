@@ -1,0 +1,35 @@
+{
+  "years": [2022, 2023, 2024, 2025, 2026],
+  "conferences": [
+    { "id": "neurips", "name": "NeurIPS", "full": "Conference on Neural Information Processing Systems", "area": "通用机器学习", "dblp": "conf/nips/nips", "rank": "CCF-A" },
+    { "id": "icml", "name": "ICML", "full": "International Conference on Machine Learning", "area": "通用机器学习", "dblp": "conf/icml/icml", "rank": "CCF-A" },
+    { "id": "iclr", "name": "ICLR", "full": "International Conference on Learning Representations", "area": "通用机器学习", "dblp": "conf/iclr/iclr", "rank": "CCF-A" },
+    { "id": "aaai", "name": "AAAI", "full": "AAAI Conference on Artificial Intelligence", "area": "通用人工智能", "dblp": "conf/aaai/aaai", "rank": "CCF-A" },
+    { "id": "ijcai", "name": "IJCAI", "full": "International Joint Conference on Artificial Intelligence", "area": "通用人工智能", "dblp": "conf/ijcai/ijcai", "rank": "CCF-A" },
+    { "id": "cvpr", "name": "CVPR", "full": "IEEE/CVF Conference on Computer Vision and Pattern Recognition", "area": "计算机视觉", "dblp": "conf/cvpr/cvpr", "rank": "CCF-A" },
+    { "id": "iccv", "name": "ICCV", "full": "IEEE/CVF International Conference on Computer Vision", "area": "计算机视觉", "dblp": "conf/iccv/iccv", "rank": "CCF-A" },
+    { "id": "eccv", "name": "ECCV", "full": "European Conference on Computer Vision", "area": "计算机视觉", "dblp": "conf/eccv/eccv", "rank": "CCF-B" },
+    { "id": "acl", "name": "ACL", "full": "Annual Meeting of the Association for Computational Linguistics", "area": "自然语言处理", "dblp": "conf/acl/acl", "rank": "CCF-A" },
+    { "id": "emnlp", "name": "EMNLP", "full": "Conference on Empirical Methods in Natural Language Processing", "area": "自然语言处理", "dblp": "conf/emnlp/emnlp", "rank": "CCF-B" },
+    { "id": "naacl", "name": "NAACL", "full": "North American Chapter of the ACL", "area": "自然语言处理", "dblp": "conf/naacl/naacl", "rank": "CCF-B" },
+    { "id": "kdd", "name": "KDD", "full": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining", "area": "数据挖掘", "dblp": "conf/kdd/kdd", "rank": "CCF-A" },
+    { "id": "sigir", "name": "SIGIR", "full": "ACM SIGIR Conference on Research and Development in Information Retrieval", "area": "信息检索", "dblp": "conf/sigir/sigir", "rank": "CCF-A" },
+    { "id": "www", "name": "WWW", "full": "ACM Web Conference", "area": "信息检索", "dblp": "conf/www/www", "rank": "CCF-A" },
+    { "id": "cikm", "name": "CIKM", "full": "ACM International Conference on Information and Knowledge Management", "area": "信息检索", "dblp": "conf/cikm/cikm", "rank": "CCF-B" },
+    { "id": "recsys", "name": "RecSys", "full": "ACM Conference on Recommender Systems", "area": "推荐系统", "dblp": "conf/recsys/recsys", "rank": "CCF-B" },
+    { "id": "mm", "name": "ACM MM", "full": "ACM International Conference on Multimedia", "area": "多媒体", "dblp": "conf/mm/mm", "rank": "CCF-A" },
+    { "id": "siggraph", "name": "SIGGRAPH", "full": "ACM SIGGRAPH", "area": "计算机图形学", "dblp": "conf/siggraph/siggraph", "rank": "CCF-A" }
+  ],
+  "journals": [
+    { "id": "tpami", "name": "TPAMI", "full": "IEEE Transactions on Pattern Analysis and Machine Intelligence", "area": "计算机视觉", "dblp": "journals/pami/pami", "rank": "CCF-A" },
+    { "id": "ijcv", "name": "IJCV", "full": "International Journal of Computer Vision", "area": "计算机视觉", "dblp": "journals/ijcv/ijcv", "rank": "CCF-A" },
+    { "id": "jmlr", "name": "JMLR", "full": "Journal of Machine Learning Research", "area": "通用机器学习", "dblp": "journals/jmlr/jmlr", "rank": "CCF-A" },
+    { "id": "tmlr", "name": "TMLR", "full": "Transactions on Machine Learning Research", "area": "通用机器学习", "dblp": "journals/tmlr/tmlr", "rank": "新兴" },
+    { "id": "tkde", "name": "TKDE", "full": "IEEE Transactions on Knowledge and Data Engineering", "area": "数据挖掘", "dblp": "journals/tkde/tkde", "rank": "CCF-A" },
+    { "id": "tois", "name": "TOIS", "full": "ACM Transactions on Information Systems", "area": "信息检索", "dblp": "journals/tois/tois", "rank": "CCF-A" }
+  ],
+  "arxiv_categories": [
+    "cs.LG", "cs.CL", "cs.CV", "cs.AI", "cs.RO", "cs.IR",
+    "cs.MM", "cs.GR", "cs.SD", "cs.NE", "stat.ML"
+  ]
+}

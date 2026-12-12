@@ -1,0 +1,247 @@
+{
+  "_note": "方向分类规则。patterns[].re 为正则，w 为权重(标题匹配再乘 title_boost)。primary = 得分最高且 >= min_score，secondary = 得分 >= ratio*max。",
+  "min_score": 1.0,
+  "secondary_ratio": 0.75,
+  "title_boost": 2.0,
+  "directions": [
+    {
+      "id": "d01", "name_cn": "LLM 推理与测试时计算", "name_en": "LLM Reasoning & Test-time Compute", "color": "#2E5EAA",
+      "patterns": [
+        { "re": "reasoning (language )?model", "w": 2.0 },
+        { "re": "test[- ]time (compute|scaling|search)", "w": 1.8 },
+        { "re": "process (reward|supervision)|\\bprms?\\b", "w": 1.4 },
+        { "re": "reinforcement learning with verifiable|\\brlvr\\b|\\bgrpo\\b", "w": 1.6 },
+        { "re": "chain[- ]of[- ]thought|\\bcot\\b", "w": 1.2 },
+        { "re": "self[- ](consistency|refine|verif|correct)", "w": 0.9 },
+        { "re": "mathematical reasoning|math word problem", "w": 1.0 },
+        { "re": "long[- ]thought|thinking (mode|process)|reasoning trace", "w": 1.1 },
+        { "re": "\\b(o1|o3|r1)\\b|deepseek-r1", "w": 1.0 },
+        { "re": "verifier|reward model for reasoning", "w": 0.7 }
+      ]
+    },
+    {
+      "id": "d02", "name_cn": "LLM 智能体与工具调用", "name_en": "LLM Agents & Tool Use", "color": "#E4572E",
+      "patterns": [
+        { "re": "llm[- ]?\\w*\\s?agent|language model agent|agentic", "w": 2.0 },
+        { "re": "tool (use|learning|calling)|function calling", "w": 1.6 },
+        { "re": "computer use|gui agent|web agent|web navigation", "w": 1.9 },
+        { "re": "multi[- ]agent (system|collaboration|debate)", "w": 1.4 },
+        { "re": "\\breact\\b|reflexion|autogen|magnetic[- ]one", "w": 1.0 },
+        { "re": "agent (benchmark|evaluation|environment)|agent memory", "w": 1.2 },
+        { "re": "planning with (llm|language model)|task decomposition", "w": 0.9 }
+      ]
+    },
+    {
+      "id": "d03", "name_cn": "检索增强与长上下文", "name_en": "RAG & Long-Context Memory", "color": "#17A398",
+      "patterns": [
+        { "re": "retrieval[- ]augmented|\\brag\\b", "w": 2.0 },
+        { "re": "long[- ]context|long context", "w": 1.3 },
+        { "re": "in[- ]context retrieval|retrieval head|query rewriting", "w": 1.1 },
+        { "re": "\\bcolbert|\\bdpr\\b|bm25|dense (retriev|passage)", "w": 1.0 },
+        { "re": "memory (bank|module|augmented)|long[- ]term memory|conversational memory", "w": 1.2 },
+        { "re": "graphrag|knowledge grounded generation|faithful(ness)? generation", "w": 1.2 },
+        { "re": "needle[- ]in[- ]a[- ]haystack|lost in the middle", "w": 1.3 }
+      ]
+    },
+    {
+      "id": "d04", "name_cn": "多模态大模型", "name_en": "Multimodal LLM / VLM", "color": "#7B2E8E",
+      "patterns": [
+        { "re": "vision[- ]language model|\\bvlms?\\b|multimodal large language|large vision[- ]language", "w": 2.0 },
+        { "re": "\\bllava|internvl|qwen[- ]?vl", "w": 1.6 },
+        { "re": "visual instruction tuning|multimodal (instruction|alignment)", "w": 1.3 },
+        { "re": "document (vqa|understanding)|chart (qa|understanding)|ocr", "w": 1.0 },
+        { "re": "omni[- ]?modal|any[- ]to[- ]any|unified multimodal", "w": 1.3 },
+        { "re": "image[- ]text (pair|retrieval)|visual question answering", "w": 0.9 }
+      ]
+    },
+    {
+      "id": "d05", "name_cn": "视频生成与理解", "name_en": "Video Generation & Understanding", "color": "#C2185B",
+      "patterns": [
+        { "re": "text[- ]to[- ]video|image[- ]to[- ]video|video (generation|diffusion|synthesis)", "w": 2.0 },
+        { "re": "video (qa|question answering|understanding|llm|language model)", "w": 1.6 },
+        { "re": "long video|video temporal (grounding|consistency)", "w": 1.3 },
+        { "re": "\\bsora\\b|cogvideo|hunyuanvideo|\\bwan2", "w": 1.4 },
+        { "re": "video[- ]based (retrieval|anomaly)|action recognition", "w": 0.9 }
+      ]
+    },
+    {
+      "id": "d06", "name_cn": "扩散与流匹配生成", "name_en": "Diffusion & Flow Matching", "color": "#F4A259",
+      "patterns": [
+        { "re": "diffusion (model|probabilistic|transformer)|score[- ]based", "w": 1.6 },
+        { "re": "flow matching|rectified flow", "w": 1.7 },
+        { "re": "text[- ]to[- ]image|\\bt2i\\b", "w": 1.4 },
+        { "re": "\\bddpm\\b|\\bddim\\b|classifier[- ]free guidance", "w": 1.1 },
+        { "re": "\\bflux\\b|stable diffusion|\\bsdxl\\b|pixart|imagen", "w": 1.2 },
+        { "re": "image (editing|inpainting|personalization)|controllable generation", "w": 1.0 },
+        { "re": "consistency model|diffusion distillation|few[- ]step sampling", "w": 1.1 }
+      ]
+    },
+    {
+      "id": "d07", "name_cn": "3D 视觉与 3DGS/NeRF", "name_en": "3D Vision, NeRF & Gaussian Splatting", "color": "#1B998B",
+      "patterns": [
+        { "re": "3d gaussian|gaussian splatting|\\b3dgs\\b", "w": 2.0 },
+        { "re": "\\bnerf\\b|neural radiance field", "w": 1.8 },
+        { "re": "novel view synthesis|view synthesis", "w": 1.3 },
+        { "re": "3d (generation|reconstruction)|text[- ]to[- ]3d|image[- ]to[- ]3d", "w": 1.6 },
+        { "re": "mesh (generation|reconstruction)|occupancy network|signed distance", "w": 1.1 },
+        { "re": "\\bslam\\b|multi[- ]view stereo|depth estimation", "w": 1.0 },
+        { "re": "point cloud (generation|completion|segmentation)", "w": 0.9 }
+      ]
+    },
+    {
+      "id": "d08", "name_cn": "世界模型与具身智能", "name_en": "World Models, Embodied AI & VLA", "color": "#4C5FD5",
+      "patterns": [
+        { "re": "world model", "w": 1.9 },
+        { "re": "vision[- ]language[- ]action|\\bvla\\b", "w": 2.0 },
+        { "re": "embodied (ai|agent|intelligence)", "w": 1.6 },
+        { "re": "robot (manipulation|learning|policy)|robot foundation model", "w": 1.3 },
+        { "re": "imitation learning|diffusion policy|behavior cloning", "w": 1.2 },
+        { "re": "\\bopenvla|\\brt-?2\\b|\\bpi-?0\\b|\\bgenie\\b", "w": 1.4 },
+        { "re": "sim[- ]to[- ]real|dexterous manipulation", "w": 1.1 },
+        { "re": "model[- ]based reinforcement learning|dreamer", "w": 1.0 }
+      ]
+    },
+    {
+      "id": "d09", "name_cn": "高效推理与系统", "name_en": "Efficient LLM Inference & Systems", "color": "#8C6A2F",
+      "patterns": [
+        { "re": "efficient (llm|inference|serving|attention|transformer)", "w": 1.6 },
+        { "re": "kv[- ]cache|paged ?attention|prefix caching", "w": 1.9 },
+        { "re": "quantization|\\bint4\\b|\\bint8\\b|\\bawq\\b|\\bgptq\\b", "w": 1.3 },
+        { "re": "speculative decoding|medusa|\\beagle\\b", "w": 1.6 },
+        { "re": "mixture[- ]of[- ]experts|\\bmoe\\b", "w": 1.3 },
+        { "re": "flash[- ]?attention|\\bvllm\\b|sglang|tensor parallel", "w": 1.3 },
+        { "re": "(pruning|distillation) of (llm|large language)|structured pruning", "w": 1.0 },
+        { "re": "serving (system|throughput)|inference latency|gpu memory", "w": 0.8 }
+      ]
+    },
+    {
+      "id": "d10", "name_cn": "后训练与对齐", "name_en": "Post-training & Alignment (RLHF/DPO)", "color": "#C0575E",
+      "patterns": [
+        { "re": "rlhf|reinforcement learning from human feedback", "w": 1.9 },
+        { "re": "\\bdpo\\b|direct preference optimization|\\bipo\\b|\\bkto\\b|\\borpo\\b|\\bsimpo\\b", "w": 1.7 },
+        { "re": "preference (optimization|learning|data|model|dataset)", "w": 1.2 },
+        { "re": "alignment|aligning (llm|language model)", "w": 1.1 },
+        { "re": "supervised fine[- ]tuning|\\bsft\\b", "w": 0.9 },
+        { "re": "reward (model|hacking)|constitutional ai|self[- ]rewarding", "w": 1.3 }
+      ]
+    },
+    {
+      "id": "d11", "name_cn": "安全、越狱与护栏", "name_en": "LLM Safety, Jailbreak & Guardrails", "color": "#6A4C93",
+      "patterns": [
+        { "re": "jailbreak", "w": 2.0 },
+        { "re": "red[- ]team(ing)?", "w": 1.6 },
+        { "re": "safety (alignment|guardrail|filter|evaluation)|harmful (content|behavior)", "w": 1.4 },
+        { "re": "refusal|over[- ]refusal", "w": 1.2 },
+        { "re": "guard (model|rail)|llama guard|shieldgemma|wildguard", "w": 1.4 },
+        { "re": "adversarial (prompt|attack)|prompt injection", "w": 1.5 },
+        { "re": "toxicity|bias and fairness|hate speech", "w": 0.9 }
+      ]
+    },
+    {
+      "id": "d12", "name_cn": "代码大模型与 SWE 智能体", "name_en": "Code LLM & Software Engineering Agents", "color": "#2A9D8F",
+      "patterns": [
+        { "re": "code (generation|llm|language model|completion|understanding)", "w": 1.6 },
+        { "re": "\\bswe[- ]bench\\b|software engineering agent", "w": 2.0 },
+        { "re": "program synthesis|program repair|code translation", "w": 1.1 },
+        { "re": "\\bhumaneval\\b|\\bmbpp\\b|livecodebench|bigcodebench", "w": 1.6 },
+        { "re": "repository[- ]level|repo[- ]level|codebase[- ]level", "w": 1.5 },
+        { "re": "deepseek[- ]coder|starcoder|qwen\\S*[- ]coder|codeqwen", "w": 1.3 },
+        { "re": "unit test generation|test[- ]time (scaling|compute) for code", "w": 1.0 }
+      ]
+    },
+    {
+      "id": "d13", "name_cn": "图学习与图基础模型", "name_en": "Graph Learning & Graph Foundation Models", "color": "#E76F51",
+      "patterns": [
+        { "re": "graph neural network|\\bgnns?\\b|\\bgcn\\b|\\bgat\\b|message passing", "w": 1.5 },
+        { "re": "graph foundation model|graph (pre[- ]training|transformer)", "w": 1.6 },
+        { "re": "knowledge graph (embedding|reasoning|completion|qa)", "w": 1.2 },
+        { "re": "node classification|link prediction|graph classification", "w": 1.1 },
+        { "re": "molecular graph|graph learning|graph representation", "w": 0.9 },
+        { "re": "\\bogb\\b|long[- ]range graph benchmark", "w": 1.0 },
+        { "re": "heterogeneous graph|temporal graph|graph contrastive", "w": 0.9 }
+      ]
+    },
+    {
+      "id": "d14", "name_cn": "AI for Science", "name_en": "AI for Science", "color": "#3D7EA6",
+      "patterns": [
+        { "re": "protein (structure|folding|design|language model)|protein complex", "w": 1.6 },
+        { "re": "molecul(e|ar) (generation|property|design|representation)|drug discovery", "w": 1.5 },
+        { "re": "materials (discovery|design|generation)|crystal structure", "w": 1.5 },
+        { "re": "weather (forecast|prediction)|climate (model|emulation)", "w": 1.4 },
+        { "re": "alphafold|\\besm-?\\d|graphcast|pangu[- ]weather", "w": 1.4 },
+        { "re": "scientific (discovery|machine learning|foundation model)|ai for science", "w": 1.6 },
+        { "re": "neural operator|partial differential equation|\\bpdes?\\b", "w": 1.1 },
+        { "re": "genomics|single[- ]cell|spatial transcriptomics", "w": 1.0 }
+      ]
+    },
+    {
+      "id": "d15", "name_cn": "时序与表格基础模型", "name_en": "Time Series & Tabular Foundation Models", "color": "#B56576",
+      "patterns": [
+        { "re": "time series (forecast|foundation model|classification|anomaly)", "w": 2.1 },
+        { "re": "\\btimesnet\\b|patchtst|itransformer|chronos|timesfm|moirai|lag[- ]llama", "w": 1.6 },
+        { "re": "tabular (data|foundation model|learning)|\\btabpfn", "w": 1.6 },
+        { "re": "long[- ]term forecasting|multivariate time series", "w": 1.2 },
+        { "re": "anomaly detection|change point detection", "w": 0.9 },
+        { "re": "(xgboost|lightgbm|catboost) tabular", "w": 0.9 }
+      ]
+    },
+    {
+      "id": "d16", "name_cn": "语音与音频大模型", "name_en": "Speech & Audio LLMs", "color": "#5B8C5A",
+      "patterns": [
+        { "re": "speech (recognition|synthesis|llm|translation|understanding)", "w": 1.6 },
+        { "re": "\\basr\\b|text[- ]to[- ]speech|\\btts\\b", "w": 1.6 },
+        { "re": "\\bwhisper\\b|wav2vec|conformer", "w": 1.3 },
+        { "re": "audio (language model|understanding|generation)|audio[- ]llm", "w": 1.6 },
+        { "re": "voice (cloning|conversion)|speech enhancement|target speaker", "w": 1.2 },
+        { "re": "spoken (dialogue|language model)|full[- ]duplex|streaming speech", "w": 1.2 }
+      ]
+    },
+    {
+      "id": "d17", "name_cn": "推荐与信息检索", "name_en": "Recommendation & Retrieval", "color": "#A23E48",
+      "patterns": [
+        { "re": "recommend(er|ation) system|recommendation model", "w": 1.9 },
+        { "re": "sequential recommendation|collaborative filtering", "w": 1.6 },
+        { "re": "\\bsasrec\\b|bert4rec|lightgcn|\\bdin\\b|\\bdlrm\\b", "w": 1.4 },
+        { "re": "generative recommendation|llm[- ]based (recommend|recommender)", "w": 1.7 },
+        { "re": "ctr prediction|click[- ]through rate", "w": 1.3 },
+        { "re": "\\bndcg\\b|recall@|hit rate", "w": 0.9 },
+        { "re": "reranking|learning to rank|dense retrieval", "w": 1.0 }
+      ]
+    },
+    {
+      "id": "d18", "name_cn": "可解释性与机制分析", "name_en": "Interpretability & Mechanistic Analysis", "color": "#4A4E69",
+      "patterns": [
+        { "re": "mechanistic interpretability|interpretability of (llms?|language model|transformer)", "w": 1.9 },
+        { "re": "sparse autoencoder|\\bsaes?\\b", "w": 1.6 },
+        { "re": "circuit (discovery|analysis)|attention head analysis|induction head", "w": 1.4 },
+        { "re": "activation (patching|steering)|steering vector|representation engineering", "w": 1.5 },
+        { "re": "probing classifier|linear probe|representation (analysis|similarity)", "w": 1.0 },
+        { "re": "feature (attribution|visualization) in (llms?|transformer)", "w": 1.0 },
+        { "re": "faithfulness of (chain[- ]of[- ]thought|explanation)", "w": 0.9 }
+      ]
+    },
+    {
+      "id": "d19", "name_cn": "隐私、遗忘与联邦学习", "name_en": "Privacy, Unlearning & Federated Learning", "color": "#2F6690",
+      "patterns": [
+        { "re": "machine unlearning|\\bunlearning\\b|knowledge erasure", "w": 2.0 },
+        { "re": "differential privacy|\\bdp-?sgd\\b", "w": 1.7 },
+        { "re": "federated learning|federated (averaging|optimization)", "w": 1.7 },
+        { "re": "membership inference|privacy leakage|privacy[- ]preserving", "w": 1.3 },
+        { "re": "watermark(ing)? (for )?(llm|model|image|generation)", "w": 1.2 },
+        { "re": "non[- ]iid|secure aggregation|backdoor", "w": 1.0 }
+      ]
+    },
+    {
+      "id": "d20", "name_cn": "AI for Math 与形式化证明", "name_en": "AI for Mathematics & Formal Proof", "color": "#C77D2B",
+      "patterns": [
+        { "re": "theorem proving|formal (proof|verification|math)", "w": 1.9 },
+        { "re": "\\blean\\b|isabelle|\\bcoq\\b", "w": 1.4 },
+        { "re": "\\bminif2f\\b|putnambench|proofnet|\\bleandojo", "w": 1.7 },
+        { "re": "autoformalization|formal mathematics|tactic prediction", "w": 1.7 },
+        { "re": "symbolic (reasoning|regression)", "w": 0.9 },
+        { "re": "math (olympiad|competition)|competition[- ]level math", "w": 1.4 },
+        { "re": "alphaproof|deepseek[- ]prover|\\bmathlib\\b", "w": 1.4 }
+      ]
+    }
+  ]
+}

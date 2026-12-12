@@ -1,0 +1,236 @@
+[
+  {
+    "id": "d01",
+    "name_cn": "LLM 推理与测试时计算",
+    "name_en": "LLM Reasoning & Test-time Compute",
+    "tagline": "把「推理算力」当成新的 scaling 轴：用更长的思维链、搜索与验证器换取正确率。",
+    "why_hot": "DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人工标注思维链的情况下催生长程推理；o1/o3 系列则把 test-time compute 变成产品形态。结果是研究重心从「预训练更大」转向「推理时如何分配算力」：搜索策略（best-of-N、树搜索）、过程奖励模型（PRM）、可验证奖励（RLVR/GRPO）、以及蒸馏到 7B 级小模型。这个方向的顶会论文增长极快，且工程门槛相对可控，是最容易做出可复现改进的方向之一。",
+    "core_question": "在固定推理预算下，如何最优地分配采样、搜索与验证？过程监督与结果监督各自在什么数据规模下占优？",
+    "baselines": [
+      { "name": "DeepSeek-R1-Distill-Qwen-7B", "org": "DeepSeek 2025", "code": "https://github.com/deepseek-ai/DeepSeek-R1", "note": "最小可复现的长 CoT 底座，单卡 24GB 可跑，AIME/MATH 上性价比最高的起点" },
+      { "name": "Qwen2.5-Math-7B / 72B", "org": "Qwen 2024", "code": "https://github.com/QwenLM/Qwen2.5-Math", "note": "数学推理的标准底座，配 vLLM 输出可复现；72B 常用于强基线" },
+      { "name": "QwQ-32B", "org": "Qwen 2025", "code": "https://huggingface.co/Qwen/QwQ-32B", "note": "开源 medium 规模推理模型，适合做 test-time scaling 的对照" },
+      { "name": "o1-mini / GPT-4o", "org": "OpenAI", "code": "", "note": "闭源强基线，报告 pass@1 时必须注明 API 版本与日期" },
+      { "name": "PRM800K-style PRM", "org": "OpenAI Let's Verify Step by Step (2305.20050)", "code": "https://github.com/openai/prm800k", "note": "过程奖励模型的经典实现，用于 best-of-N 重排" }
+    ],
+    "benchmarks": [
+      { "name": "MATH-500", "task": "竞赛数学", "scale": "500 题", "metric": "pass@1 / maj@k", "link": "https://github.com/hendrycks/math", "note": "最常用的快速对照集，注意与 MATH 全集区分" },
+      { "name": "AIME 2024 / 2025", "task": "奥赛数学", "scale": "30 题/年", "metric": "pass@1（多次采样平均）", "link": "", "note": "方差极大，必须跑多次取均值并报告标准差" },
+      { "name": "GPQA-Diamond", "task": "研究生级科学问答", "scale": "198 题", "metric": "accuracy", "link": "https://arxiv.org/abs/2311.12022", "note": "4 选 1，随机猜测上限 25%" },
+      { "name": "LiveCodeBench", "task": "无污染的竞赛编程", "scale": "滚动更新", "metric": "pass@1", "link": "https://livecodebench.github.io/", "note": "按发布时间切分，可避免训练集污染" },
+      { "name": "Humanity's Last Exam (HLE)", "task": "跨学科专家题", "scale": "2500+ 题", "metric": "accuracy", "link": "https://lastexam.ai/", "note": "当前 SOTA 仍很低，适合展示上限" },
+      { "name": "ARC-AGI-1 / ARC-AGI-2", "task": "抽象推理", "scale": "400+400 题", "metric": "accuracy（按每题 2 次尝试）", "link": "https://arcprize.org/", "note": "对 test-time compute 极度敏感" }
+    ],
+    "representatives": [
+      { "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning", "venue": "arXiv 2025", "link": "https://arxiv.org/abs/2501.12948", "why": "RLVR 范式的标志性工作，开源了蒸馏系列" },
+      { "title": "Let's Verify Step by Step", "venue": "ICLR 2024", "link": "https://arxiv.org/abs/2305.20050", "why": "过程监督 vs 结果监督的系统对比，PRM800K 数据集来源" },
+      { "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models", "venue": "NeurIPS 2022", "link": "https://arxiv.org/abs/2201.11903", "why": "所有后续工作的起点" },
+      { "title": "Self-Consistency Improves Chain of Thought Reasoning", "venue": "ICLR 2023", "link": "https://arxiv.org/abs/2203.11171", "why": "maj@k 的基础方法，必做的对照" }
+    ],
+    "reproduction": [
+      "环境：Python 3.10 + vLLM 或 transformers，7B 模型需单卡 ≥24GB（bf16），32B 需 2×40GB 或 4bit 量化",
+      "先在 MATH-500 上跑通基线：temperature=0.6, top_p=0.95, max_new_tokens=8192，报告 pass@1",
+      "加入 self-consistency：k=8~64，比较 maj@k 曲线，画出「准确率-采样数」图",
+      "接入 PRM 做 best-of-N 重排，对比同预算下 maj@k 与 best-of-N 的差异",
+      "若做 RL：用 GRPO + 规则可验证奖励（答案匹配），8×A100 训练 7B 约 1-3 天",
+      "严格记录答案抽取正则、stop token 与截断策略，否则数字不可比"
+    ],
+    "open_problems": [
+      "过程奖励模型在分布外题目上的泛化与奖励黑客（reward hacking）",
+      "推理长度与准确率的边际收益拐点在哪里",
+      "如何在非可验证领域（写作、开放问答）构造可靠的测试时奖励",
+      "蒸馏长 CoT 是否会损失探索能力",
+      "推理效率：同等准确率下把 token 成本降低 3-10 倍"
+    ],
+    "compute": "评测：1×A100/H100 或 1×4090(4bit)。RL 训练：8×A100 80G × 1-3 天。",
+    "pitfalls": "AIME 只有 30 题，单次结果噪声极大；不同论文的 max_new_tokens、采样温度、答案抽取规则差异会让 5-10 个点的对比失去意义。务必统一评测脚本（推荐 lm-eval-harness 或自建可复现 runner）。"
+  },
+  {
+    "id": "d02",
+    "name_cn": "LLM 智能体与工具调用",
+    "name_en": "LLM Agents & Tool Use",
+    "tagline": "让模型在真实环境里「动手」：调用工具、操作浏览器与桌面、多轮规划并自我纠错。",
+    "why_hot": "2025-2026 年 agent 从 demo 走向工程化：SWE-bench、OSWorld、WebArena 等环境让「能力」可量化；Claude/GPT 的 computer-use 与 MCP 协议让工具生态标准化；企业侧对「能完成长任务的 agent」需求明确。研究热点集中在长程规划、记忆、错误恢复、多智能体协作与环境规模化合成。",
+    "core_question": "如何让 agent 在几十步的长程任务中保持不偏离目标，并从失败中可靠恢复？环境与评测如何避免过拟合？",
+    "baselines": [
+      { "name": "ReAct", "org": "ICLR 2023 (2210.03629)", "code": "https://github.com/ysymyth/ReAct", "note": "推理-行动交替的奠基范式，几乎所有 agent 的对照" },
+      { "name": "Reflexion", "org": "NeurIPS 2023 (2303.11366)", "code": "https://github.com/noahshinn/reflexion", "note": "语言化自我反思 + 情景记忆" },
+      { "name": "SWE-agent", "org": "NeurIPS 2024 (2405.15793)", "code": "https://github.com/SWE-agent/SWE-agent", "note": "给 agent 设计「计算机接口」的经典工程实践" },
+      { "name": "OpenHands (原 OpenDevin)", "org": "ICLR 2025 (2407.16741)", "code": "https://github.com/All-Hands-AI/OpenHands", "note": "开源通用 agent 平台，支持 SWE-bench/WebArena" },
+      { "name": "GPT-4o / Claude 3.7 Sonnet", "org": "OpenAI / Anthropic", "code": "", "note": "闭源 agent 强基线，注意 API 快照日期" }
+    ],
+    "benchmarks": [
+      { "name": "SWE-bench Verified", "task": "真实 GitHub issue 修复", "scale": "500 个实例", "metric": "% resolved", "link": "https://www.swebench.com/", "note": "工业界最关注的 agent 基准，需 Docker 环境" },
+      { "name": "WebArena", "task": "网站任务自动化", "scale": "812 任务 / 5 站点", "metric": "success rate", "link": "https://webarena.dev/", "note": "自托管站点，需固定镜像版本" },
+      { "name": "OSWorld", "task": "桌面操作系统操作", "scale": "369 任务", "metric": "task success", "link": "https://os-world.github.io/", "note": "VM 快照敏感，评测成本高" },
+      { "name": "τ-bench (tau-bench)", "task": "带规则的客服/工具对话", "scale": "零售+航空", "metric": "pass^k", "link": "https://arxiv.org/abs/2406.12045", "note": "强调多轮一致性与规则遵循" },
+      { "name": "GAIA", "task": "需要联网+工具的助手任务", "scale": "466 题", "metric": "accuracy", "link": "https://arxiv.org/abs/2311.12983", "note": "三级难度，Human 92% vs GPT-4 15%（初版）" },
+      { "name": "BFCL v3 (Berkeley Function Calling)", "task": "函数调用", "scale": "多轮/并行", "metric": "AST accuracy", "link": "https://gorilla.cs.berkeley.edu/leaderboard.html", "note": "考工具选择、参数正确性与多轮状态" },
+      { "name": "Mind2Web 2 / AgentBench", "task": "网页/多环境", "scale": "—", "metric": "success", "link": "https://arxiv.org/abs/2308.03688", "note": "AgentBench 覆盖 8 类环境" }
+    ],
+    "representatives": [
+      { "title": "ReAct: Synergizing Reasoning and Acting in Language Models", "venue": "ICLR 2023", "link": "https://arxiv.org/abs/2210.03629", "why": "范式起点" },
+      { "title": "Toolformer: Language Models Can Teach Themselves to Use Tools", "venue": "NeurIPS 2023", "link": "https://arxiv.org/abs/2302.04761", "why": "自监督学习工具调用" },
+      { "title": "Voyager: An Open-Ended Embodied Agent with LLMs", "venue": "TMLR 2024", "link": "https://arxiv.org/abs/2305.16291", "why": "技能库 + 终身学习的代表" },
+      { "title": "Generative Agents: Interactive Simulacra of Human Behavior", "venue": "UIST 2023", "link": "https://arxiv.org/abs/2304.03442", "why": "记忆-反思-规划架构，多智能体社会模拟" }
+    ],
+    "reproduction": [
+      "先选一个封闭环境（推荐 WebArena 或 SWE-bench Verified 子集），固定 Docker 镜像与站点快照",
+      "实现最小 ReAct 循环：observation → thought → action，限制最大步数（如 30）",
+      "用 GPT-4o 或 Claude 作为 controller，记录每步 token 成本与耗时",
+      "加记忆模块（情景记忆 + 摘要），消融其贡献",
+      "用官方 harness 评测，报告 success rate 与平均步数，避免只报最好 run",
+      "SWE-bench 需要处理 patch 应用失败，务必统计「格式错误」占比"
+    ],
+    "open_problems": [
+      "长程任务中的目标漂移与错误累积",
+      "环境过拟合：benchmark 题目进入训练语料",
+      "成本可控的探索：如何用更少 token 完成同等任务",
+      "多智能体协作的通信协议与信用分配",
+      "从仿真到真实网页/软件的泛化"
+    ],
+    "compute": "评测为主：CPU + API 调用；本地环境每个任务 1-10 分钟。训练 agent 模型需 8×H100 级。",
+    "pitfalls": "WebArena/OSWorld 的结果与镜像版本强相关，跨论文对比前必须确认环境 commit；SWE-bench 的 pass 判定依赖测试是否通过，容器差异会导致 ±3 个点波动。"
+  },
+  {
+    "id": "d03",
+    "name_cn": "检索增强与长上下文",
+    "name_en": "RAG & Long-Context Memory",
+    "tagline": "把外部知识可靠地送进模型：检索、重排、上下文组织与忠实生成。",
+    "why_hot": "长上下文窗口（128K-1M）并没有消灭 RAG，反而让「检索什么、如何组织」更关键：RULER 等基准显示有效上下文远小于标称窗口；GraphRAG、agentic RAG、多跳检索成为热点；企业落地需求明确（知识库问答、法律/医疗文档）。同时「上下文工程」取代 prompt engineering 成为新说法。",
+    "core_question": "在有限的有效上下文预算内，如何选择、排序与压缩证据，使生成既正确又忠实？",
+    "baselines": [
+      { "name": "BM25", "org": "经典稀疏检索", "code": "https://github.com/castorini/pyserini", "note": "永远要报的强基线，很多神经检索在域外打不过它" },
+      { "name": "DPR", "org": "EMNLP 2020 (2004.04906)", "code": "https://github.com/facebookresearch/DPR", "note": "双塔稠密检索起点" },
+      { "name": "ColBERTv2", "org": "NAACL 2022 (2112.01488)", "code": "https://github.com/stanford-futuredata/ColBERT", "note": "延迟交互，质量/成本折中好" },
+      { "name": "Self-RAG", "org": "ICLR 2024 (2310.11511)", "code": "https://github.com/AkariAsai/self-rag", "note": "让模型自己决定是否检索、是否引用" },
+      { "name": "GraphRAG", "org": "Microsoft 2024 (2404.16130)", "code": "https://github.com/microsoft/graphrag", "note": "图结构索引 + 社区摘要，适合全局性问题" },
+      { "name": "LongChat / YaRN-Llama", "org": "2023", "code": "https://github.com/lm-sys/longchat", "note": "长上下文底座，用于对照「直接塞」策略" }
+    ],
+    "benchmarks": [
+      { "name": "Natural Questions (NQ)", "task": "开放域问答", "scale": "79K 训练 / 3.6K 测试", "metric": "EM / F1", "link": "https://arxiv.org/abs/1901.08634", "note": "RAG 的基础盘" },
+      { "name": "HotpotQA", "task": "多跳问答", "scale": "113K", "metric": "EM / F1 / 支撑句", "link": "https://arxiv.org/abs/1809.09600", "note": "必做多跳基线" },
+      { "name": "MuSiQue", "task": "组合多跳", "scale": "25K", "metric": "F1", "link": "https://arxiv.org/abs/2108.00573", "note": "比 HotpotQA 更难，抗捷径" },
+      { "name": "BEIR", "task": "零样本检索", "scale": "18 数据集", "metric": "nDCG@10", "link": "https://arxiv.org/abs/2104.08663", "note": "检索器泛化的标准" },
+      { "name": "LongBench", "task": "长文本理解", "scale": "21 数据集", "metric": "任务相关", "link": "https://arxiv.org/abs/2308.14508", "note": "中英双语长上下文" },
+      { "name": "RULER", "task": "有效上下文长度", "scale": "13 任务 × 多长度", "metric": "accuracy vs 长度", "link": "https://arxiv.org/abs/2404.06654", "note": "揭示标称窗口与实际能力差距" },
+      { "name": "Needle-in-a-Haystack / ∞Bench", "task": "大海捞针", "scale": "可配置", "metric": "recall", "link": "https://github.com/gkamradt/LLMTest_NeedleInAHaystack", "note": "简单但直观，不能作为唯一证据" }
+    ],
+    "representatives": [
+      { "title": "Lost in the Middle: How Language Models Use Long Contexts", "venue": "TACL 2024", "link": "https://arxiv.org/abs/2307.03172", "why": "位置偏置的经典发现，长上下文研究必读" },
+      { "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", "venue": "NeurIPS 2020", "link": "https://arxiv.org/abs/2005.11401", "why": "RAG 命名之作" },
+      { "title": "Self-RAG: Learning to Retrieve, Generate, and Critique", "venue": "ICLR 2024", "link": "https://arxiv.org/abs/2310.11511", "why": "自适应检索代表" },
+      { "title": "Corrective RAG (CRAG)", "venue": "2024", "link": "https://arxiv.org/abs/2401.15884", "why": "检索质量评估 + 纠错" }
+    ],
+    "reproduction": [
+      "先搭最小可用栈：BM25 + bge-m3/e5 稠密检索 + cross-encoder 重排（bge-reranker-v2）",
+      "在 NQ + HotpotQA 上固定 corpus 版本（如 Wikipedia dump 日期），报告 recall@k 与最终 EM/F1",
+      "控制变量：只改检索器 / 只改重排 / 只改上下文顺序，逐个消融",
+      "长上下文对照：同一批问题直接塞全文 vs 检索，比较成本与准确率",
+      "多跳：实现 2 轮检索（query rewriting），对比单轮",
+      "忠实性：用 RAGAS 或人工抽检 100 条，统计 unsupported claim 比例"
+    ],
+    "open_problems": [
+      "检索评测与生成评测脱节：recall 高不代表答案对",
+      "多跳与全局性问题（需要聚合整篇文档）",
+      "上下文压缩：如何在不丢信息的前提下减少 token",
+      "知识冲突：检索内容与模型参数知识矛盾时如何取舍",
+      "动态知识更新与时效性"
+    ],
+    "compute": "单卡 24GB 可完成全部实验（embedding + 7B generator）。大规模索引需 CPU 内存 32GB+。",
+    "pitfalls": "corpus 版本是最大变量：不同 Wikipedia dump 会让结果差 5-15 个点；embedding 模型与 reranker 必须固定 revision。"
+  },
+  {
+    "id": "d04",
+    "name_cn": "多模态大模型",
+    "name_en": "Multimodal LLM / VLM",
+    "tagline": "把视觉、文档、图表接进语言模型：统一表示、指令微调与高分辨率理解。",
+    "why_hot": "开源 VLM 在 2025 年追平闭源：Qwen2.5-VL、InternVL3、LLaVA-OneVision 在 MMMU/DocVQA 上接近 GPT-4o；应用侧（GUI agent、文档解析、医疗影像）需求爆发。研究热点从「能不能看图」转向「细粒度定位、长视频、多图推理、视觉链式思考」。",
+    "core_question": "如何在不损失语言能力的前提下，让模型对高分辨率图像、文档与长视频做精确的视觉推理与定位？",
+    "baselines": [
+      { "name": "LLaVA-1.5 / LLaVA-OneVision", "org": "2023-2024 (2304.08485)", "code": "https://github.com/haotian-liu/LLaVA", "note": "最易复现的开源 VLM 基线，7B 单卡可训" },
+      { "name": "InternVL 2.5 / 3", "org": "上海 AI Lab (2312.14238)", "code": "https://github.com/OpenGVLab/InternVL", "note": "动态高分辨率切块，文档场景强" },
+      { "name": "Qwen2.5-VL", "org": "Qwen 2025", "code": "https://github.com/QwenLM/Qwen2.5-VL", "note": "开源最强通用 VLM 之一，支持视频与 grounding" },
+      { "name": "Idefics3", "org": "HuggingFace 2024", "code": "https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3", "note": "完全开源数据与训练配方" },
+      { "name": "GPT-4o / Gemini 2.5", "org": "OpenAI / Google", "code": "", "note": "闭源上限参考" }
+    ],
+    "benchmarks": [
+      { "name": "MMMU / MMMU-Pro", "task": "大学级多学科多模态", "scale": "11.5K / 1.7K", "metric": "accuracy", "link": "https://mmmu-benchmark.github.io/", "note": "VLM 综合能力的首选" },
+      { "name": "MMBench / MMStar", "task": "综合视觉理解", "scale": "3K / 1.5K", "metric": "accuracy", "link": "https://arxiv.org/abs/2307.06281", "note": "MMStar 去除了语言捷径" },
+      { "name": "MathVista", "task": "视觉数学推理", "scale": "6.1K", "metric": "accuracy", "link": "https://arxiv.org/abs/2310.02255", "note": "细粒度视觉推理" },
+      { "name": "DocVQA / ChartQA", "task": "文档/图表问答", "scale": "50K / 9.5K", "metric": "ANLS / relaxed acc", "link": "https://arxiv.org/abs/2007.00398", "note": "分辨率与 OCR 能力的关键测试" },
+      { "name": "OCRBench", "task": "OCR 综合", "scale": "1K", "metric": "accuracy", "link": "https://github.com/Yuliang-Liu/MultimodalOCR", "note": "专测文字识别与理解" },
+      { "name": "Video-MME / MVBench", "task": "视频理解", "scale": "900 / 4K", "metric": "accuracy", "link": "https://arxiv.org/abs/2405.21075", "note": "长视频与细粒度时序" },
+      { "name": "RealWorldQA / MM-Vet", "task": "真实场景/综合能力", "scale": "765 / 200+", "metric": "accuracy / GPT-4 打分", "link": "https://mmvetbenchmark.github.io/", "note": "MM-Vet 用 LLM judge，注意评分模型版本" }
+    ],
+    "representatives": [
+      { "title": "Visual Instruction Tuning (LLaVA)", "venue": "NeurIPS 2023", "link": "https://arxiv.org/abs/2304.08485", "why": "开源 VLM 的起点，视觉指令微调范式" },
+      { "title": "InternVL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks", "venue": "CVPR 2024", "link": "https://arxiv.org/abs/2312.14238", "why": "大规模视觉编码器对齐" },
+      { "title": "Flamingo: a Visual Language Model for Few-Shot Learning", "venue": "NeurIPS 2022", "link": "https://arxiv.org/abs/2204.14198", "why": "交错图文与门控交叉注意力" },
+      { "title": "Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution", "venue": "arXiv 2024", "link": "https://arxiv.org/abs/2409.12191", "why": "动态分辨率与 M-RoPE" }
+    ],
+    "reproduction": [
+      "底座选 LLaVA-1.5-7B 或 Qwen2.5-VL-7B，单卡 40GB（或用 4bit 训练 LoRA）",
+      "用 VLMEvalKit 统一评测，固定 prompt 与解码参数（greedy）",
+      "先复现 MMMU-val 与 DocVQA 基线，确认与论文差距 <2 点",
+      "做消融：图像分辨率（336 vs 448 vs 动态切块）、视觉 token 数、是否加 OCR 辅助",
+      "若做微调：用 LLaVA-OneVision 数据配方的一个子集，LoRA r=16 训练 1 epoch",
+      "报告时必须注明评测框架版本与 prompt 模板"
+    ],
+    "open_problems": [
+      "高分辨率与长视频的 token 爆炸问题",
+      "视觉 grounding 与幻觉（物体不存在却描述）",
+      "多图/交错图文的长程推理",
+      "视觉链式思考是否真正带来增益",
+      "统一理解与生成（omni 模型）"
+    ],
+    "compute": "推理 7B 需 24GB；全参微调 7B 需 8×A100；LoRA 需 1-2×40GB。",
+    "pitfalls": "VLM 结果对 prompt 模板极其敏感，同一模型换模板可差 3-8 点；MMMU 的选项顺序、图像预处理（padding/切块）都会影响结果。务必用统一 harness。"
+  },
+  {
+    "id": "d05",
+    "name_cn": "视频生成与理解",
+    "name_en": "Video Generation & Understanding",
+    "tagline": "从「生成像样的几帧」到「物理合理的长视频」：时空建模与评测是核心瓶颈。",
+    "why_hot": "Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s 生成进入消费级显卡可达范围；同时视频理解侧 Video-MME、LongVideoBench 推动长视频时序推理。研究热点是物理合理性、长时序一致性、可控生成（轨迹/相机）与高效推理（蒸馏、稀疏注意力）。",
+    "core_question": "如何让生成视频在长时间跨度上保持物体恒常性与物理规律？如何客观评测视频质量与语义对齐？",
+    "baselines": [
+      { "name": "CogVideoX-5B", "org": "智谱 2024", "code": "https://github.com/THUDM/CogVideo", "note": "开源可商用，单卡 24GB 可推理" },
+      { "name": "HunyuanVideo", "org": "腾讯 2024", "code": "https://github.com/Tencent/HunyuanVideo", "note": "13B DiT，质量接近闭源，需 60GB+" },
+      { "name": "Wan2.1 / 2.2", "org": "阿里 2025", "code": "https://github.com/Wan-Video/Wan2.1", "note": "消费级显卡友好（1.3B 版本）" },
+      { "name": "Open-Sora 2.0", "org": "HPC-AI Tech 2025", "code": "https://github.com/hpcaitech/Open-Sora", "note": "完整开源训练配方与数据管线" },
+      { "name": "VideoMAEv2 / InternVideo2", "org": "2023-2024", "code": "https://github.com/OpenGVLab/InternVideo", "note": "视频理解侧强基线" }
+    ],
+    "benchmarks": [
+      { "name": "VBench / VBench-2.0", "task": "视频生成多维评测", "scale": "16+ 维度", "metric": "加权总分", "link": "https://vchitect.github.io/VBench-project/", "note": "目前最常用的生成评测套件" },
+      { "name": "GenEval (video 版)", "task": "组合式生成对齐", "scale": "—", "metric": "per-prompt acc", "link": "https://github.com/djghosh13/geneval", "note": "原为图像，视频版关注对象/数量/关系" },
+      { "name": "Video-MME", "task": "长视频理解", "scale": "900 视频 / 2.7K 题", "metric": "accuracy", "link": "https://video-mme.github.io/", "note": "短/中/长三档，含字幕与无字幕" },
+      { "name": "MVBench", "task": "时序理解", "scale": "4K", "metric": "accuracy", "link": "https://github.com/OpenGVLab/Ask-Anything", "note": "20 类时序任务" },
+      { "name": "LongVideoBench / EgoSchema", "task": "长视频/第一视角", "scale": "—", "metric": "accuracy", "link": "https://arxiv.org/abs/2408.07820", "note": "考长程检索与因果" },
+      { "name": "Something-Something V2", "task": "细粒度动作", "scale": "220K", "metric": "top-1", "link": "https://developer.qualcomm.com/software/ai-datasets/something-something", "note": "理解侧传统强基准" }
+    ],
+    "representatives": [
+      { "title": "Sora 技术报告 / Video generation models as world simulators", "venue": "OpenAI 2024", "link": "https://openai.com/index/video-generation-models-as-world-simulators/", "why": "时空 patch + DiT 的规模化示范" },
+      { "title": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer", "venue": "ICLR 2025", "link": "https://arxiv.org/abs/2408.06072", "why": "开源 3D VAE + 专家 Transformer" },
+      { "title": "Latte: Latent Diffusion Transformer for Video Generation", "venue": "2024", "link": "https://arxiv.org/abs/2401.03048", "why": "开源 DiT 视频生成基线" },
+      { "title": "VideoMAE V2: Scaling Video Masked Autoencoders", "venue": "CVPR 2023", "link": "https://arxiv.org/abs/2303.16727", "why": "双掩码 + 渐进训练，理解侧强基线" }
+    ],
+    "reproduction": [
+      "推理侧：用 diffusers 跑 CogVideoX-2B/5B，固定 seed、分辨率、帧数、guidance scale",
+      "评测：用 VBench 官方脚本，至少报告 4 个核心维度（subject consistency、motion smoothness、aesthetic、semantic）",
+      "理解侧：用 Qwen2.5-VL 或 InternVL2.5 跑 Video-MME，固定抽帧数（如 32/64）",
+      "消融：抽帧策略、分辨率、是否加字幕，对理解任务影响最大",
+      "生成改进：先试稀疏注意力或蒸馏步数（50→8 步），比较 VBench 掉点",
+      "全流程记录 GPU 型号与推理时长"
+    ],
+    "open_problems": [
+      "物理规律与长程一致性（物体消失、形变）",
+      "视频评测的可信度：VBench 与人类判断的相关性",
+      "可控生成：相机轨迹、角色身份保持",
+      "实时生成与长视频外推",
+      "理解侧的长视频 token 压缩"
+    ],
+    "compute": "生成 5B 模型 480p 5s ≈ 1-2 分钟/条（A100）；13B 需 60GB+。理解侧 7B 视频模型单卡 24-40GB。",
+    "pitfalls": "生成评测的主观性与随机性都很高，单条视频不能说明问题，至少 100 条 prompt；VBench 各维度权重不同，跨论文比较要看分项。"
+  }
+]

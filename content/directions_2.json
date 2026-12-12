@@ -1,0 +1,234 @@
+[
+  {
+    "id": "d06",
+    "name_cn": "扩散与流匹配生成",
+    "name_en": "Diffusion & Flow Matching",
+    "tagline": "从噪声到数据的生成主干：扩散模型与流匹配在图像/多模态生成上的统一与提速。",
+    "why_hot": "Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FLUX 等开源模型验证了其规模化能力；一致性模型与蒸馏把采样从 50 步压到 1-4 步；可控生成（ControlNet 系）与个性化（LoRA/DreamBooth）成为应用主线。顶会（CVPR/ICCV/NeurIPS）中该类论文占比极高。",
+    "core_question": "如何在保持生成质量的前提下把采样步数压到 1-4 步？流匹配与扩散在什么条件下等价、何时更优？",
+    "baselines": [
+      { "name": "DDPM / DDIM", "org": "NeurIPS 2020 / ICLR 2021", "code": "https://github.com/ermongroup/ddim", "note": "理论基线，必须复现 50/250 步对照" },
+      { "name": "DiT (Diffusion Transformer)", "org": "ICML 2023 (2212.09748)", "code": "https://github.com/facebookresearch/DiT", "note": "Transformer 主干的范式起点" },
+      { "name": "Stable Diffusion 3 / FLUX.1-dev", "org": "Stability / Black Forest Labs", "code": "https://github.com/black-forest-labs/flux", "note": "MMDiT + rectified flow，开源质量上限" },
+      { "name": "PixArt-Σ", "org": "2024 (2403.04692)", "code": "https://github.com/PixArt-alpha/PixArt-alpha", "note": "高效训练配方，适合小算力复现" },
+      { "name": "SiT / MeanFlow", "org": "2024-2025", "code": "https://github.com/willisma/SiT", "note": "插值流与一步生成的研究基线" }
+    ],
+    "benchmarks": [
+      { "name": "ImageNet 256×256 无条件/类条件", "task": "生成质量", "scale": "50K 样本", "metric": "FID", "link": "", "note": "FID 对预处理敏感，必须写明用的是 ADM 还是 torch-fidelity" },
+      { "name": "COCO 30K (text-to-image)", "task": "文生图", "scale": "30K", "metric": "FID / CLIPScore", "link": "", "note": "零样本评测标准设置" },
+      { "name": "GenEval", "task": "组合式对齐", "scale": "553 prompts", "metric": "overall acc", "link": "https://github.com/djghosh13/geneval", "note": "考对象/数量/颜色/位置，SD3 论文主用" },
+      { "name": "DPG-Bench", "task": "密集 prompt 对齐", "scale": "1K", "metric": "总分", "link": "https://github.com/Tencent/DPG-Bench", "note": "长 prompt 的可控性" },
+      { "name": "T2I-CompBench", "task": "组合能力", "scale": "6K", "metric": "BLIP-VQA 等", "link": "https://github.com/Karine-Huang/T2I-CompBench", "note": "属性绑定、空间关系" },
+      { "name": "HPSv2 / HPSv3", "task": "人类偏好", "scale": "—", "metric": "偏好胜率", "link": "https://github.com/tgxs002/HPSv2", "note": "人类偏好代理模型，注意与训练分布耦合" }
+    ],
+    "representatives": [
+      { "title": "Denoising Diffusion Probabilistic Models", "venue": "NeurIPS 2020", "link": "https://arxiv.org/abs/2006.11239", "why": "扩散模型奠基" },
+      { "title": "Scalable Diffusion Models with Transformers (DiT)", "venue": "ICML 2023", "link": "https://arxiv.org/abs/2212.09748", "why": "Transformer 主干" },
+      { "title": "Flow Matching for Generative Modeling", "venue": "ICLR 2023", "link": "https://arxiv.org/abs/2210.02747", "why": "流匹配理论核心" },
+      { "title": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis (SD3)", "venue": "ICML 2024", "link": "https://arxiv.org/abs/2403.03206", "why": "rectified flow + MMDiT 的规模化" }
+    ],
+    "reproduction": [
+      "最小复现：在 CIFAR-10/ImageNet-64 上训 DDPM，单卡 24GB 数小时可出 FID",
+      "升级到 DiT-S/2 on ImageNet-256：8×A100 约 2-4 天，报告 FID@250K 样本",
+      "换 flow matching 目标，对比同步数下的 FID 与训练稳定性",
+      "蒸馏：用 consistency distillation 把 50 步压到 4 步，报告质量-步数曲线",
+      "文生图：微调 SD3/FLUX 的 LoRA，用 GenEval 评估组合能力",
+      "统一 seed 与采样器（Euler/DPM++），否则 FID 不可比"
+    ],
+    "open_problems": [
+      "少步生成的质量上限与理论保证",
+      "文本-图像对齐的细粒度控制（计数、空间关系）",
+      "数据版权与训练数据透明度",
+      "高效架构：线性注意力、稀疏注意力的质量损失",
+      "统一多模态生成（图/视频/3D 共用一个主干）"
+    ],
+    "compute": "CIFAR-10 复现 1×24GB；ImageNet-256 DiT 8×A100 × 2-4 天；SD3/FLUX 微调 LoRA 1-4×80GB。",
+    "pitfalls": "FID 的实现差异很大（ADM vs torch-fidelity vs clean-fid），跨论文数字常不可比；CFG scale 与采样步数必须写清楚。"
+  },
+  {
+    "id": "d07",
+    "name_cn": "3D 视觉与 3DGS/NeRF",
+    "name_en": "3D Vision, NeRF & Gaussian Splatting",
+    "tagline": "从多视角重建到单图/文生 3D：显式高斯表示正在取代隐式场成为主流。",
+    "why_hot": "3D Gaussian Splatting（3DGS）以实时渲染和快速训练迅速取代 NeRF 成为重建主流，衍生出 2DGS、4DGS、动态场景与压缩方向；生成侧 LRM/TRELLIS 把「单图→3D」做成大模型范式；同时前馈重建（VGGT、DUSt3R）开始替代 COLMAP。CVPR/ICCV/SIGGRAPH 中该类论文密度极高。",
+    "core_question": "如何在无位姿或少视角条件下重建高质量 3D？显式高斯与隐式场的质量-效率边界在哪里？",
+    "baselines": [
+      { "name": "NeRF", "org": "ECCV 2020 (2003.08934)", "code": "https://github.com/yenchenlin/nerf-pytorch", "note": "隐式场理论基线，训练慢但必对照" },
+      { "name": "Instant-NGP", "org": "SIGGRAPH 2022 (2201.05989)", "code": "https://github.com/NVlabs/instant-ngp", "note": "哈希编码，分钟级训练" },
+      { "name": "3D Gaussian Splatting", "org": "SIGGRAPH 2023 (2308.04079)", "code": "https://github.com/graphdeco-inria/gaussian-splatting", "note": "当前重建主流基线" },
+      { "name": "2DGS", "org": "SIGGRAPH 2024 (2403.17888)", "code": "https://github.com/hbb1/2d-gaussian-splatting", "note": "面元表示，几何更准" },
+      { "name": "TRELLIS / LRM", "org": "2024 (2412.01506 / 2311.04400)", "code": "https://github.com/microsoft/TRELLIS", "note": "前馈 3D 生成，单图/文生 3D" },
+      { "name": "VGGT", "org": "CVPR 2025", "code": "https://github.com/facebookresearch/vggt", "note": "前馈多视角重建，替代 COLMAP 的方向" }
+    ],
+    "benchmarks": [
+      { "name": "NeRF Synthetic (Blender)", "task": "合成物体重建", "scale": "8 场景", "metric": "PSNR/SSIM/LPIPS", "link": "", "note": "最快出结果的对照集" },
+      { "name": "Mip-NeRF 360", "task": "无界真实场景", "scale": "9 场景", "metric": "PSNR/SSIM/LPIPS", "link": "https://arxiv.org/abs/2111.12077", "note": "重建主基准" },
+      { "name": "Tanks & Temples / DTU", "task": "真实场景/多视角", "scale": "—", "metric": "PSNR / Chamfer", "link": "", "note": "几何质量用 Chamfer distance" },
+      { "name": "DL3DV-10K", "task": "大规模前馈重建", "scale": "10K 场景", "metric": "PSNR/位姿误差", "link": "https://dl3dv-10k.github.io/DL3DV-10K/", "note": "泛化测试" },
+      { "name": "Objaverse / GSO", "task": "3D 生成", "scale": "800K / 1K", "metric": "CLIP score / 用户研究", "link": "https://objaverse.allenai.org/", "note": "生成质量缺乏统一客观指标" },
+      { "name": "ScanNet++", "task": "室内重建", "scale": "—", "metric": "PSNR/深度误差", "link": "https://kaldir.vc.in.tum.de/scannetpp/", "note": "大场景挑战" }
+    ],
+    "representatives": [
+      { "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis", "venue": "ECCV 2020", "link": "https://arxiv.org/abs/2003.08934", "why": "隐式表示的奠基" },
+      { "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering", "venue": "SIGGRAPH 2023", "link": "https://arxiv.org/abs/2308.04079", "why": "显式高斯的范式转变" },
+      { "title": "LRM: Large Reconstruction Model for Single Image to 3D", "venue": "ICLR 2024", "link": "https://arxiv.org/abs/2311.04400", "why": "前馈单图 3D 大模型" },
+      { "title": "DUSt3R: Geometric 3D Vision Made Easy", "venue": "CVPR 2024", "link": "https://arxiv.org/abs/2312.14132", "why": "无位姿稠密重建" }
+    ],
+    "reproduction": [
+      "用官方 3DGS 仓库在 NeRF Synthetic 的 lego 场景跑通，单卡 24GB 约 10-30 分钟",
+      "固定 COLMAP 版本与位姿，比较 3DGS vs 2DGS 的 PSNR 与网格质量",
+      "真实场景用 Mip-NeRF 360 的 garden 场景，注意场景尺度归一化",
+      "生成侧：跑 TRELLIS 的 image-to-3D demo，用 GSO 做定量与定性对比",
+      "消融：高斯数量上限、densification 策略、SH 阶数",
+      "渲染速度用同一张卡测 FPS（含排序开销）"
+    ],
+    "open_problems": [
+      "少视角/无位姿重建",
+      "动态场景与 4D 表示",
+      "高斯压缩与流式传输（体积大是落地障碍）",
+      "生成 3D 的拓扑质量与可编辑性",
+      "大场景尺度下的内存与效率"
+    ],
+    "compute": "3DGS 单场景 1×24GB；前馈大模型推理需 24-48GB；训练 LRM 类需 32×A100 级。",
+    "pitfalls": "PSNR 对场景归一化与背景处理敏感；COLMAP 位姿质量直接决定上限，跨论文比较前要确认位姿来源一致。"
+  },
+  {
+    "id": "d08",
+    "name_cn": "世界模型与具身智能",
+    "name_en": "World Models, Embodied AI & VLA",
+    "tagline": "让模型预测「动作之后世界会怎样」，并直接输出机器人动作。",
+    "why_hot": "VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、OpenVLA、π0 展示了跨任务泛化；世界模型（Genie、DreamerV3）提供了低成本想象式训练；仿真基准（LIBERO、SimplerEnv、ManiSkill）让结果可比较。这是「LLM 能力外溢到物理世界」最直接的赛道。",
+    "core_question": "如何把互联网规模的视觉语言知识迁移到低数据、高精度的机器人控制？世界模型的预测误差如何不累积？",
+    "baselines": [
+      { "name": "RT-1 / RT-2", "org": "Google 2022-2023 (2307.15818)", "code": "", "note": "VLA 概念起点，RT-2 权重未开源" },
+      { "name": "OpenVLA-7B", "org": "2024 (2406.09246)", "code": "https://github.com/openvla/openvla", "note": "开源 VLA 基线，LoRA 微调成本低" },
+      { "name": "π0 (pi-zero)", "org": "Physical Intelligence 2024 (2410.24164)", "code": "https://github.com/Physical-Intelligence/openpi", "note": "流匹配动作头，开源 openpi" },
+      { "name": "Octo", "org": "RSS 2024", "code": "https://github.com/octo-models/octo", "note": "Transformer 策略，多本体" },
+      { "name": "Diffusion Policy", "org": "RSS 2023 (2303.04137)", "code": "https://github.com/real-stanford/diffusion_policy", "note": "扩散动作头，强基线" },
+      { "name": "DreamerV3", "org": "Nature 2025", "code": "https://github.com/danijar/dreamerv3", "note": "世界模型 + RL 的代表" }
+    ],
+    "benchmarks": [
+      { "name": "LIBERO", "task": "终身机器人操作", "scale": "130 任务 × 4 套件", "metric": "success rate", "link": "https://libero-project.github.io/", "note": "最常用的 VLA 微调基准" },
+      { "name": "SimplerEnv", "task": "真机对齐的仿真", "scale": "—", "metric": "success rate", "link": "https://simpler-env.github.io/", "note": "与真实 RT-1/RT-2 结果对齐" },
+      { "name": "CALVIN", "task": "长程语言指令", "scale": "34 任务", "metric": "avg. length / success", "link": "http://calvin.cs.uni-freiburg.de/", "note": "考长程组合" },
+      { "name": "RLBench", "task": "多任务操作", "scale": "100 任务", "metric": "success", "link": "https://github.com/stepjam/RLBench", "note": "视觉多样性高" },
+      { "name": "ManiSkill3", "task": "GPU 并行操作", "scale": "—", "metric": "success", "link": "https://maniskill.ai/", "note": "训练吞吐高，适合 RL" },
+      { "name": "BEHAVIOR-1K / Habitat 3.0", "task": "家庭长程任务", "scale": "1K 任务", "metric": "task success", "link": "https://behavior.stanford.edu/", "note": "长程与人类协作" }
+    ],
+    "representatives": [
+      { "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control", "venue": "CoRL 2023", "link": "https://arxiv.org/abs/2307.15818", "why": "VLA 概念确立" },
+      { "title": "OpenVLA: An Open-Source Vision-Language-Action Model", "venue": "CoRL 2024", "link": "https://arxiv.org/abs/2406.09246", "why": "开源可复现的 VLA 基线" },
+      { "title": "π0: A Vision-Language-Action Flow Model for General Robot Control", "venue": "arXiv 2024", "link": "https://arxiv.org/abs/2410.24164", "why": "流匹配动作头 + 大规模跨本体数据" },
+      { "title": "Mastering Diverse Domains through World Models (DreamerV3)", "venue": "Nature 2025", "link": "https://arxiv.org/abs/2301.04104", "why": "世界模型的通用性证明" }
+    ],
+    "reproduction": [
+      "仿真优先：装 LIBERO + robosuite，固定 mujoco 版本，跑 OpenVLA 的 LIBERO 微调脚本",
+      "报告 success rate 时用 50 次 rollout × 3 seed，给出均值与方差",
+      "消融：动作头（离散 token vs 扩散 vs 流匹配）、视觉编码器冻结与否",
+      "世界模型：在 DreamerV3 上跑 DMControl 的 walker_run，单卡数小时",
+      "Sim2Real 需谨慎：先确认仿真与真机的观测/动作空间对齐",
+      "记录推理频率（Hz），VLA 的实时性常是落地瓶颈"
+    ],
+    "open_problems": [
+      "跨本体泛化与动作空间统一",
+      "长程任务中的误差累积",
+      "数据效率：如何用极少示教达到可用精度",
+      "世界模型的长期一致性与物理正确性",
+      "安全与失败恢复"
+    ],
+    "compute": "LIBERO 微调 OpenVLA 需 1-8×A100；π0 级训练需 32+ GPU。仿真评测 CPU/单卡即可。",
+    "pitfalls": "success 判定与仿真器版本强相关；不同论文的 rollout 次数差异大，1 次 vs 50 次的成功率方差可达 ±10 点。"
+  },
+  {
+    "id": "d09",
+    "name_cn": "高效推理与系统",
+    "name_en": "Efficient LLM Inference & Systems",
+    "tagline": "把大模型跑得又快又省：KV cache、量化、投机解码与 MoE 的工程博弈。",
+    "why_hot": "推理成本成为 LLM 落地的第一约束；长上下文让 KV cache 成为显存瓶颈；MoE 以更低激活成本换取容量，DeepSeek-V3 验证了其工程可行性。系统侧（vLLM/SGLang）与算法侧（投机解码、稀疏注意力）交叉，MLSys/NeurIPS/OSDI 均有大量工作。",
+    "core_question": "在给定显存与延迟 SLA 下，如何最大化吞吐？量化/稀疏/投机带来的质量损失如何界定？",
+    "baselines": [
+      { "name": "vLLM (PagedAttention)", "org": "SOSP 2023 (2309.06180)", "code": "https://github.com/vllm-project/vllm", "note": "事实标准服务引擎，吞吐基线" },
+      { "name": "SGLang (RadixAttention)", "org": "NeurIPS 2024 (2312.07104)", "code": "https://github.com/sgl-project/sglang", "note": "前缀复用，结构化输出快" },
+      { "name": "GPTQ / AWQ", "org": "ICLR 2023 / MLSys 2024", "code": "https://github.com/casper-hansen/AutoAWQ", "note": "4bit 权重量化，主流压缩基线" },
+      { "name": "FlashAttention-2/3", "org": "2023-2024 (2307.08691)", "code": "https://github.com/Dao-AILab/flash-attention", "note": "注意力内核基线" },
+      { "name": "Medusa / EAGLE-2", "org": "2024", "code": "https://github.com/SafeAILab/EAGLE", "note": "投机解码主流实现" },
+      { "name": "DeepSeek-V3 (MoE)", "org": "2024 (2412.19437)", "code": "https://github.com/deepseek-ai/DeepSeek-V3", "note": "671B 总参/37B 激活，MoE 工程范例" }
+    ],
+    "benchmarks": [
+      { "name": "lm-evaluation-harness (MMLU/GSM8K/HellaSwag)", "task": "质量保持", "scale": "标准子集", "metric": "accuracy", "link": "https://github.com/EleutherAI/lm-evaluation-harness", "note": "量化后必须回归质量" },
+      { "name": "吞吐/延迟基准 (tokens/s, TTFT, TPOT)", "task": "系统性能", "scale": "自定义", "metric": "tokens/s, ms", "link": "", "note": "必须固定 batch、输入/输出长度分布" },
+      { "name": "LongBench / RULER", "task": "长上下文", "scale": "—", "metric": "accuracy", "link": "https://arxiv.org/abs/2404.06654", "note": "长上下文效率的关键回归" },
+      { "name": "MT-Bench", "task": "对话质量", "scale": "80 题", "metric": "GPT-4 打分", "link": "https://arxiv.org/abs/2306.05685", "note": "量化对小模型伤害更大" }
+    ],
+    "representatives": [
+      { "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)", "venue": "SOSP 2023", "link": "https://arxiv.org/abs/2309.06180", "why": "分页 KV cache，服务范式" },
+      { "title": "FlashAttention-2: Faster Attention with Better Parallelism", "venue": "ICLR 2024", "link": "https://arxiv.org/abs/2307.08691", "why": "IO 感知注意力内核" },
+      { "title": "Fast Inference from Transformers via Speculative Decoding", "venue": "ICML 2023", "link": "https://arxiv.org/abs/2211.17192", "why": "投机解码理论" },
+      { "title": "AWQ: Activation-aware Weight Quantization", "venue": "MLSys 2024", "link": "https://arxiv.org/abs/2306.00978", "why": "4bit 量化工业标准之一" }
+    ],
+    "reproduction": [
+      "固定硬件（如单张 A100 80G）与模型（Llama-3.1-8B / Qwen2.5-7B）",
+      "用 vLLM 压测：并发 1/8/32，输入 512/2K/8K，输出 256，记录 TTFT、TPOT、tokens/s",
+      "量化对照：bf16 vs AWQ-4bit vs GPTQ-4bit，跑 lm-eval 回归 MMLU/GSM8K",
+      "投机解码：EAGLE-2 草稿模型，报告接受率与端到端加速比",
+      "长上下文：RULER 4K/32K/128K，观察 KV cache 显存与准确率",
+      "报告必须含 batch size、序列长度分布与 GPU 型号"
+    ],
+    "open_problems": [
+      "长上下文 KV cache 压缩（丢弃 vs 量化 vs 检索）",
+      "MoE 的通信开销与负载均衡",
+      "投机解码在长输出/高并发下的收益衰减",
+      "精度-吞吐的帕累托前沿刻画",
+      "异构硬件（消费级多卡）上的并行策略"
+    ],
+    "compute": "全部实验单卡 A100/4090 即可完成；训练 MoE 需大规模集群。",
+    "pitfalls": "吞吐数字最容易被「调参」美化：batch size、输入长度、是否启用量化内核都会让结果差 2-5 倍。跨论文比较必须看相同 SLA 下的曲线。"
+  },
+  {
+    "id": "d10",
+    "name_cn": "后训练与对齐",
+    "name_en": "Post-training & Alignment",
+    "tagline": "用偏好数据把预训练模型调成「好用、听话、少胡说」的助手。",
+    "why_hot": "DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程，成为开源社区标配；GRPO 又把 RL 拉回舞台（推理任务）。研究焦点转向偏好数据质量、长度偏置、多目标对齐（有用性/无害性/诚实性）与可验证奖励。ACL/NeurIPS/ICLR 中该类论文持续高产。",
+    "core_question": "偏好信号如何转化为稳定的策略改进？在有限标注预算下，数据选择与算法哪个更关键？",
+    "baselines": [
+      { "name": "PPO (RLHF)", "org": "NeurIPS 2017 / InstructGPT 2022", "code": "https://github.com/huggingface/trl", "note": "经典但昂贵，作为上限对照" },
+      { "name": "DPO", "org": "NeurIPS 2023 (2305.18290)", "code": "https://github.com/eric-mitchell/direct-preference-optimization", "note": "当前最常用基线" },
+      { "name": "SimPO / ORPO / KTO", "org": "2024", "code": "https://github.com/princeton-nlp/SimPO", "note": "免参考模型/单阶段变体" },
+      { "name": "GRPO (DeepSeekMath)", "org": "2024 (2402.03300)", "code": "https://github.com/deepseek-ai/DeepSeek-R1", "note": "可验证任务上的 RL 首选" },
+      { "name": "Tulu 3 recipe", "org": "2024 (2411.15124)", "code": "https://github.com/allenai/open-instruct", "note": "完全开源的 SFT+DPO+RLVR 配方" },
+      { "name": "Zephyr-7B", "org": "2023", "code": "https://github.com/huggingface/alignment-handbook", "note": "小模型对齐的工程范例" }
+    ],
+    "benchmarks": [
+      { "name": "AlpacaEval 2.0 (LC win rate)", "task": "指令跟随偏好", "scale": "805 prompts", "metric": "length-controlled win rate", "link": "https://tatsu-lab.github.io/alpaca_eval/", "note": "LC 版本缓解长度偏置" },
+      { "name": "Arena-Hard", "task": "困难指令", "scale": "500", "metric": "win rate vs GPT-4", "link": "https://github.com/lmarena/arena-hard-auto", "note": "与人类偏好相关性高" },
+      { "name": "MT-Bench", "task": "多轮对话", "scale": "80×2 轮", "metric": "1-10 分", "link": "https://arxiv.org/abs/2306.05685", "note": "LLM judge，需固定 judge 模型" },
+      { "name": "RewardBench", "task": "奖励模型评测", "scale": "—", "metric": "accuracy", "link": "https://arxiv.org/abs/2403.13787", "note": "评测 RM 而非策略" },
+      { "name": "IFEval", "task": "可验证指令遵循", "scale": "541", "metric": "prompt/inst accuracy", "link": "https://arxiv.org/abs/2311.07911", "note": "规则判定，无 judge 偏置" },
+      { "name": "TruthfulQA", "task": "真实性", "scale": "817", "metric": "% truthful", "link": "https://arxiv.org/abs/2109.07958", "note": "防止对齐税导致过度回避" }
+    ],
+    "representatives": [
+      { "title": "Training language models to follow instructions with human feedback (InstructGPT)", "venue": "NeurIPS 2022", "link": "https://arxiv.org/abs/2203.02155", "why": "RLHF 工业范式" },
+      { "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model", "venue": "NeurIPS 2023", "link": "https://arxiv.org/abs/2305.18290", "why": "DPO 奠基" },
+      { "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward", "venue": "NeurIPS 2024", "link": "https://arxiv.org/abs/2405.14734", "why": "免参考模型，工程友好" },
+      { "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training", "venue": "2024", "link": "https://arxiv.org/abs/2411.15124", "why": "完整开源后训练配方" }
+    ],
+    "reproduction": [
+      "数据：用 UltraFeedback 或 HH-RLHF，统一 prompt 模板",
+      "底座：Qwen2.5-7B 或 Llama-3.1-8B，LoRA 或全参（8×A100）",
+      "跑 SFT → DPO 两阶段，固定 β、学习率、epoch，报告 AlpacaEval LC 与 IFEval",
+      "对照 SimPO/ORPO，注意它们不需要 reference model",
+      "检查长度偏置：统计输出 token 均值与 LC 前后差异",
+      "用同一 judge 模型（如 GPT-4o-2024-11-20）评分，记录版本"
+    ],
+    "open_problems": [
+      "偏好数据的噪声与标注者一致性",
+      "长度偏置与「越长越好」的奖励黑客",
+      "多目标冲突（有用 vs 无害）",
+      "在线 vs 离线偏好优化的理论差距",
+      "小模型的「对齐税」与能力回退"
+    ],
+    "compute": "7B LoRA DPO 需 1-2×40GB，数小时；全参需 8×A100。评测 API 成本可控。",
+    "pitfalls": "AlpacaEval 的 LC win rate 与 judge 模型强相关；DPO 的 β 与学习率对结果影响巨大，务必报告完整超参。"
+  }
+]
