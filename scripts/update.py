@@ -55,8 +55,8 @@ def main() -> None:
         else:
             last = latest_date()
             if last is None:
-                log("无历史数据，执行 90 天回填")
-                run("fetch_arxiv.py", "--days", "90")
+                log("无历史数据，执行 95 天回填（90 天窗口 + 缓冲）")
+                run("fetch_arxiv.py", "--days", "95")
             else:
                 start = (last - timedelta(days=7)).strftime("%Y-%m-%d")
                 log(f"增量抓取，自 {start} 起（留 7 天缓冲覆盖公告延迟）")
