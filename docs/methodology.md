@@ -3,7 +3,7 @@
 ## 数据源
 
 1. **arXiv API**（`export.arxiv.org/api/query`）：全量抓取 cs.LG, cs.CL, cs.CV, cs.AI, cs.RO, cs.IR, cs.MM, cs.GR, cs.SD, cs.NE, stat.ML 分类下的论文元数据（标题、摘要、分类、comment、journal_ref）。这是热度和趋势的主口径。
-2. **DBLP**（`dblp.org/db/conf/...`）：按会议-年份抓取完整论文列表，用于校验「会议论文总量」。DBLP 有限流（HTTP 202），脚本内置退避重试与永久缓存。
+2. **DBLP**（可选，`dblp.org/db/conf/...`）：按会议-年份抓取完整论文列表，用于校验「会议论文总量」。DBLP 对高频请求长期返回 HTTP 202（排队页），`scripts/fetch_dblp.py` 虽带退避重试与缓存，某些网络环境下仍会全部失败；因此会议规模表是**可选补充**，失败不影响主流程，热度与分类始终以 arXiv 口径为准。
 
 ## 分类
 
@@ -40,4 +40,4 @@ python scripts/update.py --auto           # 日常增量
 
 - 窗口：2026-09-12 ~ 2026-12-10（90 天）
 - 论文：51,153 篇，其中 3,360 篇带会议标注
-- 生成时间：2026-12-13T02:33:22+08:00
+- 生成时间：2026-12-13T02:51:22+08:00

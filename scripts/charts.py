@@ -53,6 +53,7 @@ def setup():
         "xtick.color": MUTED,
         "ytick.color": MUTED,
         "svg.fonttype": "path",
+        "svg.hashsalt": "ai-venue-radar",
         "figure.dpi": 160,
     })
 
@@ -75,7 +76,8 @@ def _title(fig, title, subtitle, y=0.975):
 def save(fig, name):
     ASSETS.mkdir(parents=True, exist_ok=True)
     p = ASSETS / f"{name}.svg"
-    fig.savefig(p, format="svg", bbox_inches="tight", pad_inches=0.28)
+    fig.savefig(p, format="svg", bbox_inches="tight", pad_inches=0.28,
+                metadata={"Date": None})
     plt.close(fig)
     log(f"  图表 {p.name}")
 

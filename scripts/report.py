@@ -102,8 +102,8 @@ def build_readme(agg, content):
 
 <p align="center">
   <b>全量追踪 {len(content)} 个 AI 研究方向 · {cfg_venues} 个顶会顶刊 · 每日 10:00 自动更新</b><br>
-  <sub>数据：arXiv 全量元数据 + DBLP 会议论文索引 · 分类：可复现的规则化多标签 · 每篇论文可回溯到原文</sub><br>
-  <sub>📊 <a href="https://hhxpoint.github.io/ai-venue-radar/">在线仪表盘</a>（可搜索 / 可筛选）</sub>
+  <sub>数据：arXiv 全量元数据 · 分类：可复现的规则化多标签 · 每篇论文可回溯到原文</sub><br>
+  <sub>📊 <a href="https://hhxpoint.github.io/ai-venue-radar/">在线仪表盘</a>（可搜索 / 可筛选） · <a href="https://github.com/hhxpoint/ai-venue-radar/actions/workflows/daily.yml"><img src="https://github.com/hhxpoint/ai-venue-radar/actions/workflows/daily.yml/badge.svg" alt="daily update" valign="middle"></a></sub>
 </p>
 
 ![各方向热度排行](assets/charts/01_direction_heat.svg)
@@ -289,6 +289,22 @@ def build_venues(agg, cfg):
     for name, c in agg["venue_totals"]:
         vt.append(f"| {name} | {c:,} |")
 
+    dblp_sec = ""
+    dblp_path = PROC / "dblp_counts.json"
+    if dblp_path.exists():
+        dc = load_json(dblp_path)["counts"]
+        cols = years
+        d_rows = ["| 会议 | " + " | ".join(str(y) for y in cols) + " |",
+                  "| --- | " + " | ".join("---:" for _ in cols) + " |"]
+        for v in cfg["conferences"]:
+            if v["name"] not in dc:
+                continue
+            cells = [f'{dc[v["name"]][str(y)]:,}' if dc[v["name"]].get(str(y)) is not None else "—" for y in cols]
+            d_rows.append(f"| **{v['name']}** | " + " | ".join(cells) + " |")
+        dblp_sec = ("## 各会议逐年论文规模（DBLP）\n\n" + "\n".join(d_rows) +
+                    "\n\n> 主会 + 期刊卷合计数（DBLP `inproceedings`/`article` 条目数），含已排期但未召开的年份，\n"
+                    "> 用于判断各会议的规模量级与投稿热度。由 `scripts/fetch_dblp.py` 拉取并缓存，按需刷新。\n")
+
     text = f"""# 顶会顶刊覆盖清单
 
 收录 {len(cfg['conferences'])} 个会议 + {len(cfg['journals'])} 个期刊，均为 AI 各子领域公认的顶会顶刊（CCF-A 为主，含少量 CCF-B 与新兴 TMLR）。
@@ -306,8 +322,10 @@ def build_venues(agg, cfg):
 {chr(10).join(vt)}
 
 > 说明：arXiv 的 `comment` / `journal_ref` 字段由作者填写，覆盖不全；Workshop / Challenge 论文已剔除。
-> 真实会议论文总量见 DBLP，本仓库用它做补充统计（`scripts/fetch_dblp.py`），但论文级分类仍以 arXiv 全量为准。
-"""
+> 会议规模（DBLP 口径）是可选补充：运行 `python scripts/fetch_dblp.py` 可刷新；DBLP 长期返回 202（排队）时
+> 该表会缺失，属已知限制，不影响论文级分类（始终以 arXiv 全量为准）。
+
+{dblp_sec}"""
     write_text(DOCS / "venues.md", text)
 
 
@@ -320,7 +338,7 @@ def build_methodology(agg):
 ## 数据源
 
 1. **arXiv API**（`export.arxiv.org/api/query`）：全量抓取 {', '.join(load_json(CONFIG/'venues.json')['arxiv_categories'])} 分类下的论文元数据（标题、摘要、分类、comment、journal_ref）。这是热度和趋势的主口径。
-2. **DBLP**（`dblp.org/db/conf/...`）：按会议-年份抓取完整论文列表，用于校验「会议论文总量」。DBLP 有限流（HTTP 202），脚本内置退避重试与永久缓存。
+2. **DBLP**（可选，`dblp.org/db/conf/...`）：按会议-年份抓取完整论文列表，用于校验「会议论文总量」。DBLP 对高频请求长期返回 HTTP 202（排队页），`scripts/fetch_dblp.py` 虽带退避重试与缓存，某些网络环境下仍会全部失败；因此会议规模表是**可选补充**，失败不影响主流程，热度与分类始终以 arXiv 口径为准。
 
 ## 分类
 

@@ -62,4 +62,6 @@
 | IJCV | 4 |
 
 > 说明：arXiv 的 `comment` / `journal_ref` 字段由作者填写，覆盖不全；Workshop / Challenge 论文已剔除。
-> 真实会议论文总量见 DBLP，本仓库用它做补充统计（`scripts/fetch_dblp.py`），但论文级分类仍以 arXiv 全量为准。
+> 会议规模（DBLP 口径）是可选补充：运行 `python scripts/fetch_dblp.py` 可刷新；DBLP 长期返回 202（排队）时
+> 该表会缺失，属已知限制，不影响论文级分类（始终以 arXiv 全量为准）。
+
