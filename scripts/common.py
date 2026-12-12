@@ -151,6 +151,9 @@ def parse_venue(text: str) -> tuple[str, int | None] | None:
     if not text:
         return None
     t = re.sub(r"\s+", " ", text)
+    # Workshop / challenge 论文不算顶会正式录用
+    if re.search(r"\bworkshop|\bchallenge\b", t, re.I):
+        return None
     best = None
     for name, pat in VENUE_ALIASES:
         for m in pat.finditer(t):

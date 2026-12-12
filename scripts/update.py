@@ -58,8 +58,8 @@ def main() -> None:
                 log("无历史数据，执行 90 天回填")
                 run("fetch_arxiv.py", "--days", "90")
             else:
-                start = (last - timedelta(days=3)).strftime("%Y-%m-%d")
-                log(f"增量抓取，自 {start} 起（留 3 天缓冲覆盖公告延迟）")
+                start = (last - timedelta(days=7)).strftime("%Y-%m-%d")
+                log(f"增量抓取，自 {start} 起（留 7 天缓冲覆盖公告延迟）")
                 run("fetch_arxiv.py", "--since", start)
 
     run("classify.py")

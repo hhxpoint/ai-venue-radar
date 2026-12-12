@@ -5,6 +5,7 @@ import csv
 import json
 import re
 import sys
+from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -65,46 +66,67 @@ def load_raw() -> dict[str, dict]:
                 line = line.strip()
                 if not line:
                     continue
-                r = json.loads(line)
+                try:
+                    r = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
                 rows[r["id"]] = r
     return rows
 
 
+def load_existing() -> dict[str, dict]:
+    """已入库的历史记录（CI 环境没有 raw 缓存，需要靠它保留全量）。"""
+    path = PROC / "papers.csv"
+    if not path.exists():
+        return {}
+    with open(path, "r", encoding="utf-8") as f:
+        return {r["id"]: r for r in csv.DictReader(f)}
+
+
 def main() -> None:
     clf = Classifier()
+    existing = load_existing()
     raw = load_raw()
-    log(f"原始记录 {len(raw)} 条，开始分类…")
-    out = []
+    log(f"历史 {len(existing)} 条，本次原始 {len(raw)} 条，开始分类…")
+    merged = dict(existing)
     for r in raw.values():
         v = parse_venue((r.get("comment") or "") + " || " + (r.get("journal_ref") or ""))
         venue, vyear = (v if v else ("", None))
         d, sec, score = clf.classify(r.get("title", ""), r.get("abs", ""))
-        out.append({
+        row = {
             "id": r["id"], "date": r["published"][:10], "title": r["title"],
             "primary_cat": r.get("primary", ""), "cats": ";".join(r.get("cats") or []),
             "venue": venue, "venue_year": vyear or "",
             "direction": d, "secondary": ";".join(sec), "score": score,
             "comment": r.get("comment", ""), "journal_ref": r.get("journal_ref", ""),
             "link": r.get("link", f"https://arxiv.org/abs/{r['id']}"),
-        })
-    out.sort(key=lambda x: (x["date"], x["id"]), reverse=True)
+        }
+        merged[r["id"]] = row
+
+    # 只保留最近 400 天，控制仓库体积
+    dates = sorted(x["date"] for x in merged.values() if x.get("date"))
+    if dates:
+        cutoff = (datetime.strptime(dates[-1], "%Y-%m-%d") - timedelta(days=400)).strftime("%Y-%m-%d")
+        merged = {k: v for k, v in merged.items() if v.get("date", "") >= cutoff}
+
+    rows_out = sorted(merged.values(), key=lambda x: (x["date"], x["id"]), reverse=True)
 
     PROC.mkdir(parents=True, exist_ok=True)
     with open(PROC / "papers.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
         w.writeheader()
-        w.writerows(out)
+        w.writerows(rows_out)
 
     write_json(PROC / "dimensions.json", {
         "directions": clf.meta,
-        "stats": {"papers": len(out)},
+        "stats": {"papers": len(rows_out)},
     })
     from collections import Counter
-    c = Counter(x["direction"] for x in out)
+    c = Counter(x["direction"] for x in rows_out)
     log("按方向统计（primary）：")
     for k, v in c.most_common():
         log(f"  {k}: {v}")
-    log(f"写入 {PROC / 'papers.csv'} ({len(out)} 行)")
+    log(f"写入 {PROC / 'papers.csv'} ({len(rows_out)} 行，本次新增 {len(raw)} )")
 
 
 if __name__ == "__main__":

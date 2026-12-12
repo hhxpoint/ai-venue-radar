@@ -50,7 +50,10 @@ def bars_table(rows, total=None, top=10):
 
 
 def slug(d) -> str:
-    return f"{d['id']}-{d['name_en'].lower().replace(' ', '-').replace('/', '-').replace('&', 'and').replace('__', '_')}"
+    import re
+    base = d["name_en"].lower().replace("&", " and ").replace("/", " ")
+    base = re.sub(r"[^a-z0-9]+", "-", base).strip("-")
+    return f"{d['id']}-{base}"
 
 
 def venue_table(venues, total=None):
@@ -66,8 +69,11 @@ def venue_table(venues, total=None):
 # ------------------------------------------------------------------ README
 
 def build_readme(agg, content):
+    cfg_v = load_json(CONFIG / "venues.json")
+    cfg_venues = len(cfg_v["conferences"]) + len(cfg_v["journals"])
     dirs = sorted(agg["directions"], key=lambda d: -d["last90"])
     w = agg["window"]
+    period = "近90天" if w["days"] >= 85 else f"近{w['days']}天"
     fast = [d for d in agg["directions"] if d["growth"] is not None and d["prev30"] >= 30]
     fast.sort(key=lambda d: -d["growth"])
     top_v = agg["venue_totals"][:5]
@@ -82,7 +88,7 @@ def build_readme(agg, content):
     tldr.append(f"**样本规模**：{w['start']} ~ {w['end']}，共 {w['papers']:,} 篇 arXiv 论文，"
                 f"其中 {w['with_venue']:,} 篇带录用信息。")
 
-    overview = ["| 方向 | 近90天 | 近30天 | 环比 | 主要会议 | 详情 |", "| --- | ---: | ---: | ---: | --- | --- |"]
+    overview = [f"| 方向 | {period} | 近30天 | 环比 | 主要会议 | 详情 |", "| --- | ---: | ---: | ---: | --- | --- |"]
     for d in dirs:
         v = content.get(d["id"], {})
         vs = "、".join(n for n, _ in d["venues"][:3]) or "—"
@@ -95,7 +101,7 @@ def build_readme(agg, content):
     md_text = f"""# AI 顶会顶刊方向雷达
 
 <p align="center">
-  <b>全量追踪 {len(content)} 个 AI 研究方向 · {len(agg['directions'])} 个顶会顶刊 · 每日 10:00 自动更新</b><br>
+  <b>全量追踪 {len(content)} 个 AI 研究方向 · {cfg_venues} 个顶会顶刊 · 每日 10:00 自动更新</b><br>
   <sub>数据：arXiv 全量元数据 + DBLP 会议论文索引 · 分类：可复现的规则化多标签 · 每篇论文可回溯到原文</sub>
 </p>
 
@@ -143,7 +149,7 @@ def build_readme(agg, content):
 | [`docs/methodology.md`](docs/methodology.md) | 数据源、分类规则、指标定义与已知偏差 |
 | [`docs/daily/`](docs/daily/) | 每日新增论文简报 · {daily_line} |
 | [`dashboard.html`](dashboard.html) | 交互式仪表盘（可搜索、可筛选） |
-| [`data/processed/`](data/processed/) | 结构化数据（papers.csv / agg.json），可直接二次分析 |
+| [`data/processed/`](data/processed/) | 结构化聚合数据（agg.json / dimensions.json / daily_new.json），可直接二次分析 |
 
 ## 自动化
 
@@ -163,7 +169,7 @@ python scripts/charts.py             # 仅重绘图表
 ## 已知局限
 
 - 分类基于关键词规则，标题信号强、摘要信号弱；跨方向论文会归到得分最高的一类。
-- 「会议分布」来自 arXiv 的 comment/journal_ref 字段，只覆盖作者主动标注录用的论文，是**下界估计**而非全量。
+- 「会议分布」来自 arXiv 的 comment/journal_ref 字段，只覆盖作者主动标注录用的论文（Workshop/Challenge 已剔除），是**下界估计**而非全量。
 - arXiv 公告有 1–2 天延迟，最新一天的计数会偏低。
 
 ---
@@ -177,8 +183,9 @@ python scripts/charts.py             # 仅重绘图表
 # ------------------------------------------------------------------ 方向详情
 
 def build_direction(agg, d, c):
+    period = "近 90 天" if agg["window"]["days"] >= 85 else f"近 {agg['window']['days']} 天"
     venu = venue_table(d["venues"])
-    months = agg["months"]
+    months = [m for m in agg["months"] if agg["month_totals"].get(m, 0) > 0]
     trend = " · ".join(f"{m}:{d['monthly'].get(m,0)}" for m in months)
 
     bl = ["| 基线 | 出处 | 代码 | 复现要点 |", "| --- | --- | --- | --- |"]
@@ -213,7 +220,7 @@ def build_direction(agg, d, c):
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **{d['last90']:,}** |
+| {period}论文数 | **{d['last90']:,}** |
 | 近 30 天 / 前 30 天 | {d['last30']:,} / {d['prev30']:,} |
 | 环比 | **{pct(d['growth'])}** |
 | 占全部论文 | {d['share']*100:.1f}% |
@@ -229,7 +236,7 @@ def build_direction(agg, d, c):
 
 {venu}
 
-> 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
+> 统计口径：{period}、arXiv comment/journal_ref 中明确标注录用的论文。
 
 ## 代表工作
 
@@ -297,8 +304,8 @@ def build_venues(agg, cfg):
 
 {chr(10).join(vt)}
 
-> 说明：arXiv 的 `comment` / `journal_ref` 字段由作者填写，覆盖不全。真实会议论文总量见 DBLP，
-> 本仓库用它做补充统计（`scripts/fetch_dblp.py`），但论文级分类仍以 arXiv 全量为准。
+> 说明：arXiv 的 `comment` / `journal_ref` 字段由作者填写，覆盖不全；Workshop / Challenge 论文已剔除。
+> 真实会议论文总量见 DBLP，本仓库用它做补充统计（`scripts/fetch_dblp.py`），但论文级分类仍以 arXiv 全量为准。
 """
     write_text(DOCS / "venues.md", text)
 
@@ -328,7 +335,7 @@ def build_methodology(agg):
 | --- | --- |
 | 近90天 | 以数据中最新日期为锚点回溯 90 天的论文数 |
 | 环比 | (近30天 − 前30天) / 前30天；前30天样本 < 10 时不出值 |
-| 会议分布 | 近 90 天论文中 comment/journal_ref 可解析出会议名的部分 |
+| 会议分布 | 近 90 天论文中 comment/journal_ref 可解析出会议名的部分；Workshop / Challenge 论文不计入 |
 | 每日提交 | 按 arXiv `published` 日期聚合 |
 
 ## 为什么用「最新数据日期」而不是系统当天
@@ -343,7 +350,7 @@ python scripts/update.py --backfill 120   # 首次回填
 python scripts/update.py --auto           # 日常增量
 ```
 
-所有中间数据在 `data/processed/`，`papers.csv` 可直接用 pandas 打开做二次分析。
+所有中间数据在 `data/processed/`；`papers.csv`（论文级明细，约 10MB）由流水线本地生成、不入库，可直接用 pandas 打开做二次分析。
 
 ## 本次数据
 
@@ -366,7 +373,7 @@ def build_daily(agg, content, date_str):
 
 [← 返回总览](../../README.md)
 """]
-    ranked = sorted(by.items(), key=lambda kv: -len(kv[1]))
+    ranked = sorted(((k, v) for k, v in by.items() if k != "others"), key=lambda kv: -len(kv[1]))
     for did, papers in ranked:
         c = content.get(did)
         name = c["name_cn"] if c else did
@@ -396,6 +403,8 @@ def build_daily_index(content):
 def main():
     agg = load_json(PROC / "agg.json")
     content = load_content()
+    for old in (DOCS / "directions").glob("*.md"):
+        old.unlink()
     build_readme(agg, content)
     for d in sorted(agg["directions"], key=lambda x: x["id"]):
         build_direction(agg, d, content.get(d["id"], {}))

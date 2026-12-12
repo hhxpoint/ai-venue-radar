@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import sys
+from calendar import monthrange
 from pathlib import Path
 
 import matplotlib
@@ -96,7 +97,8 @@ def chart_heat(agg):
                 va="center", ha="left", fontsize=8.5, color=MUTED)
     ax.set_yticks(ys)
     ax.set_yticklabels([f'{d["name_cn"]}' for d in dirs], fontsize=9.5)
-    ax.set_xlabel("近 90 天 arXiv 论文数（按方向预测为主标签）", fontsize=9.5)
+    per = "近 90 天" if agg["window"]["days"] >= 85 else f"近 {agg['window']['days']} 天"
+    ax.set_xlabel(f"{per} arXiv 论文数（按方向预测为主标签）", fontsize=9.5)
     ax.set_xlim(0, max(vals) * 1.16)
     ax.xaxis.set_major_locator(MaxNLocator(5))
     _clean(ax)
@@ -108,30 +110,64 @@ def chart_heat(agg):
 
 # ------------------------------------------------------------------ 02 月度趋势
 
+def _months_with_data(agg):
+    return [m for m in agg["months"] if agg["month_totals"].get(m, 0) > 0]
+
+
+def _month_coverage(agg, months):
+    """每个自然月在统计窗口内被覆盖的天数，用于把不完整月份折算成日均。"""
+    from datetime import date
+    s = date.fromisoformat(agg["window"]["start"])
+    e = date.fromisoformat(agg["window"]["end"])
+    cov = {}
+    for m in months:
+        y, mo = map(int, m.split("-"))
+        a = max(date(y, mo, 1), s)
+        b = min(date(y, mo, monthrange(y, mo)[1]), e)
+        cov[m] = max(0, (b - a).days + 1)
+    return cov
+
+
 def chart_trend(agg):
-    months = agg["months"]
+    months = _months_with_data(agg)
+    cov = _month_coverage(agg, months)
     top = sorted(agg["directions"], key=lambda d: -d["last90"])[:8]
-    fig, ax = plt.subplots(figsize=(10.5, 5.4))
+    fig, ax = plt.subplots(figsize=(10.8, 5.4))
     x = np.arange(len(months))
+    series = []
     for d in top:
-        y = [d["monthly"].get(m, 0) for m in months]
+        y = [d["monthly"].get(m, 0) / max(1, cov[m]) for m in months]
         ax.plot(x, y, color=d["color"], linewidth=2.2, marker="o", markersize=4, clip_on=False)
-        ax.annotate(d["name_cn"], (x[-1], y[-1]), xytext=(8, 0), textcoords="offset points",
-                    va="center", fontsize=9, color=d["color"], fontweight="bold")
+        series.append((y[-1], d["name_cn"], d["color"]))
     ax.set_xticks(x)
     ax.set_xticklabels([m[2:] for m in months], fontsize=9)
-    ax.set_ylabel("月度论文数", fontsize=9.5)
-    ax.set_xlim(-0.2, len(months) - 0.2)
+    ax.set_ylabel("日均论文数", fontsize=9.5)
+    ax.set_xlim(-0.2, len(months) - 1 + 1.15)
     _clean(ax)
-    _title(fig, "Top 8 方向的月度走势", "按月份统计主标签论文数；末月通常未过完，仅供参考")
-    fig.subplots_adjust(top=0.88, right=0.80)
+
+    # 末端标签防重叠：按数值排序后强制最小间距，画引线
+    ax.autoscale_view()
+    lo, hi = ax.get_ylim()
+    gap = (hi - lo) * 0.052
+    placed: list[float] = []
+    for v, name, color in sorted(series, key=lambda t: t[0]):
+        yv = float(v)
+        while any(abs(yv - p) < gap for p in placed):
+            yv += gap
+        placed.append(yv)
+        ax.plot([x[-1], x[-1] + 0.16], [v, yv], color=color, linewidth=0.8, alpha=0.55, clip_on=False)
+        ax.text(x[-1] + 0.22, yv, name, va="center", fontsize=9, color=color,
+                fontweight="bold", clip_on=False)
+
+    _title(fig, "Top 8 方向的月度走势", "按当月覆盖天数折算为日均论文数，避免首末月不完整造成的假拐点")
+    fig.subplots_adjust(top=0.88, right=0.72)
     save(fig, "02_trend_top8")
 
 
 # ------------------------------------------------------------------ 03 方向×月份 热力
 
 def chart_month_heat(agg):
-    months = agg["months"]
+    months = _months_with_data(agg)
     dirs = sorted(agg["directions"], key=lambda d: -d["last90"])[:14]
     m = np.array([[d["monthly"].get(mo, 0) for mo in months] for d in dirs], dtype=float)
     fig, ax = plt.subplots(figsize=(7.6, 0.40 * len(dirs) + 1.9))
@@ -150,7 +186,12 @@ def chart_month_heat(agg):
             v = int(m[i, j])
             ax.text(j, i, str(v), ha="center", va="center", fontsize=8,
                     color="white" if v > vmax * 0.62 else "#334155")
-    _title(fig, "方向 × 月份 论文分布", "颜色越深表示该月该方向论文越多", y=0.985)
+    cov = _month_coverage(agg, months)
+    tip = "颜色越深表示论文越多"
+    partial = [m for m in months if cov[m] < monthrange(int(m[:4]), int(m[5:]))[1]]
+    if partial:
+        tip += "；" + "、".join(f"{m} 仅含 {cov[m]} 天" for m in partial) + "，不可直接比较"
+    _title(fig, "方向 × 月份 论文分布", tip, y=0.985)
     fig.subplots_adjust(top=0.91, left=0.30)
     save(fig, "03_month_heatmap")
 
@@ -160,7 +201,10 @@ def chart_month_heat(agg):
 def chart_growth(agg):
     dirs = [d for d in agg["directions"] if d["growth"] is not None and d["prev30"] >= 10]
     dirs.sort(key=lambda d: -d["growth"])
-    pick = dirs[:7] + (dirs[-7:] if len(dirs) > 7 else [])
+    if len(dirs) <= 12:
+        pick = dirs
+    else:
+        pick = dirs[:6] + dirs[-6:]
     pick = sorted(pick, key=lambda d: d["growth"])
     fig, ax = plt.subplots(figsize=(10, 0.45 * len(pick) + 1.9))
     ys = np.arange(len(pick))
@@ -191,12 +235,17 @@ def chart_venue_matrix(agg):
     venues, dids, values = vm["venues"], vm["dirs"], vm["values"]
     if not venues or not dids:
         return
+    # 过滤样本过少的会议，避免整行是 0/1
+    venues = [v for v in venues if sum(values[v].get(d, 0) for d in dids) >= 3][:12]
+    if not venues:
+        return
     meta = {d["id"]: d for d in agg["directions"]}
     m = np.array([[values[v].get(d, 0) for d in dids] for v in venues], dtype=float)
-    fig, ax = plt.subplots(figsize=(max(8, 0.72 * len(dids) + 3.2), 0.44 * len(venues) + 2.1))
-    cmap = LinearSegmentedColormap.from_list("warm", ["#FFF7ED", "#FDBA74", "#EA580C", "#7C2D12"])
-    vmax = m.max() if m.size else 1
-    im = ax.imshow(m, aspect="auto", cmap=cmap, vmin=0)
+    fig, ax = plt.subplots(figsize=(max(8, 0.72 * len(dids) + 3.2), 0.46 * len(venues) + 2.1))
+    cmap = LinearSegmentedColormap.from_list("warm", ["#FFFBF5", "#FED7AA", "#F97316", "#9A3412"])
+    from matplotlib.colors import LogNorm
+    im = ax.imshow(np.where(m > 0, m, np.nan), aspect="auto", cmap=cmap,
+                   norm=LogNorm(vmin=1, vmax=max(2, m.max())))
     ax.set_xticks(np.arange(len(dids)))
     ax.set_xticklabels([meta[d]["name_cn"] for d in dids], fontsize=8.5, rotation=38, ha="right")
     ax.set_yticks(np.arange(len(venues)))
@@ -209,8 +258,8 @@ def chart_venue_matrix(agg):
             v = int(m[i, j])
             if v:
                 ax.text(j, i, str(v), ha="center", va="center", fontsize=8,
-                        color="white" if v > vmax * 0.6 else "#78350F")
-    _title(fig, "顶会 × 方向 论文分布", "来自 arXiv 元数据中的录用信息（comment/journal_ref），近 90 天")
+                        color="white" if v >= 8 else "#7C2D12")
+    _title(fig, "顶会 × 方向 论文分布", "来自 arXiv 元数据中的录用信息（comment/journal_ref）；颜色为对数刻度")
     fig.subplots_adjust(top=0.88, left=0.13, bottom=0.28)
     save(fig, "05_venue_matrix")
 

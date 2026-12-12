@@ -38,6 +38,15 @@ jobs:
       - name: Install deps
         run: pip install -r requirements.txt
 
+      # papers.csv 不入库（避免历史膨胀），用 Actions 缓存保留增量状态
+      - name: Restore paper store
+        uses: actions/cache@v4
+        with:
+          path: data/processed/papers.csv
+          key: paper-store-${{ github.run_id }}
+          restore-keys: |
+            paper-store-
+
       - name: Run pipeline
         env:
           PYTHONIOENCODING: utf-8

@@ -25,7 +25,7 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 OS = "{http://a9.com/-/spec/opensearch/1.1/}"
 ARX = "{http://arxiv.org/schemas/atom}"
 API = "https://export.arxiv.org/api/query"
-PAGE = 1000
+PAGE = 500
 
 
 def _txt(el, tag: str) -> str:
@@ -37,15 +37,12 @@ def _txt(el, tag: str) -> str:
     return re.sub(r"\s+", " ", x.text).strip()
 
 
-def _month_windows(start: datetime, end: datetime) -> list[tuple[datetime, datetime]]:
+def _chunks(start: datetime, end: datetime, days: int = 3) -> list[tuple[datetime, datetime]]:
+    """按固定天数切片，避免 arXiv 深分页（start>2000 时极慢/超时）。"""
     out = []
     cur = start
     while cur < end:
-        if cur.month == 12:
-            nxt = cur.replace(year=cur.year + 1, month=1, day=1)
-        else:
-            nxt = cur.replace(month=cur.month + 1, day=1)
-        nxt = min(nxt, end)
+        nxt = min(cur + timedelta(days=days), end)
         out.append((cur, nxt))
         cur = nxt
     return out
@@ -89,7 +86,7 @@ def fetch_window(start: datetime, end: datetime, cats: list[str]) -> list[dict]:
         r = http_get(API, params={
             "search_query": query, "start": offset, "max_results": PAGE,
             "sortBy": "submittedDate", "sortOrder": "descending",
-        }, min_interval=3.2, timeout=90)
+        }, min_interval=3.2, timeout=60)
         total, rows = parse_feed(r.text)
         if not rows:
             break
@@ -133,35 +130,40 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=None)
     ap.add_argument("--since", type=str, default=None)
+    ap.add_argument("--until", type=str, default=None, help="截止日期（不含），默认当前小时")
     ap.add_argument("--auto", action="store_true", help="存在 processed 数据则只增量抓取")
     ap.add_argument("--max-window-days", type=int, default=120)
+    ap.add_argument("--chunk-days", type=int, default=3)
     args = ap.parse_args()
 
     cfg = load_json(CONFIG / "venues.json")
     cats = cfg["arxiv_categories"]
     now = datetime.now(CST).replace(minute=0, second=0, microsecond=0)
+    end = datetime.fromisoformat(args.until).replace(tzinfo=CST) if args.until else now
+    if end > now:
+        end = now
 
     if args.auto:
-        earliest_new = now - timedelta(days=args.max_window_days)
-        backfill = earliest_new
+        start = now - timedelta(days=args.max_window_days)
         if args.since:
             start = datetime.fromisoformat(args.since).replace(tzinfo=CST)
-        else:
-            start = earliest_new
     elif args.since:
         start = datetime.fromisoformat(args.since).replace(tzinfo=CST)
     else:
         days = args.days if args.days is not None else 7
-        start = now - timedelta(days=days)
+        start = end - timedelta(days=days)
 
-    if start >= now:
+    if start >= end:
         log("窗口为空，跳过抓取。")
         return
 
     total = 0
-    for (s, e) in _month_windows(start, now):
-        log(f"抓取窗口 {s:%Y-%m-%d} → {e:%Y-%m-%d}")
-        rows = fetch_window(s, e.replace(tzinfo=CST), cats)
+    chunk_days = args.chunk_days
+    windows = _chunks(start, end, chunk_days)
+    log(f"共 {len(windows)} 个窗口（每窗 {chunk_days} 天）")
+    for idx, (s, e) in enumerate(windows, 1):
+        log(f"[{idx}/{len(windows)}] {s:%Y-%m-%d} → {e:%Y-%m-%d}")
+        rows = fetch_window(s, e, cats)
         total += store(rows)
     log(f"完成，新增 {total} 条。")
 

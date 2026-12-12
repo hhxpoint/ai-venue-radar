@@ -1,6 +1,9 @@
 # 本地原始缓存不入库（体积大、可随时重抓）
 data/raw/
 
+# 论文级明细 10MB+ 且每日全量重写，入库会让历史膨胀；由流水线本地生成
+data/processed/papers.csv
+
 # Python
 __pycache__/
 *.py[cod]
@@ -17,3 +20,6 @@ Thumbs.db
 
 # 临时文件
 *.tmp
+
+# 本地图表预览
+.preview/
