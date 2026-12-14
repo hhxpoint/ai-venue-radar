@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **274** |
-| 近 30 天 / 前 30 天 | 77 / 94 |
-| 环比 | **-18%** |
+| 近 90 天论文数 | **275** |
+| 近 30 天 / 前 30 天 | 78 / 94 |
+| 环比 | **-17%** |
 | 占全部论文 | 1.1% |
-| 月度分布 | 2026-09:52 · 2026-10:107 · 2026-11:88 · 2026-12:27 |
+| 月度分布 | 2026-09:52 · 2026-10:107 · 2026-11:88 · 2026-12:28 |
 
 ## 为什么现在热
 
@@ -89,6 +89,7 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](https://arxiv.org/abs/2612.18701) | — |
 | 2026-12-10 | [STextGrad: Stable TextGrad for Open-Ended Generation via Textual Gradient Magnitudes and Batch Gradient Accumulation](https://arxiv.org/abs/2612.16044) | — |
 | 2026-12-09 | [VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation](https://arxiv.org/abs/2612.15841) | — |
 | 2026-12-09 | [OpenFrogNano: Training 4B Coding Agents via Loop RL](https://arxiv.org/abs/2612.14924) | — |
@@ -100,7 +101,6 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-06 | [Coding2Anything: Code as an Interface for Generation](https://arxiv.org/abs/2612.11844) | — |
 | 2026-12-06 | [SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow](https://arxiv.org/abs/2612.09384) | — |
 | 2026-12-06 | [Trace Triage: Learning to Route Recovery for Failed Agent Executions](https://arxiv.org/abs/2612.09291) | — |
-| 2026-12-05 | [Short Branching: Revealing Early Resolvability in Software Engineering Agents](https://arxiv.org/abs/2612.08921) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

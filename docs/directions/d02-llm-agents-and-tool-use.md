@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,785** |
-| 近 30 天 / 前 30 天 | 1,143 / 1,278 |
-| 环比 | **-11%** |
+| 近 90 天论文数 | **3,807** |
+| 近 30 天 / 前 30 天 | 1,165 / 1,278 |
+| 环比 | **-9%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:806 · 2026-10:1445 · 2026-11:1088 · 2026-12:446 |
+| 月度分布 | 2026-09:806 · 2026-10:1445 · 2026-11:1088 · 2026-12:468 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 78 | 43.6% |
-| EMNLP | 37 | 20.7% |
-| AAAI | 30 | 16.8% |
-| ICLR | 9 | 5.0% |
-| ACL | 7 | 3.9% |
-| KDD | 5 | 2.8% |
+| NeurIPS | 78 | 42.6% |
+| EMNLP | 37 | 20.2% |
+| AAAI | 33 | 18.0% |
+| ICLR | 9 | 4.9% |
+| ACL | 7 | 3.8% |
+| KDD | 5 | 2.7% |
+| WWW | 4 | 2.2% |
 | ACM MM | 4 | 2.2% |
-| ICML | 3 | 1.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-11 | [CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation](https://arxiv.org/abs/2612.17860) | — |
-| 2026-12-11 | [Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers](https://arxiv.org/abs/2612.17823) | — |
-| 2026-12-11 | [FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems](https://arxiv.org/abs/2612.17924) | AAAI |
-| 2026-12-11 | [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) | — |
-| 2026-12-11 | [ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](https://arxiv.org/abs/2612.17848) | — |
-| 2026-12-11 | [PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems](https://arxiv.org/abs/2612.17799) | AAAI 2027 |
-| 2026-12-10 | [Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked](https://arxiv.org/abs/2612.16607) | — |
-| 2026-12-10 | [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433) | — |
-| 2026-12-10 | [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347) | — |
-| 2026-12-10 | [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342) | — |
-| 2026-12-10 | [Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336) | — |
-| 2026-12-10 | [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](https://arxiv.org/abs/2612.17228) | — |
+| 2026-12-11 | [A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](https://arxiv.org/abs/2612.19026) | — |
+| 2026-12-11 | [Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges](https://arxiv.org/abs/2612.18928) | — |
+| 2026-12-11 | [Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation](https://arxiv.org/abs/2612.18837) | — |
+| 2026-12-11 | [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](https://arxiv.org/abs/2612.18668) | — |
+| 2026-12-11 | [Agentic Artificial Intelligence for Distributed Large Multimodal Models](https://arxiv.org/abs/2612.18534) | — |
+| 2026-12-11 | [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](https://arxiv.org/abs/2612.18401) | — |
+| 2026-12-11 | [How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents](https://arxiv.org/abs/2612.18321) | — |
+| 2026-12-11 | [TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation](https://arxiv.org/abs/2612.18284) | — |
+| 2026-12-11 | [CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information](https://arxiv.org/abs/2612.18226) | — |
+| 2026-12-11 | [CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks](https://arxiv.org/abs/2612.18192) | — |
+| 2026-12-11 | [CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://arxiv.org/abs/2612.18102) | — |
+| 2026-12-11 | [EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation](https://arxiv.org/abs/2612.18100) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

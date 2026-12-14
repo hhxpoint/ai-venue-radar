@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **560** |
-| 近 30 天 / 前 30 天 | 184 / 171 |
-| 环比 | **+8%** |
+| 近 90 天论文数 | **566** |
+| 近 30 天 / 前 30 天 | 190 / 171 |
+| 环比 | **+11%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:109 · 2026-10:222 · 2026-11:158 · 2026-12:71 |
+| 月度分布 | 2026-09:109 · 2026-10:222 · 2026-11:158 · 2026-12:77 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 19 | 46.3% |
-| EMNLP | 7 | 17.1% |
-| ICML | 4 | 9.8% |
-| ACM MM | 3 | 7.3% |
-| AAAI | 2 | 4.9% |
-| ACL | 2 | 4.9% |
+| NeurIPS | 20 | 47.6% |
+| EMNLP | 7 | 16.7% |
+| ICML | 4 | 9.5% |
+| ACM MM | 3 | 7.1% |
+| AAAI | 2 | 4.8% |
+| ACL | 2 | 4.8% |
 | NAACL | 1 | 2.4% |
 | CVPR | 1 | 2.4% |
 
@@ -91,18 +91,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models](https://arxiv.org/abs/2612.18001) | — |
+| 2026-12-11 | [Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models](https://arxiv.org/abs/2612.18672) | — |
+| 2026-12-11 | [No Words Needed: Automated Semantic Prompt Injection via Text-Free Images](https://arxiv.org/abs/2612.18611) | — |
 | 2026-12-11 | [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](https://arxiv.org/abs/2612.17952) | — |
+| 2026-12-11 | [Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals](https://arxiv.org/abs/2612.18514) | — |
+| 2026-12-11 | [ResGate: A Category Firewall for Selectively Serving Abliterated Language Models](https://arxiv.org/abs/2612.18498) | — |
+| 2026-12-11 | [ADMIT: Support-Gated Memory-Write Admission for Document QA Agents](https://arxiv.org/abs/2612.18217) | NeurIPS 2026 |
 | 2026-12-10 | [DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331) | — |
 | 2026-12-10 | [ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models](https://arxiv.org/abs/2612.16481) | — |
 | 2026-12-10 | [How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study](https://arxiv.org/abs/2612.17736) | — |
 | 2026-12-10 | [When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate](https://arxiv.org/abs/2612.17122) | — |
 | 2026-12-09 | [GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense](https://arxiv.org/abs/2612.14611) | AAAI 2027 |
-| 2026-12-09 | [SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment](https://arxiv.org/abs/2612.15066) | — |
-| 2026-12-09 | [Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs](https://arxiv.org/abs/2612.14241) | — |
-| 2026-12-09 | [Authorizing Agent Tool Calls on Clean Model State](https://arxiv.org/abs/2612.15274) | — |
-| 2026-12-09 | [Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents](https://arxiv.org/abs/2612.15167) | — |
-| 2026-12-09 | [Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse](https://arxiv.org/abs/2612.14846) | — |
-| 2026-12-08 | [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated](https://arxiv.org/abs/2612.13623) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **591** |
-| 近 30 天 / 前 30 天 | 181 / 188 |
-| 环比 | **-4%** |
+| 近 90 天论文数 | **596** |
+| 近 30 天 / 前 30 天 | 186 / 188 |
+| 环比 | **-1%** |
 | 占全部论文 | 2.5% |
-| 月度分布 | 2026-09:141 · 2026-10:206 · 2026-11:167 · 2026-12:77 |
+| 月度分布 | 2026-09:141 · 2026-10:206 · 2026-11:167 · 2026-12:82 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 34 | 56.7% |
-| AAAI | 11 | 18.3% |
-| CIKM | 4 | 6.7% |
-| KDD | 3 | 5.0% |
+| NeurIPS | 34 | 55.7% |
+| AAAI | 12 | 19.7% |
+| CIKM | 4 | 6.6% |
+| KDD | 3 | 4.9% |
 | TPAMI | 2 | 3.3% |
 | ICLR | 2 | 3.3% |
-| TKDE | 1 | 1.7% |
-| ICML | 1 | 1.7% |
+| TKDE | 1 | 1.6% |
+| ICML | 1 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,6 +90,10 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [On the Computational Complexity of Explaining Graph Neural Networks](https://arxiv.org/abs/2612.18457) | — |
+| 2026-12-11 | [From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering](https://arxiv.org/abs/2612.18459) | — |
+| 2026-12-11 | [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](https://arxiv.org/abs/2612.18850) | AAAI |
+| 2026-12-11 | [Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting](https://arxiv.org/abs/2612.18347) | — |
 | 2026-12-11 | [FedHyperM: Modality-Sensitive Federated Hypergraph Learning for Heterogeneous Multimodal Edge Intelligence](https://arxiv.org/abs/2612.17887) | — |
 | 2026-12-10 | [T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification](https://arxiv.org/abs/2612.17165) | — |
 | 2026-12-10 | [The Role of Edge Geometry in Graph Neural Networks](https://arxiv.org/abs/2612.16705) | — |
@@ -98,10 +102,6 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 2026-12-10 | [Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials](https://arxiv.org/abs/2612.16752) | — |
 | 2026-12-10 | [GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning](https://arxiv.org/abs/2612.16343) | — |
 | 2026-12-09 | [Locating and Editing Factual Associations in Graph Transformers](https://arxiv.org/abs/2612.14774) | KDD 2027 |
-| 2026-12-09 | [Message Passing GNN for Graph Based Wireless Communication Models](https://arxiv.org/abs/2612.14726) | — |
-| 2026-12-09 | [Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs](https://arxiv.org/abs/2612.15180) | AAAI 2027 |
-| 2026-12-09 | [A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction](https://arxiv.org/abs/2612.15846) | — |
-| 2026-12-09 | [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

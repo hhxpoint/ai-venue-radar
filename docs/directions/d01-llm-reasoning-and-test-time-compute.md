@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,191** |
-| 近 30 天 / 前 30 天 | 342 / 433 |
-| 环比 | **-21%** |
+| 近 90 天论文数 | **1,198** |
+| 近 30 天 / 前 30 天 | 349 / 433 |
+| 环比 | **-19%** |
 | 占全部论文 | 5.0% |
-| 月度分布 | 2026-09:251 · 2026-10:461 · 2026-11:333 · 2026-12:146 |
+| 月度分布 | 2026-09:251 · 2026-10:461 · 2026-11:333 · 2026-12:153 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 60 | 58.3% |
-| EMNLP | 22 | 21.4% |
-| AAAI | 7 | 6.8% |
-| ICLR | 5 | 4.9% |
+| NeurIPS | 60 | 57.7% |
+| EMNLP | 22 | 21.2% |
+| AAAI | 8 | 7.7% |
+| ICLR | 5 | 4.8% |
 | ACL | 2 | 1.9% |
 | ICML | 2 | 1.9% |
 | TMLR | 2 | 1.9% |
@@ -92,17 +92,17 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-11 | [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2612.17933) | — |
+| 2026-12-11 | [The Scar of RL: Membership Inference Attack for Reasoning Models](https://arxiv.org/abs/2612.18954) | — |
+| 2026-12-11 | [Logits Don't Lie: Simple Supervision Rapidly Calibrates Reasoning Models](https://arxiv.org/abs/2612.18000) | — |
+| 2026-12-11 | [C2F-GRPO: Coarse-to-Fine Prompt Exploration and Selective Trajectory Projection for Diverse Text-to-Image Generation](https://arxiv.org/abs/2612.17983) | — |
 | 2026-12-11 | [FQD-R1: Fine-Grained Quality Decision via Ambiguity-Aware Memory and Saliency-Grounded Reasoning](https://arxiv.org/abs/2612.17836) | — |
+| 2026-12-11 | [ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents](https://arxiv.org/abs/2612.18158) | — |
+| 2026-12-11 | [Budget-Distribution Reinforcement Learning (BDRL)](https://arxiv.org/abs/2612.18022) | — |
+| 2026-12-11 | [RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning](https://arxiv.org/abs/2612.17986) | AAAI 2027 |
 | 2026-12-11 | [Learning to Revise When Updates Arrive Mid-Reasoning](https://arxiv.org/abs/2612.17973) | — |
+| 2026-12-11 | [Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization](https://arxiv.org/abs/2612.18632) | — |
 | 2026-12-10 | [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](https://arxiv.org/abs/2612.17319) | — |
 | 2026-12-10 | [Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance](https://arxiv.org/abs/2612.16666) | — |
-| 2026-12-10 | [Video-GRASP: Learning to Compose Evidence for Detailed Human Activity Understanding](https://arxiv.org/abs/2612.17699) | — |
-| 2026-12-10 | [SoundingBoxes: What, When, and Where Sounds Occur in Videos](https://arxiv.org/abs/2612.17343) | — |
-| 2026-12-10 | [Rethinking Exploration in Online RL with Diffusion-Based Robot Policies](https://arxiv.org/abs/2612.17766) | — |
-| 2026-12-10 | [The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](https://arxiv.org/abs/2612.17722) | — |
-| 2026-12-10 | [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) | — |
-| 2026-12-10 | [Consensus-Gated Lateral Prompting for Mathematical Discovery](https://arxiv.org/abs/2612.17067) | — |
-| 2026-12-09 | [NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge](https://arxiv.org/abs/2612.14117) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **219** |
-| 近 30 天 / 前 30 天 | 81 / 80 |
-| 环比 | **+1%** |
+| 近 90 天论文数 | **220** |
+| 近 30 天 / 前 30 天 | 82 / 80 |
+| 环比 | **+2%** |
 | 占全部论文 | 0.9% |
-| 月度分布 | 2026-09:28 · 2026-10:81 · 2026-11:78 · 2026-12:32 |
+| 月度分布 | 2026-09:28 · 2026-10:81 · 2026-11:78 · 2026-12:33 |
 
 ## 为什么现在热
 
@@ -87,6 +87,7 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind](https://arxiv.org/abs/2612.18066) | — |
 | 2026-12-10 | [LeanNTBench: A Lean 4 Benchmark of Textbook and Monograph Number Theory](https://arxiv.org/abs/2612.16713) | — |
 | 2026-12-10 | [RF-Keypoint: Continuous Density for Efficient Pose Estimation](https://arxiv.org/abs/2612.15952) | — |
 | 2026-12-09 | [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168) | — |
@@ -98,7 +99,6 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 2026-12-09 | [Four-Boundary Assurance for Authorization Compilation Across Data Platforms](https://arxiv.org/abs/2612.14398) | — |
 | 2026-12-08 | [Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis](https://arxiv.org/abs/2612.13303) | — |
 | 2026-12-08 | [Verified Automation of Input/Output Logics with Constraints and Norm Preferences](https://arxiv.org/abs/2612.14040) | — |
-| 2026-12-08 | [From Appearance to Motion: A Confound-Aware, Pose-Based Framework for Front-Foot No-Ball Detection in Grassroots Cricket](https://arxiv.org/abs/2612.13816) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,052** |
-| 近 30 天 / 前 30 天 | 1,192 / 807 |
-| 环比 | **+48%** |
+| 近 90 天论文数 | **3,069** |
+| 近 30 天 / 前 30 天 | 1,209 / 807 |
+| 环比 | **+50%** |
 | 占全部论文 | 12.8% |
-| 月度分布 | 2026-09:646 · 2026-10:955 · 2026-11:967 · 2026-12:484 |
+| 月度分布 | 2026-09:646 · 2026-10:955 · 2026-11:967 · 2026-12:501 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 60.7% |
-| AAAI | 21 | 18.8% |
-| WWW | 9 | 8.0% |
-| ECCV | 4 | 3.6% |
-| ICLR | 4 | 3.6% |
+| NeurIPS | 68 | 59.6% |
+| AAAI | 23 | 20.2% |
+| WWW | 9 | 7.9% |
+| ECCV | 4 | 3.5% |
+| ICLR | 4 | 3.5% |
 | CVPR | 2 | 1.8% |
 | TPAMI | 1 | 0.9% |
 | TMLR | 1 | 0.9% |
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [A Generalist via Latent Actions for Real-World Robot Manipulation](https://arxiv.org/abs/2612.18079) | — |
 | 2026-12-11 | [Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference](https://arxiv.org/abs/2612.17963) | — |
 | 2026-12-11 | [MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models](https://arxiv.org/abs/2612.17896) | — |
 | 2026-12-11 | [Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies](https://arxiv.org/abs/2612.17870) | — |
+| 2026-12-11 | [Action-Conditioned Video World Model as a Generalist Robotic Data Platform](https://arxiv.org/abs/2612.18985) | — |
+| 2026-12-11 | [WorldTriage: Typed Evidence Repair for Multimodal World Models](https://arxiv.org/abs/2612.18338) | AAAI 2027 |
+| 2026-12-11 | [ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics](https://arxiv.org/abs/2612.18259) | — |
+| 2026-12-11 | [Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models](https://arxiv.org/abs/2612.18243) | — |
 | 2026-12-11 | [DashWorld: Benchmarking Visual World Modeling on Dashboards](https://arxiv.org/abs/2612.17885) | — |
+| 2026-12-11 | [VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory](https://arxiv.org/abs/2612.18131) | — |
+| 2026-12-11 | [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.19032) | — |
 | 2026-12-11 | [Sim-to-Real Policy Repair using Weight-Space Programming](https://arxiv.org/abs/2612.17806) | — |
-| 2026-12-11 | [BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework](https://arxiv.org/abs/2612.17981) | — |
-| 2026-12-10 | [NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation](https://arxiv.org/abs/2612.17748) | — |
-| 2026-12-10 | [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132) | — |
-| 2026-12-10 | [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206) | — |
-| 2026-12-10 | [DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](https://arxiv.org/abs/2612.17024) | — |
-| 2026-12-10 | [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918) | — |
-| 2026-12-10 | [FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models](https://arxiv.org/abs/2612.16444) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

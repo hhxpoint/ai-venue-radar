@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **399** |
-| 近 30 天 / 前 30 天 | 117 / 149 |
-| 环比 | **-22%** |
+| 近 90 天论文数 | **402** |
+| 近 30 天 / 前 30 天 | 120 / 149 |
+| 环比 | **-20%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:83 · 2026-10:139 · 2026-11:136 · 2026-12:41 |
+| 月度分布 | 2026-09:83 · 2026-10:139 · 2026-11:136 · 2026-12:44 |
 
 ## 为什么现在热
 
@@ -92,6 +92,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking](https://arxiv.org/abs/2612.18476) | — |
+| 2026-12-11 | [CRYSTAL: Cluster-geometry-inspired Spectral Algorithm for Binary Latent Feature Models](https://arxiv.org/abs/2612.18930) | — |
+| 2026-12-11 | [Partially Observable Multi-action Restless Multi-Armed Bandits: A Heuristic Approach](https://arxiv.org/abs/2612.18420) | — |
 | 2026-12-10 | [Open-Ended Autonomous Model Research for Recommendation Systems](https://arxiv.org/abs/2612.16576) | — |
 | 2026-12-10 | [AgeSafer: Aligning Interests and Age-appropriate Regulation in Child-oriented Trustworthy Recommendation Systems](https://arxiv.org/abs/2612.16555) | — |
 | 2026-12-10 | [Factorizing Sequences for Generative Recommendation](https://arxiv.org/abs/2612.17611) | — |
@@ -101,9 +104,6 @@
 | 2026-12-09 | [Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks](https://arxiv.org/abs/2612.14239) | — |
 | 2026-12-08 | [When the Best Items Disappear First: Availability Bias in Recommender Systems](https://arxiv.org/abs/2612.13427) | — |
 | 2026-12-08 | [EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems](https://arxiv.org/abs/2612.13269) | — |
-| 2026-12-07 | [A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems](https://arxiv.org/abs/2612.10421) | — |
-| 2026-12-07 | [RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation](https://arxiv.org/abs/2612.12107) | — |
-| 2026-12-07 | [DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing](https://arxiv.org/abs/2612.11029) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

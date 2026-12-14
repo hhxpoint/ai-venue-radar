@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,705** |
-| 近 30 天 / 前 30 天 | 506 / 537 |
-| 环比 | **-6%** |
+| 近 90 天论文数 | **1,714** |
+| 近 30 天 / 前 30 天 | 515 / 537 |
+| 环比 | **-4%** |
 | 占全部论文 | 7.2% |
-| 月度分布 | 2026-09:387 · 2026-10:619 · 2026-11:486 · 2026-12:213 |
+| 月度分布 | 2026-09:387 · 2026-10:619 · 2026-11:486 · 2026-12:222 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 100 | 60.6% |
-| AAAI | 21 | 12.7% |
-| EMNLP | 20 | 12.1% |
+| NeurIPS | 100 | 59.9% |
+| AAAI | 23 | 13.8% |
+| EMNLP | 20 | 12.0% |
 | ICLR | 6 | 3.6% |
 | WWW | 4 | 2.4% |
 | ACM MM | 4 | 2.4% |
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Active Preference Learning Under Deployment Shift and Ties](https://arxiv.org/abs/2612.18466) | — |
+| 2026-12-11 | [VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training](https://arxiv.org/abs/2612.18832) | — |
+| 2026-12-11 | [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027) | — |
+| 2026-12-11 | [Quantitative Competency Referential Alignment for Curriculum-Labor Market Analysis](https://arxiv.org/abs/2612.18201) | — |
+| 2026-12-11 | [ReVARE: Scale-Routed Concept Erasure via Residual Alignment in Visual Autoregressive Models](https://arxiv.org/abs/2612.18026) | AAAI 2027 |
 | 2026-12-11 | [Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates](https://arxiv.org/abs/2612.17949) | — |
 | 2026-12-11 | [Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955) | — |
-| 2026-12-11 | [HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling](https://arxiv.org/abs/2612.17931) | — |
-| 2026-12-11 | [Robust Multi-Exposure HDR Reconstruction via Hierarchical Bracket Synthesis and Feature Adaptation](https://arxiv.org/abs/2612.17838) | AAAI 2027 |
-| 2026-12-10 | [Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences](https://arxiv.org/abs/2612.16259) | — |
-| 2026-12-10 | [Poisoning Preference Learning through Indirect Behavioral Comparisons](https://arxiv.org/abs/2612.17720) | — |
-| 2026-12-10 | [When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models](https://arxiv.org/abs/2612.16238) | AAAI 2027 |
-| 2026-12-10 | [TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events](https://arxiv.org/abs/2612.17163) | — |
-| 2026-12-10 | [Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures](https://arxiv.org/abs/2612.17771) | — |
-| 2026-12-10 | [CALM: Construct Alignment in Language Models](https://arxiv.org/abs/2612.17769) | — |
-| 2026-12-10 | [Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts](https://arxiv.org/abs/2612.17306) | — |
-| 2026-12-10 | [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905) | — |
+| 2026-12-11 | [MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations](https://arxiv.org/abs/2612.18013) | — |
+| 2026-12-11 | [Missing Modality Is Not Vital: Bidirectional Shared-Coordinate Imputation for Robust RGB-IR Detection](https://arxiv.org/abs/2612.18659) | AAAI 2027 |
+| 2026-12-11 | [Edge-based Pose Optimization for 3D Foundation Models Revisited](https://arxiv.org/abs/2612.18375) | — |
+| 2026-12-11 | [Multi-Candidate Verbalization as a Reactive Measurement Instrument: Taxonomy, Reconciliation, and Bounds under Homogenization and Knowledge Collapse](https://arxiv.org/abs/2612.18153) | — |
+| 2026-12-11 | [Self-Awareness in Frontier Language Models](https://arxiv.org/abs/2612.18003) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

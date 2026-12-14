@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,827** |
-| 近 30 天 / 前 30 天 | 645 / 538 |
-| 环比 | **+20%** |
+| 近 90 天论文数 | **1,840** |
+| 近 30 天 / 前 30 天 | 658 / 538 |
+| 环比 | **+22%** |
 | 占全部论文 | 7.7% |
-| 月度分布 | 2026-09:341 · 2026-10:661 · 2026-11:574 · 2026-12:251 |
+| 月度分布 | 2026-09:341 · 2026-10:661 · 2026-11:574 · 2026-12:264 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-11 | [A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting](https://arxiv.org/abs/2612.17974) | — |
-| 2026-12-11 | [Fast Cross-Domain Image Composition via One-Step Inversion](https://arxiv.org/abs/2612.17929) | — |
-| 2026-12-11 | [EdiTok: Learning to Edit 3D Scenes in Token Space](https://arxiv.org/abs/2612.17889) | — |
-| 2026-12-11 | [Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings](https://arxiv.org/abs/2612.17833) | — |
-| 2026-12-11 | [From Pretext Tasks to Clinical Scores: Investigating Self-Supervised Representation Transfer for Fazekas Score Prediction](https://arxiv.org/abs/2612.17881) | — |
-| 2026-12-10 | [Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction](https://arxiv.org/abs/2612.16505) | — |
-| 2026-12-10 | [UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming](https://arxiv.org/abs/2612.16657) | — |
-| 2026-12-10 | [Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching](https://arxiv.org/abs/2612.17207) | TMLR |
-| 2026-12-10 | [Energy-Guided Functional Flow Matching for Soliton Generation](https://arxiv.org/abs/2612.17043) | — |
-| 2026-12-10 | [Perturbing the Path: Hard-Clock Flow Matching as a Limited-Data Regularizer](https://arxiv.org/abs/2612.16330) | AAAI 2027 |
-| 2026-12-10 | [Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models](https://arxiv.org/abs/2612.17203) | — |
-| 2026-12-10 | [CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models](https://arxiv.org/abs/2612.17065) | AAAI 2027 |
+| 2026-12-11 | [There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching](https://arxiv.org/abs/2612.18933) | — |
+| 2026-12-11 | [A diffusion model based on quantum-channel corruption: Application to oral cancer images](https://arxiv.org/abs/2612.18757) | — |
+| 2026-12-11 | [Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](https://arxiv.org/abs/2612.18943) | — |
+| 2026-12-11 | [FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels](https://arxiv.org/abs/2612.18687) | — |
+| 2026-12-11 | [Autonomous Inference-Time Scaling for Multimodal Models](https://arxiv.org/abs/2612.18686) | — |
+| 2026-12-11 | [Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing](https://arxiv.org/abs/2612.18495) | — |
+| 2026-12-11 | [DASH: Drifting Across SE(3) in a Single sHot](https://arxiv.org/abs/2612.18276) | — |
+| 2026-12-11 | [EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030) | — |
+| 2026-12-11 | [L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse](https://arxiv.org/abs/2612.18998) | — |
+| 2026-12-11 | [Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting](https://arxiv.org/abs/2612.18959) | JMLR |
+| 2026-12-11 | [Kernel Dispersing Diffusion Sampling](https://arxiv.org/abs/2612.18414) | — |
+| 2026-12-11 | [WorldMemory: Unifying Recall and Prediction in World Action Models](https://arxiv.org/abs/2612.18403) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,501** |
-| 近 30 天 / 前 30 天 | 1,011 / 708 |
-| 环比 | **+43%** |
-| 占全部论文 | 10.5% |
-| 月度分布 | 2026-09:500 · 2026-10:747 · 2026-11:848 · 2026-12:406 |
+| 近 90 天论文数 | **2,527** |
+| 近 30 天 / 前 30 天 | 1,037 / 708 |
+| 环比 | **+46%** |
+| 占全部论文 | 10.6% |
+| 月度分布 | 2026-09:500 · 2026-10:747 · 2026-11:848 · 2026-12:432 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 114 | 50.0% |
-| EMNLP | 38 | 16.7% |
-| AAAI | 36 | 15.8% |
-| ACM MM | 15 | 6.6% |
-| ECCV | 12 | 5.3% |
-| ICLR | 5 | 2.2% |
+| NeurIPS | 115 | 49.4% |
+| AAAI | 40 | 17.2% |
+| EMNLP | 38 | 16.3% |
+| ACM MM | 15 | 6.4% |
+| ECCV | 12 | 5.2% |
+| ICLR | 5 | 2.1% |
 | KDD | 2 | 0.9% |
 | IJCV | 2 | 0.9% |
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Human-like Color Discrimination in Vision-Language Models: Hue-Chroma Asymmetries, Color-Space Dependence, and Scaling](https://arxiv.org/abs/2612.18387) | — |
+| 2026-12-11 | [Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models](https://arxiv.org/abs/2612.18988) | AAAI 2027 |
+| 2026-12-11 | [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://arxiv.org/abs/2612.19037) | — |
+| 2026-12-11 | [What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models](https://arxiv.org/abs/2612.18990) | — |
+| 2026-12-11 | [AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation](https://arxiv.org/abs/2612.18712) | AAAI 2027 |
+| 2026-12-11 | [Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models](https://arxiv.org/abs/2612.18710) | — |
+| 2026-12-11 | [From Tokens to Physical Evidence: Query-Aware Visual Compression for Efficient 3D-VLMs](https://arxiv.org/abs/2612.18487) | AAAI 2027 |
+| 2026-12-11 | [ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection](https://arxiv.org/abs/2612.18297) | — |
+| 2026-12-11 | [MedITRP: Medical Image-Tabular Role-Conditioned Prompting with Biomedical Vision-Language Models](https://arxiv.org/abs/2612.18156) | — |
+| 2026-12-11 | [From Critique to Credit: Grounding VLM Feedback for Image Editing](https://arxiv.org/abs/2612.18134) | — |
 | 2026-12-11 | [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](https://arxiv.org/abs/2612.17862) | — |
-| 2026-12-11 | [Dependency-Aware Propagation of Radiologist Corrections in Chest X-Ray Report Generation](https://arxiv.org/abs/2612.17921) | — |
-| 2026-12-11 | [R$^2$EC: A Reasoning-centric Referring Expression Comprehension Benchmark with Progressive Reasoning Agent](https://arxiv.org/abs/2612.17905) | — |
-| 2026-12-11 | [ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2612.17877) | — |
-| 2026-12-10 | [WordPin: Putting Words Back on the Page for VLM-Based Document OCR](https://arxiv.org/abs/2612.16237) | AAAI 2027 |
-| 2026-12-10 | [OmniSG: Omni-modal Scene Graph Parser](https://arxiv.org/abs/2612.16466) | — |
-| 2026-12-10 | [READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models](https://arxiv.org/abs/2612.17785) | CVPR 2027 |
-| 2026-12-10 | [Natural Emergence of Cross-Modal Features in VLM Residual Streams](https://arxiv.org/abs/2612.17128) | — |
-| 2026-12-10 | [Ensembles of Vision-Language Models for Information Extraction from Historical Archival Records](https://arxiv.org/abs/2612.16771) | — |
-| 2026-12-10 | [MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model](https://arxiv.org/abs/2612.16740) | — |
-| 2026-12-10 | [Do VLMs See Space Beyond Their Own Viewpoint?](https://arxiv.org/abs/2612.16701) | — |
-| 2026-12-10 | [RoCA: Recover-or-Calibrate Ambiguity-Aware Decoding for Hallucination Mitigation in Large Vision-Language Models](https://arxiv.org/abs/2612.16296) | — |
+| 2026-12-11 | [MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction](https://arxiv.org/abs/2612.18207) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

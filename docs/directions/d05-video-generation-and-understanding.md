@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **936** |
-| 近 30 天 / 前 30 天 | 413 / 237 |
-| 环比 | **+74%** |
+| 近 90 天论文数 | **939** |
+| 近 30 天 / 前 30 天 | 416 / 237 |
+| 环比 | **+76%** |
 | 占全部论文 | 3.9% |
-| 月度分布 | 2026-09:156 · 2026-10:287 · 2026-11:325 · 2026-12:168 |
+| 月度分布 | 2026-09:156 · 2026-10:287 · 2026-11:325 · 2026-12:171 |
 
 ## 为什么现在热
 
@@ -91,6 +91,9 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation](https://arxiv.org/abs/2612.18615) | — |
+| 2026-12-11 | [ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation](https://arxiv.org/abs/2612.18421) | — |
+| 2026-12-11 | [From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars](https://arxiv.org/abs/2612.18661) | — |
 | 2026-12-10 | [SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344) | — |
 | 2026-12-10 | [Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera](https://arxiv.org/abs/2612.16863) | — |
 | 2026-12-10 | [Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance](https://arxiv.org/abs/2612.16660) | — |
@@ -100,9 +103,6 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 | 2026-12-10 | [SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering](https://arxiv.org/abs/2612.17180) | AAAI 2027 |
 | 2026-12-10 | [MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding](https://arxiv.org/abs/2612.16963) | — |
 | 2026-12-10 | [Prefix-Aligned Self-Training for Streaming Video Question Answering](https://arxiv.org/abs/2612.16794) | — |
-| 2026-12-10 | [Seeing but Not Speaking: Most Token-Mass Interference in Budget-Bounded Video Question Answering Is a Decoding Artifact](https://arxiv.org/abs/2612.16174) | — |
-| 2026-12-10 | [Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards](https://arxiv.org/abs/2612.16076) | — |
-| 2026-12-10 | [Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision](https://arxiv.org/abs/2612.16999) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

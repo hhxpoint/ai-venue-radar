@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,425** |
-| 近 30 天 / 前 30 天 | 456 / 451 |
-| 环比 | **+1%** |
+| 近 90 天论文数 | **1,444** |
+| 近 30 天 / 前 30 天 | 475 / 451 |
+| 环比 | **+5%** |
 | 占全部论文 | 6.0% |
-| 月度分布 | 2026-09:300 · 2026-10:506 · 2026-11:435 · 2026-12:184 |
+| 月度分布 | 2026-09:300 · 2026-10:506 · 2026-11:435 · 2026-12:203 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 41 | 50.0% |
-| EMNLP | 15 | 18.3% |
-| AAAI | 9 | 11.0% |
-| ICLR | 7 | 8.5% |
-| ICML | 2 | 2.4% |
-| ACL | 2 | 2.4% |
-| WWW | 2 | 2.4% |
-| ECCV | 2 | 2.4% |
+| NeurIPS | 41 | 47.1% |
+| EMNLP | 15 | 17.2% |
+| AAAI | 14 | 16.1% |
+| ICLR | 7 | 8.0% |
+| ICML | 2 | 2.3% |
+| ACL | 2 | 2.3% |
+| WWW | 2 | 2.3% |
+| ECCV | 2 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-11 | [QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs](https://arxiv.org/abs/2612.17917) | — |
-| 2026-12-10 | [Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches](https://arxiv.org/abs/2612.16389) | — |
-| 2026-12-10 | [Outlier-Preserved Quantization for Speculative Decoding](https://arxiv.org/abs/2612.16478) | AAAI 2027 |
-| 2026-12-10 | [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](https://arxiv.org/abs/2612.16993) | — |
-| 2026-12-10 | [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](https://arxiv.org/abs/2612.16243) | — |
-| 2026-12-10 | [Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving](https://arxiv.org/abs/2612.16206) | — |
-| 2026-12-10 | [BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](https://arxiv.org/abs/2612.16196) | — |
-| 2026-12-10 | [Reducing Verification and Drafting Costs in Lossless Speculative Decoding](https://arxiv.org/abs/2612.17739) | — |
-| 2026-12-10 | [Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks](https://arxiv.org/abs/2612.16402) | — |
-| 2026-12-10 | [APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving](https://arxiv.org/abs/2612.16084) | — |
-| 2026-12-10 | [Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation](https://arxiv.org/abs/2612.16102) | — |
-| 2026-12-10 | [Premix: Towards Optimal Caching for Hybrid LLM Serving](https://arxiv.org/abs/2612.17776) | — |
+| 2026-12-11 | [DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models](https://arxiv.org/abs/2612.18252) | AAAI |
+| 2026-12-11 | [PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding](https://arxiv.org/abs/2612.18073) | — |
+| 2026-12-11 | [Energy-Efficient Inference of Multi-Model Workloads on Mixed-Precision Accelerator Systems](https://arxiv.org/abs/2612.18162) | — |
+| 2026-12-11 | [TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection](https://arxiv.org/abs/2612.18394) | — |
+| 2026-12-11 | [Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression](https://arxiv.org/abs/2612.18227) | — |
+| 2026-12-11 | [How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding](https://arxiv.org/abs/2612.18604) | AAAI |
+| 2026-12-11 | [Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs](https://arxiv.org/abs/2612.18616) | — |
+| 2026-12-11 | [Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2612.18876) | — |
+| 2026-12-11 | [Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials](https://arxiv.org/abs/2612.18623) | — |
+| 2026-12-11 | [DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection](https://arxiv.org/abs/2612.18621) | AAAI |
+| 2026-12-11 | [Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router](https://arxiv.org/abs/2612.18311) | — |
+| 2026-12-11 | [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](https://arxiv.org/abs/2612.18209) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

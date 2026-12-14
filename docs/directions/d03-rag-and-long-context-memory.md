@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **882** |
-| 近 30 天 / 前 30 天 | 252 / 300 |
-| 环比 | **-16%** |
+| 近 90 天论文数 | **886** |
+| 近 30 天 / 前 30 天 | 256 / 300 |
+| 环比 | **-15%** |
 | 占全部论文 | 3.7% |
-| 月度分布 | 2026-09:203 · 2026-10:329 · 2026-11:242 · 2026-12:108 |
+| 月度分布 | 2026-09:203 · 2026-10:329 · 2026-11:242 · 2026-12:112 |
 
 ## 为什么现在热
 
@@ -93,6 +93,10 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution](https://arxiv.org/abs/2612.18709) | — |
+| 2026-12-11 | [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](https://arxiv.org/abs/2612.18111) | — |
+| 2026-12-11 | [Recursive Dense Retrieval](https://arxiv.org/abs/2612.18472) | — |
+| 2026-12-11 | [Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers](https://arxiv.org/abs/2612.18764) | — |
 | 2026-12-10 | [Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments](https://arxiv.org/abs/2612.17109) | — |
 | 2026-12-10 | [Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models](https://arxiv.org/abs/2612.16462) | — |
 | 2026-12-10 | [A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing](https://arxiv.org/abs/2612.16054) | — |
@@ -101,10 +105,6 @@
 | 2026-12-10 | [MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning](https://arxiv.org/abs/2612.15968) | NeurIPS 2026 |
 | 2026-12-10 | [Can Coding Agents Build Search Engines?](https://arxiv.org/abs/2612.16984) | — |
 | 2026-12-10 | [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) | — |
-| 2026-12-10 | [MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking](https://arxiv.org/abs/2612.16618) | — |
-| 2026-12-09 | [CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval](https://arxiv.org/abs/2612.14996) | — |
-| 2026-12-09 | [BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection](https://arxiv.org/abs/2612.14246) | AAAI |
-| 2026-12-09 | [DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.15364) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
