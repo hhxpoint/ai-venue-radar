@@ -9,10 +9,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 近 90 天论文数 | **1,425** |
-| 近 30 天 / 前 30 天 | 456 / 464 |
-| 环比 | **-2%** |
+| 近 30 天 / 前 30 天 | 456 / 451 |
+| 环比 | **+1%** |
 | 占全部论文 | 6.0% |
-| 月度分布 | 2026-09:306 · 2026-10:506 · 2026-11:435 · 2026-12:178 |
+| 月度分布 | 2026-09:300 · 2026-10:506 · 2026-11:435 · 2026-12:184 |
 
 ## 为什么现在热
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs](https://arxiv.org/abs/2612.17917) | — |
 | 2026-12-10 | [Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches](https://arxiv.org/abs/2612.16389) | — |
 | 2026-12-10 | [Outlier-Preserved Quantization for Speculative Decoding](https://arxiv.org/abs/2612.16478) | AAAI 2027 |
 | 2026-12-10 | [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](https://arxiv.org/abs/2612.16993) | — |
 | 2026-12-10 | [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](https://arxiv.org/abs/2612.16243) | — |
 | 2026-12-10 | [Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving](https://arxiv.org/abs/2612.16206) | — |
 | 2026-12-10 | [BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](https://arxiv.org/abs/2612.16196) | — |
+| 2026-12-10 | [Reducing Verification and Drafting Costs in Lossless Speculative Decoding](https://arxiv.org/abs/2612.17739) | — |
 | 2026-12-10 | [Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks](https://arxiv.org/abs/2612.16402) | — |
 | 2026-12-10 | [APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving](https://arxiv.org/abs/2612.16084) | — |
 | 2026-12-10 | [Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation](https://arxiv.org/abs/2612.16102) | — |
-| 2026-12-10 | [CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](https://arxiv.org/abs/2612.16587) | AAAI |
-| 2026-12-10 | [Accurate Rounding Needn't Be Slow: FastRound for Post-Training Quantization of Vision Transformers](https://arxiv.org/abs/2612.16476) | — |
-| 2026-12-10 | [Glial-MoE: Learnable expert maintenance for continual mixture-of-experts](https://arxiv.org/abs/2612.16137) | — |
+| 2026-12-10 | [Premix: Towards Optimal Caching for Hybrid LLM Serving](https://arxiv.org/abs/2612.17776) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

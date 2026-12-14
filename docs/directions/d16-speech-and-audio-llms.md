@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **785** |
-| 近 30 天 / 前 30 天 | 198 / 239 |
-| 环比 | **-17%** |
+| 近 90 天论文数 | **779** |
+| 近 30 天 / 前 30 天 | 193 / 237 |
+| 环比 | **-19%** |
 | 占全部论文 | 3.3% |
-| 月度分布 | 2026-09:248 · 2026-10:274 · 2026-11:173 · 2026-12:90 |
+| 月度分布 | 2026-09:241 · 2026-10:274 · 2026-11:173 · 2026-12:91 |
 
 ## 为什么现在热
 
@@ -94,6 +94,7 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-10 | [ATLAS: Agentic ASR Tuning for Research Labor Scaling](https://arxiv.org/abs/2612.17287) | — |
 | 2026-12-10 | [Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention](https://arxiv.org/abs/2612.17066) | — |
 | 2026-12-10 | [How to Train a Frontier LLM-based ASR Model](https://arxiv.org/abs/2612.15931) | — |
+| 2026-12-10 | [StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production](https://arxiv.org/abs/2612.17710) | — |
 | 2026-12-10 | [LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](https://arxiv.org/abs/2612.16022) | — |
 | 2026-12-10 | [VeriReconFormer: Primitive-Feature Decoupling with Explicit Topology and Length for B-Rep to CAD Sequence Reconstruction on the VeriBRep Dataset](https://arxiv.org/abs/2612.16564) | — |
 | 2026-12-10 | [Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls](https://arxiv.org/abs/2612.17185) | — |
@@ -102,7 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-09 | [A Transfer Learning Framework for Cross-Lingual Visual Speech Recognition with Script-Aware Transliteration](https://arxiv.org/abs/2612.14327) | — |
 | 2026-12-09 | [Xing-Audio Technical Report](https://arxiv.org/abs/2612.14389) | — |
 | 2026-12-09 | [Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents](https://arxiv.org/abs/2612.14970) | — |
-| 2026-12-09 | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

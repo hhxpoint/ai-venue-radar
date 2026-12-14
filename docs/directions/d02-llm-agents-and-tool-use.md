@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,786** |
-| 近 30 天 / 前 30 天 | 1,155 / 1,306 |
-| 环比 | **-12%** |
+| 近 90 天论文数 | **3,785** |
+| 近 30 天 / 前 30 天 | 1,143 / 1,278 |
+| 环比 | **-11%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:821 · 2026-10:1445 · 2026-11:1088 · 2026-12:432 |
+| 月度分布 | 2026-09:806 · 2026-10:1445 · 2026-11:1088 · 2026-12:446 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 78 | 43.3% |
-| EMNLP | 40 | 22.2% |
-| AAAI | 28 | 15.6% |
+| NeurIPS | 78 | 43.6% |
+| EMNLP | 37 | 20.7% |
+| AAAI | 30 | 16.8% |
 | ICLR | 9 | 5.0% |
 | ACL | 7 | 3.9% |
 | KDD | 5 | 2.8% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation](https://arxiv.org/abs/2612.17860) | — |
+| 2026-12-11 | [Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers](https://arxiv.org/abs/2612.17823) | — |
+| 2026-12-11 | [FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems](https://arxiv.org/abs/2612.17924) | AAAI |
+| 2026-12-11 | [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) | — |
+| 2026-12-11 | [ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](https://arxiv.org/abs/2612.17848) | — |
+| 2026-12-11 | [PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems](https://arxiv.org/abs/2612.17799) | AAAI 2027 |
 | 2026-12-10 | [Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked](https://arxiv.org/abs/2612.16607) | — |
 | 2026-12-10 | [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433) | — |
 | 2026-12-10 | [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347) | — |
 | 2026-12-10 | [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342) | — |
 | 2026-12-10 | [Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336) | — |
 | 2026-12-10 | [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](https://arxiv.org/abs/2612.17228) | — |
-| 2026-12-10 | [CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping](https://arxiv.org/abs/2612.17119) | — |
-| 2026-12-10 | [DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071) | — |
-| 2026-12-10 | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](https://arxiv.org/abs/2612.16954) | — |
-| 2026-12-10 | [Reliability Must Be A Protocol-Level Requirement of the Agentic Web](https://arxiv.org/abs/2612.16953) | — |
-| 2026-12-10 | [REVEAL: Agentic In-Hand Manipulation for Visual Exploration](https://arxiv.org/abs/2612.16866) | — |
-| 2026-12-10 | [CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires](https://arxiv.org/abs/2612.16773) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

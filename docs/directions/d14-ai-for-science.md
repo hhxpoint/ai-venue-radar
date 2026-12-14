@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **844** |
-| 近 30 天 / 前 30 天 | 245 / 287 |
-| 环比 | **-15%** |
-| 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:189 · 2026-10:309 · 2026-11:253 · 2026-12:93 |
+| 近 90 天论文数 | **846** |
+| 近 30 天 / 前 30 天 | 244 / 279 |
+| 环比 | **-12%** |
+| 占全部论文 | 3.6% |
+| 月度分布 | 2026-09:184 · 2026-10:309 · 2026-11:253 · 2026-12:100 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 47 | 69.1% |
-| AAAI | 6 | 8.8% |
-| ICML | 4 | 5.9% |
-| CIKM | 3 | 4.4% |
+| NeurIPS | 47 | 68.1% |
+| AAAI | 7 | 10.1% |
+| ICML | 4 | 5.8% |
+| CIKM | 3 | 4.3% |
 | KDD | 2 | 2.9% |
 | ICLR | 2 | 2.9% |
 | EMNLP | 2 | 2.9% |
-| TMLR | 1 | 1.5% |
+| TMLR | 1 | 1.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence](https://arxiv.org/abs/2612.17861) | — |
+| 2026-12-11 | [FragBART: fragment-masked denoising for molecular generation with SAFE](https://arxiv.org/abs/2612.17958) | — |
+| 2026-12-11 | [Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces](https://arxiv.org/abs/2612.17808) | — |
 | 2026-12-10 | [HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting](https://arxiv.org/abs/2612.16952) | — |
 | 2026-12-10 | [FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation](https://arxiv.org/abs/2612.16789) | — |
 | 2026-12-10 | [Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs](https://arxiv.org/abs/2612.16006) | — |
+| 2026-12-10 | [Geometry-Agnostic Atom Segmentation with Blob-Net](https://arxiv.org/abs/2612.17515) | — |
+| 2026-12-10 | [Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles](https://arxiv.org/abs/2612.17689) | — |
+| 2026-12-10 | [Physics-Based Machine Learning: Lecture Notes](https://arxiv.org/abs/2612.17513) | — |
+| 2026-12-10 | [Diagnosing and Mitigating Uneven Response-Space Recovery in Yeast Gene-Deletion Phenotype Prediction](https://arxiv.org/abs/2612.17759) | AAAI 2027 |
 | 2026-12-09 | [Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling](https://arxiv.org/abs/2612.14689) | — |
 | 2026-12-09 | [Semigroup-Consistent Neural Operators for Long-Horizon Prediction](https://arxiv.org/abs/2612.15344) | AAAI |
-| 2026-12-09 | [Find the Structure, Solve the PDE: Autonomous Reasoning in High Dimensions](https://arxiv.org/abs/2612.14471) | — |
-| 2026-12-09 | [Network Composition of Local Neural Operators for Predicting Power System Dynamics Across Topologies](https://arxiv.org/abs/2612.14347) | — |
-| 2026-12-09 | [AI as an epistemic enhancer and its role in scientific understanding](https://arxiv.org/abs/2612.15328) | — |
-| 2026-12-09 | [Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics](https://arxiv.org/abs/2612.14467) | — |
-| 2026-12-09 | [Towards Autonomous Scientific Intelligence](https://arxiv.org/abs/2612.14331) | — |
-| 2026-12-09 | [Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking](https://arxiv.org/abs/2612.14272) | — |
-| 2026-12-09 | [HealDA v2: Scaling AI data assimilation until it outperforms its own training target](https://arxiv.org/abs/2612.15734) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

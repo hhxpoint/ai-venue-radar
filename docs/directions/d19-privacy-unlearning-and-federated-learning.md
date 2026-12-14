@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **732** |
-| 近 30 天 / 前 30 天 | 218 / 258 |
+| 近 90 天论文数 | **735** |
+| 近 30 天 / 前 30 天 | 216 / 258 |
 | 环比 | **-16%** |
 | 占全部论文 | 3.1% |
-| 月度分布 | 2026-09:165 · 2026-10:270 · 2026-11:213 · 2026-12:84 |
+| 月度分布 | 2026-09:164 · 2026-10:270 · 2026-11:213 · 2026-12:88 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 37 | 64.9% |
-| AAAI | 10 | 17.5% |
-| ICML | 4 | 7.0% |
-| EMNLP | 2 | 3.5% |
-| CIKM | 1 | 1.8% |
-| KDD | 1 | 1.8% |
-| ACM MM | 1 | 1.8% |
-| TMLR | 1 | 1.8% |
+| NeurIPS | 37 | 63.8% |
+| AAAI | 11 | 19.0% |
+| ICML | 4 | 6.9% |
+| EMNLP | 2 | 3.4% |
+| CIKM | 1 | 1.7% |
+| KDD | 1 | 1.7% |
+| ACM MM | 1 | 1.7% |
+| TMLR | 1 | 1.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Probe-Free Structure-Preserving Secure Aggregation with Dual-Sided Error Feedback for Heterogeneous Federated LoRA](https://arxiv.org/abs/2612.17976) | — |
+| 2026-12-10 | [Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning](https://arxiv.org/abs/2612.17569) | — |
+| 2026-12-10 | [CoMask: Collaborative Masking in Cluster-based Decentralized Learning](https://arxiv.org/abs/2612.17610) | — |
 | 2026-12-10 | [Towards Membership Inference on the Pretraining Data of Diffusion Language Models](https://arxiv.org/abs/2612.16080) | AAAI 2027 |
 | 2026-12-10 | [SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data](https://arxiv.org/abs/2612.16802) | AAAI 2027 |
 | 2026-12-10 | [Accurate but Not Always Reliable: Auditing Calibration and Interpretability of Federated Gastrointestinal Endoscopy Classifiers under Client Heterogeneity](https://arxiv.org/abs/2612.16679) | — |
 | 2026-12-10 | [When Logits Lie: Attacking and Defending Federated LLM Distillation](https://arxiv.org/abs/2612.15974) | — |
+| 2026-12-10 | [P4Ms: Privacy Measurements for Multistage and Multimodal Models](https://arxiv.org/abs/2612.17696) | AAAI 2027 |
 | 2026-12-09 | [Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices](https://arxiv.org/abs/2612.14667) | — |
 | 2026-12-09 | [Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models](https://arxiv.org/abs/2612.14254) | — |
 | 2026-12-09 | [Federated Learning with Locally Learned Spiking Neural Networks](https://arxiv.org/abs/2612.14881) | — |
 | 2026-12-09 | [Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](https://arxiv.org/abs/2612.14697) | — |
-| 2026-12-09 | [STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy](https://arxiv.org/abs/2612.14300) | — |
-| 2026-12-09 | [Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated](https://arxiv.org/abs/2612.14433) | AAAI 2027 |
-| 2026-12-08 | [End-to-End Secure Aggregation for Lightweight signSGD Federated Learning](https://arxiv.org/abs/2612.13095) | AAAI |
-| 2026-12-08 | [What the Final Model Hides: Identifying the Stability Gap in Machine Unlearning](https://arxiv.org/abs/2612.13291) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

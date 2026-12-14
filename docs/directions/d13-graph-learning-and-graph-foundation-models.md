@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **596** |
-| 近 30 天 / 前 30 天 | 183 / 191 |
+| 近 90 天论文数 | **591** |
+| 近 30 天 / 前 30 天 | 181 / 188 |
 | 环比 | **-4%** |
 | 占全部论文 | 2.5% |
-| 月度分布 | 2026-09:148 · 2026-10:206 · 2026-11:167 · 2026-12:75 |
+| 月度分布 | 2026-09:141 · 2026-10:206 · 2026-11:167 · 2026-12:77 |
 
 ## 为什么现在热
 
@@ -90,9 +90,11 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [FedHyperM: Modality-Sensitive Federated Hypergraph Learning for Heterogeneous Multimodal Edge Intelligence](https://arxiv.org/abs/2612.17887) | — |
 | 2026-12-10 | [T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification](https://arxiv.org/abs/2612.17165) | — |
 | 2026-12-10 | [The Role of Edge Geometry in Graph Neural Networks](https://arxiv.org/abs/2612.16705) | — |
 | 2026-12-10 | [TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs](https://arxiv.org/abs/2612.16821) | — |
+| 2026-12-10 | [From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions](https://arxiv.org/abs/2612.17675) | — |
 | 2026-12-10 | [Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials](https://arxiv.org/abs/2612.16752) | — |
 | 2026-12-10 | [GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning](https://arxiv.org/abs/2612.16343) | — |
 | 2026-12-09 | [Locating and Editing Factual Associations in Graph Transformers](https://arxiv.org/abs/2612.14774) | KDD 2027 |
@@ -100,8 +102,6 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 2026-12-09 | [Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs](https://arxiv.org/abs/2612.15180) | AAAI 2027 |
 | 2026-12-09 | [A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction](https://arxiv.org/abs/2612.15846) | — |
 | 2026-12-09 | [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849) | — |
-| 2026-12-09 | [Module Map-Assisted Double Metric Learning for Graph Construction in Graph Neural Network-Based Particle Tracking](https://arxiv.org/abs/2612.15804) | — |
-| 2026-12-09 | [Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors](https://arxiv.org/abs/2612.14718) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

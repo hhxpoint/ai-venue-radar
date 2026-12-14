@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,701** |
-| 近 30 天 / 前 30 天 | 512 / 553 |
-| 环比 | **-7%** |
-| 占全部论文 | 7.1% |
-| 月度分布 | 2026-09:392 · 2026-10:619 · 2026-11:486 · 2026-12:204 |
+| 近 90 天论文数 | **1,705** |
+| 近 30 天 / 前 30 天 | 506 / 537 |
+| 环比 | **-6%** |
+| 占全部论文 | 7.2% |
+| 月度分布 | 2026-09:387 · 2026-10:619 · 2026-11:486 · 2026-12:213 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 100 | 61.0% |
-| AAAI | 20 | 12.2% |
-| EMNLP | 20 | 12.2% |
-| ICLR | 6 | 3.7% |
+| NeurIPS | 100 | 60.6% |
+| AAAI | 21 | 12.7% |
+| EMNLP | 20 | 12.1% |
+| ICLR | 6 | 3.6% |
 | WWW | 4 | 2.4% |
 | ACM MM | 4 | 2.4% |
 | SIGGRAPH | 3 | 1.8% |
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates](https://arxiv.org/abs/2612.17949) | — |
+| 2026-12-11 | [Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955) | — |
+| 2026-12-11 | [HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling](https://arxiv.org/abs/2612.17931) | — |
+| 2026-12-11 | [Robust Multi-Exposure HDR Reconstruction via Hierarchical Bracket Synthesis and Feature Adaptation](https://arxiv.org/abs/2612.17838) | AAAI 2027 |
 | 2026-12-10 | [Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences](https://arxiv.org/abs/2612.16259) | — |
+| 2026-12-10 | [Poisoning Preference Learning through Indirect Behavioral Comparisons](https://arxiv.org/abs/2612.17720) | — |
 | 2026-12-10 | [When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models](https://arxiv.org/abs/2612.16238) | AAAI 2027 |
 | 2026-12-10 | [TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events](https://arxiv.org/abs/2612.17163) | — |
+| 2026-12-10 | [Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures](https://arxiv.org/abs/2612.17771) | — |
+| 2026-12-10 | [CALM: Construct Alignment in Language Models](https://arxiv.org/abs/2612.17769) | — |
 | 2026-12-10 | [Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts](https://arxiv.org/abs/2612.17306) | — |
 | 2026-12-10 | [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905) | — |
-| 2026-12-10 | [QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities](https://arxiv.org/abs/2612.16795) | — |
-| 2026-12-10 | [HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering](https://arxiv.org/abs/2612.16573) | AAAI 2027 |
-| 2026-12-10 | [AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model](https://arxiv.org/abs/2612.16135) | — |
-| 2026-12-10 | [Structure-preserving and controllable molecular editing with reward-trained diffusion bridges](https://arxiv.org/abs/2612.16251) | — |
-| 2026-12-10 | [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](https://arxiv.org/abs/2612.17272) | — |
-| 2026-12-10 | [Weight Space Misfolding](https://arxiv.org/abs/2612.17230) | — |
-| 2026-12-10 | [Hypersphere-Aware Modality Decomposition in Vision-Language Joint Embedding Space](https://arxiv.org/abs/2612.16796) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

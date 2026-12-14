@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **559** |
-| 近 30 天 / 前 30 天 | 184 / 177 |
-| 环比 | **+4%** |
+| 近 90 天论文数 | **560** |
+| 近 30 天 / 前 30 天 | 184 / 171 |
+| 环比 | **+8%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:110 · 2026-10:222 · 2026-11:158 · 2026-12:69 |
+| 月度分布 | 2026-09:109 · 2026-10:222 · 2026-11:158 · 2026-12:71 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 19 | 45.2% |
-| EMNLP | 8 | 19.0% |
-| ICML | 4 | 9.5% |
-| ACM MM | 3 | 7.1% |
-| AAAI | 2 | 4.8% |
-| ACL | 2 | 4.8% |
+| NeurIPS | 19 | 46.3% |
+| EMNLP | 7 | 17.1% |
+| ICML | 4 | 9.8% |
+| ACM MM | 3 | 7.3% |
+| AAAI | 2 | 4.9% |
+| ACL | 2 | 4.9% |
 | NAACL | 1 | 2.4% |
 | CVPR | 1 | 2.4% |
 
@@ -91,8 +91,10 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](https://arxiv.org/abs/2612.17952) | — |
 | 2026-12-10 | [DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331) | — |
 | 2026-12-10 | [ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models](https://arxiv.org/abs/2612.16481) | — |
+| 2026-12-10 | [How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study](https://arxiv.org/abs/2612.17736) | — |
 | 2026-12-10 | [When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate](https://arxiv.org/abs/2612.17122) | — |
 | 2026-12-09 | [GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense](https://arxiv.org/abs/2612.14611) | AAAI 2027 |
 | 2026-12-09 | [SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment](https://arxiv.org/abs/2612.15066) | — |
@@ -101,8 +103,6 @@
 | 2026-12-09 | [Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents](https://arxiv.org/abs/2612.15167) | — |
 | 2026-12-09 | [Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse](https://arxiv.org/abs/2612.14846) | — |
 | 2026-12-08 | [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated](https://arxiv.org/abs/2612.13623) | — |
-| 2026-12-08 | [Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens](https://arxiv.org/abs/2612.12539) | — |
-| 2026-12-08 | [Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation](https://arxiv.org/abs/2612.13380) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,502** |
-| 近 30 天 / 前 30 天 | 1,025 / 709 |
-| 环比 | **+45%** |
+| 近 90 天论文数 | **2,501** |
+| 近 30 天 / 前 30 天 | 1,011 / 708 |
+| 环比 | **+43%** |
 | 占全部论文 | 10.5% |
-| 月度分布 | 2026-09:509 · 2026-10:747 · 2026-11:848 · 2026-12:398 |
+| 月度分布 | 2026-09:500 · 2026-10:747 · 2026-11:848 · 2026-12:406 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 114 | 49.6% |
-| EMNLP | 39 | 17.0% |
-| AAAI | 36 | 15.7% |
-| ACM MM | 15 | 6.5% |
-| ECCV | 12 | 5.2% |
+| NeurIPS | 114 | 50.0% |
+| EMNLP | 38 | 16.7% |
+| AAAI | 36 | 15.8% |
+| ACM MM | 15 | 6.6% |
+| ECCV | 12 | 5.3% |
 | ICLR | 5 | 2.2% |
-| ICML | 3 | 1.3% |
 | KDD | 2 | 0.9% |
+| IJCV | 2 | 0.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](https://arxiv.org/abs/2612.17862) | — |
+| 2026-12-11 | [Dependency-Aware Propagation of Radiologist Corrections in Chest X-Ray Report Generation](https://arxiv.org/abs/2612.17921) | — |
+| 2026-12-11 | [R$^2$EC: A Reasoning-centric Referring Expression Comprehension Benchmark with Progressive Reasoning Agent](https://arxiv.org/abs/2612.17905) | — |
+| 2026-12-11 | [ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2612.17877) | — |
 | 2026-12-10 | [WordPin: Putting Words Back on the Page for VLM-Based Document OCR](https://arxiv.org/abs/2612.16237) | AAAI 2027 |
 | 2026-12-10 | [OmniSG: Omni-modal Scene Graph Parser](https://arxiv.org/abs/2612.16466) | — |
+| 2026-12-10 | [READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models](https://arxiv.org/abs/2612.17785) | CVPR 2027 |
 | 2026-12-10 | [Natural Emergence of Cross-Modal Features in VLM Residual Streams](https://arxiv.org/abs/2612.17128) | — |
 | 2026-12-10 | [Ensembles of Vision-Language Models for Information Extraction from Historical Archival Records](https://arxiv.org/abs/2612.16771) | — |
 | 2026-12-10 | [MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model](https://arxiv.org/abs/2612.16740) | — |
 | 2026-12-10 | [Do VLMs See Space Beyond Their Own Viewpoint?](https://arxiv.org/abs/2612.16701) | — |
 | 2026-12-10 | [RoCA: Recover-or-Calibrate Ambiguity-Aware Decoding for Hallucination Mitigation in Large Vision-Language Models](https://arxiv.org/abs/2612.16296) | — |
-| 2026-12-10 | [Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching](https://arxiv.org/abs/2612.16273) | — |
-| 2026-12-10 | [STAVL-MR: Statement Verification Pretraining for Brain MRI Vision-Language Models](https://arxiv.org/abs/2612.15988) | — |
-| 2026-12-10 | [Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement](https://arxiv.org/abs/2612.16722) | — |
-| 2026-12-10 | [GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA](https://arxiv.org/abs/2612.16608) | — |
-| 2026-12-10 | [OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks](https://arxiv.org/abs/2612.16976) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

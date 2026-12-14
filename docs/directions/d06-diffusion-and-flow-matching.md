@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,821** |
-| 近 30 天 / 前 30 天 | 653 / 547 |
-| 环比 | **+19%** |
+| 近 90 天论文数 | **1,827** |
+| 近 30 天 / 前 30 天 | 645 / 538 |
+| 环比 | **+20%** |
 | 占全部论文 | 7.7% |
-| 月度分布 | 2026-09:343 · 2026-10:661 · 2026-11:574 · 2026-12:243 |
+| 月度分布 | 2026-09:341 · 2026-10:661 · 2026-11:574 · 2026-12:251 |
 
 ## 为什么现在热
 
@@ -91,6 +91,11 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting](https://arxiv.org/abs/2612.17974) | — |
+| 2026-12-11 | [Fast Cross-Domain Image Composition via One-Step Inversion](https://arxiv.org/abs/2612.17929) | — |
+| 2026-12-11 | [EdiTok: Learning to Edit 3D Scenes in Token Space](https://arxiv.org/abs/2612.17889) | — |
+| 2026-12-11 | [Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings](https://arxiv.org/abs/2612.17833) | — |
+| 2026-12-11 | [From Pretext Tasks to Clinical Scores: Investigating Self-Supervised Representation Transfer for Fazekas Score Prediction](https://arxiv.org/abs/2612.17881) | — |
 | 2026-12-10 | [Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction](https://arxiv.org/abs/2612.16505) | — |
 | 2026-12-10 | [UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming](https://arxiv.org/abs/2612.16657) | — |
 | 2026-12-10 | [Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching](https://arxiv.org/abs/2612.17207) | TMLR |
@@ -98,11 +103,6 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 | 2026-12-10 | [Perturbing the Path: Hard-Clock Flow Matching as a Limited-Data Regularizer](https://arxiv.org/abs/2612.16330) | AAAI 2027 |
 | 2026-12-10 | [Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models](https://arxiv.org/abs/2612.17203) | — |
 | 2026-12-10 | [CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models](https://arxiv.org/abs/2612.17065) | AAAI 2027 |
-| 2026-12-10 | [Investigating the Usage of Auxiliary Information for Video Frame Reconstruction with Diffusion Models](https://arxiv.org/abs/2612.16924) | — |
-| 2026-12-10 | [OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport](https://arxiv.org/abs/2612.16641) | — |
-| 2026-12-10 | [Drift Rehearsal: Learning Error Compensation for Multi-Turn Image Editing](https://arxiv.org/abs/2612.17123) | — |
-| 2026-12-10 | [C$^{3}$-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions](https://arxiv.org/abs/2612.16893) | — |
-| 2026-12-10 | [ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns](https://arxiv.org/abs/2612.16323) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

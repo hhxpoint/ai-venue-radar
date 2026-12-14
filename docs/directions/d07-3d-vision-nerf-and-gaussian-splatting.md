@@ -9,10 +9,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 近 90 天论文数 | **1,005** |
-| 近 30 天 / 前 30 天 | 399 / 281 |
+| 近 30 天 / 前 30 天 | 396 / 278 |
 | 环比 | **+42%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:205 · 2026-10:302 · 2026-11:315 · 2026-12:183 |
+| 月度分布 | 2026-09:201 · 2026-10:302 · 2026-11:315 · 2026-12:187 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 51 | 54.3% |
-| AAAI | 13 | 13.8% |
-| SIGGRAPH | 13 | 13.8% |
-| ECCV | 6 | 6.4% |
+| NeurIPS | 51 | 54.8% |
+| AAAI | 14 | 15.1% |
+| SIGGRAPH | 12 | 12.9% |
+| ECCV | 5 | 5.4% |
 | ACM MM | 3 | 3.2% |
 | WWW | 3 | 3.2% |
-| CVPR | 2 | 2.1% |
+| CVPR | 2 | 2.2% |
 | IJCAI | 1 | 1.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,6 +92,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.17828) | — |
+| 2026-12-11 | [Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction](https://arxiv.org/abs/2612.17945) | — |
+| 2026-12-11 | [Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification](https://arxiv.org/abs/2612.17922) | — |
 | 2026-12-10 | [TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video](https://arxiv.org/abs/2612.16838) | — |
 | 2026-12-10 | [MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing](https://arxiv.org/abs/2612.16948) | — |
 | 2026-12-10 | [Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://arxiv.org/abs/2612.17335) | — |
@@ -101,9 +104,6 @@
 | 2026-12-10 | [MirR3R: Enabling Mirror Reflection Understanding in Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.16139) | — |
 | 2026-12-10 | [UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation](https://arxiv.org/abs/2612.16974) | — |
 | 2026-12-10 | [SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes](https://arxiv.org/abs/2612.16913) | — |
-| 2026-12-10 | [SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images](https://arxiv.org/abs/2612.16324) | — |
-| 2026-12-10 | [LG-MVSNet: Local Geometry-Guided Distribution Transport for Multi-View Stereo](https://arxiv.org/abs/2612.16250) | — |
-| 2026-12-10 | [Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views](https://arxiv.org/abs/2612.16782) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

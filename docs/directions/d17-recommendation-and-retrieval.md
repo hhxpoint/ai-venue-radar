@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **401** |
-| 近 30 天 / 前 30 天 | 122 / 147 |
-| 环比 | **-17%** |
+| 近 90 天论文数 | **399** |
+| 近 30 天 / 前 30 天 | 117 / 149 |
+| 环比 | **-22%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:86 · 2026-10:139 · 2026-11:136 · 2026-12:40 |
+| 月度分布 | 2026-09:83 · 2026-10:139 · 2026-11:136 · 2026-12:41 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| CIKM | 14 | 31.8% |
-| RecSys | 9 | 20.5% |
-| NeurIPS | 7 | 15.9% |
-| AAAI | 4 | 9.1% |
-| EMNLP | 3 | 6.8% |
-| KDD | 2 | 4.5% |
-| SIGIR | 2 | 4.5% |
+| CIKM | 14 | 32.6% |
+| RecSys | 8 | 18.6% |
+| NeurIPS | 7 | 16.3% |
+| AAAI | 4 | 9.3% |
+| EMNLP | 3 | 7.0% |
+| KDD | 2 | 4.7% |
+| SIGIR | 2 | 4.7% |
 | TMLR | 1 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -94,6 +94,7 @@
 | --- | --- | --- |
 | 2026-12-10 | [Open-Ended Autonomous Model Research for Recommendation Systems](https://arxiv.org/abs/2612.16576) | — |
 | 2026-12-10 | [AgeSafer: Aligning Interests and Age-appropriate Regulation in Child-oriented Trustworthy Recommendation Systems](https://arxiv.org/abs/2612.16555) | — |
+| 2026-12-10 | [Factorizing Sequences for Generative Recommendation](https://arxiv.org/abs/2612.17611) | — |
 | 2026-12-10 | [How to Train Your Recommender: Ensuring Long-term Fairness](https://arxiv.org/abs/2612.16045) | — |
 | 2026-12-10 | [From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation](https://arxiv.org/abs/2612.15929) | — |
 | 2026-12-09 | [Geometric Signatures of Compounding Error in Sequential Recommendation](https://arxiv.org/abs/2612.14596) | — |
@@ -103,7 +104,6 @@
 | 2026-12-07 | [A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems](https://arxiv.org/abs/2612.10421) | — |
 | 2026-12-07 | [RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation](https://arxiv.org/abs/2612.12107) | — |
 | 2026-12-07 | [DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing](https://arxiv.org/abs/2612.11029) | — |
-| 2026-12-07 | [Detection Is Not Protection: What Public Audits Certify After LLM Reranking](https://arxiv.org/abs/2612.11532) | AAAI |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
