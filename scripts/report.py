@@ -371,6 +371,8 @@ python scripts/update.py --auto           # 日常增量
 
 所有中间数据在 `data/processed/`；`papers.csv`（论文级明细，约 10MB）由流水线本地生成、不入库，可直接用 pandas 打开做二次分析。
 
+图表按 `requirements.txt` 锁定版本渲染，中文使用仓库内置的 Noto Sans SC 子集字体（`assets/fonts/`），仓库文本统一 LF 行尾；因此 Windows 本地与 Linux CI 两条链路生成的 SVG 字节一致，自动提交不会出现无意义的大 diff。
+
 ## 本次数据
 
 - 窗口：{w['start']} ~ {w['end']}（{w['days']} 天）

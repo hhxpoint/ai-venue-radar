@@ -23,6 +23,8 @@ GREEN = "#059669"
 RED = "#DC2626"
 
 FONT_CANDIDATES = [
+    # 仓库内置字体优先，保证 Windows 本地与 Linux CI 渲染一致
+    str(ASSETS.parent / "fonts" / "NotoSansSC-Regular.ttf"),
     "C:/Windows/Fonts/msyh.ttc",
     "C:/Windows/Fonts/simhei.ttf",
     "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",

@@ -44,7 +44,9 @@ def main() -> None:
 
     dates = [d2dt(p["date"]) for p in papers if p.get("date")]
     end = max(dates)
-    start = min(dates)
+    # 固定 90 天窗口：以数据最新日期为锚点，避免缓存累积导致窗口漂移
+    start = end - timedelta(days=89)
+    papers = [p for p in papers if d2dt(p["date"]) >= start]
     months = last_n_months(end, 6)
 
     # 月度口径：以数据中的「最新日期」为锚点，避免用系统时间导致窗口错位
