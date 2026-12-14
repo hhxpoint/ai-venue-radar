@@ -13,9 +13,9 @@
 - **最热三方向**：LLM 智能体与工具调用（3,786 篇）、世界模型与具身智能（3,053 篇）、多模态大模型（2,502 篇）。
 - **增速最快**：视频生成与理解（+73%）、世界模型与具身智能（+51%）、多模态大模型（+45%）。
 - **顶会聚集**：NeurIPS（914）、AAAI（236）、EMNLP（205）、ICLR（61）、ACM MM（50）。
-- **样本规模**：2026-09-09 ~ 2026-12-10，共 52,054 篇 arXiv 论文，其中 3,423 篇带录用信息。
+- **样本规模**：2026-09-12 ~ 2026-12-10，共 51,154 篇 arXiv 论文，其中 3,361 篇带录用信息。
 
-> 统计窗口 2026-09-09 ~ 2026-12-10（93 天）。热度 = 被归入该方向为主标签的 arXiv 论文数。
+> 统计窗口 2026-09-12 ~ 2026-12-10（90 天）。热度 = 被归入该方向为主标签的 arXiv 论文数。
 > 完整方法与局限见 [docs/methodology.md](docs/methodology.md)。
 
 ## 方向总览
@@ -26,12 +26,12 @@
 | **世界模型与具身智能**<br><sub>World Models, Embodied AI & VLA</sub> | 3,053 | 1,216 | +51% | NeurIPS、AAAI、WWW | [打开](docs/d08-world-models-embodied-ai-and-vla.md) |
 | **多模态大模型**<br><sub>Multimodal LLM / VLM</sub> | 2,502 | 1,025 | +45% | NeurIPS、EMNLP、AAAI | [打开](docs/d04-multimodal-llm-vlm.md) |
 | **扩散与流匹配生成**<br><sub>Diffusion & Flow Matching</sub> | 1,821 | 653 | +19% | NeurIPS、AAAI、ICLR | [打开](docs/d06-diffusion-and-flow-matching.md) |
-| **后训练与对齐**<br><sub>Post-training & Alignment (RLHF/DPO)</sub> | 1,703 | 512 | -7% | NeurIPS、AAAI、EMNLP | [打开](docs/d10-post-training-and-alignment-rlhf-dpo.md) |
-| **高效推理与系统**<br><sub>Efficient LLM Inference & Systems</sub> | 1,426 | 456 | -2% | NeurIPS、EMNLP、AAAI | [打开](docs/d09-efficient-llm-inference-and-systems.md) |
+| **后训练与对齐**<br><sub>Post-training & Alignment (RLHF/DPO)</sub> | 1,701 | 512 | -7% | NeurIPS、AAAI、EMNLP | [打开](docs/d10-post-training-and-alignment-rlhf-dpo.md) |
+| **高效推理与系统**<br><sub>Efficient LLM Inference & Systems</sub> | 1,425 | 456 | -2% | NeurIPS、EMNLP、AAAI | [打开](docs/d09-efficient-llm-inference-and-systems.md) |
 | **LLM 推理与测试时计算**<br><sub>LLM Reasoning & Test-time Compute</sub> | 1,190 | 348 | -21% | NeurIPS、EMNLP、AAAI | [打开](docs/d01-llm-reasoning-and-test-time-compute.md) |
 | **3D 视觉与 3DGS/NeRF**<br><sub>3D Vision, NeRF & Gaussian Splatting</sub> | 1,005 | 399 | +42% | NeurIPS、AAAI、SIGGRAPH | [打开](docs/d07-3d-vision-nerf-and-gaussian-splatting.md) |
 | **视频生成与理解**<br><sub>Video Generation & Understanding</sub> | 936 | 420 | +73% | NeurIPS、AAAI、ACM MM | [打开](docs/d05-video-generation-and-understanding.md) |
-| **检索增强与长上下文**<br><sub>RAG & Long-Context Memory</sub> | 889 | 261 | -12% | NeurIPS、EMNLP、AAAI | [打开](docs/d03-rag-and-long-context-memory.md) |
+| **检索增强与长上下文**<br><sub>RAG & Long-Context Memory</sub> | 888 | 261 | -12% | NeurIPS、EMNLP、AAAI | [打开](docs/d03-rag-and-long-context-memory.md) |
 | **AI for Science**<br><sub>AI for Science</sub> | 844 | 245 | -15% | NeurIPS、AAAI、ICML | [打开](docs/d14-ai-for-science.md) |
 | **语音与音频大模型**<br><sub>Speech & Audio LLMs</sub> | 785 | 198 | -17% | NeurIPS、EMNLP、AAAI | [打开](docs/d16-speech-and-audio-llms.md) |
 | **隐私、遗忘与联邦学习**<br><sub>Privacy, Unlearning & Federated Learning</sub> | 732 | 218 | -16% | NeurIPS、AAAI、ICML | [打开](docs/d19-privacy-unlearning-and-federated-learning.md) |
@@ -99,4 +99,4 @@ python scripts/charts.py             # 仅重绘图表
 
 ---
 
-<sub>最后更新：2026-12-13T23:56:52+08:00 · 由 [ai-venue-radar](https://github.com/hhxpoint/ai-venue-radar) 自动生成</sub>
+<sub>最后更新：2026-12-14T10:38:26+08:00 · 由 [ai-venue-radar](https://github.com/hhxpoint/ai-venue-radar) 自动生成</sub>
