@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **781** |
-| 近 30 天 / 前 30 天 | 195 / 237 |
-| 环比 | **-18%** |
-| 占全部论文 | 3.3% |
-| 月度分布 | 2026-09:241 · 2026-10:274 · 2026-11:173 · 2026-12:93 |
+| 近 90 天论文数 | **777** |
+| 近 30 天 / 前 30 天 | 191 / 227 |
+| 环比 | **-16%** |
+| 占全部论文 | 3.2% |
+| 月度分布 | 2026-09:235 · 2026-10:274 · 2026-11:173 · 2026-12:95 |
 
 ## 为什么现在热
 
@@ -91,6 +91,7 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-11 | [cohere-transcribe-2.0: Robust speech recognition with timestamps](https://arxiv.org/abs/2612.19230) | — |
 | 2026-12-11 | [WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](https://arxiv.org/abs/2612.18324) | — |
 | 2026-12-11 | [TREK: Benchmarking Reaction-Level Transition-State Ensemble Recovery](https://arxiv.org/abs/2612.18647) | — |
 | 2026-12-10 | [ATLAS: Agentic ASR Tuning for Research Labor Scaling](https://arxiv.org/abs/2612.17287) | — |
@@ -102,7 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-10 | [Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls](https://arxiv.org/abs/2612.17185) | — |
 | 2026-12-10 | [MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration](https://arxiv.org/abs/2612.16446) | — |
 | 2026-12-09 | [VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition](https://arxiv.org/abs/2612.14803) | — |
-| 2026-12-09 | [A Transfer Learning Framework for Cross-Lingual Visual Speech Recognition with Script-Aware Transliteration](https://arxiv.org/abs/2612.14327) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

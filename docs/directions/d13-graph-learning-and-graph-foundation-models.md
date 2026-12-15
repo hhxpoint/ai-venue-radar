@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **596** |
-| 近 30 天 / 前 30 天 | 186 / 188 |
+| 近 90 天论文数 | **598** |
+| 近 30 天 / 前 30 天 | 182 / 184 |
 | 环比 | **-1%** |
 | 占全部论文 | 2.5% |
-| 月度分布 | 2026-09:141 · 2026-10:206 · 2026-11:167 · 2026-12:82 |
+| 月度分布 | 2026-09:139 · 2026-10:206 · 2026-11:167 · 2026-12:86 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 34 | 55.7% |
-| AAAI | 12 | 19.7% |
-| CIKM | 4 | 6.6% |
-| KDD | 3 | 4.9% |
-| TPAMI | 2 | 3.3% |
-| ICLR | 2 | 3.3% |
+| NeurIPS | 34 | 54.8% |
+| AAAI | 13 | 21.0% |
+| CIKM | 4 | 6.5% |
+| KDD | 3 | 4.8% |
+| TPAMI | 2 | 3.2% |
+| ICLR | 2 | 3.2% |
 | TKDE | 1 | 1.6% |
 | ICML | 1 | 1.6% |
 
@@ -90,18 +90,18 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-12 | [Not All Labels Need the Same Semantics: Label-Aware Semantic Anchoring for Heterogeneous Graph Multi-Label Classification](https://arxiv.org/abs/2612.19669) | — |
+| 2026-12-12 | [Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](https://arxiv.org/abs/2612.19690) | AAAI 2027 |
+| 2026-12-12 | [Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search](https://arxiv.org/abs/2612.19685) | — |
 | 2026-12-11 | [On the Computational Complexity of Explaining Graph Neural Networks](https://arxiv.org/abs/2612.18457) | — |
 | 2026-12-11 | [From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering](https://arxiv.org/abs/2612.18459) | — |
 | 2026-12-11 | [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](https://arxiv.org/abs/2612.18850) | AAAI |
 | 2026-12-11 | [Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting](https://arxiv.org/abs/2612.18347) | — |
 | 2026-12-11 | [FedHyperM: Modality-Sensitive Federated Hypergraph Learning for Heterogeneous Multimodal Edge Intelligence](https://arxiv.org/abs/2612.17887) | — |
+| 2026-12-11 | [Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery](https://arxiv.org/abs/2612.19223) | — |
 | 2026-12-10 | [T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification](https://arxiv.org/abs/2612.17165) | — |
 | 2026-12-10 | [The Role of Edge Geometry in Graph Neural Networks](https://arxiv.org/abs/2612.16705) | — |
 | 2026-12-10 | [TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs](https://arxiv.org/abs/2612.16821) | — |
-| 2026-12-10 | [From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions](https://arxiv.org/abs/2612.17675) | — |
-| 2026-12-10 | [Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials](https://arxiv.org/abs/2612.16752) | — |
-| 2026-12-10 | [GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning](https://arxiv.org/abs/2612.16343) | — |
-| 2026-12-09 | [Locating and Editing Factual Associations in Graph Transformers](https://arxiv.org/abs/2612.14774) | KDD 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T01:04:37+08:00",
+  "generated_at": "2026-12-15T10:59:38+08:00",
   "window": {
-    "start": "2026-09-13",
-    "end": "2026-12-11",
+    "start": "2026-09-14",
+    "end": "2026-12-12",
     "days": 90,
-    "papers": 51529,
-    "with_venue": 3429
+    "papers": 51514,
+    "with_venue": 3448
   },
   "months": [
     "2026-07",
@@ -21,19 +21,19 @@
       "name_cn": "LLM 推理与测试时计算",
       "name_en": "LLM Reasoning & Test-time Compute",
       "color": "#2E5EAA",
-      "count": 1198,
-      "last30": 349,
-      "prev30": 433,
-      "last90": 1198,
-      "share": 0.0501,
-      "growth": -0.194,
+      "count": 1201,
+      "last30": 351,
+      "prev30": 412,
+      "last90": 1201,
+      "share": 0.0502,
+      "growth": -0.148,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 251,
+        "2026-09": 246,
         "2026-10": 461,
         "2026-11": 333,
-        "2026-12": 153
+        "2026-12": 161
       },
       "venues": [
         [
@@ -46,7 +46,7 @@
         ],
         [
           "AAAI",
-          8
+          9
         ],
         [
           "ICLR",
@@ -80,15 +80,15 @@
       "cats": [
         [
           "cs.LG",
-          358
+          361
         ],
         [
           "cs.AI",
-          351
+          353
         ],
         [
           "cs.CL",
-          274
+          272
         ],
         [
           "cs.CV",
@@ -100,6 +100,42 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19505",
+          "title": "Understanding Complementarity Among Process Reward Models",
+          "date": "2026-12-12",
+          "venue": "AAAI",
+          "venue_year": "2027",
+          "link": "https://arxiv.org/abs/2612.19505",
+          "cats": "cs.AI;cs.CL;cs.LG"
+        },
+        {
+          "id": "2612.19642",
+          "title": "Keep in mind: Can LLMs imagine object relations without speaking?",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19642",
+          "cats": "cs.CL"
+        },
+        {
+          "id": "2612.19633",
+          "title": "Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19633",
+          "cats": "cs.LG;cs.AI"
+        },
+        {
+          "id": "2612.19555",
+          "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19555",
+          "cats": "cs.AI;cs.MA"
+        },
         {
           "id": "2612.17933",
           "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
@@ -128,6 +164,15 @@
           "cats": "cs.CL;cs.LG"
         },
         {
+          "id": "2612.19439",
+          "title": "One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19439",
+          "cats": "cs.LG;cs.CL"
+        },
+        {
           "id": "2612.17983",
           "title": "C2F-GRPO: Coarse-to-Fine Prompt Exploration and Selective Trajectory Projection for Diverse Text-to-Image Generation",
           "date": "2026-12-11",
@@ -146,6 +191,15 @@
           "cats": "cs.CV"
         },
         {
+          "id": "2612.19411",
+          "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19411",
+          "cats": "cs.AI;cs.DC;cs.LG"
+        },
+        {
           "id": "2612.18158",
           "title": "ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents",
           "date": "2026-12-11",
@@ -153,60 +207,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.18158",
           "cats": "cs.AI"
-        },
-        {
-          "id": "2612.18022",
-          "title": "Budget-Distribution Reinforcement Learning (BDRL)",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18022",
-          "cats": "cs.LG;cs.AI;cs.CL"
-        },
-        {
-          "id": "2612.17986",
-          "title": "RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning",
-          "date": "2026-12-11",
-          "venue": "AAAI",
-          "venue_year": "2027",
-          "link": "https://arxiv.org/abs/2612.17986",
-          "cats": "cs.AI"
-        },
-        {
-          "id": "2612.17973",
-          "title": "Learning to Revise When Updates Arrive Mid-Reasoning",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17973",
-          "cats": "cs.CL"
-        },
-        {
-          "id": "2612.18632",
-          "title": "Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18632",
-          "cats": "cs.RO"
-        },
-        {
-          "id": "2612.17319",
-          "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17319",
-          "cats": "cs.LG;cs.AI;cs.CL"
-        },
-        {
-          "id": "2612.16666",
-          "title": "Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16666",
-          "cats": "cs.AI;cs.IR;cs.LG"
         }
       ]
     },
@@ -215,19 +215,19 @@
       "name_cn": "LLM 智能体与工具调用",
       "name_en": "LLM Agents & Tool Use",
       "color": "#E4572E",
-      "count": 3807,
-      "last30": 1165,
-      "prev30": 1278,
-      "last90": 3807,
-      "share": 0.1591,
-      "growth": -0.088,
+      "count": 3802,
+      "last30": 1150,
+      "prev30": 1235,
+      "last90": 3802,
+      "share": 0.1588,
+      "growth": -0.069,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 806,
+        "2026-09": 786,
         "2026-10": 1445,
         "2026-11": 1088,
-        "2026-12": 468
+        "2026-12": 483
       },
       "venues": [
         [
@@ -236,11 +236,11 @@
         ],
         [
           "EMNLP",
-          37
+          36
         ],
         [
           "AAAI",
-          33
+          34
         ],
         [
           "ICLR",
@@ -274,26 +274,107 @@
       "cats": [
         [
           "cs.AI",
-          1575
+          1574
         ],
         [
           "cs.CL",
-          479
+          477
         ],
         [
           "cs.LG",
-          373
+          371
         ],
         [
           "cs.CV",
           329
         ],
         [
-          "cs.CR",
-          232
+          "cs.RO",
+          233
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19624",
+          "title": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19624",
+          "cats": "cs.AI"
+        },
+        {
+          "id": "2612.19550",
+          "title": "DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19550",
+          "cats": "cs.RO"
+        },
+        {
+          "id": "2612.19732",
+          "title": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19732",
+          "cats": "cs.AI"
+        },
+        {
+          "id": "2612.19621",
+          "title": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
+          "date": "2026-12-12",
+          "venue": "NAACL",
+          "venue_year": "2027",
+          "link": "https://arxiv.org/abs/2612.19621",
+          "cats": "cs.SE;cs.AI;cs.CL;cs.HC"
+        },
+        {
+          "id": "2612.19531",
+          "title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19531",
+          "cats": "cs.RO"
+        },
+        {
+          "id": "2612.19419",
+          "title": "ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19419",
+          "cats": "cs.CR;cs.AI"
+        },
+        {
+          "id": "2612.19424",
+          "title": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19424",
+          "cats": "cs.AI;cs.CL;cs.LG"
+        },
+        {
+          "id": "2612.19277",
+          "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+          "date": "2026-12-11",
+          "venue": "AAAI",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19277",
+          "cats": "cs.AI;cs.CL;cs.MA"
+        },
+        {
+          "id": "2612.19233",
+          "title": "Agentic AI for Automated Foundation Model Analysis in HEP",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19233",
+          "cats": "physics.data-an;cs.AI;hep-ex"
+        },
         {
           "id": "2612.19026",
           "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
@@ -320,87 +401,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.18837",
           "cats": "cs.CR;cs.AI;cs.CL"
-        },
-        {
-          "id": "2612.18668",
-          "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18668",
-          "cats": "cs.AI;cs.RO"
-        },
-        {
-          "id": "2612.18534",
-          "title": "Agentic Artificial Intelligence for Distributed Large Multimodal Models",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18534",
-          "cats": "cs.AI"
-        },
-        {
-          "id": "2612.18401",
-          "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18401",
-          "cats": "cs.AI"
-        },
-        {
-          "id": "2612.18321",
-          "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18321",
-          "cats": "cs.AI;cs.CR;cs.LO"
-        },
-        {
-          "id": "2612.18284",
-          "title": "TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18284",
-          "cats": "cs.RO"
-        },
-        {
-          "id": "2612.18226",
-          "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18226",
-          "cats": "cs.CL"
-        },
-        {
-          "id": "2612.18192",
-          "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18192",
-          "cats": "cs.RO;cs.AI"
-        },
-        {
-          "id": "2612.18102",
-          "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18102",
-          "cats": "cs.CR;cs.AI;cs.SE"
-        },
-        {
-          "id": "2612.18100",
-          "title": "EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18100",
-          "cats": "cs.CV;cs.RO"
         }
       ]
     },
@@ -409,19 +409,19 @@
       "name_cn": "检索增强与长上下文",
       "name_en": "RAG & Long-Context Memory",
       "color": "#17A398",
-      "count": 886,
-      "last30": 256,
-      "prev30": 300,
-      "last90": 886,
-      "share": 0.037,
-      "growth": -0.147,
+      "count": 879,
+      "last30": 251,
+      "prev30": 291,
+      "last90": 879,
+      "share": 0.0367,
+      "growth": -0.137,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 203,
+        "2026-09": 195,
         "2026-10": 329,
         "2026-11": 242,
-        "2026-12": 112
+        "2026-12": 113
       },
       "venues": [
         [
@@ -468,15 +468,15 @@
       "cats": [
         [
           "cs.CL",
-          301
+          298
         ],
         [
           "cs.AI",
-          189
+          188
         ],
         [
           "cs.LG",
-          122
+          121
         ],
         [
           "cs.IR",
@@ -488,6 +488,15 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19664",
+          "title": "Do Neural Retrievers Struggle with Morphological Mismatch in Indonesian?",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19664",
+          "cats": "cs.IR;cs.CL"
+        },
         {
           "id": "2612.18709",
           "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
@@ -586,15 +595,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.16984",
           "cats": "cs.IR;cs.AI;cs.CL"
-        },
-        {
-          "id": "2612.16751",
-          "title": "The Knowledge-Context Protocol for Chemistry",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16751",
-          "cats": "cs.AI"
         }
       ]
     },
@@ -603,19 +603,19 @@
       "name_cn": "多模态大模型",
       "name_en": "Multimodal LLM / VLM",
       "color": "#7B2E8E",
-      "count": 2527,
-      "last30": 1037,
-      "prev30": 708,
-      "last90": 2527,
-      "share": 0.1056,
-      "growth": 0.465,
+      "count": 2530,
+      "last30": 1032,
+      "prev30": 684,
+      "last90": 2530,
+      "share": 0.1057,
+      "growth": 0.509,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 500,
+        "2026-09": 488,
         "2026-10": 747,
         "2026-11": 848,
-        "2026-12": 432
+        "2026-12": 447
       },
       "venues": [
         [
@@ -624,11 +624,11 @@
         ],
         [
           "AAAI",
-          40
+          41
         ],
         [
           "EMNLP",
-          38
+          35
         ],
         [
           "ACM MM",
@@ -662,26 +662,53 @@
       "cats": [
         [
           "cs.CV",
-          1642
+          1648
         ],
         [
           "cs.RO",
-          272
+          271
         ],
         [
           "cs.AI",
-          249
+          251
         ],
         [
           "cs.CL",
-          130
+          127
         ],
         [
           "cs.LG",
-          115
+          114
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19677",
+          "title": "Align-TAILOR: Aligning VLMs through Audio-Guided Test-Time Personalization for Fine-Grained Emotion Recognition",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19677",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19513",
+          "title": "Auditable vision language model consensus for citywide property condition monitoring",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19513",
+          "cats": "cs.AI"
+        },
+        {
+          "id": "2612.19511",
+          "title": "From Scenes to Semantics: PersianClevr for Bilingual 3D Visual Reasoning",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19511",
+          "cats": "cs.CV;cs.CL"
+        },
         {
           "id": "2612.18387",
           "title": "Human-like Color Discrimination in Vision-Language Models: Hue-Chroma Asymmetries, Color-Space Dependence, and Scaling",
@@ -699,6 +726,33 @@
           "venue_year": "2027",
           "link": "https://arxiv.org/abs/2612.18988",
           "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19433",
+          "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19433",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19234",
+          "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19234",
+          "cats": "cs.AI"
+        },
+        {
+          "id": "2612.19218",
+          "title": "Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19218",
+          "cats": "cs.CV;cs.AI"
         },
         {
           "id": "2612.19037",
@@ -735,60 +789,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.18710",
           "cats": "cs.CV;cs.AI"
-        },
-        {
-          "id": "2612.18487",
-          "title": "From Tokens to Physical Evidence: Query-Aware Visual Compression for Efficient 3D-VLMs",
-          "date": "2026-12-11",
-          "venue": "AAAI",
-          "venue_year": "2027",
-          "link": "https://arxiv.org/abs/2612.18487",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.18297",
-          "title": "ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18297",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.18156",
-          "title": "MedITRP: Medical Image-Tabular Role-Conditioned Prompting with Biomedical Vision-Language Models",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18156",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.18134",
-          "title": "From Critique to Credit: Grounding VLM Feedback for Image Editing",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18134",
-          "cats": "cs.CV;cs.AI"
-        },
-        {
-          "id": "2612.17862",
-          "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17862",
-          "cats": "cs.CV;cs.LG"
-        },
-        {
-          "id": "2612.18207",
-          "title": "MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18207",
-          "cats": "cs.CV;cs.RO"
         }
       ]
     },
@@ -797,19 +797,19 @@
       "name_cn": "视频生成与理解",
       "name_en": "Video Generation & Understanding",
       "color": "#C2185B",
-      "count": 939,
-      "last30": 416,
-      "prev30": 237,
-      "last90": 939,
-      "share": 0.0392,
-      "growth": 0.755,
+      "count": 942,
+      "last30": 415,
+      "prev30": 226,
+      "last90": 942,
+      "share": 0.0394,
+      "growth": 0.836,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 156,
+        "2026-09": 154,
         "2026-10": 287,
         "2026-11": 325,
-        "2026-12": 171
+        "2026-12": 176
       },
       "venues": [
         [
@@ -818,7 +818,7 @@
         ],
         [
           "AAAI",
-          10
+          11
         ],
         [
           "ACM MM",
@@ -852,7 +852,7 @@
       "cats": [
         [
           "cs.CV",
-          835
+          839
         ],
         [
           "cs.RO",
@@ -860,7 +860,7 @@
         ],
         [
           "cs.AI",
-          31
+          30
         ],
         [
           "cs.LG",
@@ -872,6 +872,42 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19636",
+          "title": "LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19636",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19683",
+          "title": "CapKV: Caption-Indexed Sparse Visual KV Memory for Streaming Video Understanding",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19683",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19674",
+          "title": "Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19674",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19628",
+          "title": "Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding",
+          "date": "2026-12-12",
+          "venue": "AAAI",
+          "venue_year": "2027",
+          "link": "https://arxiv.org/abs/2612.19628",
+          "cats": "cs.CV"
+        },
         {
           "id": "2612.18615",
           "title": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation",
@@ -943,42 +979,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.16349",
           "cats": "cs.CV"
-        },
-        {
-          "id": "2612.17232",
-          "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17232",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.17180",
-          "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
-          "date": "2026-12-10",
-          "venue": "AAAI",
-          "venue_year": "2027",
-          "link": "https://arxiv.org/abs/2612.17180",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.16963",
-          "title": "MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16963",
-          "cats": "cs.CV;cs.AI"
-        },
-        {
-          "id": "2612.16794",
-          "title": "Prefix-Aligned Self-Training for Streaming Video Question Answering",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16794",
-          "cats": "cs.CV"
         }
       ]
     },
@@ -987,19 +987,19 @@
       "name_cn": "扩散与流匹配生成",
       "name_en": "Diffusion & Flow Matching",
       "color": "#F4A259",
-      "count": 1840,
-      "last30": 658,
-      "prev30": 538,
-      "last90": 1840,
-      "share": 0.0769,
-      "growth": 0.223,
+      "count": 1843,
+      "last30": 655,
+      "prev30": 518,
+      "last90": 1843,
+      "share": 0.077,
+      "growth": 0.264,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 341,
+        "2026-09": 334,
         "2026-10": 661,
         "2026-11": 574,
-        "2026-12": 264
+        "2026-12": 274
       },
       "venues": [
         [
@@ -1046,19 +1046,19 @@
       "cats": [
         [
           "cs.CV",
-          892
+          894
         ],
         [
           "cs.LG",
-          468
+          473
         ],
         [
           "cs.AI",
-          95
+          94
         ],
         [
           "cs.RO",
-          86
+          85
         ],
         [
           "stat.ML",
@@ -1066,6 +1066,60 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19711",
+          "title": "Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19711",
+          "cats": "cs.LG;q-fin.TR"
+        },
+        {
+          "id": "2612.19733",
+          "title": "DuoCache: Sparse Evaluation Grid Caching for Accelerating Diffusion Models",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19733",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19554",
+          "title": "Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19554",
+          "cats": "cs.CV;physics.med-ph"
+        },
+        {
+          "id": "2612.19719",
+          "title": "Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19719",
+          "cats": "cs.LG"
+        },
+        {
+          "id": "2612.19422",
+          "title": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19422",
+          "cats": "cs.LG"
+        },
+        {
+          "id": "2612.19301",
+          "title": "Gradient-Descent Based Convergence, Error Analysis, and Sampling Guarantees for Flow Matching in Deep ReLU Networks",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19301",
+          "cats": "cs.LG;cs.CV;math.NA"
+        },
         {
           "id": "2612.18933",
           "title": "There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching",
@@ -1109,6 +1163,15 @@
           "venue": "",
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.18686",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.18495",
+          "title": "Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.18495",
           "cats": "cs.CV"
         },
         {
@@ -1181,19 +1244,19 @@
       "name_cn": "3D 视觉与 3DGS/NeRF",
       "name_en": "3D Vision, NeRF & Gaussian Splatting",
       "color": "#1B998B",
-      "count": 1012,
-      "last30": 403,
-      "prev30": 278,
-      "last90": 1012,
-      "share": 0.0423,
-      "growth": 0.45,
+      "count": 1011,
+      "last30": 395,
+      "prev30": 275,
+      "last90": 1011,
+      "share": 0.0422,
+      "growth": 0.436,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 201,
+        "2026-09": 199,
         "2026-10": 302,
         "2026-11": 315,
-        "2026-12": 194
+        "2026-12": 195
       },
       "venues": [
         [
@@ -1206,7 +1269,7 @@
         ],
         [
           "SIGGRAPH",
-          12
+          11
         ],
         [
           "ECCV",
@@ -1240,7 +1303,7 @@
       "cats": [
         [
           "cs.CV",
-          780
+          779
         ],
         [
           "cs.RO",
@@ -1342,6 +1405,15 @@
           "cats": "cs.CV"
         },
         {
+          "id": "2612.19402",
+          "title": "VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19402",
+          "cats": "cs.CV"
+        },
+        {
           "id": "2612.17922",
           "title": "Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification",
           "date": "2026-12-11",
@@ -1358,15 +1430,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.16838",
           "cats": "cs.CV"
-        },
-        {
-          "id": "2612.16948",
-          "title": "MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16948",
-          "cats": "cs.CV"
         }
       ]
     },
@@ -1375,24 +1438,24 @@
       "name_cn": "世界模型与具身智能",
       "name_en": "World Models, Embodied AI & VLA",
       "color": "#4C5FD5",
-      "count": 3069,
-      "last30": 1209,
-      "prev30": 807,
-      "last90": 3069,
+      "count": 3068,
+      "last30": 1206,
+      "prev30": 772,
+      "last90": 3068,
       "share": 0.1282,
-      "growth": 0.498,
+      "growth": 0.562,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 646,
+        "2026-09": 633,
         "2026-10": 955,
         "2026-11": 967,
-        "2026-12": 501
+        "2026-12": 513
       },
       "venues": [
         [
           "NeurIPS",
-          68
+          69
         ],
         [
           "AAAI",
@@ -1434,7 +1497,7 @@
       "cats": [
         [
           "cs.RO",
-          1808
+          1810
         ],
         [
           "cs.CV",
@@ -1442,11 +1505,11 @@
         ],
         [
           "cs.LG",
-          272
+          270
         ],
         [
           "cs.AI",
-          268
+          267
         ],
         [
           "cs.CL",
@@ -1454,6 +1517,42 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19715",
+          "title": "EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19715",
+          "cats": "cs.RO;cs.AI"
+        },
+        {
+          "id": "2612.19612",
+          "title": "Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19612",
+          "cats": "cs.RO"
+        },
+        {
+          "id": "2612.19717",
+          "title": "KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19717",
+          "cats": "cs.RO;cs.CV;cs.DC;cs.LG"
+        },
+        {
+          "id": "2612.19314",
+          "title": "Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19314",
+          "cats": "cs.RO;cs.CV;cs.LG"
+        },
         {
           "id": "2612.18079",
           "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
@@ -1491,76 +1590,40 @@
           "cats": "cs.RO"
         },
         {
-          "id": "2612.18985",
-          "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+          "id": "2612.19482",
+          "title": "MR-World: An Evidence Dynamics World Model for Active Multi-Task MRI Understanding",
           "date": "2026-12-11",
           "venue": "",
           "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18985",
+          "link": "https://arxiv.org/abs/2612.19482",
           "cats": "cs.CV"
         },
         {
-          "id": "2612.18338",
-          "title": "WorldTriage: Typed Evidence Repair for Multimodal World Models",
-          "date": "2026-12-11",
-          "venue": "AAAI",
-          "venue_year": "2027",
-          "link": "https://arxiv.org/abs/2612.18338",
-          "cats": "cs.CV;cs.AI;cs.LG;cs.MM"
-        },
-        {
-          "id": "2612.18259",
-          "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
+          "id": "2612.19475",
+          "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering",
           "date": "2026-12-11",
           "venue": "",
           "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18259",
-          "cats": "cs.AI;cs.LG"
+          "link": "https://arxiv.org/abs/2612.19475",
+          "cats": "cs.RO;cs.CV"
         },
         {
-          "id": "2612.18243",
-          "title": "Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models",
+          "id": "2612.19374",
+          "title": "From Representation Learning to Reshaping Latent Geometry in World Models",
           "date": "2026-12-11",
           "venue": "",
           "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18243",
-          "cats": "cs.RO"
+          "link": "https://arxiv.org/abs/2612.19374",
+          "cats": "cs.LG"
         },
         {
-          "id": "2612.17885",
-          "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+          "id": "2612.19224",
+          "title": "Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models",
           "date": "2026-12-11",
           "venue": "",
           "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17885",
-          "cats": "cs.CV;cs.AI"
-        },
-        {
-          "id": "2612.18131",
-          "title": "VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18131",
-          "cats": "cs.RO"
-        },
-        {
-          "id": "2612.19032",
-          "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.19032",
-          "cats": "cs.RO"
-        },
-        {
-          "id": "2612.17806",
-          "title": "Sim-to-Real Policy Repair using Weight-Space Programming",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17806",
-          "cats": "cs.RO"
+          "link": "https://arxiv.org/abs/2612.19224",
+          "cats": "cs.LG;cs.AI"
         }
       ]
     },
@@ -1569,19 +1632,19 @@
       "name_cn": "高效推理与系统",
       "name_en": "Efficient LLM Inference & Systems",
       "color": "#8C6A2F",
-      "count": 1444,
-      "last30": 475,
-      "prev30": 451,
-      "last90": 1444,
-      "share": 0.0603,
-      "growth": 0.053,
+      "count": 1447,
+      "last30": 468,
+      "prev30": 440,
+      "last90": 1447,
+      "share": 0.0605,
+      "growth": 0.064,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 300,
+        "2026-09": 294,
         "2026-10": 506,
         "2026-11": 435,
-        "2026-12": 203
+        "2026-12": 212
       },
       "venues": [
         [
@@ -1632,15 +1695,15 @@
         ],
         [
           "cs.AI",
-          241
+          242
         ],
         [
           "cs.CL",
-          200
+          202
         ],
         [
           "cs.CV",
-          160
+          161
         ],
         [
           "cs.DC",
@@ -1649,6 +1712,42 @@
       ],
       "recent": [
         {
+          "id": "2612.19709",
+          "title": "Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19709",
+          "cats": "cs.LG"
+        },
+        {
+          "id": "2612.19629",
+          "title": "Hard Cases Need More Experts: Boundary-Aware MoE for Action Quality Assessment",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19629",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19731",
+          "title": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19731",
+          "cats": "cs.LG"
+        },
+        {
+          "id": "2612.19608",
+          "title": "Nex N3-266B-Base Technical Report: Scaling Human Supervision to the Full Pre-training Corpus",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19608",
+          "cats": "cs.CL"
+        },
+        {
           "id": "2612.18252",
           "title": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models",
           "date": "2026-12-11",
@@ -1656,6 +1755,15 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.18252",
           "cats": "cs.AI;cs.CL;cs.LO"
+        },
+        {
+          "id": "2612.19204",
+          "title": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19204",
+          "cats": "cs.LG;cs.CL"
         },
         {
           "id": "2612.18073",
@@ -1694,67 +1802,22 @@
           "cats": "cs.AI"
         },
         {
-          "id": "2612.18604",
-          "title": "How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding",
-          "date": "2026-12-11",
-          "venue": "AAAI",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18604",
-          "cats": "cs.AI"
-        },
-        {
-          "id": "2612.18616",
-          "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+          "id": "2612.19421",
+          "title": "Coherent Parallel Drafting for Speculative Decoding in Looped Language Models",
           "date": "2026-12-11",
           "venue": "",
           "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18616",
-          "cats": "cs.LG;cs.DC"
-        },
-        {
-          "id": "2612.18876",
-          "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18876",
-          "cats": "eess.IV;cs.CV;cs.LG"
-        },
-        {
-          "id": "2612.18623",
-          "title": "Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18623",
-          "cats": "cs.LG"
-        },
-        {
-          "id": "2612.18621",
-          "title": "DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection",
-          "date": "2026-12-11",
-          "venue": "AAAI",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18621",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.18311",
-          "title": "Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18311",
+          "link": "https://arxiv.org/abs/2612.19421",
           "cats": "cs.CL"
         },
         {
-          "id": "2612.18209",
-          "title": "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs",
+          "id": "2612.19412",
+          "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
           "date": "2026-12-11",
-          "venue": "AAAI",
-          "venue_year": "2027",
-          "link": "https://arxiv.org/abs/2612.18209",
-          "cats": "cs.LG;cs.AI"
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19412",
+          "cats": "cs.AI"
         }
       ]
     },
@@ -1763,19 +1826,19 @@
       "name_cn": "后训练与对齐",
       "name_en": "Post-training & Alignment (RLHF/DPO)",
       "color": "#C0575E",
-      "count": 1714,
-      "last30": 515,
-      "prev30": 537,
-      "last90": 1714,
-      "share": 0.0716,
-      "growth": -0.041,
+      "count": 1712,
+      "last30": 510,
+      "prev30": 521,
+      "last90": 1712,
+      "share": 0.0715,
+      "growth": -0.021,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 387,
+        "2026-09": 377,
         "2026-10": 619,
         "2026-11": 486,
-        "2026-12": 222
+        "2026-12": 230
       },
       "venues": [
         [
@@ -1784,11 +1847,11 @@
         ],
         [
           "AAAI",
-          23
+          25
         ],
         [
           "EMNLP",
-          20
+          19
         ],
         [
           "ICLR",
@@ -1822,7 +1885,7 @@
       "cats": [
         [
           "cs.CV",
-          448
+          450
         ],
         [
           "cs.LG",
@@ -1830,11 +1893,11 @@
         ],
         [
           "cs.AI",
-          285
+          286
         ],
         [
           "cs.CL",
-          282
+          277
         ],
         [
           "cs.RO",
@@ -1842,6 +1905,24 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19522",
+          "title": "Specializing Language Models for Cyber Threat Intelligence Synthesis via AI-Driven Preference Optimization",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19522",
+          "cats": "cs.CR;cs.LG"
+        },
+        {
+          "id": "2612.19334",
+          "title": "When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization",
+          "date": "2026-12-11",
+          "venue": "AAAI",
+          "venue_year": "2027",
+          "link": "https://arxiv.org/abs/2612.19334",
+          "cats": "cs.LG;cs.AI"
+        },
         {
           "id": "2612.18466",
           "title": "Active Preference Learning Under Deployment Shift and Ties",
@@ -1906,6 +1987,15 @@
           "cats": "cs.RO"
         },
         {
+          "id": "2612.19228",
+          "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19228",
+          "cats": "cs.AI"
+        },
+        {
           "id": "2612.18013",
           "title": "MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations",
           "date": "2026-12-11",
@@ -1915,40 +2005,13 @@
           "cats": "cs.AI"
         },
         {
-          "id": "2612.18659",
-          "title": "Missing Modality Is Not Vital: Bidirectional Shared-Coordinate Imputation for Robust RGB-IR Detection",
-          "date": "2026-12-11",
-          "venue": "AAAI",
-          "venue_year": "2027",
-          "link": "https://arxiv.org/abs/2612.18659",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.18375",
-          "title": "Edge-based Pose Optimization for 3D Foundation Models Revisited",
+          "id": "2612.19448",
+          "title": "Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences",
           "date": "2026-12-11",
           "venue": "",
           "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18375",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.18153",
-          "title": "Multi-Candidate Verbalization as a Reactive Measurement Instrument: Taxonomy, Reconciliation, and Bounds under Homogenization and Knowledge Collapse",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18153",
-          "cats": "cs.CL;cs.AI"
-        },
-        {
-          "id": "2612.18003",
-          "title": "Self-Awareness in Frontier Language Models",
-          "date": "2026-12-11",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.18003",
-          "cats": "cs.CL;cs.AI;cs.LG"
+          "link": "https://arxiv.org/abs/2612.19448",
+          "cats": "cs.CL;cs.AI;cs.CY"
         }
       ]
     },
@@ -1957,19 +2020,19 @@
       "name_cn": "安全、越狱与护栏",
       "name_en": "LLM Safety, Jailbreak & Guardrails",
       "color": "#6A4C93",
-      "count": 566,
-      "last30": 190,
-      "prev30": 171,
-      "last90": 566,
-      "share": 0.0236,
-      "growth": 0.111,
+      "count": 570,
+      "last30": 193,
+      "prev30": 163,
+      "last90": 570,
+      "share": 0.0238,
+      "growth": 0.184,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 109,
+        "2026-09": 106,
         "2026-10": 222,
         "2026-11": 158,
-        "2026-12": 77
+        "2026-12": 84
       },
       "venues": [
         [
@@ -1985,12 +2048,12 @@
           4
         ],
         [
-          "ACM MM",
+          "AAAI",
           3
         ],
         [
-          "AAAI",
-          2
+          "ACM MM",
+          3
         ],
         [
           "ACL",
@@ -2016,15 +2079,15 @@
       "cats": [
         [
           "cs.CR",
-          135
+          136
         ],
         [
           "cs.AI",
-          127
+          130
         ],
         [
           "cs.CL",
-          100
+          101
         ],
         [
           "cs.LG",
@@ -2032,10 +2095,28 @@
         ],
         [
           "cs.RO",
-          56
+          55
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19734",
+          "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19734",
+          "cats": "cs.AI"
+        },
+        {
+          "id": "2612.19281",
+          "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19281",
+          "cats": "cs.CL;cs.AI;cs.CR"
+        },
         {
           "id": "2612.18001",
           "title": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
@@ -2055,6 +2136,24 @@
           "cats": "cs.LG;cs.CL"
         },
         {
+          "id": "2612.19294",
+          "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19294",
+          "cats": "cs.AI;cs.CR;cs.SE"
+        },
+        {
+          "id": "2612.19225",
+          "title": "Transferable Adversarial Attacks via Evidence-Augmented Gradient Construction",
+          "date": "2026-12-11",
+          "venue": "AAAI",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19225",
+          "cats": "cs.LG;cs.CV"
+        },
+        {
           "id": "2612.18611",
           "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
           "date": "2026-12-11",
@@ -2071,6 +2170,15 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.17952",
           "cats": "cs.CR;cs.AI"
+        },
+        {
+          "id": "2612.19414",
+          "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19414",
+          "cats": "cs.AI"
         },
         {
           "id": "2612.18514",
@@ -2098,51 +2206,6 @@
           "venue_year": "2026",
           "link": "https://arxiv.org/abs/2612.18217",
           "cats": "cs.CL;cs.IR"
-        },
-        {
-          "id": "2612.17331",
-          "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17331",
-          "cats": "cs.RO;eess.SY;math.OC"
-        },
-        {
-          "id": "2612.16481",
-          "title": "ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16481",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.17736",
-          "title": "How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17736",
-          "cats": "cs.RO"
-        },
-        {
-          "id": "2612.17122",
-          "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17122",
-          "cats": "cs.CL;cs.AI;cs.HC"
-        },
-        {
-          "id": "2612.14611",
-          "title": "GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense",
-          "date": "2026-12-09",
-          "venue": "AAAI",
-          "venue_year": "2027",
-          "link": "https://arxiv.org/abs/2612.14611",
-          "cats": "cs.AI"
         }
       ]
     },
@@ -2151,19 +2214,19 @@
       "name_cn": "代码大模型与 SWE 智能体",
       "name_en": "Code LLM & Software Engineering Agents",
       "color": "#2A9D8F",
-      "count": 275,
+      "count": 276,
       "last30": 78,
-      "prev30": 94,
-      "last90": 275,
+      "prev30": 88,
+      "last90": 276,
       "share": 0.0115,
-      "growth": -0.17,
+      "growth": -0.114,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
         "2026-09": 52,
         "2026-10": 107,
         "2026-11": 88,
-        "2026-12": 28
+        "2026-12": 29
       },
       "venues": [
         [
@@ -2176,7 +2239,7 @@
         ],
         [
           "AAAI",
-          2
+          3
         ],
         [
           "ICML",
@@ -2190,7 +2253,7 @@
         ],
         [
           "cs.AI",
-          81
+          82
         ],
         [
           "cs.CL",
@@ -2206,6 +2269,15 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19722",
+          "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+          "date": "2026-12-12",
+          "venue": "AAAI",
+          "venue_year": "2027",
+          "link": "https://arxiv.org/abs/2612.19722",
+          "cats": "cs.AI;cs.SE"
+        },
         {
           "id": "2612.18701",
           "title": "OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution",
@@ -2304,15 +2376,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.09384",
           "cats": "cs.CL;cs.AR;cs.SE"
-        },
-        {
-          "id": "2612.09291",
-          "title": "Trace Triage: Learning to Route Recovery for Failed Agent Executions",
-          "date": "2026-12-06",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.09291",
-          "cats": "cs.LG;cs.AI"
         }
       ]
     },
@@ -2321,19 +2384,19 @@
       "name_cn": "图学习与图基础模型",
       "name_en": "Graph Learning & Graph Foundation Models",
       "color": "#E76F51",
-      "count": 596,
-      "last30": 186,
-      "prev30": 188,
-      "last90": 596,
-      "share": 0.0249,
+      "count": 598,
+      "last30": 182,
+      "prev30": 184,
+      "last90": 598,
+      "share": 0.025,
       "growth": -0.011,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 141,
+        "2026-09": 139,
         "2026-10": 206,
         "2026-11": 167,
-        "2026-12": 82
+        "2026-12": 86
       },
       "venues": [
         [
@@ -2342,7 +2405,7 @@
         ],
         [
           "AAAI",
-          12
+          13
         ],
         [
           "CIKM",
@@ -2380,7 +2443,7 @@
       "cats": [
         [
           "cs.LG",
-          359
+          361
         ],
         [
           "cs.AI",
@@ -2388,7 +2451,7 @@
         ],
         [
           "cs.CV",
-          33
+          32
         ],
         [
           "cs.RO",
@@ -2400,6 +2463,33 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19669",
+          "title": "Not All Labels Need the Same Semantics: Label-Aware Semantic Anchoring for Heterogeneous Graph Multi-Label Classification",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19669",
+          "cats": "cs.LG"
+        },
+        {
+          "id": "2612.19690",
+          "title": "Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models",
+          "date": "2026-12-12",
+          "venue": "AAAI",
+          "venue_year": "2027",
+          "link": "https://arxiv.org/abs/2612.19690",
+          "cats": "cs.CL;cs.AI"
+        },
+        {
+          "id": "2612.19685",
+          "title": "Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19685",
+          "cats": "cs.LG"
+        },
         {
           "id": "2612.18457",
           "title": "On the Computational Complexity of Explaining Graph Neural Networks",
@@ -2446,6 +2536,15 @@
           "cats": "cs.IR;cs.DC"
         },
         {
+          "id": "2612.19223",
+          "title": "Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19223",
+          "cats": "cs.LG;cs.AI"
+        },
+        {
           "id": "2612.17165",
           "title": "T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification",
           "date": "2026-12-10",
@@ -2471,42 +2570,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.16821",
           "cats": "cs.AI"
-        },
-        {
-          "id": "2612.17675",
-          "title": "From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17675",
-          "cats": "cs.LG;cs.AI"
-        },
-        {
-          "id": "2612.16752",
-          "title": "Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16752",
-          "cats": "cs.LG"
-        },
-        {
-          "id": "2612.16343",
-          "title": "GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16343",
-          "cats": "cs.AI;cs.LG"
-        },
-        {
-          "id": "2612.14774",
-          "title": "Locating and Editing Factual Associations in Graph Transformers",
-          "date": "2026-12-09",
-          "venue": "KDD",
-          "venue_year": "2027",
-          "link": "https://arxiv.org/abs/2612.14774",
-          "cats": "cs.AI"
         }
       ]
     },
@@ -2515,19 +2578,19 @@
       "name_cn": "AI for Science",
       "name_en": "AI for Science",
       "color": "#3D7EA6",
-      "count": 852,
-      "last30": 250,
-      "prev30": 279,
-      "last90": 852,
-      "share": 0.0356,
-      "growth": -0.104,
+      "count": 854,
+      "last30": 244,
+      "prev30": 278,
+      "last90": 854,
+      "share": 0.0357,
+      "growth": -0.122,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 184,
+        "2026-09": 182,
         "2026-10": 309,
         "2026-11": 253,
-        "2026-12": 106
+        "2026-12": 110
       },
       "venues": [
         [
@@ -2570,7 +2633,7 @@
       "cats": [
         [
           "cs.LG",
-          413
+          414
         ],
         [
           "cs.AI",
@@ -2590,6 +2653,15 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19569",
+          "title": "Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19569",
+          "cats": "cs.LG"
+        },
         {
           "id": "2612.17861",
           "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
@@ -2616,6 +2688,24 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.17958",
           "cats": "cs.LG;cs.CE;cs.CL;q-bio.BM;q-bio.QM"
+        },
+        {
+          "id": "2612.19370",
+          "title": "Tangent-Actor: Learning to Linearize High-Dimensional Semilinear PDEs",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19370",
+          "cats": "stat.CO;cs.CE;cs.LG"
+        },
+        {
+          "id": "2612.19216",
+          "title": "EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19216",
+          "cats": "cs.LG;math-ph"
         },
         {
           "id": "2612.18853",
@@ -2645,6 +2735,15 @@
           "cats": "cs.LG"
         },
         {
+          "id": "2612.19408",
+          "title": "Robust and accurate physics-informed neural networks",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19408",
+          "cats": "cs.LG;math.NA;math.OC;physics.comp-ph;physics.flu-dyn"
+        },
+        {
           "id": "2612.18045",
           "title": "Trajectory-Level Physics-Informed Uncertainty Quantification",
           "date": "2026-12-11",
@@ -2661,42 +2760,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.17808",
           "cats": "cond-mat.mtrl-sci;cs.LG;physics.comp-ph"
-        },
-        {
-          "id": "2612.16952",
-          "title": "HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16952",
-          "cats": "cs.LG"
-        },
-        {
-          "id": "2612.16789",
-          "title": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16789",
-          "cats": "cs.AI"
-        },
-        {
-          "id": "2612.16006",
-          "title": "Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16006",
-          "cats": "cs.LG"
-        },
-        {
-          "id": "2612.17515",
-          "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.17515",
-          "cats": "cs.LG;cond-mat.mtrl-sci;eess.IV"
         }
       ]
     },
@@ -2705,19 +2768,19 @@
       "name_cn": "时序与表格基础模型",
       "name_en": "Time Series & Tabular Foundation Models",
       "color": "#B56576",
-      "count": 682,
+      "count": 685,
       "last30": 213,
-      "prev30": 210,
-      "last90": 682,
-      "share": 0.0285,
-      "growth": 0.014,
+      "prev30": 208,
+      "last90": 685,
+      "share": 0.0286,
+      "growth": 0.024,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 137,
+        "2026-09": 135,
         "2026-10": 248,
         "2026-11": 202,
-        "2026-12": 95
+        "2026-12": 100
       },
       "venues": [
         [
@@ -2726,7 +2789,7 @@
         ],
         [
           "AAAI",
-          13
+          14
         ],
         [
           "KDD",
@@ -2768,7 +2831,7 @@
         ],
         [
           "cs.CV",
-          86
+          89
         ],
         [
           "cs.AI",
@@ -2784,6 +2847,33 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19737",
+          "title": "Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection",
+          "date": "2026-12-12",
+          "venue": "AAAI",
+          "venue_year": "2027",
+          "link": "https://arxiv.org/abs/2612.19737",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19716",
+          "title": "FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19716",
+          "cats": "cs.CV"
+        },
+        {
+          "id": "2612.19630",
+          "title": "Prototype-Guided Representation Learning for Open-Set Graph-Level Anomaly Detection",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19630",
+          "cats": "cs.LG"
+        },
         {
           "id": "2612.18035",
           "title": "Spectral Test-Time Adaptation for Multivariate Time Series Forecasting",
@@ -2810,6 +2900,15 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.18168",
           "cats": "cs.AI"
+        },
+        {
+          "id": "2612.19309",
+          "title": "CELAD: Compositional Evaluation for Logical Anomaly Detection",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19309",
+          "cats": "cs.CV"
         },
         {
           "id": "2612.18867",
@@ -2855,42 +2954,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.16459",
           "cats": "cs.LG"
-        },
-        {
-          "id": "2612.16458",
-          "title": "GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16458",
-          "cats": "cs.LG"
-        },
-        {
-          "id": "2612.16332",
-          "title": "When Can Pseudo Anomalies Replace Real Ones? The AnomSwap Benchmark for Visual Anomaly Detection and Localization",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16332",
-          "cats": "cs.CV"
-        },
-        {
-          "id": "2612.16283",
-          "title": "Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment",
-          "date": "2026-12-10",
-          "venue": "AAAI",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.16283",
-          "cats": "cs.LG;cs.AI;eess.SP"
-        },
-        {
-          "id": "2612.15218",
-          "title": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
-          "date": "2026-12-09",
-          "venue": "AAAI",
-          "venue_year": "2027",
-          "link": "https://arxiv.org/abs/2612.15218",
-          "cats": "cs.AI"
         }
       ]
     },
@@ -2899,19 +2962,19 @@
       "name_cn": "语音与音频大模型",
       "name_en": "Speech & Audio LLMs",
       "color": "#5B8C5A",
-      "count": 781,
-      "last30": 195,
-      "prev30": 237,
-      "last90": 781,
-      "share": 0.0326,
-      "growth": -0.177,
+      "count": 777,
+      "last30": 191,
+      "prev30": 227,
+      "last90": 777,
+      "share": 0.0325,
+      "growth": -0.159,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 241,
+        "2026-09": 235,
         "2026-10": 274,
         "2026-11": 173,
-        "2026-12": 93
+        "2026-12": 95
       },
       "venues": [
         [
@@ -2958,15 +3021,15 @@
       "cats": [
         [
           "cs.SD",
-          296
+          293
         ],
         [
           "cs.CL",
-          252
+          250
         ],
         [
           "eess.AS",
-          116
+          115
         ],
         [
           "cs.AI",
@@ -2974,10 +3037,19 @@
         ],
         [
           "cs.LG",
-          27
+          28
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19230",
+          "title": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19230",
+          "cats": "cs.LG;cs.CL;cs.SD"
+        },
         {
           "id": "2612.18324",
           "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
@@ -3076,15 +3148,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.14803",
           "cats": "cs.SD"
-        },
-        {
-          "id": "2612.14327",
-          "title": "A Transfer Learning Framework for Cross-Lingual Visual Speech Recognition with Script-Aware Transliteration",
-          "date": "2026-12-09",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.14327",
-          "cats": "cs.CV"
         }
       ]
     },
@@ -3093,19 +3156,19 @@
       "name_cn": "推荐与信息检索",
       "name_en": "Recommendation & Retrieval",
       "color": "#A23E48",
-      "count": 402,
-      "last30": 120,
-      "prev30": 149,
-      "last90": 402,
-      "share": 0.0168,
-      "growth": -0.195,
+      "count": 400,
+      "last30": 116,
+      "prev30": 150,
+      "last90": 400,
+      "share": 0.0167,
+      "growth": -0.227,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 83,
+        "2026-09": 80,
         "2026-10": 139,
         "2026-11": 136,
-        "2026-12": 44
+        "2026-12": 45
       },
       "venues": [
         [
@@ -3122,14 +3185,14 @@
         ],
         [
           "AAAI",
-          4
-        ],
-        [
-          "EMNLP",
-          3
+          5
         ],
         [
           "KDD",
+          2
+        ],
+        [
+          "EMNLP",
           2
         ],
         [
@@ -3152,7 +3215,7 @@
       "cats": [
         [
           "cs.IR",
-          243
+          244
         ],
         [
           "cs.AI",
@@ -3164,7 +3227,7 @@
         ],
         [
           "cs.CL",
-          25
+          22
         ],
         [
           "cs.CV",
@@ -3172,6 +3235,15 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19560",
+          "title": "SAFIB: Spectral Adaptive Fusion with Information Bottleneck for Incomplete Multimodal Recommendation",
+          "date": "2026-12-12",
+          "venue": "AAAI",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19560",
+          "cats": "cs.IR"
+        },
         {
           "id": "2612.18476",
           "title": "Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking",
@@ -3270,15 +3342,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.13427",
           "cats": "cs.IR;cs.LG;econ.EM"
-        },
-        {
-          "id": "2612.13269",
-          "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
-          "date": "2026-12-08",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.13269",
-          "cats": "cs.IR"
         }
       ]
     },
@@ -3287,19 +3350,19 @@
       "name_cn": "可解释性与机制分析",
       "name_en": "Interpretability & Mechanistic Analysis",
       "color": "#4A4E69",
-      "count": 383,
+      "count": 384,
       "last30": 119,
-      "prev30": 136,
-      "last90": 383,
+      "prev30": 128,
+      "last90": 384,
       "share": 0.016,
-      "growth": -0.125,
+      "growth": -0.07,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
         "2026-09": 67,
         "2026-10": 146,
         "2026-11": 125,
-        "2026-12": 45
+        "2026-12": 46
       },
       "venues": [
         [
@@ -3330,7 +3393,7 @@
         ],
         [
           "cs.CL",
-          97
+          98
         ],
         [
           "cs.AI",
@@ -3363,6 +3426,15 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.18756",
           "cats": "cs.AI"
+        },
+        {
+          "id": "2612.19410",
+          "title": "To Be or Not To Be: Mutually Exclusive Features in Language Models",
+          "date": "2026-12-11",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19410",
+          "cats": "cs.CL;cs.LG"
         },
         {
           "id": "2612.18889",
@@ -3444,15 +3516,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.13667",
           "cats": "cs.LG;cs.CL"
-        },
-        {
-          "id": "2612.13295",
-          "title": "Characterizing the Geometric and Temporal Organization of Emotion in Neural Representation Spaces",
-          "date": "2026-12-08",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.13295",
-          "cats": "cs.CL"
         }
       ]
     },
@@ -3461,19 +3524,19 @@
       "name_cn": "隐私、遗忘与联邦学习",
       "name_en": "Privacy, Unlearning & Federated Learning",
       "color": "#2F6690",
-      "count": 742,
-      "last30": 223,
-      "prev30": 258,
-      "last90": 742,
-      "share": 0.031,
-      "growth": -0.136,
+      "count": 737,
+      "last30": 218,
+      "prev30": 253,
+      "last90": 737,
+      "share": 0.0308,
+      "growth": -0.138,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 164,
+        "2026-09": 158,
         "2026-10": 270,
         "2026-11": 213,
-        "2026-12": 95
+        "2026-12": 96
       },
       "venues": [
         [
@@ -3516,7 +3579,7 @@
       "cats": [
         [
           "cs.LG",
-          365
+          362
         ],
         [
           "cs.CR",
@@ -3536,6 +3599,15 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19644",
+          "title": "VeriChain-FL: Decentralized federated learning via verifiable computation and consensus",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19644",
+          "cats": "cs.CR;cs.AI"
+        },
         {
           "id": "2612.19012",
           "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
@@ -3634,15 +3706,6 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.16679",
           "cats": "cs.CV"
-        },
-        {
-          "id": "2612.15974",
-          "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
-          "date": "2026-12-10",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.15974",
-          "cats": "cs.CR;cs.AI"
         }
       ]
     },
@@ -3652,18 +3715,18 @@
       "name_en": "AI for Mathematics & Formal Proof",
       "color": "#C77D2B",
       "count": 220,
-      "last30": 82,
-      "prev30": 80,
+      "last30": 80,
+      "prev30": 77,
       "last90": 220,
       "share": 0.0092,
-      "growth": 0.025,
+      "growth": 0.039,
       "monthly": {
         "2026-07": 0,
         "2026-08": 0,
-        "2026-09": 28,
+        "2026-09": 27,
         "2026-10": 81,
         "2026-11": 78,
-        "2026-12": 33
+        "2026-12": 34
       },
       "venues": [
         [
@@ -3710,6 +3773,15 @@
         ]
       ],
       "recent": [
+        {
+          "id": "2612.19713",
+          "title": "No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement",
+          "date": "2026-12-12",
+          "venue": "",
+          "venue_year": "",
+          "link": "https://arxiv.org/abs/2612.19713",
+          "cats": "cs.PL;cs.AI;cs.LO"
+        },
         {
           "id": "2612.18066",
           "title": "Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind",
@@ -3808,21 +3880,11 @@
           "venue_year": "",
           "link": "https://arxiv.org/abs/2612.13303",
           "cats": "cs.AI"
-        },
-        {
-          "id": "2612.14040",
-          "title": "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
-          "date": "2026-12-08",
-          "venue": "",
-          "venue_year": "",
-          "link": "https://arxiv.org/abs/2612.14040",
-          "cats": "cs.LO;cs.AI"
         }
       ]
     }
   ],
   "daily": {
-    "2026-09-13": 268,
     "2026-09-14": 545,
     "2026-09-15": 516,
     "2026-09-16": 537,
@@ -3906,31 +3968,32 @@
     "2026-12-03": 794,
     "2026-12-04": 646,
     "2026-12-05": 372,
-    "2026-12-06": 348,
-    "2026-12-07": 820,
-    "2026-12-08": 688,
-    "2026-12-09": 678,
-    "2026-12-10": 664,
-    "2026-12-11": 491
+    "2026-12-06": 355,
+    "2026-12-07": 826,
+    "2026-12-08": 698,
+    "2026-12-09": 687,
+    "2026-12-10": 676,
+    "2026-12-11": 595,
+    "2026-12-12": 105
   },
   "month_totals": {
-    "2026-09": 10807,
+    "2026-09": 10539,
     "2026-10": 17864,
     "2026-11": 15719,
-    "2026-12": 7139
+    "2026-12": 7392
   },
   "venue_totals": [
     [
       "NeurIPS",
-      918
+      919
     ],
     [
       "AAAI",
-      262
+      273
     ],
     [
       "EMNLP",
-      198
+      192
     ],
     [
       "ICLR",
@@ -3950,7 +4013,7 @@
     ],
     [
       "CIKM",
-      33
+      32
     ],
     [
       "ICML",
@@ -3965,11 +4028,11 @@
       24
     ],
     [
-      "SIGGRAPH",
-      24
+      "KDD",
+      23
     ],
     [
-      "KDD",
+      "SIGGRAPH",
       23
     ],
     [
@@ -3986,7 +4049,7 @@
     ],
     [
       "NAACL",
-      4
+      5
     ],
     [
       "TKDE",
@@ -4014,7 +4077,7 @@
       "ICML",
       "ACL",
       "TMLR",
-      "SIGGRAPH"
+      "KDD"
     ],
     "dirs": [
       "d02",
@@ -4031,7 +4094,7 @@
     "values": {
       "NeurIPS": {
         "d02": 78,
-        "d08": 68,
+        "d08": 69,
         "d04": 115,
         "d06": 114,
         "d10": 100,
@@ -4042,23 +4105,23 @@
         "d03": 25
       },
       "AAAI": {
-        "d02": 33,
+        "d02": 34,
         "d08": 23,
-        "d04": 40,
+        "d04": 41,
         "d06": 14,
-        "d10": 23,
+        "d10": 25,
         "d09": 14,
-        "d01": 8,
+        "d01": 9,
         "d07": 14,
-        "d05": 10,
+        "d05": 11,
         "d03": 14
       },
       "EMNLP": {
-        "d02": 37,
+        "d02": 36,
         "d08": 0,
-        "d04": 38,
+        "d04": 35,
         "d06": 1,
-        "d10": 20,
+        "d10": 19,
         "d09": 15,
         "d01": 22,
         "d07": 0,
@@ -4123,7 +4186,7 @@
         "d01": 0,
         "d07": 0,
         "d05": 0,
-        "d03": 1
+        "d03": 0
       },
       "ICML": {
         "d02": 3,
@@ -4161,16 +4224,16 @@
         "d05": 1,
         "d03": 1
       },
-      "SIGGRAPH": {
-        "d02": 0,
+      "KDD": {
+        "d02": 5,
         "d08": 1,
-        "d04": 1,
-        "d06": 5,
-        "d10": 3,
-        "d09": 0,
-        "d01": 0,
-        "d07": 12,
-        "d05": 2,
+        "d04": 2,
+        "d06": 0,
+        "d10": 1,
+        "d09": 1,
+        "d01": 1,
+        "d07": 0,
+        "d05": 0,
         "d03": 0
       }
     }

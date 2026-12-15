@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,069** |
-| 近 30 天 / 前 30 天 | 1,209 / 807 |
-| 环比 | **+50%** |
+| 近 90 天论文数 | **3,068** |
+| 近 30 天 / 前 30 天 | 1,206 / 772 |
+| 环比 | **+56%** |
 | 占全部论文 | 12.8% |
-| 月度分布 | 2026-09:646 · 2026-10:955 · 2026-11:967 · 2026-12:501 |
+| 月度分布 | 2026-09:633 · 2026-10:955 · 2026-11:967 · 2026-12:513 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 59.6% |
-| AAAI | 23 | 20.2% |
-| WWW | 9 | 7.9% |
+| NeurIPS | 69 | 60.0% |
+| AAAI | 23 | 20.0% |
+| WWW | 9 | 7.8% |
 | ECCV | 4 | 3.5% |
 | ICLR | 4 | 3.5% |
-| CVPR | 2 | 1.8% |
+| CVPR | 2 | 1.7% |
 | TPAMI | 1 | 0.9% |
 | TMLR | 1 | 0.9% |
 
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-12 | [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](https://arxiv.org/abs/2612.19715) | — |
+| 2026-12-12 | [Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation](https://arxiv.org/abs/2612.19612) | — |
+| 2026-12-12 | [KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees](https://arxiv.org/abs/2612.19717) | — |
+| 2026-12-11 | [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](https://arxiv.org/abs/2612.19314) | — |
 | 2026-12-11 | [A Generalist via Latent Actions for Real-World Robot Manipulation](https://arxiv.org/abs/2612.18079) | — |
 | 2026-12-11 | [Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference](https://arxiv.org/abs/2612.17963) | — |
 | 2026-12-11 | [MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models](https://arxiv.org/abs/2612.17896) | — |
 | 2026-12-11 | [Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies](https://arxiv.org/abs/2612.17870) | — |
-| 2026-12-11 | [Action-Conditioned Video World Model as a Generalist Robotic Data Platform](https://arxiv.org/abs/2612.18985) | — |
-| 2026-12-11 | [WorldTriage: Typed Evidence Repair for Multimodal World Models](https://arxiv.org/abs/2612.18338) | AAAI 2027 |
-| 2026-12-11 | [ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics](https://arxiv.org/abs/2612.18259) | — |
-| 2026-12-11 | [Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models](https://arxiv.org/abs/2612.18243) | — |
-| 2026-12-11 | [DashWorld: Benchmarking Visual World Modeling on Dashboards](https://arxiv.org/abs/2612.17885) | — |
-| 2026-12-11 | [VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory](https://arxiv.org/abs/2612.18131) | — |
-| 2026-12-11 | [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.19032) | — |
-| 2026-12-11 | [Sim-to-Real Policy Repair using Weight-Space Programming](https://arxiv.org/abs/2612.17806) | — |
+| 2026-12-11 | [MR-World: An Evidence Dynamics World Model for Active Multi-Task MRI Understanding](https://arxiv.org/abs/2612.19482) | — |
+| 2026-12-11 | [Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475) | — |
+| 2026-12-11 | [From Representation Learning to Reshaping Latent Geometry in World Models](https://arxiv.org/abs/2612.19374) | — |
+| 2026-12-11 | [Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models](https://arxiv.org/abs/2612.19224) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

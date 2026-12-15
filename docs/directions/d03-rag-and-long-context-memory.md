@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **886** |
-| 近 30 天 / 前 30 天 | 256 / 300 |
-| 环比 | **-15%** |
+| 近 90 天论文数 | **879** |
+| 近 30 天 / 前 30 天 | 251 / 291 |
+| 环比 | **-14%** |
 | 占全部论文 | 3.7% |
-| 月度分布 | 2026-09:203 · 2026-10:329 · 2026-11:242 · 2026-12:112 |
+| 月度分布 | 2026-09:195 · 2026-10:329 · 2026-11:242 · 2026-12:113 |
 
 ## 为什么现在热
 
@@ -93,6 +93,7 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-12 | [Do Neural Retrievers Struggle with Morphological Mismatch in Indonesian?](https://arxiv.org/abs/2612.19664) | — |
 | 2026-12-11 | [R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution](https://arxiv.org/abs/2612.18709) | — |
 | 2026-12-11 | [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](https://arxiv.org/abs/2612.18111) | — |
 | 2026-12-11 | [Recursive Dense Retrieval](https://arxiv.org/abs/2612.18472) | — |
@@ -104,7 +105,6 @@
 | 2026-12-10 | [Quantum Memory beyond Classical Bounds for Long-Context Language Models](https://arxiv.org/abs/2612.16703) | — |
 | 2026-12-10 | [MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning](https://arxiv.org/abs/2612.15968) | NeurIPS 2026 |
 | 2026-12-10 | [Can Coding Agents Build Search Engines?](https://arxiv.org/abs/2612.16984) | — |
-| 2026-12-10 | [The Knowledge-Context Protocol for Chemistry](https://arxiv.org/abs/2612.16751) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

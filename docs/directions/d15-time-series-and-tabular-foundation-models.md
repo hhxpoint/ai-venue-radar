@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **682** |
-| 近 30 天 / 前 30 天 | 213 / 210 |
-| 环比 | **+1%** |
+| 近 90 天论文数 | **685** |
+| 近 30 天 / 前 30 天 | 213 / 208 |
+| 环比 | **+2%** |
 | 占全部论文 | 2.9% |
-| 月度分布 | 2026-09:137 · 2026-10:248 · 2026-11:202 · 2026-12:95 |
+| 月度分布 | 2026-09:135 · 2026-10:248 · 2026-11:202 · 2026-12:100 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 28 | 51.9% |
-| AAAI | 13 | 24.1% |
-| KDD | 3 | 5.6% |
-| EMNLP | 3 | 5.6% |
-| TMLR | 2 | 3.7% |
-| ICML | 1 | 1.9% |
-| ACM MM | 1 | 1.9% |
-| TPAMI | 1 | 1.9% |
+| NeurIPS | 28 | 50.9% |
+| AAAI | 14 | 25.5% |
+| KDD | 3 | 5.5% |
+| EMNLP | 3 | 5.5% |
+| TMLR | 2 | 3.6% |
+| ICML | 1 | 1.8% |
+| ACM MM | 1 | 1.8% |
+| TPAMI | 1 | 1.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-12 | [Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection](https://arxiv.org/abs/2612.19737) | AAAI 2027 |
+| 2026-12-12 | [FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts](https://arxiv.org/abs/2612.19716) | — |
+| 2026-12-12 | [Prototype-Guided Representation Learning for Open-Set Graph-Level Anomaly Detection](https://arxiv.org/abs/2612.19630) | — |
 | 2026-12-11 | [Spectral Test-Time Adaptation for Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.18035) | — |
 | 2026-12-11 | [PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection](https://arxiv.org/abs/2612.18552) | — |
 | 2026-12-11 | [DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection](https://arxiv.org/abs/2612.18168) | — |
+| 2026-12-11 | [CELAD: Compositional Evaluation for Logical Anomaly Detection](https://arxiv.org/abs/2612.19309) | — |
 | 2026-12-11 | [CyPRESS: Efficient and Robust Anomaly Detection for Industrial Control Systems with Structurally Sparse Representations](https://arxiv.org/abs/2612.18867) | — |
 | 2026-12-11 | [FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection](https://arxiv.org/abs/2612.18093) | — |
 | 2026-12-10 | [SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching](https://arxiv.org/abs/2612.16613) | — |
 | 2026-12-10 | [Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.16943) | — |
 | 2026-12-10 | [SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring](https://arxiv.org/abs/2612.16459) | — |
-| 2026-12-10 | [GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection](https://arxiv.org/abs/2612.16458) | — |
-| 2026-12-10 | [When Can Pseudo Anomalies Replace Real Ones? The AnomSwap Benchmark for Visual Anomaly Detection and Localization](https://arxiv.org/abs/2612.16332) | — |
-| 2026-12-10 | [Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment](https://arxiv.org/abs/2612.16283) | AAAI |
-| 2026-12-09 | [ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.15218) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

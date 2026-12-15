@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **383** |
-| 近 30 天 / 前 30 天 | 119 / 136 |
-| 环比 | **-12%** |
+| 近 90 天论文数 | **384** |
+| 近 30 天 / 前 30 天 | 119 / 128 |
+| 环比 | **-7%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-09:67 · 2026-10:146 · 2026-11:125 · 2026-12:45 |
+| 月度分布 | 2026-09:67 · 2026-10:146 · 2026-11:125 · 2026-12:46 |
 
 ## 为什么现在热
 
@@ -89,6 +89,7 @@
 | --- | --- | --- |
 | 2026-12-11 | [A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability](https://arxiv.org/abs/2612.18644) | — |
 | 2026-12-11 | [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](https://arxiv.org/abs/2612.18756) | — |
+| 2026-12-11 | [To Be or Not To Be: Mutually Exclusive Features in Language Models](https://arxiv.org/abs/2612.19410) | — |
 | 2026-12-11 | [MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding](https://arxiv.org/abs/2612.18889) | — |
 | 2026-12-11 | [Token-Level Evidential Support Is Linearly Decodable from the Residual Stream](https://arxiv.org/abs/2612.18702) | — |
 | 2026-12-10 | [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.16837) | — |
@@ -98,7 +99,6 @@
 | 2026-12-09 | [Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects](https://arxiv.org/abs/2612.14333) | — |
 | 2026-12-08 | [LiTe: A Linear Probe Is Enough to Stop Latent Reasoning](https://arxiv.org/abs/2612.12575) | — |
 | 2026-12-08 | [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](https://arxiv.org/abs/2612.13667) | — |
-| 2026-12-08 | [Characterizing the Geometric and Temporal Organization of Emotion in Neural Representation Spaces](https://arxiv.org/abs/2612.13295) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

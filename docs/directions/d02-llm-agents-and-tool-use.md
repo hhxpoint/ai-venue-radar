@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,807** |
-| 近 30 天 / 前 30 天 | 1,165 / 1,278 |
-| 环比 | **-9%** |
+| 近 90 天论文数 | **3,802** |
+| 近 30 天 / 前 30 天 | 1,150 / 1,235 |
+| 环比 | **-7%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:806 · 2026-10:1445 · 2026-11:1088 · 2026-12:468 |
+| 月度分布 | 2026-09:786 · 2026-10:1445 · 2026-11:1088 · 2026-12:483 |
 
 ## 为什么现在热
 
@@ -25,8 +25,8 @@
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
 | NeurIPS | 78 | 42.6% |
-| EMNLP | 37 | 20.2% |
-| AAAI | 33 | 18.0% |
+| EMNLP | 36 | 19.7% |
+| AAAI | 34 | 18.6% |
 | ICLR | 9 | 4.9% |
 | ACL | 7 | 3.8% |
 | KDD | 5 | 2.7% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-12 | [Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions](https://arxiv.org/abs/2612.19624) | — |
+| 2026-12-12 | [DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills](https://arxiv.org/abs/2612.19550) | — |
+| 2026-12-12 | [Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments](https://arxiv.org/abs/2612.19732) | — |
+| 2026-12-12 | [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) | NAACL 2027 |
+| 2026-12-12 | [Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531) | — |
+| 2026-12-11 | [ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer](https://arxiv.org/abs/2612.19419) | — |
+| 2026-12-11 | [When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction](https://arxiv.org/abs/2612.19424) | — |
+| 2026-12-11 | [Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks](https://arxiv.org/abs/2612.19277) | AAAI |
+| 2026-12-11 | [Agentic AI for Automated Foundation Model Analysis in HEP](https://arxiv.org/abs/2612.19233) | — |
 | 2026-12-11 | [A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](https://arxiv.org/abs/2612.19026) | — |
 | 2026-12-11 | [Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges](https://arxiv.org/abs/2612.18928) | — |
 | 2026-12-11 | [Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation](https://arxiv.org/abs/2612.18837) | — |
-| 2026-12-11 | [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](https://arxiv.org/abs/2612.18668) | — |
-| 2026-12-11 | [Agentic Artificial Intelligence for Distributed Large Multimodal Models](https://arxiv.org/abs/2612.18534) | — |
-| 2026-12-11 | [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](https://arxiv.org/abs/2612.18401) | — |
-| 2026-12-11 | [How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents](https://arxiv.org/abs/2612.18321) | — |
-| 2026-12-11 | [TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation](https://arxiv.org/abs/2612.18284) | — |
-| 2026-12-11 | [CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information](https://arxiv.org/abs/2612.18226) | — |
-| 2026-12-11 | [CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks](https://arxiv.org/abs/2612.18192) | — |
-| 2026-12-11 | [CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://arxiv.org/abs/2612.18102) | — |
-| 2026-12-11 | [EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation](https://arxiv.org/abs/2612.18100) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,714** |
-| 近 30 天 / 前 30 天 | 515 / 537 |
-| 环比 | **-4%** |
-| 占全部论文 | 7.2% |
-| 月度分布 | 2026-09:387 · 2026-10:619 · 2026-11:486 · 2026-12:222 |
+| 近 90 天论文数 | **1,712** |
+| 近 30 天 / 前 30 天 | 510 / 521 |
+| 环比 | **-2%** |
+| 占全部论文 | 7.1% |
+| 月度分布 | 2026-09:377 · 2026-10:619 · 2026-11:486 · 2026-12:230 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 100 | 59.9% |
-| AAAI | 23 | 13.8% |
-| EMNLP | 20 | 12.0% |
+| NeurIPS | 100 | 59.5% |
+| AAAI | 25 | 14.9% |
+| EMNLP | 19 | 11.3% |
 | ICLR | 6 | 3.6% |
 | WWW | 4 | 2.4% |
 | ACM MM | 4 | 2.4% |
@@ -92,6 +92,8 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-12 | [Specializing Language Models for Cyber Threat Intelligence Synthesis via AI-Driven Preference Optimization](https://arxiv.org/abs/2612.19522) | — |
+| 2026-12-11 | [When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization](https://arxiv.org/abs/2612.19334) | AAAI 2027 |
 | 2026-12-11 | [Active Preference Learning Under Deployment Shift and Ties](https://arxiv.org/abs/2612.18466) | — |
 | 2026-12-11 | [VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training](https://arxiv.org/abs/2612.18832) | — |
 | 2026-12-11 | [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027) | — |
@@ -99,11 +101,9 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 | 2026-12-11 | [ReVARE: Scale-Routed Concept Erasure via Residual Alignment in Visual Autoregressive Models](https://arxiv.org/abs/2612.18026) | AAAI 2027 |
 | 2026-12-11 | [Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates](https://arxiv.org/abs/2612.17949) | — |
 | 2026-12-11 | [Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955) | — |
+| 2026-12-11 | [Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228) | — |
 | 2026-12-11 | [MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations](https://arxiv.org/abs/2612.18013) | — |
-| 2026-12-11 | [Missing Modality Is Not Vital: Bidirectional Shared-Coordinate Imputation for Robust RGB-IR Detection](https://arxiv.org/abs/2612.18659) | AAAI 2027 |
-| 2026-12-11 | [Edge-based Pose Optimization for 3D Foundation Models Revisited](https://arxiv.org/abs/2612.18375) | — |
-| 2026-12-11 | [Multi-Candidate Verbalization as a Reactive Measurement Instrument: Taxonomy, Reconciliation, and Bounds under Homogenization and Knowledge Collapse](https://arxiv.org/abs/2612.18153) | — |
-| 2026-12-11 | [Self-Awareness in Frontier Language Models](https://arxiv.org/abs/2612.18003) | — |
+| 2026-12-11 | [Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences](https://arxiv.org/abs/2612.19448) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

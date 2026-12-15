@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **939** |
-| 近 30 天 / 前 30 天 | 416 / 237 |
-| 环比 | **+76%** |
+| 近 90 天论文数 | **942** |
+| 近 30 天 / 前 30 天 | 415 / 226 |
+| 环比 | **+84%** |
 | 占全部论文 | 3.9% |
-| 月度分布 | 2026-09:156 · 2026-10:287 · 2026-11:325 · 2026-12:171 |
+| 月度分布 | 2026-09:154 · 2026-10:287 · 2026-11:325 · 2026-12:176 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 44 | 59.5% |
-| AAAI | 10 | 13.5% |
-| ACM MM | 7 | 9.5% |
-| WWW | 6 | 8.1% |
+| NeurIPS | 44 | 58.7% |
+| AAAI | 11 | 14.7% |
+| ACM MM | 7 | 9.3% |
+| WWW | 6 | 8.0% |
 | SIGGRAPH | 2 | 2.7% |
 | ECCV | 2 | 2.7% |
-| ICLR | 1 | 1.4% |
-| TMLR | 1 | 1.4% |
+| ICLR | 1 | 1.3% |
+| TMLR | 1 | 1.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,6 +91,10 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-12 | [LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting](https://arxiv.org/abs/2612.19636) | — |
+| 2026-12-12 | [CapKV: Caption-Indexed Sparse Visual KV Memory for Streaming Video Understanding](https://arxiv.org/abs/2612.19683) | — |
+| 2026-12-12 | [Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs](https://arxiv.org/abs/2612.19674) | — |
+| 2026-12-12 | [Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding](https://arxiv.org/abs/2612.19628) | AAAI 2027 |
 | 2026-12-11 | [DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation](https://arxiv.org/abs/2612.18615) | — |
 | 2026-12-11 | [ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation](https://arxiv.org/abs/2612.18421) | — |
 | 2026-12-11 | [From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars](https://arxiv.org/abs/2612.18661) | — |
@@ -99,10 +103,6 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 | 2026-12-10 | [Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance](https://arxiv.org/abs/2612.16660) | — |
 | 2026-12-10 | [WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors](https://arxiv.org/abs/2612.16406) | — |
 | 2026-12-10 | [Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion](https://arxiv.org/abs/2612.16349) | — |
-| 2026-12-10 | [EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices](https://arxiv.org/abs/2612.17232) | — |
-| 2026-12-10 | [SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering](https://arxiv.org/abs/2612.17180) | AAAI 2027 |
-| 2026-12-10 | [MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding](https://arxiv.org/abs/2612.16963) | — |
-| 2026-12-10 | [Prefix-Aligned Self-Training for Streaming Video Question Answering](https://arxiv.org/abs/2612.16794) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **566** |
-| 近 30 天 / 前 30 天 | 190 / 171 |
-| 环比 | **+11%** |
+| 近 90 天论文数 | **570** |
+| 近 30 天 / 前 30 天 | 193 / 163 |
+| 环比 | **+18%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:109 · 2026-10:222 · 2026-11:158 · 2026-12:77 |
+| 月度分布 | 2026-09:106 · 2026-10:222 · 2026-11:158 · 2026-12:84 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 20 | 47.6% |
-| EMNLP | 7 | 16.7% |
-| ICML | 4 | 9.5% |
-| ACM MM | 3 | 7.1% |
-| AAAI | 2 | 4.8% |
-| ACL | 2 | 4.8% |
-| NAACL | 1 | 2.4% |
-| CVPR | 1 | 2.4% |
+| NeurIPS | 20 | 46.5% |
+| EMNLP | 7 | 16.3% |
+| ICML | 4 | 9.3% |
+| AAAI | 3 | 7.0% |
+| ACM MM | 3 | 7.0% |
+| ACL | 2 | 4.7% |
+| NAACL | 1 | 2.3% |
+| CVPR | 1 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-12 | [The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks](https://arxiv.org/abs/2612.19734) | — |
+| 2026-12-11 | [SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)](https://arxiv.org/abs/2612.19281) | — |
 | 2026-12-11 | [Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models](https://arxiv.org/abs/2612.18001) | — |
 | 2026-12-11 | [Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models](https://arxiv.org/abs/2612.18672) | — |
+| 2026-12-11 | [Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](https://arxiv.org/abs/2612.19294) | — |
+| 2026-12-11 | [Transferable Adversarial Attacks via Evidence-Augmented Gradient Construction](https://arxiv.org/abs/2612.19225) | AAAI |
 | 2026-12-11 | [No Words Needed: Automated Semantic Prompt Injection via Text-Free Images](https://arxiv.org/abs/2612.18611) | — |
 | 2026-12-11 | [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](https://arxiv.org/abs/2612.17952) | — |
+| 2026-12-11 | [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](https://arxiv.org/abs/2612.19414) | — |
 | 2026-12-11 | [Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals](https://arxiv.org/abs/2612.18514) | — |
 | 2026-12-11 | [ResGate: A Category Firewall for Selectively Serving Abliterated Language Models](https://arxiv.org/abs/2612.18498) | — |
 | 2026-12-11 | [ADMIT: Support-Gated Memory-Write Admission for Document QA Agents](https://arxiv.org/abs/2612.18217) | NeurIPS 2026 |
-| 2026-12-10 | [DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331) | — |
-| 2026-12-10 | [ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models](https://arxiv.org/abs/2612.16481) | — |
-| 2026-12-10 | [How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study](https://arxiv.org/abs/2612.17736) | — |
-| 2026-12-10 | [When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate](https://arxiv.org/abs/2612.17122) | — |
-| 2026-12-09 | [GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense](https://arxiv.org/abs/2612.14611) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

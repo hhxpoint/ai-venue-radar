@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,840** |
-| 近 30 天 / 前 30 天 | 658 / 538 |
-| 环比 | **+22%** |
+| 近 90 天论文数 | **1,843** |
+| 近 30 天 / 前 30 天 | 655 / 518 |
+| 环比 | **+26%** |
 | 占全部论文 | 7.7% |
-| 月度分布 | 2026-09:341 · 2026-10:661 · 2026-11:574 · 2026-12:264 |
+| 月度分布 | 2026-09:334 · 2026-10:661 · 2026-11:574 · 2026-12:274 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-12 | [Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation](https://arxiv.org/abs/2612.19711) | — |
+| 2026-12-12 | [DuoCache: Sparse Evaluation Grid Caching for Accelerating Diffusion Models](https://arxiv.org/abs/2612.19733) | — |
+| 2026-12-12 | [Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size](https://arxiv.org/abs/2612.19554) | — |
+| 2026-12-12 | [Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators](https://arxiv.org/abs/2612.19719) | — |
+| 2026-12-11 | [Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription](https://arxiv.org/abs/2612.19422) | — |
+| 2026-12-11 | [Gradient-Descent Based Convergence, Error Analysis, and Sampling Guarantees for Flow Matching in Deep ReLU Networks](https://arxiv.org/abs/2612.19301) | — |
 | 2026-12-11 | [There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching](https://arxiv.org/abs/2612.18933) | — |
 | 2026-12-11 | [A diffusion model based on quantum-channel corruption: Application to oral cancer images](https://arxiv.org/abs/2612.18757) | — |
 | 2026-12-11 | [Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](https://arxiv.org/abs/2612.18943) | — |
 | 2026-12-11 | [FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels](https://arxiv.org/abs/2612.18687) | — |
 | 2026-12-11 | [Autonomous Inference-Time Scaling for Multimodal Models](https://arxiv.org/abs/2612.18686) | — |
 | 2026-12-11 | [Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing](https://arxiv.org/abs/2612.18495) | — |
-| 2026-12-11 | [DASH: Drifting Across SE(3) in a Single sHot](https://arxiv.org/abs/2612.18276) | — |
-| 2026-12-11 | [EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030) | — |
-| 2026-12-11 | [L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse](https://arxiv.org/abs/2612.18998) | — |
-| 2026-12-11 | [Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting](https://arxiv.org/abs/2612.18959) | JMLR |
-| 2026-12-11 | [Kernel Dispersing Diffusion Sampling](https://arxiv.org/abs/2612.18414) | — |
-| 2026-12-11 | [WorldMemory: Unifying Recall and Prediction in World Action Models](https://arxiv.org/abs/2612.18403) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,012** |
-| 近 30 天 / 前 30 天 | 403 / 278 |
-| 环比 | **+45%** |
+| 近 90 天论文数 | **1,011** |
+| 近 30 天 / 前 30 天 | 395 / 275 |
+| 环比 | **+44%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:201 · 2026-10:302 · 2026-11:315 · 2026-12:194 |
+| 月度分布 | 2026-09:199 · 2026-10:302 · 2026-11:315 · 2026-12:195 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 52 | 55.3% |
-| AAAI | 14 | 14.9% |
-| SIGGRAPH | 12 | 12.8% |
-| ECCV | 5 | 5.3% |
+| NeurIPS | 52 | 55.9% |
+| AAAI | 14 | 15.1% |
+| SIGGRAPH | 11 | 11.8% |
+| ECCV | 5 | 5.4% |
 | ACM MM | 3 | 3.2% |
 | WWW | 3 | 3.2% |
 | CVPR | 2 | 2.1% |
@@ -101,9 +101,9 @@
 | 2026-12-11 | [Photometric Stereo Prior Boosted Sparse Multi-View Stereo](https://arxiv.org/abs/2612.18683) | — |
 | 2026-12-11 | [Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework](https://arxiv.org/abs/2612.18392) | — |
 | 2026-12-11 | [Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction](https://arxiv.org/abs/2612.17945) | — |
+| 2026-12-11 | [VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization](https://arxiv.org/abs/2612.19402) | — |
 | 2026-12-11 | [Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification](https://arxiv.org/abs/2612.17922) | — |
 | 2026-12-10 | [TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video](https://arxiv.org/abs/2612.16838) | — |
-| 2026-12-10 | [MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing](https://arxiv.org/abs/2612.16948) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
