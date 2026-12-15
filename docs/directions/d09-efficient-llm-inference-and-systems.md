@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,447** |
-| 近 30 天 / 前 30 天 | 468 / 440 |
-| 环比 | **+6%** |
+| 近 90 天论文数 | **1,445** |
+| 近 30 天 / 前 30 天 | 483 / 407 |
+| 环比 | **+19%** |
 | 占全部论文 | 6.0% |
-| 月度分布 | 2026-09:294 · 2026-10:506 · 2026-11:435 · 2026-12:212 |
+| 月度分布 | 2026-09:265 · 2026-10:506 · 2026-11:435 · 2026-12:239 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 41 | 47.1% |
-| EMNLP | 15 | 17.2% |
-| AAAI | 14 | 16.1% |
+| NeurIPS | 41 | 46.6% |
+| AAAI | 15 | 17.0% |
+| EMNLP | 14 | 15.9% |
 | ICLR | 7 | 8.0% |
+| KDD | 2 | 2.3% |
 | ICML | 2 | 2.3% |
 | ACL | 2 | 2.3% |
 | WWW | 2 | 2.3% |
-| ECCV | 2 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV](https://arxiv.org/abs/2612.19709) | — |
-| 2026-12-12 | [Hard Cases Need More Experts: Boundary-Aware MoE for Action Quality Assessment](https://arxiv.org/abs/2612.19629) | — |
-| 2026-12-12 | [A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents](https://arxiv.org/abs/2612.19731) | — |
-| 2026-12-12 | [Nex N3-266B-Base Technical Report: Scaling Human Supervision to the Full Pre-training Corpus](https://arxiv.org/abs/2612.19608) | — |
-| 2026-12-11 | [DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models](https://arxiv.org/abs/2612.18252) | AAAI |
-| 2026-12-11 | [LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models](https://arxiv.org/abs/2612.19204) | — |
-| 2026-12-11 | [PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding](https://arxiv.org/abs/2612.18073) | — |
-| 2026-12-11 | [Energy-Efficient Inference of Multi-Model Workloads on Mixed-Precision Accelerator Systems](https://arxiv.org/abs/2612.18162) | — |
-| 2026-12-11 | [TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection](https://arxiv.org/abs/2612.18394) | — |
-| 2026-12-11 | [Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression](https://arxiv.org/abs/2612.18227) | — |
-| 2026-12-11 | [Coherent Parallel Drafting for Speculative Decoding in Looped Language Models](https://arxiv.org/abs/2612.19421) | — |
-| 2026-12-11 | [Consolidating Specialized Drafters for Multi-Domain Speculative Decoding](https://arxiv.org/abs/2612.19412) | — |
+| 2026-12-14 | [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](https://arxiv.org/abs/2612.22688) | — |
+| 2026-12-14 | [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](https://arxiv.org/abs/2612.22714) | AAAI 2027 |
+| 2026-12-14 | [Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving](https://arxiv.org/abs/2612.22271) | — |
+| 2026-12-14 | [Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits](https://arxiv.org/abs/2612.21735) | — |
+| 2026-12-14 | [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](https://arxiv.org/abs/2612.22935) | — |
+| 2026-12-14 | [AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems](https://arxiv.org/abs/2612.22073) | — |
+| 2026-12-14 | [WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding](https://arxiv.org/abs/2612.21876) | — |
+| 2026-12-14 | [Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference](https://arxiv.org/abs/2612.21969) | — |
+| 2026-12-14 | [Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses](https://arxiv.org/abs/2612.21769) | — |
+| 2026-12-14 | [M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models](https://arxiv.org/abs/2612.21671) | — |
+| 2026-12-14 | [Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization](https://arxiv.org/abs/2612.21533) | — |
+| 2026-12-14 | [VLE-Quant: Accurate Quantization of Vision-Language Encoders via Diversity-Aware Calibration and Representation Preservation](https://arxiv.org/abs/2612.21345) | KDD 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

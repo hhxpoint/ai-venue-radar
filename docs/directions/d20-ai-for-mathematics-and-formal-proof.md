@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **220** |
-| 近 30 天 / 前 30 天 | 80 / 77 |
-| 环比 | **+4%** |
+| 近 90 天论文数 | **222** |
+| 近 30 天 / 前 30 天 | 84 / 70 |
+| 环比 | **+20%** |
 | 占全部论文 | 0.9% |
-| 月度分布 | 2026-09:27 · 2026-10:81 · 2026-11:78 · 2026-12:34 |
+| 月度分布 | 2026-09:24 · 2026-10:81 · 2026-11:78 · 2026-12:39 |
 
 ## 为什么现在热
 
@@ -87,18 +87,18 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-14 | [From general-purpose software to laboratory-specific methods: coding-agent-assisted animal tracking](https://arxiv.org/abs/2612.21387) | — |
+| 2026-12-13 | [Continuous Formal Verification of Control Planes in Reinforcement Learning Systems](https://arxiv.org/abs/2612.20562) | — |
+| 2026-12-13 | [Neural Certificate Distillation](https://arxiv.org/abs/2612.21096) | — |
+| 2026-12-12 | [AI Agent Governance with Formal Verification](https://arxiv.org/abs/2612.19882) | — |
 | 2026-12-12 | [No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement](https://arxiv.org/abs/2612.19713) | — |
+| 2026-12-12 | [The Problem Is the Problem: REDUCE to Easier Representations for LLM Reasoning](https://arxiv.org/abs/2612.20119) | — |
 | 2026-12-11 | [Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind](https://arxiv.org/abs/2612.18066) | — |
 | 2026-12-10 | [LeanNTBench: A Lean 4 Benchmark of Textbook and Monograph Number Theory](https://arxiv.org/abs/2612.16713) | — |
 | 2026-12-10 | [RF-Keypoint: Continuous Density for Efficient Pose Estimation](https://arxiv.org/abs/2612.15952) | — |
 | 2026-12-09 | [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168) | — |
 | 2026-12-09 | [Diffo: Differential Auditing of Formalizations of Code](https://arxiv.org/abs/2612.15219) | — |
 | 2026-12-09 | [LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4](https://arxiv.org/abs/2612.15324) | — |
-| 2026-12-09 | [Proof or Hack? Hacks are Contagious, Intelligence is Less So](https://arxiv.org/abs/2612.15466) | — |
-| 2026-12-09 | [HyperLean: Beyond Isolated Proofs via Multi-Corpus Proof Hypergraphs](https://arxiv.org/abs/2612.15368) | — |
-| 2026-12-09 | [Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild](https://arxiv.org/abs/2612.14408) | — |
-| 2026-12-09 | [Four-Boundary Assurance for Authorization Compilation Across Data Platforms](https://arxiv.org/abs/2612.14398) | — |
-| 2026-12-08 | [Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis](https://arxiv.org/abs/2612.13303) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

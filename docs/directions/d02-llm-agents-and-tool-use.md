@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,802** |
-| 近 30 天 / 前 30 天 | 1,150 / 1,235 |
-| 环比 | **-7%** |
+| 近 90 天论文数 | **3,818** |
+| 近 30 天 / 前 30 天 | 1,175 / 1,130 |
+| 环比 | **+4%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:786 · 2026-10:1445 · 2026-11:1088 · 2026-12:483 |
+| 月度分布 | 2026-09:723 · 2026-10:1445 · 2026-11:1088 · 2026-12:562 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 78 | 42.6% |
-| EMNLP | 36 | 19.7% |
-| AAAI | 34 | 18.6% |
-| ICLR | 9 | 4.9% |
-| ACL | 7 | 3.8% |
+| NeurIPS | 79 | 42.0% |
+| AAAI | 41 | 21.8% |
+| EMNLP | 34 | 18.1% |
+| ICLR | 8 | 4.3% |
+| ACL | 7 | 3.7% |
+| WWW | 5 | 2.7% |
 | KDD | 5 | 2.7% |
-| WWW | 4 | 2.2% |
-| ACM MM | 4 | 2.2% |
+| ACM MM | 4 | 2.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions](https://arxiv.org/abs/2612.19624) | — |
-| 2026-12-12 | [DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills](https://arxiv.org/abs/2612.19550) | — |
-| 2026-12-12 | [Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments](https://arxiv.org/abs/2612.19732) | — |
-| 2026-12-12 | [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) | NAACL 2027 |
-| 2026-12-12 | [Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531) | — |
-| 2026-12-11 | [ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer](https://arxiv.org/abs/2612.19419) | — |
-| 2026-12-11 | [When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction](https://arxiv.org/abs/2612.19424) | — |
-| 2026-12-11 | [Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks](https://arxiv.org/abs/2612.19277) | AAAI |
-| 2026-12-11 | [Agentic AI for Automated Foundation Model Analysis in HEP](https://arxiv.org/abs/2612.19233) | — |
-| 2026-12-11 | [A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](https://arxiv.org/abs/2612.19026) | — |
-| 2026-12-11 | [Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges](https://arxiv.org/abs/2612.18928) | — |
-| 2026-12-11 | [Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation](https://arxiv.org/abs/2612.18837) | — |
+| 2026-12-14 | [Slurmtainer: Safer Agentic Supercomputer Use in Userland](https://arxiv.org/abs/2612.21776) | — |
+| 2026-12-14 | [Agentic-DocVQA: From Tool Use to Reliable and Evidence-Grounded DocVQA](https://arxiv.org/abs/2612.21446) | — |
+| 2026-12-14 | [Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](https://arxiv.org/abs/2612.21492) | AAAI |
+| 2026-12-14 | [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](https://arxiv.org/abs/2612.21580) | AAAI 2027 |
+| 2026-12-14 | [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959) | — |
+| 2026-12-14 | [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951) | — |
+| 2026-12-14 | [Reins: Agentic Autonomous Driving](https://arxiv.org/abs/2612.22840) | — |
+| 2026-12-14 | [ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](https://arxiv.org/abs/2612.22756) | — |
+| 2026-12-14 | [Agentic Controller Design from Quantitative and Natural-Language Feedback](https://arxiv.org/abs/2612.22550) | — |
+| 2026-12-14 | [Predict, Reconcile, Direct: Three Skills for Digital-Twin Enabled Agentic 6G Base Stations](https://arxiv.org/abs/2612.22426) | — |
+| 2026-12-14 | [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396) | — |
+| 2026-12-14 | [A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase](https://arxiv.org/abs/2612.22059) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

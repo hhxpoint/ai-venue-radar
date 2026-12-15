@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,068** |
-| 近 30 天 / 前 30 天 | 1,206 / 772 |
-| 环比 | **+56%** |
-| 占全部论文 | 12.8% |
-| 月度分布 | 2026-09:633 · 2026-10:955 · 2026-11:967 · 2026-12:513 |
+| 近 90 天论文数 | **3,104** |
+| 近 30 天 / 前 30 天 | 1,262 / 714 |
+| 环比 | **+77%** |
+| 占全部论文 | 12.9% |
+| 月度分布 | 2026-09:583 · 2026-10:955 · 2026-11:967 · 2026-12:599 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 69 | 60.0% |
-| AAAI | 23 | 20.0% |
-| WWW | 9 | 7.8% |
-| ECCV | 4 | 3.5% |
-| ICLR | 4 | 3.5% |
+| NeurIPS | 69 | 57.5% |
+| AAAI | 28 | 23.3% |
+| WWW | 9 | 7.5% |
+| ECCV | 4 | 3.3% |
+| ICLR | 4 | 3.3% |
 | CVPR | 2 | 1.7% |
-| TPAMI | 1 | 0.9% |
-| TMLR | 1 | 0.9% |
+| TPAMI | 1 | 0.8% |
+| TMLR | 1 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](https://arxiv.org/abs/2612.19715) | — |
-| 2026-12-12 | [Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation](https://arxiv.org/abs/2612.19612) | — |
-| 2026-12-12 | [KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees](https://arxiv.org/abs/2612.19717) | — |
-| 2026-12-11 | [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](https://arxiv.org/abs/2612.19314) | — |
-| 2026-12-11 | [A Generalist via Latent Actions for Real-World Robot Manipulation](https://arxiv.org/abs/2612.18079) | — |
-| 2026-12-11 | [Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference](https://arxiv.org/abs/2612.17963) | — |
-| 2026-12-11 | [MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models](https://arxiv.org/abs/2612.17896) | — |
-| 2026-12-11 | [Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies](https://arxiv.org/abs/2612.17870) | — |
-| 2026-12-11 | [MR-World: An Evidence Dynamics World Model for Active Multi-Task MRI Understanding](https://arxiv.org/abs/2612.19482) | — |
-| 2026-12-11 | [Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475) | — |
-| 2026-12-11 | [From Representation Learning to Reshaping Latent Geometry in World Models](https://arxiv.org/abs/2612.19374) | — |
-| 2026-12-11 | [Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models](https://arxiv.org/abs/2612.19224) | — |
+| 2026-12-14 | [Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation](https://arxiv.org/abs/2612.22290) | — |
+| 2026-12-14 | [ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting](https://arxiv.org/abs/2612.22931) | — |
+| 2026-12-14 | [InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930) | — |
+| 2026-12-14 | [Collective Robot Learning through Shared Motor Experience](https://arxiv.org/abs/2612.22644) | — |
+| 2026-12-14 | [Antaedon - React Like a Human, Act One Step at a Time - From Next-Token Prediction to Closed-Loop Robot Manipulation](https://arxiv.org/abs/2612.21894) | — |
+| 2026-12-14 | [CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2612.22363) | — |
+| 2026-12-14 | [KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer](https://arxiv.org/abs/2612.22208) | — |
+| 2026-12-14 | [Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System](https://arxiv.org/abs/2612.22178) | — |
+| 2026-12-14 | [Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training](https://arxiv.org/abs/2612.22083) | — |
+| 2026-12-14 | [GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies](https://arxiv.org/abs/2612.21757) | — |
+| 2026-12-14 | [ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models](https://arxiv.org/abs/2612.21677) | — |
+| 2026-12-14 | [CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models](https://arxiv.org/abs/2612.21666) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

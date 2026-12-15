@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **879** |
-| 近 30 天 / 前 30 天 | 251 / 291 |
-| 环比 | **-14%** |
-| 占全部论文 | 3.7% |
-| 月度分布 | 2026-09:195 · 2026-10:329 · 2026-11:242 · 2026-12:113 |
+| 近 90 天论文数 | **871** |
+| 近 30 天 / 前 30 天 | 260 / 274 |
+| 环比 | **-5%** |
+| 占全部论文 | 3.6% |
+| 月度分布 | 2026-09:172 · 2026-10:329 · 2026-11:242 · 2026-12:128 |
 
 ## 为什么现在热
 
@@ -25,13 +25,13 @@
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
 | NeurIPS | 25 | 34.2% |
-| EMNLP | 23 | 31.5% |
-| AAAI | 14 | 19.2% |
+| EMNLP | 22 | 30.1% |
+| AAAI | 15 | 20.5% |
 | ACL | 3 | 4.1% |
 | ICML | 2 | 2.7% |
 | SIGIR | 2 | 2.7% |
+| KDD | 1 | 1.4% |
 | WWW | 1 | 1.4% |
-| TKDE | 1 | 1.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -93,18 +93,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Do Neural Retrievers Struggle with Morphological Mismatch in Indonesian?](https://arxiv.org/abs/2612.19664) | — |
-| 2026-12-11 | [R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution](https://arxiv.org/abs/2612.18709) | — |
-| 2026-12-11 | [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](https://arxiv.org/abs/2612.18111) | — |
-| 2026-12-11 | [Recursive Dense Retrieval](https://arxiv.org/abs/2612.18472) | — |
-| 2026-12-11 | [Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers](https://arxiv.org/abs/2612.18764) | — |
-| 2026-12-10 | [Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments](https://arxiv.org/abs/2612.17109) | — |
-| 2026-12-10 | [Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models](https://arxiv.org/abs/2612.16462) | — |
-| 2026-12-10 | [A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing](https://arxiv.org/abs/2612.16054) | — |
-| 2026-12-10 | [Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models](https://arxiv.org/abs/2612.17084) | — |
-| 2026-12-10 | [Quantum Memory beyond Classical Bounds for Long-Context Language Models](https://arxiv.org/abs/2612.16703) | — |
-| 2026-12-10 | [MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning](https://arxiv.org/abs/2612.15968) | NeurIPS 2026 |
-| 2026-12-10 | [Can Coding Agents Build Search Engines?](https://arxiv.org/abs/2612.16984) | — |
+| 2026-12-14 | [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets](https://arxiv.org/abs/2612.22023) | — |
+| 2026-12-14 | [Functional Evidence Routing for Retrieval-Augmented Open-Vocabulary Segmentation](https://arxiv.org/abs/2612.21705) | AAAI 2027 |
+| 2026-12-14 | [ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education](https://arxiv.org/abs/2612.21374) | — |
+| 2026-12-14 | [Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference](https://arxiv.org/abs/2612.21620) | — |
+| 2026-12-14 | [Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding](https://arxiv.org/abs/2612.21489) | — |
+| 2026-12-14 | [QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance](https://arxiv.org/abs/2612.22469) | — |
+| 2026-12-14 | [Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid](https://arxiv.org/abs/2612.22184) | — |
+| 2026-12-14 | [Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding](https://arxiv.org/abs/2612.21852) | KDD 2027 |
+| 2026-12-13 | [Policy-Gated Verifiable Inference for GraphRAG](https://arxiv.org/abs/2612.20492) | — |
+| 2026-12-13 | [ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant](https://arxiv.org/abs/2612.20534) | — |
+| 2026-12-13 | [Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling](https://arxiv.org/abs/2612.20844) | — |
+| 2026-12-13 | [Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs](https://arxiv.org/abs/2612.20573) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

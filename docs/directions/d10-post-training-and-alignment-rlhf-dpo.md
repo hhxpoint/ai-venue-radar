@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,712** |
-| 近 30 天 / 前 30 天 | 510 / 521 |
-| 环比 | **-2%** |
+| 近 90 天论文数 | **1,704** |
+| 近 30 天 / 前 30 天 | 525 / 483 |
+| 环比 | **+9%** |
 | 占全部论文 | 7.1% |
-| 月度分布 | 2026-09:377 · 2026-10:619 · 2026-11:486 · 2026-12:230 |
+| 月度分布 | 2026-09:333 · 2026-10:619 · 2026-11:486 · 2026-12:266 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 100 | 59.5% |
-| AAAI | 25 | 14.9% |
-| EMNLP | 19 | 11.3% |
-| ICLR | 6 | 3.6% |
-| WWW | 4 | 2.4% |
-| ACM MM | 4 | 2.4% |
-| SIGGRAPH | 3 | 1.8% |
-| CVPR | 3 | 1.8% |
+| NeurIPS | 100 | 58.1% |
+| AAAI | 31 | 18.0% |
+| EMNLP | 18 | 10.5% |
+| ICLR | 6 | 3.5% |
+| WWW | 4 | 2.3% |
+| ACM MM | 4 | 2.3% |
+| CVPR | 3 | 1.7% |
+| ACL | 2 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Specializing Language Models for Cyber Threat Intelligence Synthesis via AI-Driven Preference Optimization](https://arxiv.org/abs/2612.19522) | — |
-| 2026-12-11 | [When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization](https://arxiv.org/abs/2612.19334) | AAAI 2027 |
-| 2026-12-11 | [Active Preference Learning Under Deployment Shift and Ties](https://arxiv.org/abs/2612.18466) | — |
-| 2026-12-11 | [VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training](https://arxiv.org/abs/2612.18832) | — |
-| 2026-12-11 | [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027) | — |
-| 2026-12-11 | [Quantitative Competency Referential Alignment for Curriculum-Labor Market Analysis](https://arxiv.org/abs/2612.18201) | — |
-| 2026-12-11 | [ReVARE: Scale-Routed Concept Erasure via Residual Alignment in Visual Autoregressive Models](https://arxiv.org/abs/2612.18026) | AAAI 2027 |
-| 2026-12-11 | [Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates](https://arxiv.org/abs/2612.17949) | — |
-| 2026-12-11 | [Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955) | — |
-| 2026-12-11 | [Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228) | — |
-| 2026-12-11 | [MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations](https://arxiv.org/abs/2612.18013) | — |
-| 2026-12-11 | [Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences](https://arxiv.org/abs/2612.19448) | — |
+| 2026-12-14 | [No Forgetting to Recover: A Calibration Battery Dissolves the Apparent Training Dynamics of Iterating Judge-Label DPO](https://arxiv.org/abs/2612.22409) | — |
+| 2026-12-14 | [Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation](https://arxiv.org/abs/2612.22726) | AAAI 2027 |
+| 2026-12-14 | [Preference Alignment for Probabilistic Forecasts: The Decision Rule Matters More Than the Objective](https://arxiv.org/abs/2612.22554) | — |
+| 2026-12-14 | [Physics-Guided Spatiotemporal Dynamics and Representation Alignment for Interpretable Airport Delay Prediction in Open Aviation Networks](https://arxiv.org/abs/2612.22395) | — |
+| 2026-12-14 | [Learning What to Remember: Generative Memory Alignment via Downstream Verifiable Rewards](https://arxiv.org/abs/2612.21862) | — |
+| 2026-12-14 | [Personalized Visual Representation Alignment for Generative Multimodal Recommendation](https://arxiv.org/abs/2612.21787) | — |
+| 2026-12-14 | [Hypothesis Misalignment in ML Data-Use Auditing: When Statistical Guarantees Fail to Control False Accusations](https://arxiv.org/abs/2612.21343) | — |
+| 2026-12-14 | [LUA: Functional Alignment of Large Code Models with Streaming Unit Tests](https://arxiv.org/abs/2612.21273) | — |
+| 2026-12-14 | [Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks](https://arxiv.org/abs/2612.22822) | — |
+| 2026-12-14 | [FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search](https://arxiv.org/abs/2612.22932) | AAAI |
+| 2026-12-14 | [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](https://arxiv.org/abs/2612.22658) | — |
+| 2026-12-14 | [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](https://arxiv.org/abs/2612.22462) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

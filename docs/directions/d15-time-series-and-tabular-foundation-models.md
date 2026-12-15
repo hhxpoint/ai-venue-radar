@@ -9,10 +9,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 近 90 天论文数 | **685** |
-| 近 30 天 / 前 30 天 | 213 / 208 |
-| 环比 | **+2%** |
+| 近 30 天 / 前 30 天 | 214 / 202 |
+| 环比 | **+6%** |
 | 占全部论文 | 2.9% |
-| 月度分布 | 2026-09:135 · 2026-10:248 · 2026-11:202 · 2026-12:100 |
+| 月度分布 | 2026-09:125 · 2026-10:248 · 2026-11:202 · 2026-12:110 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 28 | 50.9% |
-| AAAI | 14 | 25.5% |
-| KDD | 3 | 5.5% |
-| EMNLP | 3 | 5.5% |
+| NeurIPS | 28 | 50.0% |
+| AAAI | 15 | 26.8% |
+| KDD | 3 | 5.4% |
+| EMNLP | 3 | 5.4% |
 | TMLR | 2 | 3.6% |
 | ICML | 1 | 1.8% |
 | ACM MM | 1 | 1.8% |
@@ -91,18 +91,18 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-14 | [PatchMend: Backbone-Preserving Representation Adaptation for PatchTST under Block Missingness](https://arxiv.org/abs/2612.21592) | — |
+| 2026-12-14 | [Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model](https://arxiv.org/abs/2612.22012) | — |
+| 2026-12-14 | [TFM as Policy: Learning to Act in Context with Tabular Foundation Models](https://arxiv.org/abs/2612.21758) | — |
+| 2026-12-14 | [ChronosDet: Toward Early-Stage Rug Pull Detection via Historical Lineage Tracing](https://arxiv.org/abs/2612.21747) | — |
+| 2026-12-14 | [PhaseFormer+: A Unified Phase-Aligned View of Periodicity and Trend for Efficient Time-Series Forecasting](https://arxiv.org/abs/2612.21699) | — |
+| 2026-12-14 | [Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles](https://arxiv.org/abs/2612.21927) | — |
+| 2026-12-14 | [Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection](https://arxiv.org/abs/2612.21861) | AAAI |
+| 2026-12-14 | [Can a model pretrained on synthetic data accurately estimate statistics for places that surveys barely reach?](https://arxiv.org/abs/2612.21724) | — |
+| 2026-12-13 | [Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison](https://arxiv.org/abs/2612.20787) | — |
+| 2026-12-12 | [Heterogeneous Pattern Representation and Interaction for General Irregular Multivariate Time Series Analysis](https://arxiv.org/abs/2612.20027) | — |
 | 2026-12-12 | [Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection](https://arxiv.org/abs/2612.19737) | AAAI 2027 |
 | 2026-12-12 | [FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts](https://arxiv.org/abs/2612.19716) | — |
-| 2026-12-12 | [Prototype-Guided Representation Learning for Open-Set Graph-Level Anomaly Detection](https://arxiv.org/abs/2612.19630) | — |
-| 2026-12-11 | [Spectral Test-Time Adaptation for Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.18035) | — |
-| 2026-12-11 | [PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection](https://arxiv.org/abs/2612.18552) | — |
-| 2026-12-11 | [DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection](https://arxiv.org/abs/2612.18168) | — |
-| 2026-12-11 | [CELAD: Compositional Evaluation for Logical Anomaly Detection](https://arxiv.org/abs/2612.19309) | — |
-| 2026-12-11 | [CyPRESS: Efficient and Robust Anomaly Detection for Industrial Control Systems with Structurally Sparse Representations](https://arxiv.org/abs/2612.18867) | — |
-| 2026-12-11 | [FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection](https://arxiv.org/abs/2612.18093) | — |
-| 2026-12-10 | [SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching](https://arxiv.org/abs/2612.16613) | — |
-| 2026-12-10 | [Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.16943) | — |
-| 2026-12-10 | [SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring](https://arxiv.org/abs/2612.16459) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

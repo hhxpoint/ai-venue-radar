@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,530** |
-| 近 30 天 / 前 30 天 | 1,032 / 684 |
-| 环比 | **+51%** |
-| 占全部论文 | 10.6% |
-| 月度分布 | 2026-09:488 · 2026-10:747 · 2026-11:848 · 2026-12:447 |
+| 近 90 天论文数 | **2,532** |
+| 近 30 天 / 前 30 天 | 1,071 / 636 |
+| 环比 | **+68%** |
+| 占全部论文 | 10.5% |
+| 月度分布 | 2026-09:424 · 2026-10:747 · 2026-11:848 · 2026-12:513 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 49.8% |
-| AAAI | 41 | 17.7% |
-| EMNLP | 35 | 15.2% |
-| ACM MM | 15 | 6.5% |
-| ECCV | 12 | 5.2% |
-| ICLR | 5 | 2.2% |
+| NeurIPS | 114 | 48.5% |
+| AAAI | 53 | 22.6% |
+| EMNLP | 29 | 12.3% |
+| ACM MM | 16 | 6.8% |
+| ECCV | 10 | 4.3% |
+| ICLR | 5 | 2.1% |
 | KDD | 2 | 0.9% |
 | IJCV | 2 | 0.9% |
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Align-TAILOR: Aligning VLMs through Audio-Guided Test-Time Personalization for Fine-Grained Emotion Recognition](https://arxiv.org/abs/2612.19677) | — |
-| 2026-12-12 | [Auditable vision language model consensus for citywide property condition monitoring](https://arxiv.org/abs/2612.19513) | — |
-| 2026-12-12 | [From Scenes to Semantics: PersianClevr for Bilingual 3D Visual Reasoning](https://arxiv.org/abs/2612.19511) | — |
-| 2026-12-11 | [Human-like Color Discrimination in Vision-Language Models: Hue-Chroma Asymmetries, Color-Space Dependence, and Scaling](https://arxiv.org/abs/2612.18387) | — |
-| 2026-12-11 | [Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models](https://arxiv.org/abs/2612.18988) | AAAI 2027 |
-| 2026-12-11 | [OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems](https://arxiv.org/abs/2612.19433) | — |
-| 2026-12-11 | [Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy](https://arxiv.org/abs/2612.19234) | — |
-| 2026-12-11 | [Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.19218) | — |
-| 2026-12-11 | [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://arxiv.org/abs/2612.19037) | — |
-| 2026-12-11 | [What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models](https://arxiv.org/abs/2612.18990) | — |
-| 2026-12-11 | [AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation](https://arxiv.org/abs/2612.18712) | AAAI 2027 |
-| 2026-12-11 | [Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models](https://arxiv.org/abs/2612.18710) | — |
+| 2026-12-14 | [GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models](https://arxiv.org/abs/2612.22627) | — |
+| 2026-12-14 | [Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs](https://arxiv.org/abs/2612.22581) | — |
+| 2026-12-14 | [COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models](https://arxiv.org/abs/2612.22157) | AAAI 2027 |
+| 2026-12-14 | [Novelty and Correctness: Task-Aligned Uncertainty Estimation in Vision-Language Models](https://arxiv.org/abs/2612.22008) | — |
+| 2026-12-14 | [Language Involuntarily Colors Perception: Graded Semantic Influence on Color Judgments in Multimodal Large Language Models](https://arxiv.org/abs/2612.22001) | — |
+| 2026-12-14 | [ConceptAttack: Concept-Wise Optimization for Black-Box Adversarial Attacks on Large Vision-Language Models](https://arxiv.org/abs/2612.21740) | — |
+| 2026-12-14 | [RoAR: Robust Test-Time Refinement with Unknown Priors for Vision-Language Models](https://arxiv.org/abs/2612.21646) | — |
+| 2026-12-14 | [One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models](https://arxiv.org/abs/2612.21623) | — |
+| 2026-12-14 | [Models Seeing Red: Causal Evaluation of Model Capabilities Using Label Randomization with an Application to VLMs](https://arxiv.org/abs/2612.21601) | — |
+| 2026-12-14 | [Poisoning the Test-Time Cache of Vision-Language Models](https://arxiv.org/abs/2612.21478) | — |
+| 2026-12-14 | [InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry](https://arxiv.org/abs/2612.21257) | — |
+| 2026-12-14 | [Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy](https://arxiv.org/abs/2612.22942) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

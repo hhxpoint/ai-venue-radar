@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,011** |
-| 近 30 天 / 前 30 天 | 395 / 275 |
-| 环比 | **+44%** |
+| 近 90 天论文数 | **1,016** |
+| 近 30 天 / 前 30 天 | 418 / 251 |
+| 环比 | **+66%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:199 · 2026-10:302 · 2026-11:315 · 2026-12:195 |
+| 月度分布 | 2026-09:174 · 2026-10:302 · 2026-11:315 · 2026-12:225 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 52 | 55.9% |
-| AAAI | 14 | 15.1% |
-| SIGGRAPH | 11 | 11.8% |
-| ECCV | 5 | 5.4% |
-| ACM MM | 3 | 3.2% |
-| WWW | 3 | 3.2% |
-| CVPR | 2 | 2.1% |
-| IJCAI | 1 | 1.1% |
+| NeurIPS | 53 | 54.1% |
+| AAAI | 17 | 17.3% |
+| SIGGRAPH | 11 | 11.2% |
+| ECCV | 5 | 5.1% |
+| WWW | 4 | 4.1% |
+| ACM MM | 3 | 3.1% |
+| CVPR | 2 | 2.0% |
+| IJCAI | 1 | 1.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-11 | [3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction](https://arxiv.org/abs/2612.18033) | — |
-| 2026-12-11 | [Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.17828) | — |
-| 2026-12-11 | [PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting](https://arxiv.org/abs/2612.18148) | NeurIPS 2026 |
-| 2026-12-11 | [Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting](https://arxiv.org/abs/2612.18122) | — |
-| 2026-12-11 | [Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing](https://arxiv.org/abs/2612.18731) | — |
-| 2026-12-11 | [Mosaic4D: Ray-Anchored 4D Mesh Generation](https://arxiv.org/abs/2612.18685) | — |
-| 2026-12-11 | [Photometric Stereo Prior Boosted Sparse Multi-View Stereo](https://arxiv.org/abs/2612.18683) | — |
-| 2026-12-11 | [Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework](https://arxiv.org/abs/2612.18392) | — |
-| 2026-12-11 | [Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction](https://arxiv.org/abs/2612.17945) | — |
-| 2026-12-11 | [VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization](https://arxiv.org/abs/2612.19402) | — |
-| 2026-12-11 | [Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification](https://arxiv.org/abs/2612.17922) | — |
-| 2026-12-10 | [TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video](https://arxiv.org/abs/2612.16838) | — |
+| 2026-12-14 | [RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination](https://arxiv.org/abs/2612.21736) | AAAI 2027 |
+| 2026-12-14 | [PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering](https://arxiv.org/abs/2612.22300) | — |
+| 2026-12-14 | [Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](https://arxiv.org/abs/2612.21437) | — |
+| 2026-12-14 | [HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining](https://arxiv.org/abs/2612.22742) | — |
+| 2026-12-14 | [MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences](https://arxiv.org/abs/2612.22444) | — |
+| 2026-12-14 | [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](https://arxiv.org/abs/2612.22321) | — |
+| 2026-12-14 | [RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction](https://arxiv.org/abs/2612.21626) | AAAI 2027 |
+| 2026-12-14 | [Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification](https://arxiv.org/abs/2612.21400) | — |
+| 2026-12-14 | [CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing](https://arxiv.org/abs/2612.21286) | NeurIPS 2026 |
+| 2026-12-14 | [SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation](https://arxiv.org/abs/2612.21270) | AAAI 2027 |
+| 2026-12-14 | [GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors](https://arxiv.org/abs/2612.22925) | — |
+| 2026-12-14 | [CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose](https://arxiv.org/abs/2612.22282) | WWW |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,201** |
-| 近 30 天 / 前 30 天 | 351 / 412 |
-| 环比 | **-15%** |
+| 近 90 天论文数 | **1,206** |
+| 近 30 天 / 前 30 天 | 364 / 378 |
+| 环比 | **-4%** |
 | 占全部论文 | 5.0% |
-| 月度分布 | 2026-09:246 · 2026-10:461 · 2026-11:333 · 2026-12:161 |
+| 月度分布 | 2026-09:227 · 2026-10:461 · 2026-11:333 · 2026-12:185 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 60 | 57.1% |
-| EMNLP | 22 | 21.0% |
-| AAAI | 9 | 8.6% |
+| NeurIPS | 60 | 57.7% |
+| EMNLP | 21 | 20.2% |
+| AAAI | 9 | 8.7% |
 | ICLR | 5 | 4.8% |
 | ACL | 2 | 1.9% |
 | ICML | 2 | 1.9% |
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Understanding Complementarity Among Process Reward Models](https://arxiv.org/abs/2612.19505) | AAAI 2027 |
-| 2026-12-12 | [Keep in mind: Can LLMs imagine object relations without speaking?](https://arxiv.org/abs/2612.19642) | — |
-| 2026-12-12 | [Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing](https://arxiv.org/abs/2612.19633) | — |
-| 2026-12-12 | [A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](https://arxiv.org/abs/2612.19555) | — |
-| 2026-12-11 | [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2612.17933) | — |
-| 2026-12-11 | [The Scar of RL: Membership Inference Attack for Reasoning Models](https://arxiv.org/abs/2612.18954) | — |
-| 2026-12-11 | [Logits Don't Lie: Simple Supervision Rapidly Calibrates Reasoning Models](https://arxiv.org/abs/2612.18000) | — |
-| 2026-12-11 | [One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines](https://arxiv.org/abs/2612.19439) | — |
-| 2026-12-11 | [C2F-GRPO: Coarse-to-Fine Prompt Exploration and Selective Trajectory Projection for Diverse Text-to-Image Generation](https://arxiv.org/abs/2612.17983) | — |
-| 2026-12-11 | [FQD-R1: Fine-Grained Quality Decision via Ambiguity-Aware Memory and Saliency-Grounded Reasoning](https://arxiv.org/abs/2612.17836) | — |
-| 2026-12-11 | [Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training](https://arxiv.org/abs/2612.19411) | — |
-| 2026-12-11 | [ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents](https://arxiv.org/abs/2612.18158) | — |
+| 2026-12-14 | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://arxiv.org/abs/2612.21487) | — |
+| 2026-12-14 | [Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR](https://arxiv.org/abs/2612.22800) | — |
+| 2026-12-14 | [Do Reasoning Models Learn When to Revise, or Only How Often?](https://arxiv.org/abs/2612.21468) | — |
+| 2026-12-14 | [Efficient Reward Manipulation Attacks against GRPO under RLVR](https://arxiv.org/abs/2612.21403) | — |
+| 2026-12-14 | [Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](https://arxiv.org/abs/2612.21499) | — |
+| 2026-12-14 | [Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR](https://arxiv.org/abs/2612.22677) | — |
+| 2026-12-14 | [Circuit: Counterfactual Influence Routing for Budgeted Language-Model Reasoning](https://arxiv.org/abs/2612.21581) | — |
+| 2026-12-14 | [LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving](https://arxiv.org/abs/2612.21471) | — |
+| 2026-12-14 | [Fish Audio Realtime1-Mini Technical Report](https://arxiv.org/abs/2612.21664) | — |
+| 2026-12-14 | [Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors](https://arxiv.org/abs/2612.22881) | — |
+| 2026-12-14 | [Language Models Reject Claims Made in Their Own Explanations](https://arxiv.org/abs/2612.22117) | — |
+| 2026-12-14 | [QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems](https://arxiv.org/abs/2612.21296) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

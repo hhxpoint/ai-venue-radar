@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **854** |
-| 近 30 天 / 前 30 天 | 244 / 278 |
-| 环比 | **-12%** |
-| 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:182 · 2026-10:309 · 2026-11:253 · 2026-12:110 |
+| 近 90 天论文数 | **843** |
+| 近 30 天 / 前 30 天 | 244 / 267 |
+| 环比 | **-9%** |
+| 占全部论文 | 3.5% |
+| 月度分布 | 2026-09:159 · 2026-10:309 · 2026-11:253 · 2026-12:122 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 47 | 66.2% |
-| AAAI | 9 | 12.7% |
-| ICML | 4 | 5.6% |
-| CIKM | 3 | 4.2% |
-| KDD | 2 | 2.8% |
-| ICLR | 2 | 2.8% |
-| EMNLP | 2 | 2.8% |
+| NeurIPS | 47 | 67.1% |
+| AAAI | 9 | 12.9% |
+| ICML | 4 | 5.7% |
+| KDD | 2 | 2.9% |
+| ICLR | 2 | 2.9% |
+| CIKM | 2 | 2.9% |
+| EMNLP | 2 | 2.9% |
 | TMLR | 1 | 1.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-14 | [Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations](https://arxiv.org/abs/2612.22098) | — |
+| 2026-12-14 | [Pencil-DEQ: Learning Equilibrium Equations for Neural Operators](https://arxiv.org/abs/2612.21686) | — |
+| 2026-12-14 | [The A4-Park Neural Operator with Geometry as an Input](https://arxiv.org/abs/2612.21635) | — |
+| 2026-12-14 | [A Reduced-Order Lagrangian Neural Operator with Physics-Attention for Learning Geometric PDE-Driven Surface Evolution](https://arxiv.org/abs/2612.21632) | — |
+| 2026-12-14 | [Constellations of Clusters: Coupling Random Walks for Multi-Query Monte Carlo PDE Solvers](https://arxiv.org/abs/2612.21450) | — |
+| 2026-12-13 | [Recovery of Switching Sets from Neural Approximations of Nonsmooth PDEs](https://arxiv.org/abs/2612.21175) | — |
+| 2026-12-13 | [Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars](https://arxiv.org/abs/2612.20405) | — |
+| 2026-12-13 | [VP-PINNs: Variable-Projection Physics-Informed Neural Networks for Inverse Problems](https://arxiv.org/abs/2612.21223) | — |
+| 2026-12-12 | [ChemVerse: Benchmarking Scientific Discovery within Random Worlds](https://arxiv.org/abs/2612.19752) | — |
+| 2026-12-12 | [Trustworthy materials discovery from machine learning at a fraction of ab initio cost](https://arxiv.org/abs/2612.20220) | — |
+| 2026-12-12 | [Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays](https://arxiv.org/abs/2612.20261) | — |
 | 2026-12-12 | [Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?](https://arxiv.org/abs/2612.19569) | — |
-| 2026-12-11 | [Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence](https://arxiv.org/abs/2612.17861) | — |
-| 2026-12-11 | [Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](https://arxiv.org/abs/2612.19029) | — |
-| 2026-12-11 | [FragBART: fragment-masked denoising for molecular generation with SAFE](https://arxiv.org/abs/2612.17958) | — |
-| 2026-12-11 | [Tangent-Actor: Learning to Linearize High-Dimensional Semilinear PDEs](https://arxiv.org/abs/2612.19370) | — |
-| 2026-12-11 | [EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving](https://arxiv.org/abs/2612.19216) | — |
-| 2026-12-11 | [Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding](https://arxiv.org/abs/2612.18853) | — |
-| 2026-12-11 | [Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift](https://arxiv.org/abs/2612.18771) | — |
-| 2026-12-11 | [Solving PDEs on Spaces of Probability Measures: Applications to HJB and Mean Field Game Master Equations](https://arxiv.org/abs/2612.18287) | — |
-| 2026-12-11 | [Robust and accurate physics-informed neural networks](https://arxiv.org/abs/2612.19408) | — |
-| 2026-12-11 | [Trajectory-Level Physics-Informed Uncertainty Quantification](https://arxiv.org/abs/2612.18045) | AAAI |
-| 2026-12-11 | [Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces](https://arxiv.org/abs/2612.17808) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **570** |
-| 近 30 天 / 前 30 天 | 193 / 163 |
-| 环比 | **+18%** |
+| 近 90 天论文数 | **567** |
+| 近 30 天 / 前 30 天 | 193 / 153 |
+| 环比 | **+26%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:106 · 2026-10:222 · 2026-11:158 · 2026-12:84 |
+| 月度分布 | 2026-09:96 · 2026-10:222 · 2026-11:158 · 2026-12:91 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 20 | 46.5% |
-| EMNLP | 7 | 16.3% |
-| ICML | 4 | 9.3% |
-| AAAI | 3 | 7.0% |
-| ACM MM | 3 | 7.0% |
-| ACL | 2 | 4.7% |
-| NAACL | 1 | 2.3% |
-| CVPR | 1 | 2.3% |
+| NeurIPS | 21 | 46.7% |
+| EMNLP | 7 | 15.6% |
+| AAAI | 4 | 8.9% |
+| ICML | 4 | 8.9% |
+| ACM MM | 3 | 6.7% |
+| ACL | 2 | 4.4% |
+| NAACL | 1 | 2.2% |
+| CVPR | 1 | 2.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-14 | [Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya](https://arxiv.org/abs/2612.22788) | — |
+| 2026-12-14 | [Gradient-Guided Smoothing for LLM Safety Defense](https://arxiv.org/abs/2612.22423) | NeurIPS 2026 |
+| 2026-12-14 | [Beyond Concatenation: Cross-Modal Attention with Gated Fusion and Transformer Encoders for Urdu Multimodal Hate Speech Detection](https://arxiv.org/abs/2612.21877) | — |
+| 2026-12-14 | [From Non-Reasoning to Reasoning: Task-Aware Self-Replay for Continual Learning of LLMs](https://arxiv.org/abs/2612.21572) | — |
+| 2026-12-13 | [Task-State Energy Fields for Safe Reactive Control under Contact Constraints: Theory and Application to Bimanual Robotic Manipulation](https://arxiv.org/abs/2612.21149) | — |
+| 2026-12-13 | [Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs](https://arxiv.org/abs/2612.21216) | AAAI |
+| 2026-12-12 | [ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning](https://arxiv.org/abs/2612.20311) | — |
 | 2026-12-12 | [The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks](https://arxiv.org/abs/2612.19734) | — |
 | 2026-12-11 | [SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)](https://arxiv.org/abs/2612.19281) | — |
 | 2026-12-11 | [Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models](https://arxiv.org/abs/2612.18001) | — |
 | 2026-12-11 | [Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models](https://arxiv.org/abs/2612.18672) | — |
 | 2026-12-11 | [Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](https://arxiv.org/abs/2612.19294) | — |
-| 2026-12-11 | [Transferable Adversarial Attacks via Evidence-Augmented Gradient Construction](https://arxiv.org/abs/2612.19225) | AAAI |
-| 2026-12-11 | [No Words Needed: Automated Semantic Prompt Injection via Text-Free Images](https://arxiv.org/abs/2612.18611) | — |
-| 2026-12-11 | [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](https://arxiv.org/abs/2612.17952) | — |
-| 2026-12-11 | [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](https://arxiv.org/abs/2612.19414) | — |
-| 2026-12-11 | [Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals](https://arxiv.org/abs/2612.18514) | — |
-| 2026-12-11 | [ResGate: A Category Firewall for Selectively Serving Abliterated Language Models](https://arxiv.org/abs/2612.18498) | — |
-| 2026-12-11 | [ADMIT: Support-Gated Memory-Write Admission for Document QA Agents](https://arxiv.org/abs/2612.18217) | NeurIPS 2026 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

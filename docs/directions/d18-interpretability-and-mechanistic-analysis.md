@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **384** |
-| 近 30 天 / 前 30 天 | 119 / 128 |
-| 环比 | **-7%** |
+| 近 90 天论文数 | **391** |
+| 近 30 天 / 前 30 天 | 125 / 118 |
+| 环比 | **+6%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-09:67 · 2026-10:146 · 2026-11:125 · 2026-12:46 |
+| 月度分布 | 2026-09:61 · 2026-10:146 · 2026-11:125 · 2026-12:59 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 25 | 61.0% |
-| AAAI | 6 | 14.6% |
-| EMNLP | 6 | 14.6% |
+| NeurIPS | 26 | 63.4% |
+| AAAI | 8 | 19.5% |
 | ICLR | 3 | 7.3% |
+| EMNLP | 3 | 7.3% |
 | WWW | 1 | 2.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -87,18 +87,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-11 | [A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability](https://arxiv.org/abs/2612.18644) | — |
-| 2026-12-11 | [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](https://arxiv.org/abs/2612.18756) | — |
-| 2026-12-11 | [To Be or Not To Be: Mutually Exclusive Features in Language Models](https://arxiv.org/abs/2612.19410) | — |
-| 2026-12-11 | [MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding](https://arxiv.org/abs/2612.18889) | — |
-| 2026-12-11 | [Token-Level Evidential Support Is Linearly Decodable from the Residual Stream](https://arxiv.org/abs/2612.18702) | — |
-| 2026-12-10 | [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.16837) | — |
-| 2026-12-10 | [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160) | — |
-| 2026-12-10 | [Probe Hygiene: Same Hidden States, Opposite Probe Conclusions](https://arxiv.org/abs/2612.16903) | AAAI 2027 |
-| 2026-12-09 | [Activation Steering and the Dynamics of Language Model Sampling](https://arxiv.org/abs/2612.15310) | — |
-| 2026-12-09 | [Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects](https://arxiv.org/abs/2612.14333) | — |
-| 2026-12-08 | [LiTe: A Linear Probe Is Enough to Stop Latent Reasoning](https://arxiv.org/abs/2612.12575) | — |
-| 2026-12-08 | [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](https://arxiv.org/abs/2612.13667) | — |
+| 2026-12-14 | [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282) | NeurIPS 2026 |
+| 2026-12-14 | [SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](https://arxiv.org/abs/2612.21562) | — |
+| 2026-12-14 | [Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs](https://arxiv.org/abs/2612.21710) | AAAI 2027 |
+| 2026-12-14 | [Interpretability (Propositional and Mechanistic) Needs Behavior](https://arxiv.org/abs/2612.22864) | AAAI |
+| 2026-12-14 | [Looped Transformers Share One Feature Space and Repair Removed Features](https://arxiv.org/abs/2612.21288) | — |
+| 2026-12-14 | [White-Box Model Serving at Scale](https://arxiv.org/abs/2612.21589) | — |
+| 2026-12-14 | [Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout](https://arxiv.org/abs/2612.21602) | — |
+| 2026-12-13 | [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](https://arxiv.org/abs/2612.20485) | — |
+| 2026-12-13 | [CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set](https://arxiv.org/abs/2612.20402) | — |
+| 2026-12-13 | [Audio Event Retrieval using Latent Sparse Terms](https://arxiv.org/abs/2612.20996) | — |
+| 2026-12-13 | [Tunable Unbound Clouds for Interatomic Potentials](https://arxiv.org/abs/2612.21153) | — |
+| 2026-12-13 | [Task Flags or Geometry? Disentangling Input Conditioning, Dimensionality Budgets and Field Provenance in Text Embeddings](https://arxiv.org/abs/2612.21118) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

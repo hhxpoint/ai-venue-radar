@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **276** |
-| 近 30 天 / 前 30 天 | 78 / 88 |
-| 环比 | **-11%** |
-| 占全部论文 | 1.1% |
-| 月度分布 | 2026-09:52 · 2026-10:107 · 2026-11:88 · 2026-12:29 |
+| 近 90 天论文数 | **278** |
+| 近 30 天 / 前 30 天 | 85 / 84 |
+| 环比 | **+1%** |
+| 占全部论文 | 1.2% |
+| 月度分布 | 2026-09:45 · 2026-10:107 · 2026-11:88 · 2026-12:38 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 6 | 37.5% |
-| EMNLP | 6 | 37.5% |
-| AAAI | 3 | 18.8% |
-| ICML | 1 | 6.2% |
+| NeurIPS | 6 | 35.3% |
+| EMNLP | 6 | 35.3% |
+| AAAI | 4 | 23.5% |
+| ICML | 1 | 5.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -89,18 +89,18 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-14 | [From Tasks to Projects: Long-Horizon Software Engineering Agents](https://arxiv.org/abs/2612.21569) | — |
+| 2026-12-14 | [From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing](https://arxiv.org/abs/2612.21797) | — |
+| 2026-12-14 | [LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages](https://arxiv.org/abs/2612.22722) | — |
+| 2026-12-14 | [Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling](https://arxiv.org/abs/2612.22000) | AAAI 2027 |
+| 2026-12-14 | [SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](https://arxiv.org/abs/2612.21946) | — |
+| 2026-12-13 | [Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](https://arxiv.org/abs/2612.20965) | — |
+| 2026-12-13 | [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](https://arxiv.org/abs/2612.20526) | — |
+| 2026-12-13 | [InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?](https://arxiv.org/abs/2612.20437) | — |
+| 2026-12-12 | [HAB: Benchmarking Hardware-Grounded Arduino Code Generation from Natural Language](https://arxiv.org/abs/2612.20014) | — |
 | 2026-12-12 | [Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code](https://arxiv.org/abs/2612.19722) | AAAI 2027 |
 | 2026-12-11 | [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](https://arxiv.org/abs/2612.18701) | — |
 | 2026-12-10 | [STextGrad: Stable TextGrad for Open-Ended Generation via Textual Gradient Magnitudes and Batch Gradient Accumulation](https://arxiv.org/abs/2612.16044) | — |
-| 2026-12-09 | [VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation](https://arxiv.org/abs/2612.15841) | — |
-| 2026-12-09 | [OpenFrogNano: Training 4B Coding Agents via Loop RL](https://arxiv.org/abs/2612.14924) | — |
-| 2026-12-08 | [Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation](https://arxiv.org/abs/2612.13330) | — |
-| 2026-12-08 | [GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation](https://arxiv.org/abs/2612.12374) | AAAI 2027 |
-| 2026-12-08 | [What Makes an Agent Skill Effective?](https://arxiv.org/abs/2612.12725) | — |
-| 2026-12-08 | [Measuring the Mistakes: Evaluating Code Hallucinations in LLMs](https://arxiv.org/abs/2612.12651) | — |
-| 2026-12-07 | [DecompilAI: Training LLM Decompilers on Behaviour, Not Tests](https://arxiv.org/abs/2612.11061) | — |
-| 2026-12-06 | [Coding2Anything: Code as an Interface for Generation](https://arxiv.org/abs/2612.11844) | — |
-| 2026-12-06 | [SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow](https://arxiv.org/abs/2612.09384) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

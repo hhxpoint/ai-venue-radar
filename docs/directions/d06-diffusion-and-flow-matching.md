@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,843** |
-| 近 30 天 / 前 30 天 | 655 / 518 |
-| 环比 | **+26%** |
+| 近 90 天论文数 | **1,844** |
+| 近 30 天 / 前 30 天 | 663 / 489 |
+| 环比 | **+36%** |
 | 占全部论文 | 7.7% |
-| 月度分布 | 2026-09:334 · 2026-10:661 · 2026-11:574 · 2026-12:274 |
+| 月度分布 | 2026-09:302 · 2026-10:661 · 2026-11:574 · 2026-12:307 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 114 | 65.1% |
-| AAAI | 14 | 8.0% |
-| ICLR | 10 | 5.7% |
-| ECCV | 8 | 4.6% |
-| TMLR | 7 | 4.0% |
-| ACM MM | 6 | 3.4% |
-| SIGGRAPH | 5 | 2.9% |
-| WWW | 4 | 2.3% |
+| NeurIPS | 115 | 63.9% |
+| AAAI | 20 | 11.1% |
+| ICLR | 10 | 5.6% |
+| ECCV | 8 | 4.4% |
+| TMLR | 7 | 3.9% |
+| ACM MM | 6 | 3.3% |
+| SIGGRAPH | 5 | 2.8% |
+| WWW | 4 | 2.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation](https://arxiv.org/abs/2612.19711) | — |
-| 2026-12-12 | [DuoCache: Sparse Evaluation Grid Caching for Accelerating Diffusion Models](https://arxiv.org/abs/2612.19733) | — |
-| 2026-12-12 | [Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size](https://arxiv.org/abs/2612.19554) | — |
-| 2026-12-12 | [Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators](https://arxiv.org/abs/2612.19719) | — |
-| 2026-12-11 | [Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription](https://arxiv.org/abs/2612.19422) | — |
-| 2026-12-11 | [Gradient-Descent Based Convergence, Error Analysis, and Sampling Guarantees for Flow Matching in Deep ReLU Networks](https://arxiv.org/abs/2612.19301) | — |
-| 2026-12-11 | [There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching](https://arxiv.org/abs/2612.18933) | — |
-| 2026-12-11 | [A diffusion model based on quantum-channel corruption: Application to oral cancer images](https://arxiv.org/abs/2612.18757) | — |
-| 2026-12-11 | [Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](https://arxiv.org/abs/2612.18943) | — |
-| 2026-12-11 | [FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels](https://arxiv.org/abs/2612.18687) | — |
-| 2026-12-11 | [Autonomous Inference-Time Scaling for Multimodal Models](https://arxiv.org/abs/2612.18686) | — |
-| 2026-12-11 | [Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing](https://arxiv.org/abs/2612.18495) | — |
+| 2026-12-14 | [One, Two, Too Many: Evaluating Spatial Object Counts in Recent Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.21854) | — |
+| 2026-12-14 | [One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.21383) | AAAI 2027 |
+| 2026-12-14 | [Inverse Folding with Assignment Flow Matching](https://arxiv.org/abs/2612.22708) | — |
+| 2026-12-14 | [FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning](https://arxiv.org/abs/2612.22433) | — |
+| 2026-12-14 | [DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching](https://arxiv.org/abs/2612.22298) | — |
+| 2026-12-14 | [PointLUT: Point-Conditioned Flow Matching for 3D LUT-Based Photorealistic Style Transfer](https://arxiv.org/abs/2612.21456) | AAAI 2027 |
+| 2026-12-14 | [Class-Structured Optimal Transport Flow Matching for Joint Classification of Hyperspectral and LiDAR Data](https://arxiv.org/abs/2612.21439) | — |
+| 2026-12-14 | [Revisiting Exo2Ego in Robotics: Single-Step vs. Multi-Step Spatial Perspective Synthesis](https://arxiv.org/abs/2612.21962) | — |
+| 2026-12-14 | [On Persistent Socioeconomic Priors in Text-to-Image Models](https://arxiv.org/abs/2612.22723) | AAAI |
+| 2026-12-14 | [Not All Prompt Tokens Should Paint: Tracing and Routing Auxiliary Tokens in Text-to-Image Diffusion](https://arxiv.org/abs/2612.22461) | — |
+| 2026-12-14 | [Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery](https://arxiv.org/abs/2612.22091) | — |
+| 2026-12-14 | [BED: Boundary and Expansion Driven Framework for Accelerating Speech Generation](https://arxiv.org/abs/2612.21896) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
