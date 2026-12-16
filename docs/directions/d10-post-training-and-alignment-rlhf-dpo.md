@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,712** |
-| 近 30 天 / 前 30 天 | 510 / 521 |
-| 环比 | **-2%** |
+| 近 90 天论文数 | **1,700** |
+| 近 30 天 / 前 30 天 | 534 / 471 |
+| 环比 | **+13%** |
 | 占全部论文 | 7.1% |
-| 月度分布 | 2026-09:377 · 2026-10:619 · 2026-11:486 · 2026-12:230 |
+| 月度分布 | 2026-09:312 · 2026-10:619 · 2026-11:486 · 2026-12:283 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 100 | 59.5% |
-| AAAI | 25 | 14.9% |
-| EMNLP | 19 | 11.3% |
-| ICLR | 6 | 3.6% |
-| WWW | 4 | 2.4% |
-| ACM MM | 4 | 2.4% |
-| SIGGRAPH | 3 | 1.8% |
+| NeurIPS | 100 | 58.5% |
+| AAAI | 31 | 18.1% |
+| EMNLP | 17 | 9.9% |
+| ICLR | 6 | 3.5% |
+| WWW | 4 | 2.3% |
+| ACM MM | 4 | 2.3% |
 | CVPR | 3 | 1.8% |
+| ACL | 2 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Specializing Language Models for Cyber Threat Intelligence Synthesis via AI-Driven Preference Optimization](https://arxiv.org/abs/2612.19522) | — |
-| 2026-12-11 | [When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization](https://arxiv.org/abs/2612.19334) | AAAI 2027 |
-| 2026-12-11 | [Active Preference Learning Under Deployment Shift and Ties](https://arxiv.org/abs/2612.18466) | — |
-| 2026-12-11 | [VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training](https://arxiv.org/abs/2612.18832) | — |
-| 2026-12-11 | [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027) | — |
-| 2026-12-11 | [Quantitative Competency Referential Alignment for Curriculum-Labor Market Analysis](https://arxiv.org/abs/2612.18201) | — |
-| 2026-12-11 | [ReVARE: Scale-Routed Concept Erasure via Residual Alignment in Visual Autoregressive Models](https://arxiv.org/abs/2612.18026) | AAAI 2027 |
-| 2026-12-11 | [Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates](https://arxiv.org/abs/2612.17949) | — |
-| 2026-12-11 | [Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955) | — |
-| 2026-12-11 | [Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228) | — |
-| 2026-12-11 | [MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations](https://arxiv.org/abs/2612.18013) | — |
-| 2026-12-11 | [Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences](https://arxiv.org/abs/2612.19448) | — |
+| 2026-12-15 | [Benchmarking Video Reward Models Against Human Preference](https://arxiv.org/abs/2612.24019) | — |
+| 2026-12-15 | [Uncertainty-Aware Reward Modeling for Partial Label Disambiguation](https://arxiv.org/abs/2612.23790) | — |
+| 2026-12-15 | [An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL](https://arxiv.org/abs/2612.23605) | — |
+| 2026-12-15 | [SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment](https://arxiv.org/abs/2612.24096) | — |
+| 2026-12-15 | [Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation](https://arxiv.org/abs/2612.24087) | — |
+| 2026-12-15 | [Beyond Structural Preservation: Semantic Representation Alignment for Adversarially Robust Diffusion Image Editing](https://arxiv.org/abs/2612.24065) | AAAI |
+| 2026-12-15 | [Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images](https://arxiv.org/abs/2612.24041) | — |
+| 2026-12-15 | [Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search](https://arxiv.org/abs/2612.23820) | — |
+| 2026-12-15 | [CompJudge: Fine-Grained Comparative Evaluation using Multimodal LLM for Subject-Driven Generation](https://arxiv.org/abs/2612.23734) | — |
+| 2026-12-15 | [Class-Preserving Cross-Modal Knowledge Distillation](https://arxiv.org/abs/2612.23525) | — |
+| 2026-12-14 | [No Forgetting to Recover: A Calibration Battery Dissolves the Apparent Training Dynamics of Iterating Judge-Label DPO](https://arxiv.org/abs/2612.22409) | — |
+| 2026-12-14 | [Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer](https://arxiv.org/abs/2612.23123) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

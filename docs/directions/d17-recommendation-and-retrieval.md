@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **400** |
-| 近 30 天 / 前 30 天 | 116 / 150 |
-| 环比 | **-23%** |
+| 近 90 天论文数 | **407** |
+| 近 30 天 / 前 30 天 | 125 / 143 |
+| 环比 | **-13%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:80 · 2026-10:139 · 2026-11:136 · 2026-12:45 |
+| 月度分布 | 2026-09:71 · 2026-10:139 · 2026-11:136 · 2026-12:61 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| CIKM | 14 | 32.6% |
-| RecSys | 8 | 18.6% |
-| NeurIPS | 7 | 16.3% |
-| AAAI | 5 | 11.6% |
-| KDD | 2 | 4.7% |
-| EMNLP | 2 | 4.7% |
-| SIGIR | 2 | 4.7% |
+| CIKM | 13 | 29.5% |
+| RecSys | 8 | 18.2% |
+| AAAI | 7 | 15.9% |
+| NeurIPS | 7 | 15.9% |
+| KDD | 2 | 4.5% |
+| EMNLP | 2 | 4.5% |
+| SIGIR | 2 | 4.5% |
 | TMLR | 1 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [SAFIB: Spectral Adaptive Fusion with Information Bottleneck for Incomplete Multimodal Recommendation](https://arxiv.org/abs/2612.19560) | AAAI |
-| 2026-12-11 | [Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking](https://arxiv.org/abs/2612.18476) | — |
-| 2026-12-11 | [CRYSTAL: Cluster-geometry-inspired Spectral Algorithm for Binary Latent Feature Models](https://arxiv.org/abs/2612.18930) | — |
-| 2026-12-11 | [Partially Observable Multi-action Restless Multi-Armed Bandits: A Heuristic Approach](https://arxiv.org/abs/2612.18420) | — |
-| 2026-12-10 | [Open-Ended Autonomous Model Research for Recommendation Systems](https://arxiv.org/abs/2612.16576) | — |
-| 2026-12-10 | [AgeSafer: Aligning Interests and Age-appropriate Regulation in Child-oriented Trustworthy Recommendation Systems](https://arxiv.org/abs/2612.16555) | — |
-| 2026-12-10 | [Factorizing Sequences for Generative Recommendation](https://arxiv.org/abs/2612.17611) | — |
-| 2026-12-10 | [How to Train Your Recommender: Ensuring Long-term Fairness](https://arxiv.org/abs/2612.16045) | — |
-| 2026-12-10 | [From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation](https://arxiv.org/abs/2612.15929) | — |
-| 2026-12-09 | [Geometric Signatures of Compounding Error in Sequential Recommendation](https://arxiv.org/abs/2612.14596) | — |
-| 2026-12-09 | [Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks](https://arxiv.org/abs/2612.14239) | — |
-| 2026-12-08 | [When the Best Items Disappear First: Availability Bias in Recommender Systems](https://arxiv.org/abs/2612.13427) | — |
+| 2026-12-15 | [Dual-Fovea Retrieval and the Role of Object Scale in Frozen Vision Encoders](https://arxiv.org/abs/2612.24025) | — |
+| 2026-12-15 | [Beyond Voting: Learning Internal Correction from Answer Competition](https://arxiv.org/abs/2612.23653) | — |
+| 2026-12-14 | [Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation](https://arxiv.org/abs/2612.21865) | — |
+| 2026-12-14 | [Latent Readouts for LLM-Based Recommendation](https://arxiv.org/abs/2612.21451) | — |
+| 2026-12-14 | [Neighborhood-Based Collaborative Filtering Bandits](https://arxiv.org/abs/2612.22584) | — |
+| 2026-12-14 | [BlitzRank++ with Decision Models: Effective Reranking at Lower Cost](https://arxiv.org/abs/2612.22833) | — |
+| 2026-12-14 | [Evolving Structural Unfairness Diagnosis in Dynamic Recommendation Graphs via Counterfactual Learning](https://arxiv.org/abs/2612.22090) | — |
+| 2026-12-14 | [Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation](https://arxiv.org/abs/2612.21696) | — |
+| 2026-12-13 | [CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems](https://arxiv.org/abs/2612.20940) | AAAI 2027 |
+| 2026-12-13 | [Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems](https://arxiv.org/abs/2612.20728) | — |
+| 2026-12-13 | [TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation](https://arxiv.org/abs/2612.20909) | AAAI 2027 |
+| 2026-12-13 | [Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input](https://arxiv.org/abs/2612.23074) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

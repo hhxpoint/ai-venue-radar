@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **737** |
-| 近 30 天 / 前 30 天 | 218 / 253 |
-| 环比 | **-14%** |
-| 占全部论文 | 3.1% |
-| 月度分布 | 2026-09:158 · 2026-10:270 · 2026-11:213 · 2026-12:96 |
+| 近 90 天论文数 | **725** |
+| 近 30 天 / 前 30 天 | 218 / 230 |
+| 环比 | **-5%** |
+| 占全部论文 | 3.0% |
+| 月度分布 | 2026-09:130 · 2026-10:270 · 2026-11:213 · 2026-12:112 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 37 | 62.7% |
-| AAAI | 11 | 18.6% |
-| ICML | 4 | 6.8% |
-| EMNLP | 2 | 3.4% |
-| WWW | 1 | 1.7% |
-| CIKM | 1 | 1.7% |
-| KDD | 1 | 1.7% |
-| ACM MM | 1 | 1.7% |
+| NeurIPS | 38 | 59.4% |
+| AAAI | 15 | 23.4% |
+| ICML | 4 | 6.2% |
+| ICLR | 1 | 1.6% |
+| WWW | 1 | 1.6% |
+| CIKM | 1 | 1.6% |
+| KDD | 1 | 1.6% |
+| EMNLP | 1 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [VeriChain-FL: Decentralized federated learning via verifiable computation and consensus](https://arxiv.org/abs/2612.19644) | — |
-| 2026-12-11 | [FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition](https://arxiv.org/abs/2612.19012) | — |
-| 2026-12-11 | [SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks](https://arxiv.org/abs/2612.19015) | — |
-| 2026-12-11 | [Probe-Free Structure-Preserving Secure Aggregation with Dual-Sided Error Feedback for Heterogeneous Federated LoRA](https://arxiv.org/abs/2612.17976) | — |
-| 2026-12-11 | [FHT: Federated Hoeffding Trees for Distributed Stream Mining](https://arxiv.org/abs/2612.18877) | — |
-| 2026-12-11 | [Optimal Private Learning and Prediction from Representations](https://arxiv.org/abs/2612.17990) | — |
-| 2026-12-11 | [Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition](https://arxiv.org/abs/2612.18253) | WWW |
-| 2026-12-10 | [Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning](https://arxiv.org/abs/2612.17569) | — |
-| 2026-12-10 | [CoMask: Collaborative Masking in Cluster-based Decentralized Learning](https://arxiv.org/abs/2612.17610) | — |
-| 2026-12-10 | [Towards Membership Inference on the Pretraining Data of Diffusion Language Models](https://arxiv.org/abs/2612.16080) | AAAI 2027 |
-| 2026-12-10 | [SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data](https://arxiv.org/abs/2612.16802) | AAAI 2027 |
-| 2026-12-10 | [Accurate but Not Always Reliable: Auditing Calibration and Interpretability of Federated Gastrointestinal Endoscopy Classifiers under Client Heterogeneity](https://arxiv.org/abs/2612.16679) | — |
+| 2026-12-15 | [Multi-Step Data Forging and Sequential Auditing for Machine Unlearning](https://arxiv.org/abs/2612.23851) | — |
+| 2026-12-14 | [Offline Reinforcement Unlearning via Relative Advantage Function](https://arxiv.org/abs/2612.21416) | — |
+| 2026-12-14 | [Forget-Set-Free Offline Reinforcement Unlearning via Reducing Reward-Conditional Correlation](https://arxiv.org/abs/2612.21388) | AAAI |
+| 2026-12-14 | [FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift](https://arxiv.org/abs/2612.22223) | — |
+| 2026-12-14 | [ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federated Learning](https://arxiv.org/abs/2612.21835) | — |
+| 2026-12-14 | [HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster](https://arxiv.org/abs/2612.23255) | — |
+| 2026-12-14 | [Locally Private Multi-Sampling](https://arxiv.org/abs/2612.22436) | — |
+| 2026-12-14 | [Survival Is Not Enough: Trigger-Specific Federated Watermarking under Robust Aggregation](https://arxiv.org/abs/2612.22252) | AAAI 2027 |
+| 2026-12-14 | [Subset Selection Techniques for Robust and Efficient Machine Learning](https://arxiv.org/abs/2612.21772) | — |
+| 2026-12-13 | [S-SURE: Recovering Multiple Forgotten Samples from Noisy Machine Unlearning](https://arxiv.org/abs/2612.20490) | AAAI 2027 |
+| 2026-12-13 | [On Communication-Efficient Training of Ensembles in Federated Learning](https://arxiv.org/abs/2612.20578) | NeurIPS 2026 |
+| 2026-12-13 | [Unlocking the Potential of Weighting Methods in Federated Learning Through Communication Compression](https://arxiv.org/abs/2612.20567) | ICLR 2026 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

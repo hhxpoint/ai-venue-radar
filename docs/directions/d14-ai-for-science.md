@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **854** |
-| 近 30 天 / 前 30 天 | 244 / 278 |
-| 环比 | **-12%** |
-| 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:182 · 2026-10:309 · 2026-11:253 · 2026-12:110 |
+| 近 90 天论文数 | **844** |
+| 近 30 天 / 前 30 天 | 246 / 258 |
+| 环比 | **-5%** |
+| 占全部论文 | 3.5% |
+| 月度分布 | 2026-09:155 · 2026-10:309 · 2026-11:253 · 2026-12:127 |
 
 ## 为什么现在热
 
@@ -25,11 +25,11 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
 | NeurIPS | 47 | 66.2% |
-| AAAI | 9 | 12.7% |
+| AAAI | 10 | 14.1% |
 | ICML | 4 | 5.6% |
-| CIKM | 3 | 4.2% |
 | KDD | 2 | 2.8% |
 | ICLR | 2 | 2.8% |
+| CIKM | 2 | 2.8% |
 | EMNLP | 2 | 2.8% |
 | TMLR | 1 | 1.4% |
 
@@ -92,18 +92,18 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?](https://arxiv.org/abs/2612.19569) | — |
-| 2026-12-11 | [Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence](https://arxiv.org/abs/2612.17861) | — |
-| 2026-12-11 | [Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](https://arxiv.org/abs/2612.19029) | — |
-| 2026-12-11 | [FragBART: fragment-masked denoising for molecular generation with SAFE](https://arxiv.org/abs/2612.17958) | — |
-| 2026-12-11 | [Tangent-Actor: Learning to Linearize High-Dimensional Semilinear PDEs](https://arxiv.org/abs/2612.19370) | — |
-| 2026-12-11 | [EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving](https://arxiv.org/abs/2612.19216) | — |
-| 2026-12-11 | [Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding](https://arxiv.org/abs/2612.18853) | — |
-| 2026-12-11 | [Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift](https://arxiv.org/abs/2612.18771) | — |
-| 2026-12-11 | [Solving PDEs on Spaces of Probability Measures: Applications to HJB and Mean Field Game Master Equations](https://arxiv.org/abs/2612.18287) | — |
-| 2026-12-11 | [Robust and accurate physics-informed neural networks](https://arxiv.org/abs/2612.19408) | — |
-| 2026-12-11 | [Trajectory-Level Physics-Informed Uncertainty Quantification](https://arxiv.org/abs/2612.18045) | AAAI |
-| 2026-12-11 | [Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces](https://arxiv.org/abs/2612.17808) | — |
+| 2026-12-15 | [Controlling False Discoveries via Auditing Scientific Agents](https://arxiv.org/abs/2612.23740) | — |
+| 2026-12-15 | [Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes](https://arxiv.org/abs/2612.23719) | AAAI |
+| 2026-12-14 | [AlphaCast: A Diffusion-Based Probabilistic Weather Forecasting System](https://arxiv.org/abs/2612.23267) | — |
+| 2026-12-14 | [Online Automatic Preconditioning for Physics-Informed Training of Neural Operators](https://arxiv.org/abs/2612.23320) | — |
+| 2026-12-14 | [Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations](https://arxiv.org/abs/2612.22098) | — |
+| 2026-12-14 | [Pencil-DEQ: Learning Equilibrium Equations for Neural Operators](https://arxiv.org/abs/2612.21686) | — |
+| 2026-12-14 | [The A4-Park Neural Operator with Geometry as an Input](https://arxiv.org/abs/2612.21635) | — |
+| 2026-12-14 | [A Reduced-Order Lagrangian Neural Operator with Physics-Attention for Learning Geometric PDE-Driven Surface Evolution](https://arxiv.org/abs/2612.21632) | — |
+| 2026-12-14 | [Constellations of Clusters: Coupling Random Walks for Multi-Query Monte Carlo PDE Solvers](https://arxiv.org/abs/2612.21450) | — |
+| 2026-12-14 | [Beyond Spatial Smoothing: Aligning Transcriptomic Heterogeneity for Gene Expression Prediction from Histopathology](https://arxiv.org/abs/2612.23156) | — |
+| 2026-12-13 | [Recovery of Switching Sets from Neural Approximations of Nonsmooth PDEs](https://arxiv.org/abs/2612.21175) | — |
+| 2026-12-13 | [Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars](https://arxiv.org/abs/2612.20405) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,802** |
-| 近 30 天 / 前 30 天 | 1,150 / 1,235 |
-| 环比 | **-7%** |
+| 近 90 天论文数 | **3,807** |
+| 近 30 天 / 前 30 天 | 1,188 / 1,100 |
+| 环比 | **+8%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:786 · 2026-10:1445 · 2026-11:1088 · 2026-12:483 |
+| 月度分布 | 2026-09:679 · 2026-10:1445 · 2026-11:1088 · 2026-12:595 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 78 | 42.6% |
-| EMNLP | 36 | 19.7% |
-| AAAI | 34 | 18.6% |
-| ICLR | 9 | 4.9% |
-| ACL | 7 | 3.8% |
-| KDD | 5 | 2.7% |
-| WWW | 4 | 2.2% |
-| ACM MM | 4 | 2.2% |
+| NeurIPS | 81 | 42.9% |
+| AAAI | 43 | 22.8% |
+| EMNLP | 32 | 16.9% |
+| ICLR | 8 | 4.2% |
+| ACL | 7 | 3.7% |
+| WWW | 5 | 2.6% |
+| KDD | 5 | 2.6% |
+| ACM MM | 4 | 2.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions](https://arxiv.org/abs/2612.19624) | — |
-| 2026-12-12 | [DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills](https://arxiv.org/abs/2612.19550) | — |
-| 2026-12-12 | [Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments](https://arxiv.org/abs/2612.19732) | — |
-| 2026-12-12 | [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) | NAACL 2027 |
-| 2026-12-12 | [Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531) | — |
-| 2026-12-11 | [ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer](https://arxiv.org/abs/2612.19419) | — |
-| 2026-12-11 | [When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction](https://arxiv.org/abs/2612.19424) | — |
-| 2026-12-11 | [Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks](https://arxiv.org/abs/2612.19277) | AAAI |
-| 2026-12-11 | [Agentic AI for Automated Foundation Model Analysis in HEP](https://arxiv.org/abs/2612.19233) | — |
-| 2026-12-11 | [A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](https://arxiv.org/abs/2612.19026) | — |
-| 2026-12-11 | [Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges](https://arxiv.org/abs/2612.18928) | — |
-| 2026-12-11 | [Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation](https://arxiv.org/abs/2612.18837) | — |
+| 2026-12-15 | [AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents](https://arxiv.org/abs/2612.23942) | AAAI 2027 |
+| 2026-12-15 | [Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis](https://arxiv.org/abs/2612.24182) | — |
+| 2026-12-15 | [Reasoning Geometry Guides Agentic Reinforcement Learning](https://arxiv.org/abs/2612.24136) | — |
+| 2026-12-15 | [FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](https://arxiv.org/abs/2612.23954) | — |
+| 2026-12-15 | [Coordinated Participatory Sensing in Cities through Large Language Model Agents](https://arxiv.org/abs/2612.23952) | — |
+| 2026-12-15 | [HMR-GPT: Agentic Human Motion Refinement from Monocular Videos](https://arxiv.org/abs/2612.23863) | — |
+| 2026-12-15 | [From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents](https://arxiv.org/abs/2612.23819) | NeurIPS 2026 |
+| 2026-12-15 | [VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents](https://arxiv.org/abs/2612.23724) | — |
+| 2026-12-15 | [When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces](https://arxiv.org/abs/2612.23685) | — |
+| 2026-12-15 | [GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images](https://arxiv.org/abs/2612.23639) | — |
+| 2026-12-15 | [VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation](https://arxiv.org/abs/2612.23601) | — |
+| 2026-12-15 | [CoRE: An Agentic Framework for Relational Schema Evolution](https://arxiv.org/abs/2612.23517) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

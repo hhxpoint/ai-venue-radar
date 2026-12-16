@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **598** |
-| 近 30 天 / 前 30 天 | 182 / 184 |
-| 环比 | **-1%** |
+| 近 90 天论文数 | **586** |
+| 近 30 天 / 前 30 天 | 184 / 175 |
+| 环比 | **+5%** |
 | 占全部论文 | 2.5% |
-| 月度分布 | 2026-09:139 · 2026-10:206 · 2026-11:167 · 2026-12:86 |
+| 月度分布 | 2026-09:114 · 2026-10:206 · 2026-11:167 · 2026-12:99 |
 
 ## 为什么现在热
 
@@ -25,7 +25,7 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
 | NeurIPS | 34 | 54.8% |
-| AAAI | 13 | 21.0% |
+| AAAI | 14 | 22.6% |
 | CIKM | 4 | 6.5% |
 | KDD | 3 | 4.8% |
 | TPAMI | 2 | 3.2% |
@@ -90,18 +90,18 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC](https://arxiv.org/abs/2612.23586) | — |
+| 2026-12-14 | [Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models](https://arxiv.org/abs/2612.22051) | — |
+| 2026-12-14 | [Lifted Geometry-Aligned GNNs for Max-k-Cut](https://arxiv.org/abs/2612.22340) | — |
+| 2026-12-14 | [Graph Neural Network-based Quantification of the Reserve Capacity of Steel Beams](https://arxiv.org/abs/2612.22307) | — |
+| 2026-12-14 | [Kirchhoff-inspired Graph Neural Network for Building Energy Modeling](https://arxiv.org/abs/2612.22185) | — |
+| 2026-12-14 | [SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models](https://arxiv.org/abs/2612.21571) | AAAI 2027 |
+| 2026-12-14 | [CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs](https://arxiv.org/abs/2612.22468) | — |
+| 2026-12-14 | [LapTop: Reviving Laplacian Regularized Kernel Models for Large-Scale Graph Learning](https://arxiv.org/abs/2612.21379) | — |
+| 2026-12-14 | [Accelerated thermomechanics of polycrystals with symmetry-aware machine learning](https://arxiv.org/abs/2612.23354) | — |
+| 2026-12-14 | [Automated Knowledge Graph Construction for Job Recommendation](https://arxiv.org/abs/2612.22270) | — |
+| 2026-12-13 | [Higher-order Graph Neural Networks for Maximum Constraint Satisfaction](https://arxiv.org/abs/2612.20570) | — |
 | 2026-12-12 | [Not All Labels Need the Same Semantics: Label-Aware Semantic Anchoring for Heterogeneous Graph Multi-Label Classification](https://arxiv.org/abs/2612.19669) | — |
-| 2026-12-12 | [Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](https://arxiv.org/abs/2612.19690) | AAAI 2027 |
-| 2026-12-12 | [Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search](https://arxiv.org/abs/2612.19685) | — |
-| 2026-12-11 | [On the Computational Complexity of Explaining Graph Neural Networks](https://arxiv.org/abs/2612.18457) | — |
-| 2026-12-11 | [From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering](https://arxiv.org/abs/2612.18459) | — |
-| 2026-12-11 | [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](https://arxiv.org/abs/2612.18850) | AAAI |
-| 2026-12-11 | [Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting](https://arxiv.org/abs/2612.18347) | — |
-| 2026-12-11 | [FedHyperM: Modality-Sensitive Federated Hypergraph Learning for Heterogeneous Multimodal Edge Intelligence](https://arxiv.org/abs/2612.17887) | — |
-| 2026-12-11 | [Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery](https://arxiv.org/abs/2612.19223) | — |
-| 2026-12-10 | [T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification](https://arxiv.org/abs/2612.17165) | — |
-| 2026-12-10 | [The Role of Edge Geometry in Graph Neural Networks](https://arxiv.org/abs/2612.16705) | — |
-| 2026-12-10 | [TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs](https://arxiv.org/abs/2612.16821) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

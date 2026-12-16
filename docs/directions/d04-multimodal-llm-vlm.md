@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,530** |
-| 近 30 天 / 前 30 天 | 1,032 / 684 |
-| 环比 | **+51%** |
-| 占全部论文 | 10.6% |
-| 月度分布 | 2026-09:488 · 2026-10:747 · 2026-11:848 · 2026-12:447 |
+| 近 90 天论文数 | **2,525** |
+| 近 30 天 / 前 30 天 | 1,081 / 618 |
+| 环比 | **+75%** |
+| 占全部论文 | 10.5% |
+| 月度分布 | 2026-09:396 · 2026-10:747 · 2026-11:848 · 2026-12:534 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 49.8% |
-| AAAI | 41 | 17.7% |
-| EMNLP | 35 | 15.2% |
-| ACM MM | 15 | 6.5% |
-| ECCV | 12 | 5.2% |
-| ICLR | 5 | 2.2% |
+| NeurIPS | 113 | 48.5% |
+| AAAI | 55 | 23.6% |
+| EMNLP | 27 | 11.6% |
+| ACM MM | 15 | 6.4% |
+| ECCV | 10 | 4.3% |
+| ICLR | 5 | 2.1% |
 | KDD | 2 | 0.9% |
 | IJCV | 2 | 0.9% |
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Align-TAILOR: Aligning VLMs through Audio-Guided Test-Time Personalization for Fine-Grained Emotion Recognition](https://arxiv.org/abs/2612.19677) | — |
-| 2026-12-12 | [Auditable vision language model consensus for citywide property condition monitoring](https://arxiv.org/abs/2612.19513) | — |
-| 2026-12-12 | [From Scenes to Semantics: PersianClevr for Bilingual 3D Visual Reasoning](https://arxiv.org/abs/2612.19511) | — |
-| 2026-12-11 | [Human-like Color Discrimination in Vision-Language Models: Hue-Chroma Asymmetries, Color-Space Dependence, and Scaling](https://arxiv.org/abs/2612.18387) | — |
-| 2026-12-11 | [Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models](https://arxiv.org/abs/2612.18988) | AAAI 2027 |
-| 2026-12-11 | [OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems](https://arxiv.org/abs/2612.19433) | — |
-| 2026-12-11 | [Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy](https://arxiv.org/abs/2612.19234) | — |
-| 2026-12-11 | [Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.19218) | — |
-| 2026-12-11 | [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://arxiv.org/abs/2612.19037) | — |
-| 2026-12-11 | [What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models](https://arxiv.org/abs/2612.18990) | — |
-| 2026-12-11 | [AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation](https://arxiv.org/abs/2612.18712) | AAAI 2027 |
-| 2026-12-11 | [Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models](https://arxiv.org/abs/2612.18710) | — |
+| 2026-12-15 | [OmniMRExam: A Comprehensive Multimodal Benchmark and a Vision-Language Model for Multi-Sequence MRI Understanding](https://arxiv.org/abs/2612.24124) | — |
+| 2026-12-15 | [Modular OCR Using Web Scraping Data](https://arxiv.org/abs/2612.24110) | — |
+| 2026-12-15 | [IHCBench: A Benchmark of Immunohistochemistry Reading, Scoring and Panel Reasoning for Generative Vision-Language Models](https://arxiv.org/abs/2612.23946) | — |
+| 2026-12-15 | [MDTBench: Benchmarking Large Vision-Language Models for Multidisciplinary Team Decision-Making Capabilities](https://arxiv.org/abs/2612.23860) | — |
+| 2026-12-15 | [WAVe: Weight-Aware Visual Adaptation for Vision-Language Models](https://arxiv.org/abs/2612.23630) | — |
+| 2026-12-15 | [UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction](https://arxiv.org/abs/2612.24193) | — |
+| 2026-12-15 | [ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation](https://arxiv.org/abs/2612.24190) | AAAI 2027 |
+| 2026-12-15 | [HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning](https://arxiv.org/abs/2612.24001) | AAAI |
+| 2026-12-15 | [UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control](https://arxiv.org/abs/2612.23990) | — |
+| 2026-12-15 | [INTERVENE: Benchmarking How Models Understand and Visualize Real-World Urban Interventions](https://arxiv.org/abs/2612.23933) | — |
+| 2026-12-15 | [RuleZero: Rule-First Self-Play for Visual Reasoning](https://arxiv.org/abs/2612.23921) | — |
+| 2026-12-15 | [Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL](https://arxiv.org/abs/2612.23778) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

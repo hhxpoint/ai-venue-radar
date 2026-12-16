@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,447** |
-| 近 30 天 / 前 30 天 | 468 / 440 |
-| 环比 | **+6%** |
+| 近 90 天论文数 | **1,440** |
+| 近 30 天 / 前 30 天 | 492 / 396 |
+| 环比 | **+24%** |
 | 占全部论文 | 6.0% |
-| 月度分布 | 2026-09:294 · 2026-10:506 · 2026-11:435 · 2026-12:212 |
+| 月度分布 | 2026-09:246 · 2026-10:506 · 2026-11:435 · 2026-12:253 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 41 | 47.1% |
-| EMNLP | 15 | 17.2% |
-| AAAI | 14 | 16.1% |
-| ICLR | 7 | 8.0% |
-| ICML | 2 | 2.3% |
-| ACL | 2 | 2.3% |
-| WWW | 2 | 2.3% |
-| ECCV | 2 | 2.3% |
+| NeurIPS | 41 | 48.2% |
+| AAAI | 15 | 17.6% |
+| EMNLP | 12 | 14.1% |
+| ICLR | 7 | 8.2% |
+| KDD | 2 | 2.4% |
+| ICML | 2 | 2.4% |
+| ACL | 2 | 2.4% |
+| WWW | 2 | 2.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV](https://arxiv.org/abs/2612.19709) | — |
-| 2026-12-12 | [Hard Cases Need More Experts: Boundary-Aware MoE for Action Quality Assessment](https://arxiv.org/abs/2612.19629) | — |
-| 2026-12-12 | [A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents](https://arxiv.org/abs/2612.19731) | — |
-| 2026-12-12 | [Nex N3-266B-Base Technical Report: Scaling Human Supervision to the Full Pre-training Corpus](https://arxiv.org/abs/2612.19608) | — |
-| 2026-12-11 | [DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models](https://arxiv.org/abs/2612.18252) | AAAI |
-| 2026-12-11 | [LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models](https://arxiv.org/abs/2612.19204) | — |
-| 2026-12-11 | [PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding](https://arxiv.org/abs/2612.18073) | — |
-| 2026-12-11 | [Energy-Efficient Inference of Multi-Model Workloads on Mixed-Precision Accelerator Systems](https://arxiv.org/abs/2612.18162) | — |
-| 2026-12-11 | [TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection](https://arxiv.org/abs/2612.18394) | — |
-| 2026-12-11 | [Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression](https://arxiv.org/abs/2612.18227) | — |
-| 2026-12-11 | [Coherent Parallel Drafting for Speculative Decoding in Looped Language Models](https://arxiv.org/abs/2612.19421) | — |
-| 2026-12-11 | [Consolidating Specialized Drafters for Multi-Domain Speculative Decoding](https://arxiv.org/abs/2612.19412) | — |
+| 2026-12-15 | [DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding](https://arxiv.org/abs/2612.23924) | — |
+| 2026-12-15 | [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](https://arxiv.org/abs/2612.23651) | — |
+| 2026-12-15 | [SpeCo: Unifying Draft Model Training for Speculative Decoding](https://arxiv.org/abs/2612.23918) | — |
+| 2026-12-15 | [Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding](https://arxiv.org/abs/2612.23699) | — |
+| 2026-12-15 | [The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models](https://arxiv.org/abs/2612.24159) | — |
+| 2026-12-15 | [CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models](https://arxiv.org/abs/2612.24005) | — |
+| 2026-12-15 | [Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models](https://arxiv.org/abs/2612.23920) | — |
+| 2026-12-15 | [Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention](https://arxiv.org/abs/2612.23910) | — |
+| 2026-12-15 | [jina-decision-v1: Efficient Decisions from a Token the Language Model Never Generates](https://arxiv.org/abs/2612.23866) | — |
+| 2026-12-15 | [Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression](https://arxiv.org/abs/2612.23595) | — |
+| 2026-12-15 | [A Gated MLP Is a Mixture of Rank-1 Experts](https://arxiv.org/abs/2612.23584) | — |
+| 2026-12-14 | [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](https://arxiv.org/abs/2612.22688) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

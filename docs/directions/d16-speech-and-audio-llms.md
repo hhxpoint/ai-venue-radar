@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **777** |
-| 近 30 天 / 前 30 天 | 191 / 227 |
-| 环比 | **-16%** |
+| 近 90 天论文数 | **769** |
+| 近 30 天 / 前 30 天 | 193 / 203 |
+| 环比 | **-5%** |
 | 占全部论文 | 3.2% |
-| 月度分布 | 2026-09:235 · 2026-10:274 · 2026-11:173 · 2026-12:95 |
+| 月度分布 | 2026-09:210 · 2026-10:274 · 2026-11:173 · 2026-12:112 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 11 | 28.2% |
-| EMNLP | 9 | 23.1% |
-| AAAI | 7 | 17.9% |
-| ACL | 4 | 10.3% |
-| TMLR | 2 | 5.1% |
-| ICLR | 2 | 5.1% |
-| TPAMI | 1 | 2.6% |
-| NAACL | 1 | 2.6% |
+| NeurIPS | 11 | 26.2% |
+| AAAI | 10 | 23.8% |
+| EMNLP | 9 | 21.4% |
+| ACL | 4 | 9.5% |
+| TMLR | 2 | 4.8% |
+| ICLR | 2 | 4.8% |
+| TPAMI | 1 | 2.4% |
+| NAACL | 1 | 2.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-11 | [cohere-transcribe-2.0: Robust speech recognition with timestamps](https://arxiv.org/abs/2612.19230) | — |
-| 2026-12-11 | [WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](https://arxiv.org/abs/2612.18324) | — |
-| 2026-12-11 | [TREK: Benchmarking Reaction-Level Transition-State Ensemble Recovery](https://arxiv.org/abs/2612.18647) | — |
-| 2026-12-10 | [ATLAS: Agentic ASR Tuning for Research Labor Scaling](https://arxiv.org/abs/2612.17287) | — |
-| 2026-12-10 | [Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention](https://arxiv.org/abs/2612.17066) | — |
-| 2026-12-10 | [How to Train a Frontier LLM-based ASR Model](https://arxiv.org/abs/2612.15931) | — |
-| 2026-12-10 | [StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production](https://arxiv.org/abs/2612.17710) | — |
-| 2026-12-10 | [LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](https://arxiv.org/abs/2612.16022) | — |
-| 2026-12-10 | [VeriReconFormer: Primitive-Feature Decoupling with Explicit Topology and Length for B-Rep to CAD Sequence Reconstruction on the VeriBRep Dataset](https://arxiv.org/abs/2612.16564) | — |
-| 2026-12-10 | [Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls](https://arxiv.org/abs/2612.17185) | — |
-| 2026-12-10 | [MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration](https://arxiv.org/abs/2612.16446) | — |
-| 2026-12-09 | [VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition](https://arxiv.org/abs/2612.14803) | — |
+| 2026-12-15 | [Note to Self: Grounded Entity Memory for Conversational ASR](https://arxiv.org/abs/2612.23471) | AAAI 2027 |
+| 2026-12-15 | [Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue](https://arxiv.org/abs/2612.23558) | — |
+| 2026-12-14 | [Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models](https://arxiv.org/abs/2612.21820) | — |
+| 2026-12-14 | [Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition](https://arxiv.org/abs/2612.21339) | — |
+| 2026-12-14 | [BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment](https://arxiv.org/abs/2612.21810) | — |
+| 2026-12-14 | [Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue](https://arxiv.org/abs/2612.21454) | AAAI |
+| 2026-12-14 | [TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video](https://arxiv.org/abs/2612.22770) | — |
+| 2026-12-14 | [Adaptive Multimodal Video Retrieval under Resource Constraints for Known-Item Search](https://arxiv.org/abs/2612.22728) | — |
+| 2026-12-14 | [Toward Robust EEG-Based Speech Detection Using Vowel-Specific Temporal and Spectral Features](https://arxiv.org/abs/2612.21590) | — |
+| 2026-12-14 | [EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders](https://arxiv.org/abs/2612.21367) | AAAI 2027 |
+| 2026-12-14 | [Efficient Layer Selection and Downstream Architecture Comparison for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition](https://arxiv.org/abs/2612.22057) | — |
+| 2026-12-13 | [Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script](https://arxiv.org/abs/2612.20675) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

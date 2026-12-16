@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **942** |
-| 近 30 天 / 前 30 天 | 415 / 226 |
-| 环比 | **+84%** |
-| 占全部论文 | 3.9% |
-| 月度分布 | 2026-09:154 · 2026-10:287 · 2026-11:325 · 2026-12:176 |
+| 近 90 天论文数 | **964** |
+| 近 30 天 / 前 30 天 | 435 / 213 |
+| 环比 | **+104%** |
+| 占全部论文 | 4.0% |
+| 月度分布 | 2026-09:145 · 2026-10:287 · 2026-11:325 · 2026-12:207 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 44 | 58.7% |
-| AAAI | 11 | 14.7% |
-| ACM MM | 7 | 9.3% |
-| WWW | 6 | 8.0% |
-| SIGGRAPH | 2 | 2.7% |
-| ECCV | 2 | 2.7% |
-| ICLR | 1 | 1.3% |
-| TMLR | 1 | 1.3% |
+| NeurIPS | 46 | 57.5% |
+| AAAI | 13 | 16.2% |
+| ACM MM | 7 | 8.8% |
+| WWW | 6 | 7.5% |
+| IJCV | 2 | 2.5% |
+| SIGGRAPH | 2 | 2.5% |
+| ECCV | 2 | 2.5% |
+| ICLR | 1 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting](https://arxiv.org/abs/2612.19636) | — |
-| 2026-12-12 | [CapKV: Caption-Indexed Sparse Visual KV Memory for Streaming Video Understanding](https://arxiv.org/abs/2612.19683) | — |
-| 2026-12-12 | [Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs](https://arxiv.org/abs/2612.19674) | — |
-| 2026-12-12 | [Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding](https://arxiv.org/abs/2612.19628) | AAAI 2027 |
-| 2026-12-11 | [DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation](https://arxiv.org/abs/2612.18615) | — |
-| 2026-12-11 | [ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation](https://arxiv.org/abs/2612.18421) | — |
-| 2026-12-11 | [From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars](https://arxiv.org/abs/2612.18661) | — |
-| 2026-12-10 | [SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344) | — |
-| 2026-12-10 | [Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera](https://arxiv.org/abs/2612.16863) | — |
-| 2026-12-10 | [Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance](https://arxiv.org/abs/2612.16660) | — |
-| 2026-12-10 | [WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors](https://arxiv.org/abs/2612.16406) | — |
-| 2026-12-10 | [Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion](https://arxiv.org/abs/2612.16349) | — |
+| 2026-12-15 | [HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation](https://arxiv.org/abs/2612.24081) | AAAI |
+| 2026-12-15 | [MOSAICache: Heterogeneous Memory for Long-Video Generation](https://arxiv.org/abs/2612.23678) | — |
+| 2026-12-15 | [Ebb: Event-Level Token Budgets for Streaming Video LLMs](https://arxiv.org/abs/2612.23948) | — |
+| 2026-12-15 | [SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction](https://arxiv.org/abs/2612.23690) | IJCV |
+| 2026-12-15 | [BLIP-Live-MoD: Learning to See Modalities on Demand for Proactive Streaming Video Understanding](https://arxiv.org/abs/2612.23680) | — |
+| 2026-12-15 | [CineMuse: Learning Cinematic Language from References for Multi-Shot Video Creation](https://arxiv.org/abs/2612.23824) | — |
+| 2026-12-15 | [SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision](https://arxiv.org/abs/2612.23533) | — |
+| 2026-12-14 | [Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://arxiv.org/abs/2612.22924) | — |
+| 2026-12-14 | [StreamPart: Fine-Grained and Dynamic Pipeline Partitioning for Multi-GPU Streaming Video Diffusion](https://arxiv.org/abs/2612.22465) | — |
+| 2026-12-14 | [SEE-Attn: Simple, Effective, and Efficient Attention for MiniMax-H3 Video Generation](https://arxiv.org/abs/2612.22110) | — |
+| 2026-12-14 | [Reshaping RoPE Phase of Sink Frames for Consistent Autoregressive Video Generation](https://arxiv.org/abs/2612.21777) | — |
+| 2026-12-14 | [Hot-Swapping On-Screen Content in Streaming Video Generation](https://arxiv.org/abs/2612.21682) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

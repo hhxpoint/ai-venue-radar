@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,068** |
-| 近 30 天 / 前 30 天 | 1,206 / 772 |
-| 环比 | **+56%** |
-| 占全部论文 | 12.8% |
-| 月度分布 | 2026-09:633 · 2026-10:955 · 2026-11:967 · 2026-12:513 |
+| 近 90 天论文数 | **3,091** |
+| 近 30 天 / 前 30 天 | 1,271 / 704 |
+| 环比 | **+80%** |
+| 占全部论文 | 12.9% |
+| 月度分布 | 2026-09:544 · 2026-10:955 · 2026-11:967 · 2026-12:625 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 69 | 60.0% |
-| AAAI | 23 | 20.0% |
-| WWW | 9 | 7.8% |
-| ECCV | 4 | 3.5% |
-| ICLR | 4 | 3.5% |
+| NeurIPS | 68 | 57.6% |
+| AAAI | 28 | 23.7% |
+| WWW | 9 | 7.6% |
+| ICLR | 4 | 3.4% |
+| ECCV | 3 | 2.5% |
 | CVPR | 2 | 1.7% |
-| TPAMI | 1 | 0.9% |
-| TMLR | 1 | 0.9% |
+| TPAMI | 1 | 0.8% |
+| TMLR | 1 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-12 | [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](https://arxiv.org/abs/2612.19715) | — |
-| 2026-12-12 | [Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation](https://arxiv.org/abs/2612.19612) | — |
-| 2026-12-12 | [KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees](https://arxiv.org/abs/2612.19717) | — |
-| 2026-12-11 | [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](https://arxiv.org/abs/2612.19314) | — |
-| 2026-12-11 | [A Generalist via Latent Actions for Real-World Robot Manipulation](https://arxiv.org/abs/2612.18079) | — |
-| 2026-12-11 | [Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference](https://arxiv.org/abs/2612.17963) | — |
-| 2026-12-11 | [MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models](https://arxiv.org/abs/2612.17896) | — |
-| 2026-12-11 | [Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies](https://arxiv.org/abs/2612.17870) | — |
-| 2026-12-11 | [MR-World: An Evidence Dynamics World Model for Active Multi-Task MRI Understanding](https://arxiv.org/abs/2612.19482) | — |
-| 2026-12-11 | [Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475) | — |
-| 2026-12-11 | [From Representation Learning to Reshaping Latent Geometry in World Models](https://arxiv.org/abs/2612.19374) | — |
-| 2026-12-11 | [Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models](https://arxiv.org/abs/2612.19224) | — |
+| 2026-12-15 | [Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation](https://arxiv.org/abs/2612.23828) | — |
+| 2026-12-15 | [Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies](https://arxiv.org/abs/2612.24176) | — |
+| 2026-12-15 | [Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining](https://arxiv.org/abs/2612.24127) | — |
+| 2026-12-15 | [SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference](https://arxiv.org/abs/2612.23894) | — |
+| 2026-12-15 | [A Few Minutes of Robot Motion Make Location Words Usable for a VLA](https://arxiv.org/abs/2612.23524) | — |
+| 2026-12-15 | [SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning](https://arxiv.org/abs/2612.23756) | — |
+| 2026-12-15 | [INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.23888) | — |
+| 2026-12-15 | [EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry](https://arxiv.org/abs/2612.23722) | — |
+| 2026-12-15 | [From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation](https://arxiv.org/abs/2612.24082) | — |
+| 2026-12-15 | [STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs](https://arxiv.org/abs/2612.23995) | — |
+| 2026-12-15 | [Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control](https://arxiv.org/abs/2612.23741) | — |
+| 2026-12-15 | [$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.23701) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
