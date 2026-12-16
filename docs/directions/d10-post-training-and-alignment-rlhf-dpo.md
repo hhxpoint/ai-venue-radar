@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,700** |
-| 近 30 天 / 前 30 天 | 534 / 471 |
-| 环比 | **+13%** |
+| 近 90 天论文数 | **1,708** |
+| 近 30 天 / 前 30 天 | 542 / 471 |
+| 环比 | **+15%** |
 | 占全部论文 | 7.1% |
-| 月度分布 | 2026-09:312 · 2026-10:619 · 2026-11:486 · 2026-12:283 |
+| 月度分布 | 2026-09:312 · 2026-10:619 · 2026-11:486 · 2026-12:291 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 100 | 58.5% |
-| AAAI | 31 | 18.1% |
-| EMNLP | 17 | 9.9% |
-| ICLR | 6 | 3.5% |
+| NeurIPS | 101 | 58.0% |
+| AAAI | 33 | 19.0% |
+| EMNLP | 17 | 9.8% |
+| ICLR | 6 | 3.4% |
 | WWW | 4 | 2.3% |
 | ACM MM | 4 | 2.3% |
-| CVPR | 3 | 1.8% |
-| ACL | 2 | 1.2% |
+| CVPR | 3 | 1.7% |
+| ACL | 2 | 1.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation](https://arxiv.org/abs/2612.24442) | NeurIPS 2026 |
 | 2026-12-15 | [Benchmarking Video Reward Models Against Human Preference](https://arxiv.org/abs/2612.24019) | — |
 | 2026-12-15 | [Uncertainty-Aware Reward Modeling for Partial Label Disambiguation](https://arxiv.org/abs/2612.23790) | — |
 | 2026-12-15 | [An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL](https://arxiv.org/abs/2612.23605) | — |
+| 2026-12-15 | [Align What Matters: Selective Source-Oriented Audio-Visual Alignment for Sound Source Localization](https://arxiv.org/abs/2612.24416) | — |
+| 2026-12-15 | [Disentangling What and Where: Distributional Hyperbolic Alignment for Language-Guided Medical Image Segmentation](https://arxiv.org/abs/2612.24295) | — |
+| 2026-12-15 | [Modular Representation Steering for Multi-Attribute LLM Alignment](https://arxiv.org/abs/2612.24285) | — |
+| 2026-12-15 | [From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://arxiv.org/abs/2612.24271) | — |
 | 2026-12-15 | [SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment](https://arxiv.org/abs/2612.24096) | — |
 | 2026-12-15 | [Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation](https://arxiv.org/abs/2612.24087) | — |
 | 2026-12-15 | [Beyond Structural Preservation: Semantic Representation Alignment for Adversarially Robust Diffusion Image Editing](https://arxiv.org/abs/2612.24065) | AAAI |
 | 2026-12-15 | [Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images](https://arxiv.org/abs/2612.24041) | — |
-| 2026-12-15 | [Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search](https://arxiv.org/abs/2612.23820) | — |
-| 2026-12-15 | [CompJudge: Fine-Grained Comparative Evaluation using Multimodal LLM for Subject-Driven Generation](https://arxiv.org/abs/2612.23734) | — |
-| 2026-12-15 | [Class-Preserving Cross-Modal Knowledge Distillation](https://arxiv.org/abs/2612.23525) | — |
-| 2026-12-14 | [No Forgetting to Recover: A Calibration Battery Dissolves the Apparent Training Dynamics of Iterating Judge-Label DPO](https://arxiv.org/abs/2612.22409) | — |
-| 2026-12-14 | [Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer](https://arxiv.org/abs/2612.23123) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

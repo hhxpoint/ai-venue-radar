@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,205** |
-| 近 30 天 / 前 30 天 | 367 / 355 |
-| 环比 | **+3%** |
+| 近 90 天论文数 | **1,212** |
+| 近 30 天 / 前 30 天 | 374 / 355 |
+| 环比 | **+5%** |
 | 占全部论文 | 5.0% |
-| 月度分布 | 2026-09:221 · 2026-10:461 · 2026-11:333 · 2026-12:190 |
+| 月度分布 | 2026-09:221 · 2026-10:461 · 2026-11:333 · 2026-12:197 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images](https://arxiv.org/abs/2612.24740) | — |
+| 2026-12-15 | [ConciseQuant: Suppressing Redundant Reflection in Post-Training Quantization for Reasoning Models](https://arxiv.org/abs/2612.24291) | — |
 | 2026-12-15 | [Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry](https://arxiv.org/abs/2612.24033) | — |
 | 2026-12-15 | [Measurable planning signals rarely govern action in chain-of-thought language agents](https://arxiv.org/abs/2612.24075) | — |
+| 2026-12-15 | [Unlocking the Embedding Potential of MLLMs through Causal Reasoning](https://arxiv.org/abs/2612.24726) | — |
+| 2026-12-15 | [The Fidelity-Resolution Principle: When Fine-Grained Credit Helps or Hurts Reinforcement Learning](https://arxiv.org/abs/2612.24328) | — |
 | 2026-12-15 | [Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality](https://arxiv.org/abs/2612.24210) | — |
 | 2026-12-15 | [CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?](https://arxiv.org/abs/2612.23691) | — |
+| 2026-12-15 | [Reasoning Length, Calculation Errors and Condition Dilution on WindBench](https://arxiv.org/abs/2612.24519) | — |
 | 2026-12-14 | [Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards](https://arxiv.org/abs/2612.23441) | — |
 | 2026-12-14 | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://arxiv.org/abs/2612.21487) | — |
 | 2026-12-14 | [Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR](https://arxiv.org/abs/2612.22800) | — |
-| 2026-12-14 | [Do Reasoning Models Learn When to Revise, or Only How Often?](https://arxiv.org/abs/2612.21468) | — |
-| 2026-12-14 | [Efficient Reward Manipulation Attacks against GRPO under RLVR](https://arxiv.org/abs/2612.21403) | — |
-| 2026-12-14 | [Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](https://arxiv.org/abs/2612.21499) | — |
-| 2026-12-14 | [Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR](https://arxiv.org/abs/2612.22677) | — |
-| 2026-12-14 | [Circuit: Counterfactual Influence Routing for Budgeted Language-Model Reasoning](https://arxiv.org/abs/2612.21581) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **865** |
-| 近 30 天 / 前 30 天 | 264 / 267 |
-| 环比 | **-1%** |
+| 近 90 天论文数 | **868** |
+| 近 30 天 / 前 30 天 | 267 / 267 |
+| 环比 | **+0%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:159 · 2026-10:329 · 2026-11:242 · 2026-12:135 |
+| 月度分布 | 2026-09:159 · 2026-10:329 · 2026-11:242 · 2026-12:138 |
 
 ## 为什么现在热
 
@@ -93,18 +93,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges](https://arxiv.org/abs/2612.24877) | — |
 | 2026-12-15 | [Facet: Query-Anchored Tangent Summaries of Skipped Chunks for Long-Context Attention](https://arxiv.org/abs/2612.23927) | — |
 | 2026-12-15 | [Rebase, Don't Re-Anchor: Exact Route Reuse for Long-Context Decoding without Full Rescoring](https://arxiv.org/abs/2612.23896) | — |
 | 2026-12-15 | [Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making](https://arxiv.org/abs/2612.23986) | — |
 | 2026-12-15 | [R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design](https://arxiv.org/abs/2612.23698) | — |
 | 2026-12-15 | [Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move](https://arxiv.org/abs/2612.23682) | — |
 | 2026-12-15 | [How Far Can Associative Learning Take a Pretrained Language Model?](https://arxiv.org/abs/2612.23547) | — |
+| 2026-12-15 | [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](https://arxiv.org/abs/2612.24958) | — |
+| 2026-12-15 | [T$^2$-Cache: Selective Procedural Memory Intervention for Search Agents](https://arxiv.org/abs/2612.24730) | — |
 | 2026-12-15 | [Are LLM Rankers Worth It? Compact Fine-Tuned Rankers on Two Financial Retrieval Tasks](https://arxiv.org/abs/2612.23681) | — |
 | 2026-12-15 | [SPECTER3: Embeddings for Scientific Search and Patent Retrieval](https://arxiv.org/abs/2612.23488) | — |
 | 2026-12-14 | [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets](https://arxiv.org/abs/2612.22023) | — |
-| 2026-12-14 | [Functional Evidence Routing for Retrieval-Augmented Open-Vocabulary Segmentation](https://arxiv.org/abs/2612.21705) | AAAI 2027 |
-| 2026-12-14 | [ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education](https://arxiv.org/abs/2612.21374) | — |
-| 2026-12-14 | [Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference](https://arxiv.org/abs/2612.21620) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

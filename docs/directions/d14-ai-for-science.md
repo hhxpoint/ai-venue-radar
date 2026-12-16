@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **844** |
-| 近 30 天 / 前 30 天 | 246 / 258 |
-| 环比 | **-5%** |
+| 近 90 天论文数 | **845** |
+| 近 30 天 / 前 30 天 | 247 / 258 |
+| 环比 | **-4%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:155 · 2026-10:309 · 2026-11:253 · 2026-12:127 |
+| 月度分布 | 2026-09:155 · 2026-10:309 · 2026-11:253 · 2026-12:128 |
 
 ## 为什么现在热
 
@@ -92,6 +92,7 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design](https://arxiv.org/abs/2612.25079) | — |
 | 2026-12-15 | [Controlling False Discoveries via Auditing Scientific Agents](https://arxiv.org/abs/2612.23740) | — |
 | 2026-12-15 | [Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes](https://arxiv.org/abs/2612.23719) | AAAI |
 | 2026-12-14 | [AlphaCast: A Diffusion-Based Probabilistic Weather Forecasting System](https://arxiv.org/abs/2612.23267) | — |
@@ -103,7 +104,6 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 2026-12-14 | [Constellations of Clusters: Coupling Random Walks for Multi-Query Monte Carlo PDE Solvers](https://arxiv.org/abs/2612.21450) | — |
 | 2026-12-14 | [Beyond Spatial Smoothing: Aligning Transcriptomic Heterogeneity for Gene Expression Prediction from Histopathology](https://arxiv.org/abs/2612.23156) | — |
 | 2026-12-13 | [Recovery of Switching Sets from Neural Approximations of Nonsmooth PDEs](https://arxiv.org/abs/2612.21175) | — |
-| 2026-12-13 | [Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars](https://arxiv.org/abs/2612.20405) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

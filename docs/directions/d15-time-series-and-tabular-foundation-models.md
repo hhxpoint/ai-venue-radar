@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **682** |
-| 近 30 天 / 前 30 天 | 213 / 196 |
+| 近 90 天论文数 | **683** |
+| 近 30 天 / 前 30 天 | 214 / 196 |
 | 环比 | **+9%** |
-| 占全部论文 | 2.9% |
-| 月度分布 | 2026-09:121 · 2026-10:248 · 2026-11:202 · 2026-12:111 |
+| 占全部论文 | 2.8% |
+| 月度分布 | 2026-09:121 · 2026-10:248 · 2026-11:202 · 2026-12:112 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 28 | 50.0% |
-| AAAI | 15 | 26.8% |
-| KDD | 3 | 5.4% |
-| EMNLP | 3 | 5.4% |
-| TMLR | 2 | 3.6% |
+| NeurIPS | 28 | 49.1% |
+| AAAI | 16 | 28.1% |
+| KDD | 3 | 5.3% |
+| EMNLP | 3 | 5.3% |
+| TMLR | 2 | 3.5% |
 | ICML | 1 | 1.8% |
 | ACM MM | 1 | 1.8% |
 | TPAMI | 1 | 1.8% |
@@ -91,6 +91,7 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition](https://arxiv.org/abs/2612.24290) | AAAI 2027 |
 | 2026-12-15 | [AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.23687) | — |
 | 2026-12-14 | [PatchMend: Backbone-Preserving Representation Adaptation for PatchTST under Block Missingness](https://arxiv.org/abs/2612.21592) | — |
 | 2026-12-14 | [Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model](https://arxiv.org/abs/2612.22012) | — |
@@ -102,7 +103,6 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 | 2026-12-14 | [Can a model pretrained on synthetic data accurately estimate statistics for places that surveys barely reach?](https://arxiv.org/abs/2612.21724) | — |
 | 2026-12-13 | [Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison](https://arxiv.org/abs/2612.20787) | — |
 | 2026-12-12 | [Heterogeneous Pattern Representation and Interaction for General Irregular Multivariate Time Series Analysis](https://arxiv.org/abs/2612.20027) | — |
-| 2026-12-12 | [Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection](https://arxiv.org/abs/2612.19737) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

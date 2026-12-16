@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **586** |
-| 近 30 天 / 前 30 天 | 184 / 175 |
-| 环比 | **+5%** |
+| 近 90 天论文数 | **590** |
+| 近 30 天 / 前 30 天 | 188 / 175 |
+| 环比 | **+7%** |
 | 占全部论文 | 2.5% |
-| 月度分布 | 2026-09:114 · 2026-10:206 · 2026-11:167 · 2026-12:99 |
+| 月度分布 | 2026-09:114 · 2026-10:206 · 2026-11:167 · 2026-12:103 |
 
 ## 为什么现在热
 
@@ -90,7 +90,11 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112) | — |
 | 2026-12-15 | [Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC](https://arxiv.org/abs/2612.23586) | — |
+| 2026-12-15 | [MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation](https://arxiv.org/abs/2612.24963) | — |
+| 2026-12-15 | [Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions](https://arxiv.org/abs/2612.25133) | — |
+| 2026-12-15 | [Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-Conditioned Propagation](https://arxiv.org/abs/2612.24493) | — |
 | 2026-12-14 | [Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models](https://arxiv.org/abs/2612.22051) | — |
 | 2026-12-14 | [Lifted Geometry-Aligned GNNs for Max-k-Cut](https://arxiv.org/abs/2612.22340) | — |
 | 2026-12-14 | [Graph Neural Network-based Quantification of the Reserve Capacity of Steel Beams](https://arxiv.org/abs/2612.22307) | — |
@@ -98,10 +102,6 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 2026-12-14 | [SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models](https://arxiv.org/abs/2612.21571) | AAAI 2027 |
 | 2026-12-14 | [CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs](https://arxiv.org/abs/2612.22468) | — |
 | 2026-12-14 | [LapTop: Reviving Laplacian Regularized Kernel Models for Large-Scale Graph Learning](https://arxiv.org/abs/2612.21379) | — |
-| 2026-12-14 | [Accelerated thermomechanics of polycrystals with symmetry-aware machine learning](https://arxiv.org/abs/2612.23354) | — |
-| 2026-12-14 | [Automated Knowledge Graph Construction for Job Recommendation](https://arxiv.org/abs/2612.22270) | — |
-| 2026-12-13 | [Higher-order Graph Neural Networks for Maximum Constraint Satisfaction](https://arxiv.org/abs/2612.20570) | — |
-| 2026-12-12 | [Not All Labels Need the Same Semantics: Label-Aware Semantic Anchoring for Heterogeneous Graph Multi-Label Classification](https://arxiv.org/abs/2612.19669) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

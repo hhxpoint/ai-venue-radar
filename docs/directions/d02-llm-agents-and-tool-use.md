@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,807** |
-| 近 30 天 / 前 30 天 | 1,188 / 1,100 |
-| 环比 | **+8%** |
+| 近 90 天论文数 | **3,826** |
+| 近 30 天 / 前 30 天 | 1,207 / 1,100 |
+| 环比 | **+10%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:679 · 2026-10:1445 · 2026-11:1088 · 2026-12:595 |
+| 月度分布 | 2026-09:679 · 2026-10:1445 · 2026-11:1088 · 2026-12:614 |
 
 ## 为什么现在热
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL](https://arxiv.org/abs/2612.24687) | — |
 | 2026-12-15 | [AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents](https://arxiv.org/abs/2612.23942) | AAAI 2027 |
-| 2026-12-15 | [Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis](https://arxiv.org/abs/2612.24182) | — |
-| 2026-12-15 | [Reasoning Geometry Guides Agentic Reinforcement Learning](https://arxiv.org/abs/2612.24136) | — |
-| 2026-12-15 | [FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](https://arxiv.org/abs/2612.23954) | — |
-| 2026-12-15 | [Coordinated Participatory Sensing in Cities through Large Language Model Agents](https://arxiv.org/abs/2612.23952) | — |
-| 2026-12-15 | [HMR-GPT: Agentic Human Motion Refinement from Monocular Videos](https://arxiv.org/abs/2612.23863) | — |
-| 2026-12-15 | [From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents](https://arxiv.org/abs/2612.23819) | NeurIPS 2026 |
-| 2026-12-15 | [VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents](https://arxiv.org/abs/2612.23724) | — |
-| 2026-12-15 | [When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces](https://arxiv.org/abs/2612.23685) | — |
-| 2026-12-15 | [GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images](https://arxiv.org/abs/2612.23639) | — |
-| 2026-12-15 | [VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation](https://arxiv.org/abs/2612.23601) | — |
-| 2026-12-15 | [CoRE: An Agentic Framework for Relational Schema Evolution](https://arxiv.org/abs/2612.23517) | — |
+| 2026-12-15 | [How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents](https://arxiv.org/abs/2612.24761) | — |
+| 2026-12-15 | [ReSight: Agentic Tracking for Referring Video Object Segmentation](https://arxiv.org/abs/2612.25148) | — |
+| 2026-12-15 | [CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context](https://arxiv.org/abs/2612.25099) | — |
+| 2026-12-15 | [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](https://arxiv.org/abs/2612.24939) | — |
+| 2026-12-15 | [AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout](https://arxiv.org/abs/2612.24915) | — |
+| 2026-12-15 | [Mind the Cache: Agentic KV Memory Control for World Action Models](https://arxiv.org/abs/2612.24836) | — |
+| 2026-12-15 | [Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization](https://arxiv.org/abs/2612.24630) | — |
+| 2026-12-15 | [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](https://arxiv.org/abs/2612.24625) | — |
+| 2026-12-15 | [Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling](https://arxiv.org/abs/2612.24593) | — |
+| 2026-12-15 | [From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM](https://arxiv.org/abs/2612.24427) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

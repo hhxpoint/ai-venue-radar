@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,014** |
-| 近 30 天 / 前 30 天 | 423 / 246 |
-| 环比 | **+72%** |
+| 近 90 天论文数 | **1,021** |
+| 近 30 天 / 前 30 天 | 430 / 246 |
+| 环比 | **+75%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:163 · 2026-10:302 · 2026-11:315 · 2026-12:234 |
+| 月度分布 | 2026-09:163 · 2026-10:302 · 2026-11:315 · 2026-12:241 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 52 | 54.7% |
-| AAAI | 17 | 17.9% |
-| SIGGRAPH | 10 | 10.5% |
-| ECCV | 5 | 5.3% |
+| NeurIPS | 52 | 54.2% |
+| AAAI | 18 | 18.8% |
+| SIGGRAPH | 10 | 10.4% |
+| ECCV | 5 | 5.2% |
 | WWW | 4 | 4.2% |
 | CVPR | 2 | 2.1% |
 | ACM MM | 2 | 2.1% |
-| IJCAI | 1 | 1.1% |
+| IJCAI | 1 | 1.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -94,16 +94,16 @@
 | --- | --- | --- |
 | 2026-12-15 | [PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views](https://arxiv.org/abs/2612.23577) | — |
 | 2026-12-15 | [LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction](https://arxiv.org/abs/2612.23870) | — |
+| 2026-12-15 | [On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery](https://arxiv.org/abs/2612.24560) | — |
+| 2026-12-15 | [CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction](https://arxiv.org/abs/2612.24299) | — |
 | 2026-12-15 | [Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction](https://arxiv.org/abs/2612.23658) | — |
+| 2026-12-15 | [Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle](https://arxiv.org/abs/2612.24753) | — |
+| 2026-12-15 | [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](https://arxiv.org/abs/2612.24706) | — |
+| 2026-12-15 | [RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation](https://arxiv.org/abs/2612.24555) | — |
+| 2026-12-15 | [Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation](https://arxiv.org/abs/2612.25124) | — |
 | 2026-12-15 | [UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body](https://arxiv.org/abs/2612.24195) | — |
 | 2026-12-15 | [Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery](https://arxiv.org/abs/2612.24119) | — |
-| 2026-12-15 | [ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations](https://arxiv.org/abs/2612.24039) | — |
-| 2026-12-14 | [RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination](https://arxiv.org/abs/2612.21736) | AAAI 2027 |
-| 2026-12-14 | [PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering](https://arxiv.org/abs/2612.22300) | — |
-| 2026-12-14 | [Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](https://arxiv.org/abs/2612.21437) | — |
-| 2026-12-14 | [TV-GS: Triplane Video-based Dynamic 3D Gaussian Splatting Representation for 2D Video Coding](https://arxiv.org/abs/2612.23454) | — |
-| 2026-12-14 | [Anchor Tracking and Prediction with Triplane Channel-to-Spatial Mapping for Dynamic Gaussian Splatting Compression](https://arxiv.org/abs/2612.23390) | — |
-| 2026-12-14 | [HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining](https://arxiv.org/abs/2612.22742) | — |
+| 2026-12-15 | [TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization](https://arxiv.org/abs/2612.25006) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

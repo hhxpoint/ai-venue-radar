@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **769** |
-| 近 30 天 / 前 30 天 | 193 / 203 |
-| 环比 | **-5%** |
+| 近 90 天论文数 | **771** |
+| 近 30 天 / 前 30 天 | 195 / 203 |
+| 环比 | **-4%** |
 | 占全部论文 | 3.2% |
-| 月度分布 | 2026-09:210 · 2026-10:274 · 2026-11:173 · 2026-12:112 |
+| 月度分布 | 2026-09:210 · 2026-10:274 · 2026-11:173 · 2026-12:114 |
 
 ## 为什么现在热
 
@@ -91,8 +91,10 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters](https://arxiv.org/abs/2612.24460) | — |
 | 2026-12-15 | [Note to Self: Grounded Entity Memory for Conversational ASR](https://arxiv.org/abs/2612.23471) | AAAI 2027 |
 | 2026-12-15 | [Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue](https://arxiv.org/abs/2612.23558) | — |
+| 2026-12-15 | [Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](https://arxiv.org/abs/2612.25128) | — |
 | 2026-12-14 | [Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models](https://arxiv.org/abs/2612.21820) | — |
 | 2026-12-14 | [Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition](https://arxiv.org/abs/2612.21339) | — |
 | 2026-12-14 | [BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment](https://arxiv.org/abs/2612.21810) | — |
@@ -101,8 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-14 | [Adaptive Multimodal Video Retrieval under Resource Constraints for Known-Item Search](https://arxiv.org/abs/2612.22728) | — |
 | 2026-12-14 | [Toward Robust EEG-Based Speech Detection Using Vowel-Specific Temporal and Spectral Features](https://arxiv.org/abs/2612.21590) | — |
 | 2026-12-14 | [EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders](https://arxiv.org/abs/2612.21367) | AAAI 2027 |
-| 2026-12-14 | [Efficient Layer Selection and Downstream Architecture Comparison for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition](https://arxiv.org/abs/2612.22057) | — |
-| 2026-12-13 | [Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script](https://arxiv.org/abs/2612.20675) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

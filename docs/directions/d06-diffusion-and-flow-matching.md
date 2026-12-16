@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,856** |
-| 近 30 天 / 前 30 天 | 676 / 470 |
-| 环比 | **+44%** |
+| 近 90 天论文数 | **1,865** |
+| 近 30 天 / 前 30 天 | 685 / 470 |
+| 环比 | **+46%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:295 · 2026-10:661 · 2026-11:574 · 2026-12:326 |
+| 月度分布 | 2026-09:295 · 2026-10:661 · 2026-11:574 · 2026-12:335 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 63.5% |
-| AAAI | 21 | 11.6% |
+| NeurIPS | 115 | 63.2% |
+| AAAI | 22 | 12.1% |
 | ICLR | 10 | 5.5% |
 | ECCV | 8 | 4.4% |
-| TMLR | 7 | 3.9% |
+| TMLR | 7 | 3.8% |
 | ACM MM | 6 | 3.3% |
-| SIGGRAPH | 5 | 2.8% |
+| SIGGRAPH | 5 | 2.7% |
 | WWW | 4 | 2.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -97,12 +97,12 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 | 2026-12-15 | [Bad Seeds to Faithful Images - Noise Backstepping for Compositional T2I Alignment](https://arxiv.org/abs/2612.24045) | — |
 | 2026-12-15 | [Controllable Fluid Motion Synthesis with Video Diffusion Model](https://arxiv.org/abs/2612.24213) | — |
 | 2026-12-15 | [Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets](https://arxiv.org/abs/2612.24199) | — |
+| 2026-12-15 | [FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI](https://arxiv.org/abs/2612.24425) | AAAI |
+| 2026-12-15 | [Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification](https://arxiv.org/abs/2612.24355) | — |
 | 2026-12-15 | [Optimal Rates for Distribution Learning with Flow Matching on Compact Domains](https://arxiv.org/abs/2612.24225) | — |
 | 2026-12-15 | [Delay-Doppler-Aware Latent Flow Matching for Time-Varying Underwater Acoustic Channel Generation and Replay](https://arxiv.org/abs/2612.24006) | — |
 | 2026-12-15 | [ParkFlow: Stabilization-Aware Flow Matching for End-to-End Autonomous Parking](https://arxiv.org/abs/2612.23959) | — |
 | 2026-12-15 | [DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG](https://arxiv.org/abs/2612.23737) | — |
-| 2026-12-15 | [On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models](https://arxiv.org/abs/2612.24153) | — |
-| 2026-12-15 | [Physics-informed diffusion model for reconstructing spatio-temporal cardiovascular flow](https://arxiv.org/abs/2612.23830) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

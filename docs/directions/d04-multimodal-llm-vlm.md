@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,525** |
-| 近 30 天 / 前 30 天 | 1,081 / 618 |
-| 环比 | **+75%** |
-| 占全部论文 | 10.5% |
-| 月度分布 | 2026-09:396 · 2026-10:747 · 2026-11:848 · 2026-12:534 |
+| 近 90 天论文数 | **2,544** |
+| 近 30 天 / 前 30 天 | 1,100 / 618 |
+| 环比 | **+78%** |
+| 占全部论文 | 10.6% |
+| 月度分布 | 2026-09:396 · 2026-10:747 · 2026-11:848 · 2026-12:553 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 113 | 48.5% |
-| AAAI | 55 | 23.6% |
-| EMNLP | 27 | 11.6% |
+| NeurIPS | 113 | 48.3% |
+| AAAI | 56 | 23.9% |
+| EMNLP | 27 | 11.5% |
 | ACM MM | 15 | 6.4% |
 | ECCV | 10 | 4.3% |
 | ICLR | 5 | 2.1% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-15 | [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045) | — |
+| 2026-12-15 | [Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning](https://arxiv.org/abs/2612.25035) | — |
+| 2026-12-15 | [Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links](https://arxiv.org/abs/2612.24993) | — |
+| 2026-12-15 | [Dissecting Selective Control of Factual Attributes in Vision Language Models](https://arxiv.org/abs/2612.24796) | — |
+| 2026-12-15 | [Benchmarking vision-language models for surgical action anticipation](https://arxiv.org/abs/2612.24762) | — |
+| 2026-12-15 | [How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences](https://arxiv.org/abs/2612.24717) | — |
+| 2026-12-15 | [Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models](https://arxiv.org/abs/2612.24609) | — |
+| 2026-12-15 | [Beyond the Diagram: Probing VLMs on Bangla Geometry](https://arxiv.org/abs/2612.24448) | — |
+| 2026-12-15 | [Tangram-DGU: Benchmarking Design Generation and Understanding in Multimodal Large Language Models](https://arxiv.org/abs/2612.24433) | — |
+| 2026-12-15 | [HotSwap-VLM: Adaptive Token Reactivation via Dynamic Masking for Video-LLMs Under Extreme Compute Budgets](https://arxiv.org/abs/2612.24366) | — |
 | 2026-12-15 | [OmniMRExam: A Comprehensive Multimodal Benchmark and a Vision-Language Model for Multi-Sequence MRI Understanding](https://arxiv.org/abs/2612.24124) | — |
 | 2026-12-15 | [Modular OCR Using Web Scraping Data](https://arxiv.org/abs/2612.24110) | — |
-| 2026-12-15 | [IHCBench: A Benchmark of Immunohistochemistry Reading, Scoring and Panel Reasoning for Generative Vision-Language Models](https://arxiv.org/abs/2612.23946) | — |
-| 2026-12-15 | [MDTBench: Benchmarking Large Vision-Language Models for Multidisciplinary Team Decision-Making Capabilities](https://arxiv.org/abs/2612.23860) | — |
-| 2026-12-15 | [WAVe: Weight-Aware Visual Adaptation for Vision-Language Models](https://arxiv.org/abs/2612.23630) | — |
-| 2026-12-15 | [UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction](https://arxiv.org/abs/2612.24193) | — |
-| 2026-12-15 | [ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation](https://arxiv.org/abs/2612.24190) | AAAI 2027 |
-| 2026-12-15 | [HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning](https://arxiv.org/abs/2612.24001) | AAAI |
-| 2026-12-15 | [UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control](https://arxiv.org/abs/2612.23990) | — |
-| 2026-12-15 | [INTERVENE: Benchmarking How Models Understand and Visualize Real-World Urban Interventions](https://arxiv.org/abs/2612.23933) | — |
-| 2026-12-15 | [RuleZero: Rule-First Self-Play for Visual Reasoning](https://arxiv.org/abs/2612.23921) | — |
-| 2026-12-15 | [Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL](https://arxiv.org/abs/2612.23778) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
