@@ -2,8 +2,9 @@ name: daily-radar
 
 on:
   schedule:
-    # 10:00 Asia/Shanghai = 02:00 UTC
-    - cron: "0 2 * * *"
+    # 12:00 Asia/Shanghai = 04:00 UTC，错开本机 10:00 的定时更新：本机先跑，CI 两小时后兜底，
+    # 避免两条链路同时写入同一分支导致 non-fast-forward 与手动合并
+    - cron: "0 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -59,7 +60,22 @@ jobs:
           git add -A
           if git diff --cached --quiet; then
             echo "无变化，跳过提交"
-          else
-            git commit -m "chore(data): 每日自动更新 $(date -u +%Y-%m-%d)"
-            git push
+            exit 0
           fi
+          git commit -m "chore(data): 每日自动更新 $(date -u +%Y-%m-%d)"
+          # 与本机定时任务并发写入时：先 rebase 再推送；若 rebase 发生冲突则让位于已发布的一方
+          for i in 1 2 3; do
+            if git pull --rebase origin main; then
+              if git push; then
+                echo "推送成功"
+                exit 0
+              fi
+            elif git rebase --abort 2>/dev/null; then
+              echo "与远端并发更新冲突，放弃本轮 CI 提交（保留远端已发布版本）"
+              exit 0
+            fi
+            echo "第 ${i} 次推送未成功，15 秒后重试"
+            sleep 15
+          done
+          echo "推送失败" >&2
+          exit 1
