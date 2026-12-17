@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,446** |
-| 近 30 天 / 前 30 天 | 488 / 406 |
-| 环比 | **+20%** |
+| 近 90 天论文数 | **1,453** |
+| 近 30 天 / 前 30 天 | 495 / 406 |
+| 环比 | **+22%** |
 | 占全部论文 | 6.0% |
-| 月度分布 | 2026-09:238 · 2026-10:506 · 2026-11:435 · 2026-12:267 |
+| 月度分布 | 2026-09:238 · 2026-10:506 · 2026-11:435 · 2026-12:274 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 41 | 48.2% |
-| AAAI | 15 | 17.6% |
-| EMNLP | 12 | 14.1% |
-| ICLR | 7 | 8.2% |
-| KDD | 2 | 2.4% |
-| ICML | 2 | 2.4% |
-| ACL | 2 | 2.4% |
-| WWW | 2 | 2.4% |
+| NeurIPS | 41 | 47.7% |
+| AAAI | 16 | 18.6% |
+| EMNLP | 12 | 14.0% |
+| ICLR | 7 | 8.1% |
+| KDD | 2 | 2.3% |
+| ICML | 2 | 2.3% |
+| ACL | 2 | 2.3% |
+| WWW | 2 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding](https://arxiv.org/abs/2612.26162) | — |
+| 2026-12-16 | [ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference](https://arxiv.org/abs/2612.26034) | — |
+| 2026-12-16 | [DSpruce: Shortlist-Restricted Serial Correction for Parallel Block Speculative Decoding](https://arxiv.org/abs/2612.25909) | — |
+| 2026-12-16 | [Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation](https://arxiv.org/abs/2612.26243) | — |
+| 2026-12-16 | [Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution](https://arxiv.org/abs/2612.26217) | AAAI 2027 |
+| 2026-12-16 | [DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission](https://arxiv.org/abs/2612.26169) | — |
 | 2026-12-16 | [Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations](https://arxiv.org/abs/2612.25800) | — |
+| 2026-12-16 | [Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity](https://arxiv.org/abs/2612.26220) | — |
 | 2026-12-15 | [DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding](https://arxiv.org/abs/2612.23924) | — |
 | 2026-12-15 | [MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches](https://arxiv.org/abs/2612.24377) | — |
 | 2026-12-15 | [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](https://arxiv.org/abs/2612.23651) | — |
 | 2026-12-15 | [Zero Entropy Speculative Decoding](https://arxiv.org/abs/2612.25280) | — |
-| 2026-12-15 | [SpeCo: Unifying Draft Model Training for Speculative Decoding](https://arxiv.org/abs/2612.23918) | — |
-| 2026-12-15 | [Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding](https://arxiv.org/abs/2612.23699) | — |
-| 2026-12-15 | [CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions](https://arxiv.org/abs/2612.25649) | — |
-| 2026-12-15 | [Induced Correlation Mixture-of-Experts in Federated Fusion](https://arxiv.org/abs/2612.25509) | — |
-| 2026-12-15 | [QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery](https://arxiv.org/abs/2612.24643) | — |
-| 2026-12-15 | [Boosting Continual Blind Image Quality Assessment with Distribution-Guided Mixture-of-Experts Adapters](https://arxiv.org/abs/2612.24309) | — |
-| 2026-12-15 | [Bienenelfe-Mini: A Small Open-Weight Mixture-of-Experts Model](https://arxiv.org/abs/2612.24263) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

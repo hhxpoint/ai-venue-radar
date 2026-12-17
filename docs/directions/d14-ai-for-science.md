@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **839** |
-| 近 30 天 / 前 30 天 | 235 / 265 |
+| 近 90 天论文数 | **841** |
+| 近 30 天 / 前 30 天 | 237 / 265 |
 | 环比 | **-11%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:147 · 2026-10:309 · 2026-11:253 · 2026-12:130 |
+| 月度分布 | 2026-09:147 · 2026-10:309 · 2026-11:253 · 2026-12:132 |
 
 ## 为什么现在热
 
@@ -93,6 +93,8 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-16 | [Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs](https://arxiv.org/abs/2612.25694) | — |
+| 2026-12-16 | [DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk](https://arxiv.org/abs/2612.26174) | — |
+| 2026-12-16 | [Which Fields Need a Solve? Auditing Confidence Scores for Neural Operators](https://arxiv.org/abs/2612.26149) | — |
 | 2026-12-15 | [Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design](https://arxiv.org/abs/2612.25079) | — |
 | 2026-12-15 | [Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics](https://arxiv.org/abs/2612.25545) | — |
 | 2026-12-15 | [Controlling False Discoveries via Auditing Scientific Agents](https://arxiv.org/abs/2612.23740) | — |
@@ -102,8 +104,6 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 2026-12-14 | [Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations](https://arxiv.org/abs/2612.22098) | — |
 | 2026-12-14 | [Pencil-DEQ: Learning Equilibrium Equations for Neural Operators](https://arxiv.org/abs/2612.21686) | — |
 | 2026-12-14 | [The A4-Park Neural Operator with Geometry as an Input](https://arxiv.org/abs/2612.21635) | — |
-| 2026-12-14 | [A Reduced-Order Lagrangian Neural Operator with Physics-Attention for Learning Geometric PDE-Driven Surface Evolution](https://arxiv.org/abs/2612.21632) | — |
-| 2026-12-14 | [Constellations of Clusters: Coupling Random Walks for Multi-Query Monte Carlo PDE Solvers](https://arxiv.org/abs/2612.21450) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

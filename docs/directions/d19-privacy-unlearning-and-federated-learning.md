@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **719** |
-| 近 30 天 / 前 30 天 | 217 / 230 |
-| 环比 | **-6%** |
+| 近 90 天论文数 | **721** |
+| 近 30 天 / 前 30 天 | 219 / 230 |
+| 环比 | **-5%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:119 · 2026-10:270 · 2026-11:213 · 2026-12:117 |
+| 月度分布 | 2026-09:119 · 2026-10:270 · 2026-11:213 · 2026-12:119 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 38 | 59.4% |
-| AAAI | 15 | 23.4% |
+| NeurIPS | 38 | 58.5% |
+| AAAI | 16 | 24.6% |
 | ICML | 4 | 6.2% |
-| ICLR | 1 | 1.6% |
-| WWW | 1 | 1.6% |
-| CIKM | 1 | 1.6% |
-| KDD | 1 | 1.6% |
-| EMNLP | 1 | 1.6% |
+| ICLR | 1 | 1.5% |
+| WWW | 1 | 1.5% |
+| CIKM | 1 | 1.5% |
+| KDD | 1 | 1.5% |
+| EMNLP | 1 | 1.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,6 +90,8 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [WOS+: Wait-for-Optimal-Set for Wireless Federated Learning](https://arxiv.org/abs/2612.25876) | — |
+| 2026-12-16 | [PressureFM: A Foundation Model for Pressure-Mat Human Understanding with Unified Pretraining](https://arxiv.org/abs/2612.26064) | AAAI 2027 |
 | 2026-12-15 | [Multi-Step Data Forging and Sequential Auditing for Machine Unlearning](https://arxiv.org/abs/2612.23851) | — |
 | 2026-12-15 | [Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout](https://arxiv.org/abs/2612.24288) | — |
 | 2026-12-15 | [Auditing Backdoors in Quantum Learning Models with Queries and State Copies](https://arxiv.org/abs/2612.25424) | — |
@@ -100,8 +102,6 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-14 | [Forget-Set-Free Offline Reinforcement Unlearning via Reducing Reward-Conditional Correlation](https://arxiv.org/abs/2612.21388) | AAAI |
 | 2026-12-14 | [FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift](https://arxiv.org/abs/2612.22223) | — |
 | 2026-12-14 | [ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federated Learning](https://arxiv.org/abs/2612.21835) | — |
-| 2026-12-14 | [HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster](https://arxiv.org/abs/2612.23255) | — |
-| 2026-12-14 | [Locally Private Multi-Sampling](https://arxiv.org/abs/2612.22436) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

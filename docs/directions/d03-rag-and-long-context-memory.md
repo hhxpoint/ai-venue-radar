@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **859** |
-| 近 30 天 / 前 30 天 | 261 / 264 |
-| 环比 | **-1%** |
+| 近 90 天论文数 | **861** |
+| 近 30 天 / 前 30 天 | 263 / 264 |
+| 环比 | **-0%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:148 · 2026-10:329 · 2026-11:242 · 2026-12:140 |
+| 月度分布 | 2026-09:148 · 2026-10:329 · 2026-11:242 · 2026-12:142 |
 
 ## 为什么现在热
 
@@ -93,6 +93,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Optimizing RAG Performance through Regime-Dependent Causal Modeling](https://arxiv.org/abs/2612.26285) | — |
+| 2026-12-16 | [LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation](https://arxiv.org/abs/2612.26010) | — |
 | 2026-12-16 | [From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation](https://arxiv.org/abs/2612.25729) | — |
 | 2026-12-15 | [Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering](https://arxiv.org/abs/2612.25581) | — |
 | 2026-12-15 | [Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges](https://arxiv.org/abs/2612.24877) | — |
@@ -103,8 +105,6 @@
 | 2026-12-15 | [Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move](https://arxiv.org/abs/2612.23682) | — |
 | 2026-12-15 | [How Far Can Associative Learning Take a Pretrained Language Model?](https://arxiv.org/abs/2612.23547) | — |
 | 2026-12-15 | [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](https://arxiv.org/abs/2612.24958) | — |
-| 2026-12-15 | [T$^2$-Cache: Selective Procedural Memory Intervention for Search Agents](https://arxiv.org/abs/2612.24730) | — |
-| 2026-12-15 | [Are LLM Rankers Worth It? Compact Fine-Tuned Rankers on Two Financial Retrieval Tasks](https://arxiv.org/abs/2612.23681) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

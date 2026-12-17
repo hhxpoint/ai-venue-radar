@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **761** |
-| 近 30 天 / 前 30 天 | 194 / 197 |
-| 环比 | **-2%** |
+| 近 90 天论文数 | **764** |
+| 近 30 天 / 前 30 天 | 197 / 197 |
+| 环比 | **+0%** |
 | 占全部论文 | 3.2% |
-| 月度分布 | 2026-09:199 · 2026-10:274 · 2026-11:173 · 2026-12:115 |
+| 月度分布 | 2026-09:199 · 2026-10:274 · 2026-11:173 · 2026-12:118 |
 
 ## 为什么现在热
 
@@ -91,6 +91,9 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [AcousticCompass: Matched Representations Reveal Gain Direction in Audio Language Models](https://arxiv.org/abs/2612.26262) | — |
+| 2026-12-16 | [Better Selection, Worse Recognition? Joint Relative and Absolute Supervision for N-Best ASR Distillation](https://arxiv.org/abs/2612.26096) | — |
+| 2026-12-16 | [LIVoice-Simul Technical Report](https://arxiv.org/abs/2612.26159) | — |
 | 2026-12-15 | [Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters](https://arxiv.org/abs/2612.24460) | — |
 | 2026-12-15 | [Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR](https://arxiv.org/abs/2612.25566) | — |
 | 2026-12-15 | [Note to Self: Grounded Entity Memory for Conversational ASR](https://arxiv.org/abs/2612.23471) | AAAI 2027 |
@@ -100,9 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-14 | [Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition](https://arxiv.org/abs/2612.21339) | — |
 | 2026-12-14 | [BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment](https://arxiv.org/abs/2612.21810) | — |
 | 2026-12-14 | [Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue](https://arxiv.org/abs/2612.21454) | AAAI |
-| 2026-12-14 | [TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video](https://arxiv.org/abs/2612.22770) | — |
-| 2026-12-14 | [Adaptive Multimodal Video Retrieval under Resource Constraints for Known-Item Search](https://arxiv.org/abs/2612.22728) | — |
-| 2026-12-14 | [Toward Robust EEG-Based Speech Detection Using Vowel-Specific Temporal and Spectral Features](https://arxiv.org/abs/2612.21590) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

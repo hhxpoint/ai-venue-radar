@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,810** |
-| 近 30 天 / 前 30 天 | 1,180 / 1,115 |
-| 环比 | **+6%** |
+| 近 90 天论文数 | **3,824** |
+| 近 30 天 / 前 30 天 | 1,194 / 1,115 |
+| 环比 | **+7%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:646 · 2026-10:1445 · 2026-11:1088 · 2026-12:631 |
+| 月度分布 | 2026-09:646 · 2026-10:1445 · 2026-11:1088 · 2026-12:645 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 81 | 42.9% |
-| AAAI | 44 | 23.3% |
-| EMNLP | 31 | 16.4% |
+| NeurIPS | 82 | 43.2% |
+| AAAI | 44 | 23.2% |
+| EMNLP | 31 | 16.3% |
 | ICLR | 8 | 4.2% |
 | ACL | 7 | 3.7% |
 | WWW | 5 | 2.6% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies](https://arxiv.org/abs/2612.26367) | — |
+| 2026-12-16 | [STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning](https://arxiv.org/abs/2612.26329) | — |
+| 2026-12-16 | [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](https://arxiv.org/abs/2612.26283) | — |
+| 2026-12-16 | [VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation](https://arxiv.org/abs/2612.26190) | — |
+| 2026-12-16 | [Price of Anarchy in First-Price Agentic Markets under Distributional Ambiguity](https://arxiv.org/abs/2612.26081) | — |
+| 2026-12-16 | [SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design](https://arxiv.org/abs/2612.26037) | — |
+| 2026-12-16 | [The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI](https://arxiv.org/abs/2612.26007) | — |
+| 2026-12-16 | [LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization](https://arxiv.org/abs/2612.25975) | — |
+| 2026-12-16 | [ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2612.26013) | — |
 | 2026-12-16 | [My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory](https://arxiv.org/abs/2612.25673) | — |
-| 2026-12-16 | [DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design](https://arxiv.org/abs/2612.25718) | AAAI 2027 |
-| 2026-12-16 | [Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers](https://arxiv.org/abs/2612.25687) | — |
-| 2026-12-15 | [Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL](https://arxiv.org/abs/2612.24687) | — |
-| 2026-12-15 | [AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents](https://arxiv.org/abs/2612.23942) | AAAI 2027 |
-| 2026-12-15 | [How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents](https://arxiv.org/abs/2612.24761) | — |
-| 2026-12-15 | [Automated Space Mission Design via Agentic Loops](https://arxiv.org/abs/2612.25639) | — |
-| 2026-12-15 | [AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models](https://arxiv.org/abs/2612.25630) | — |
-| 2026-12-15 | [FEAL: The First Exam for Agentic Laboratories](https://arxiv.org/abs/2612.25628) | — |
-| 2026-12-15 | [Model Specializer: An Agentic System to Democratize LLM Fine-Tuning](https://arxiv.org/abs/2612.25603) | — |
-| 2026-12-15 | [SafeServe: Securing LLM Agents via Introspective Serving](https://arxiv.org/abs/2612.25579) | — |
-| 2026-12-15 | [Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation](https://arxiv.org/abs/2612.25475) | — |
+| 2026-12-16 | [Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More](https://arxiv.org/abs/2612.26198) | — |
+| 2026-12-16 | [Chain-of-World: Video Editing Where the World Follows the Laws of Physics](https://arxiv.org/abs/2612.26047) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

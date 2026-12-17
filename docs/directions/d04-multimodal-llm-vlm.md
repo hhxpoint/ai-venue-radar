@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,527** |
-| 近 30 天 / 前 30 天 | 1,071 / 641 |
-| 环比 | **+67%** |
+| 近 90 天论文数 | **2,543** |
+| 近 30 天 / 前 30 天 | 1,087 / 641 |
+| 环比 | **+70%** |
 | 占全部论文 | 10.6% |
-| 月度分布 | 2026-09:375 · 2026-10:747 · 2026-11:848 · 2026-12:557 |
+| 月度分布 | 2026-09:375 · 2026-10:747 · 2026-11:848 · 2026-12:573 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 113 | 48.5% |
-| AAAI | 56 | 24.0% |
-| EMNLP | 27 | 11.6% |
-| ACM MM | 14 | 6.0% |
-| ECCV | 10 | 4.3% |
+| NeurIPS | 115 | 48.5% |
+| AAAI | 58 | 24.5% |
+| EMNLP | 27 | 11.4% |
+| ACM MM | 14 | 5.9% |
+| ECCV | 10 | 4.2% |
 | ICLR | 5 | 2.1% |
-| KDD | 2 | 0.9% |
-| IJCV | 2 | 0.9% |
+| KDD | 2 | 0.8% |
+| IJCV | 2 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models](https://arxiv.org/abs/2612.25911) | — |
+| 2026-12-16 | [Modality-Depth Routing for Visual Reasoning in VLM Post-Training](https://arxiv.org/abs/2612.26203) | NeurIPS 2026 |
+| 2026-12-16 | [Underreporting Bias in Medical Vision-Language Models When Reporting Intracranial Hemorrhage on Head CT](https://arxiv.org/abs/2612.26134) | — |
+| 2026-12-16 | [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](https://arxiv.org/abs/2612.26032) | — |
+| 2026-12-16 | [Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding](https://arxiv.org/abs/2612.25971) | — |
+| 2026-12-16 | [Do Vision-Language Models Already Know When They Need More Pixels?](https://arxiv.org/abs/2612.25938) | — |
 | 2026-12-16 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768) | — |
-| 2026-12-15 | [Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface](https://arxiv.org/abs/2612.25271) | — |
-| 2026-12-15 | [LesionRG: Quantitative-Aware, Lesion-Grounded 3D Vision-Language Modeling for PSMA PET/CT Report Generation](https://arxiv.org/abs/2612.25596) | — |
-| 2026-12-15 | [Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs](https://arxiv.org/abs/2612.25499) | — |
-| 2026-12-15 | [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045) | — |
-| 2026-12-15 | [Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning](https://arxiv.org/abs/2612.25035) | — |
-| 2026-12-15 | [Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links](https://arxiv.org/abs/2612.24993) | — |
-| 2026-12-15 | [Dissecting Selective Control of Factual Attributes in Vision Language Models](https://arxiv.org/abs/2612.24796) | — |
-| 2026-12-15 | [Benchmarking vision-language models for surgical action anticipation](https://arxiv.org/abs/2612.24762) | — |
-| 2026-12-15 | [How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences](https://arxiv.org/abs/2612.24717) | — |
-| 2026-12-15 | [Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models](https://arxiv.org/abs/2612.24609) | — |
-| 2026-12-15 | [Beyond the Diagram: Probing VLMs on Bangla Geometry](https://arxiv.org/abs/2612.24448) | — |
+| 2026-12-16 | [Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](https://arxiv.org/abs/2612.26249) | — |
+| 2026-12-16 | [GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents](https://arxiv.org/abs/2612.26261) | — |
+| 2026-12-16 | [JevAgent: Bringing Decision Models into Agent Systems](https://arxiv.org/abs/2612.26255) | — |
+| 2026-12-16 | [Spatial-temporal Attributes Enhanced Prompt Weighting and Fusion for Video Recognition](https://arxiv.org/abs/2612.26227) | NeurIPS 2026 |
+| 2026-12-16 | [CAMERA: Coverage-Aware Multimodal Enterprise Risk Assessment](https://arxiv.org/abs/2612.26148) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

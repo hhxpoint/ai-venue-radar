@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **276** |
-| 近 30 天 / 前 30 天 | 87 / 78 |
-| 环比 | **+12%** |
-| 占全部论文 | 1.1% |
-| 月度分布 | 2026-09:41 · 2026-10:107 · 2026-11:88 · 2026-12:40 |
+| 近 90 天论文数 | **278** |
+| 近 30 天 / 前 30 天 | 89 / 78 |
+| 环比 | **+14%** |
+| 占全部论文 | 1.2% |
+| 月度分布 | 2026-09:41 · 2026-10:107 · 2026-11:88 · 2026-12:42 |
 
 ## 为什么现在热
 
@@ -89,6 +89,8 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Why LLM Routing Is Hard](https://arxiv.org/abs/2612.26120) | — |
+| 2026-12-16 | [AsmScout: Learning What to Inspect in Assembly Code under an Evidence Budget](https://arxiv.org/abs/2612.25829) | — |
 | 2026-12-15 | [Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and Repair](https://arxiv.org/abs/2612.24854) | — |
 | 2026-12-15 | [Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](https://arxiv.org/abs/2612.23859) | — |
 | 2026-12-14 | [From Tasks to Projects: Long-Horizon Software Engineering Agents](https://arxiv.org/abs/2612.21569) | — |
@@ -99,8 +101,6 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-13 | [Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](https://arxiv.org/abs/2612.20965) | — |
 | 2026-12-13 | [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](https://arxiv.org/abs/2612.20526) | — |
 | 2026-12-13 | [InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?](https://arxiv.org/abs/2612.20437) | — |
-| 2026-12-12 | [HAB: Benchmarking Hardware-Grounded Arduino Code Generation from Natural Language](https://arxiv.org/abs/2612.20014) | — |
-| 2026-12-12 | [Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code](https://arxiv.org/abs/2612.19722) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **406** |
-| 近 30 天 / 前 30 天 | 121 / 146 |
-| 环比 | **-17%** |
+| 近 90 天论文数 | **407** |
+| 近 30 天 / 前 30 天 | 122 / 146 |
+| 环比 | **-16%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:69 · 2026-10:139 · 2026-11:136 · 2026-12:62 |
+| 月度分布 | 2026-09:69 · 2026-10:139 · 2026-11:136 · 2026-12:63 |
 
 ## 为什么现在热
 
@@ -92,6 +92,7 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Multi-Dimensional Graph Fourier Transform on the Cartesian Product of Directed Graphs](https://arxiv.org/abs/2612.26069) | — |
 | 2026-12-15 | [Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates](https://arxiv.org/abs/2612.25623) | — |
 | 2026-12-15 | [Dual-Fovea Retrieval and the Role of Object Scale in Frozen Vision Encoders](https://arxiv.org/abs/2612.24025) | — |
 | 2026-12-15 | [Beyond Voting: Learning Internal Correction from Answer Competition](https://arxiv.org/abs/2612.23653) | — |
@@ -103,7 +104,6 @@
 | 2026-12-14 | [Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation](https://arxiv.org/abs/2612.21696) | — |
 | 2026-12-13 | [CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems](https://arxiv.org/abs/2612.20940) | AAAI 2027 |
 | 2026-12-13 | [Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems](https://arxiv.org/abs/2612.20728) | — |
-| 2026-12-13 | [TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation](https://arxiv.org/abs/2612.20909) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,860** |
-| 近 30 天 / 前 30 天 | 666 / 491 |
-| 环比 | **+36%** |
+| 近 90 天论文数 | **1,868** |
+| 近 30 天 / 前 30 天 | 674 / 491 |
+| 环比 | **+37%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:283 · 2026-10:661 · 2026-11:574 · 2026-12:342 |
+| 月度分布 | 2026-09:283 · 2026-10:661 · 2026-11:574 · 2026-12:350 |
 
 ## 为什么现在热
 
@@ -92,17 +92,17 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-16 | [Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting](https://arxiv.org/abs/2612.25664) | — |
+| 2026-12-16 | [CMDiff: Cross Modality Guidance for Guided Thermal Super-Resolution with Diffusion Models](https://arxiv.org/abs/2612.25995) | — |
+| 2026-12-16 | [Noise Control in Conditional Diffusion Models: Theoretical Optimal Structure, Smoothed Schedules, and Experimental Validation](https://arxiv.org/abs/2612.26144) | — |
+| 2026-12-16 | [Semantic Geometries of Data via Speciation Transitions in Diffusion Models](https://arxiv.org/abs/2612.25919) | — |
 | 2026-12-16 | [CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.25814) | — |
+| 2026-12-16 | [Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples](https://arxiv.org/abs/2612.26309) | — |
+| 2026-12-16 | [RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising](https://arxiv.org/abs/2612.25853) | — |
+| 2026-12-16 | [Raster or Random? Let the Data Decide](https://arxiv.org/abs/2612.26031) | — |
+| 2026-12-16 | [SNAP-BBDM: Surface-Guided Native-Resolution Anchored Patching for Brownian Bridge OCT-to-OCTA Translation](https://arxiv.org/abs/2612.25921) | — |
+| 2026-12-16 | [Hyperspectral Image Restoration with Co-Regularization of Frequency-Specialized Diffusion and Adaptive Graph Group Sparsity](https://arxiv.org/abs/2612.25868) | — |
 | 2026-12-16 | [Demand-Aware Mixed Resolution Diffusion for Scene Text Image Restoration](https://arxiv.org/abs/2612.25817) | AAAI |
 | 2026-12-16 | [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656) | — |
-| 2026-12-15 | [IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation](https://arxiv.org/abs/2612.23917) | — |
-| 2026-12-15 | [Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.24234) | — |
-| 2026-12-15 | [C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis](https://arxiv.org/abs/2612.23492) | — |
-| 2026-12-15 | [Bad Seeds to Faithful Images - Noise Backstepping for Compositional T2I Alignment](https://arxiv.org/abs/2612.24045) | — |
-| 2026-12-15 | [Controllable Fluid Motion Synthesis with Video Diffusion Model](https://arxiv.org/abs/2612.24213) | — |
-| 2026-12-15 | [Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets](https://arxiv.org/abs/2612.24199) | — |
-| 2026-12-15 | [FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI](https://arxiv.org/abs/2612.24425) | AAAI |
-| 2026-12-15 | [Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification](https://arxiv.org/abs/2612.24355) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

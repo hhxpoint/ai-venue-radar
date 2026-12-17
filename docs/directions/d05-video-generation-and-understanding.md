@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **966** |
-| 近 30 天 / 前 30 天 | 431 / 220 |
-| 环比 | **+96%** |
+| 近 90 天论文数 | **972** |
+| 近 30 天 / 前 30 天 | 437 / 220 |
+| 环比 | **+99%** |
 | 占全部论文 | 4.0% |
-| 月度分布 | 2026-09:140 · 2026-10:287 · 2026-11:325 · 2026-12:214 |
+| 月度分布 | 2026-09:140 · 2026-10:287 · 2026-11:325 · 2026-12:220 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 46 | 56.8% |
-| AAAI | 14 | 17.3% |
-| ACM MM | 7 | 8.6% |
-| WWW | 6 | 7.4% |
-| IJCV | 2 | 2.5% |
-| SIGGRAPH | 2 | 2.5% |
-| ECCV | 2 | 2.5% |
+| NeurIPS | 46 | 56.1% |
+| AAAI | 15 | 18.3% |
+| ACM MM | 7 | 8.5% |
+| WWW | 6 | 7.3% |
+| IJCV | 2 | 2.4% |
+| SIGGRAPH | 2 | 2.4% |
+| ECCV | 2 | 2.4% |
 | ICLR | 1 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -91,18 +91,18 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [WorldMax: Agentic Long Video Generation from a Code World](https://arxiv.org/abs/2612.25832) | — |
+| 2026-12-16 | [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958) | — |
+| 2026-12-16 | [ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation](https://arxiv.org/abs/2612.25882) | — |
+| 2026-12-16 | [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075) | — |
+| 2026-12-16 | [$C^2$: Content-Aware Token Compression for Efficient Video LLMs](https://arxiv.org/abs/2612.26061) | AAAI 2027 |
 | 2026-12-16 | [ASA-Prune: Adaptive Frame Sampling and Token Allocation via Query-Frame Affinity for Video LLMs](https://arxiv.org/abs/2612.25709) | AAAI 2027 |
+| 2026-12-16 | [SCOUT: Segment Curation for Optimal Understanding of Long-Form Videos](https://arxiv.org/abs/2612.26133) | — |
 | 2026-12-15 | [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502) | — |
 | 2026-12-15 | [Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation](https://arxiv.org/abs/2612.25314) | — |
 | 2026-12-15 | [Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans](https://arxiv.org/abs/2612.24569) | — |
 | 2026-12-15 | [HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation](https://arxiv.org/abs/2612.24081) | AAAI |
 | 2026-12-15 | [MOSAICache: Heterogeneous Memory for Long-Video Generation](https://arxiv.org/abs/2612.23678) | — |
-| 2026-12-15 | [Ebb: Event-Level Token Budgets for Streaming Video LLMs](https://arxiv.org/abs/2612.23948) | — |
-| 2026-12-15 | [SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction](https://arxiv.org/abs/2612.23690) | IJCV |
-| 2026-12-15 | [BLIP-Live-MoD: Learning to See Modalities on Demand for Proactive Streaming Video Understanding](https://arxiv.org/abs/2612.23680) | — |
-| 2026-12-15 | [Predicting Semantic Latents for Robust and Efficient World-Action Models](https://arxiv.org/abs/2612.24777) | — |
-| 2026-12-15 | [Let It Beat with EchoCVDiff: Cross-View Generation of Full-Cycle Echocardiographic Videos from an Arbitrary Frame](https://arxiv.org/abs/2612.24597) | — |
-| 2026-12-15 | [GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling](https://arxiv.org/abs/2612.24557) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

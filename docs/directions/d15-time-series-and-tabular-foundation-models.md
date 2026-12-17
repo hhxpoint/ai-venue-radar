@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **680** |
-| 近 30 天 / 前 30 天 | 210 / 200 |
-| 环比 | **+5%** |
+| 近 90 天论文数 | **683** |
+| 近 30 天 / 前 30 天 | 213 / 200 |
+| 环比 | **+6%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:118 · 2026-10:248 · 2026-11:202 · 2026-12:112 |
+| 月度分布 | 2026-09:118 · 2026-10:248 · 2026-11:202 · 2026-12:115 |
 
 ## 为什么现在热
 
@@ -91,6 +91,9 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234) | — |
+| 2026-12-16 | [Tabular Foundation Models Across Data Regimes: A Multi-Dimensional Comparison with Traditional Learners](https://arxiv.org/abs/2612.25964) | — |
+| 2026-12-16 | [LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection](https://arxiv.org/abs/2612.25968) | — |
 | 2026-12-15 | [Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition](https://arxiv.org/abs/2612.24290) | AAAI 2027 |
 | 2026-12-15 | [AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.23687) | — |
 | 2026-12-14 | [PatchMend: Backbone-Preserving Representation Adaptation for PatchTST under Block Missingness](https://arxiv.org/abs/2612.21592) | — |
@@ -100,9 +103,6 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 | 2026-12-14 | [PhaseFormer+: A Unified Phase-Aligned View of Periodicity and Trend for Efficient Time-Series Forecasting](https://arxiv.org/abs/2612.21699) | — |
 | 2026-12-14 | [Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles](https://arxiv.org/abs/2612.21927) | — |
 | 2026-12-14 | [Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection](https://arxiv.org/abs/2612.21861) | AAAI |
-| 2026-12-14 | [Can a model pretrained on synthetic data accurately estimate statistics for places that surveys barely reach?](https://arxiv.org/abs/2612.21724) | — |
-| 2026-12-13 | [Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison](https://arxiv.org/abs/2612.20787) | — |
-| 2026-12-12 | [Heterogeneous Pattern Representation and Interaction for General Irregular Multivariate Time Series Analysis](https://arxiv.org/abs/2612.20027) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
