@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,101** |
-| 近 30 天 / 前 30 天 | 1,286 / 714 |
-| 环比 | **+80%** |
+| 近 90 天论文数 | **3,115** |
+| 近 30 天 / 前 30 天 | 1,300 / 714 |
+| 环比 | **+82%** |
 | 占全部论文 | 12.9% |
-| 月度分布 | 2026-09:512 · 2026-10:955 · 2026-11:967 · 2026-12:667 |
+| 月度分布 | 2026-09:512 · 2026-10:955 · 2026-11:967 · 2026-12:681 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 57.6% |
-| AAAI | 29 | 24.6% |
-| WWW | 8 | 6.8% |
-| ICLR | 4 | 3.4% |
+| NeurIPS | 68 | 56.2% |
+| AAAI | 32 | 26.4% |
+| WWW | 8 | 6.6% |
+| ICLR | 4 | 3.3% |
 | ECCV | 3 | 2.5% |
 | CVPR | 2 | 1.7% |
 | TPAMI | 1 | 0.8% |
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425) | — |
+| 2026-12-16 | [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742) | — |
+| 2026-12-16 | [HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction](https://arxiv.org/abs/2612.27022) | — |
+| 2026-12-16 | [Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459) | — |
 | 2026-12-16 | [SeamPrune: One Visual-Token Pruner for Any Driving VLA](https://arxiv.org/abs/2612.25979) | — |
 | 2026-12-16 | [Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing](https://arxiv.org/abs/2612.25949) | — |
 | 2026-12-16 | [LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving](https://arxiv.org/abs/2612.25945) | — |
 | 2026-12-16 | [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745) | — |
-| 2026-12-16 | [Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure](https://arxiv.org/abs/2612.26213) | — |
-| 2026-12-16 | [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114) | — |
-| 2026-12-16 | [Characterizing Responsiveness in Interactive World Model Serving](https://arxiv.org/abs/2612.25931) | — |
-| 2026-12-16 | [Emergent Effective Physics Inside Frozen Neural World Models](https://arxiv.org/abs/2612.25794) | — |
-| 2026-12-16 | [DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.25982) | — |
-| 2026-12-16 | [RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents](https://arxiv.org/abs/2612.25795) | — |
-| 2026-12-16 | [World-Model-Based System Identification and Adaptive Humanoid Control](https://arxiv.org/abs/2612.25700) | — |
-| 2026-12-16 | [asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger](https://arxiv.org/abs/2612.26141) | — |
+| 2026-12-16 | [PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination](https://arxiv.org/abs/2612.26977) | — |
+| 2026-12-16 | [EtherWM: Large Video Models for Minute-Long Robot World Modeling](https://arxiv.org/abs/2612.26939) | — |
+| 2026-12-16 | [Towards a medical world model: architecture, roadmap and endgame](https://arxiv.org/abs/2612.26808) | — |
+| 2026-12-16 | [Context as Action: Composable Language Interventions for Time-Series World Models](https://arxiv.org/abs/2612.26681) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

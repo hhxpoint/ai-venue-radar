@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **841** |
-| 近 30 天 / 前 30 天 | 237 / 265 |
-| 环比 | **-11%** |
+| 近 90 天论文数 | **845** |
+| 近 30 天 / 前 30 天 | 241 / 265 |
+| 环比 | **-9%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:147 · 2026-10:309 · 2026-11:253 · 2026-12:132 |
+| 月度分布 | 2026-09:147 · 2026-10:309 · 2026-11:253 · 2026-12:136 |
 
 ## 为什么现在热
 
@@ -92,18 +92,18 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory](https://arxiv.org/abs/2612.27063) | — |
 | 2026-12-16 | [Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs](https://arxiv.org/abs/2612.25694) | — |
 | 2026-12-16 | [DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk](https://arxiv.org/abs/2612.26174) | — |
+| 2026-12-16 | [Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients](https://arxiv.org/abs/2612.26388) | — |
 | 2026-12-16 | [Which Fields Need a Solve? Auditing Confidence Scores for Neural Operators](https://arxiv.org/abs/2612.26149) | — |
+| 2026-12-16 | [One Rule for Every Scale: Recovering Fine Detail with Self-Similarity](https://arxiv.org/abs/2612.26730) | — |
+| 2026-12-16 | [Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images](https://arxiv.org/abs/2612.26724) | — |
 | 2026-12-15 | [Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design](https://arxiv.org/abs/2612.25079) | — |
 | 2026-12-15 | [Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics](https://arxiv.org/abs/2612.25545) | — |
 | 2026-12-15 | [Controlling False Discoveries via Auditing Scientific Agents](https://arxiv.org/abs/2612.23740) | — |
 | 2026-12-15 | [Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes](https://arxiv.org/abs/2612.23719) | AAAI |
 | 2026-12-14 | [AlphaCast: A Diffusion-Based Probabilistic Weather Forecasting System](https://arxiv.org/abs/2612.23267) | — |
-| 2026-12-14 | [Online Automatic Preconditioning for Physics-Informed Training of Neural Operators](https://arxiv.org/abs/2612.23320) | — |
-| 2026-12-14 | [Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations](https://arxiv.org/abs/2612.22098) | — |
-| 2026-12-14 | [Pencil-DEQ: Learning Equilibrium Equations for Neural Operators](https://arxiv.org/abs/2612.21686) | — |
-| 2026-12-14 | [The A4-Park Neural Operator with Geometry as an Input](https://arxiv.org/abs/2612.21635) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **721** |
-| 近 30 天 / 前 30 天 | 219 / 230 |
-| 环比 | **-5%** |
+| 近 90 天论文数 | **725** |
+| 近 30 天 / 前 30 天 | 223 / 230 |
+| 环比 | **-3%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:119 · 2026-10:270 · 2026-11:213 · 2026-12:119 |
+| 月度分布 | 2026-09:119 · 2026-10:270 · 2026-11:213 · 2026-12:123 |
 
 ## 为什么现在热
 
@@ -90,18 +90,18 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services](https://arxiv.org/abs/2612.26761) | — |
 | 2026-12-16 | [WOS+: Wait-for-Optimal-Set for Wireless Federated Learning](https://arxiv.org/abs/2612.25876) | — |
+| 2026-12-16 | [Forget the Flames: Machine Unlearning for Fire Detection](https://arxiv.org/abs/2612.26524) | — |
+| 2026-12-16 | [Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private](https://arxiv.org/abs/2612.26614) | — |
 | 2026-12-16 | [PressureFM: A Foundation Model for Pressure-Mat Human Understanding with Unified Pretraining](https://arxiv.org/abs/2612.26064) | AAAI 2027 |
+| 2026-12-16 | [Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents](https://arxiv.org/abs/2612.26858) | — |
 | 2026-12-15 | [Multi-Step Data Forging and Sequential Auditing for Machine Unlearning](https://arxiv.org/abs/2612.23851) | — |
 | 2026-12-15 | [Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout](https://arxiv.org/abs/2612.24288) | — |
 | 2026-12-15 | [Auditing Backdoors in Quantum Learning Models with Queries and State Copies](https://arxiv.org/abs/2612.25424) | — |
 | 2026-12-15 | [A Novel Framework for Decentralized Hybrid Federated and Split Learning](https://arxiv.org/abs/2612.24797) | — |
 | 2026-12-15 | [Privacy risks and glycaemic fidelity of synthetic continuous glucose monitoring data](https://arxiv.org/abs/2612.25773) | — |
 | 2026-12-15 | [FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients](https://arxiv.org/abs/2612.24852) | — |
-| 2026-12-14 | [Offline Reinforcement Unlearning via Relative Advantage Function](https://arxiv.org/abs/2612.21416) | — |
-| 2026-12-14 | [Forget-Set-Free Offline Reinforcement Unlearning via Reducing Reward-Conditional Correlation](https://arxiv.org/abs/2612.21388) | AAAI |
-| 2026-12-14 | [FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift](https://arxiv.org/abs/2612.22223) | — |
-| 2026-12-14 | [ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federated Learning](https://arxiv.org/abs/2612.21835) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

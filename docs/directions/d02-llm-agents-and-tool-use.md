@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,824** |
-| 近 30 天 / 前 30 天 | 1,194 / 1,115 |
-| 环比 | **+7%** |
+| 近 90 天论文数 | **3,845** |
+| 近 30 天 / 前 30 天 | 1,215 / 1,115 |
+| 环比 | **+9%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:646 · 2026-10:1445 · 2026-11:1088 · 2026-12:645 |
+| 月度分布 | 2026-09:646 · 2026-10:1445 · 2026-11:1088 · 2026-12:666 |
 
 ## 为什么现在热
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [TrialCopilot: An agentic AI system for target trial emulation using real-world data](https://arxiv.org/abs/2612.27064) | — |
+| 2026-12-16 | [Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents](https://arxiv.org/abs/2612.26947) | — |
+| 2026-12-16 | [TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning](https://arxiv.org/abs/2612.26920) | — |
+| 2026-12-16 | [WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search](https://arxiv.org/abs/2612.26861) | — |
+| 2026-12-16 | [Silent Failures in Tool-Using LLM Agents](https://arxiv.org/abs/2612.26750) | — |
+| 2026-12-16 | [BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement](https://arxiv.org/abs/2612.26389) | — |
 | 2026-12-16 | [Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies](https://arxiv.org/abs/2612.26367) | — |
 | 2026-12-16 | [STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning](https://arxiv.org/abs/2612.26329) | — |
 | 2026-12-16 | [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](https://arxiv.org/abs/2612.26283) | — |
 | 2026-12-16 | [VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation](https://arxiv.org/abs/2612.26190) | — |
 | 2026-12-16 | [Price of Anarchy in First-Price Agentic Markets under Distributional Ambiguity](https://arxiv.org/abs/2612.26081) | — |
 | 2026-12-16 | [SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design](https://arxiv.org/abs/2612.26037) | — |
-| 2026-12-16 | [The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI](https://arxiv.org/abs/2612.26007) | — |
-| 2026-12-16 | [LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization](https://arxiv.org/abs/2612.25975) | — |
-| 2026-12-16 | [ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2612.26013) | — |
-| 2026-12-16 | [My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory](https://arxiv.org/abs/2612.25673) | — |
-| 2026-12-16 | [Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More](https://arxiv.org/abs/2612.26198) | — |
-| 2026-12-16 | [Chain-of-World: Video Editing Where the World Follows the Laws of Physics](https://arxiv.org/abs/2612.26047) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

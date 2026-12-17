@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **764** |
-| 近 30 天 / 前 30 天 | 197 / 197 |
-| 环比 | **+0%** |
+| 近 90 天论文数 | **767** |
+| 近 30 天 / 前 30 天 | 200 / 197 |
+| 环比 | **+2%** |
 | 占全部论文 | 3.2% |
-| 月度分布 | 2026-09:199 · 2026-10:274 · 2026-11:173 · 2026-12:118 |
+| 月度分布 | 2026-09:199 · 2026-10:274 · 2026-11:173 · 2026-12:121 |
 
 ## 为什么现在热
 
@@ -91,8 +91,11 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR](https://arxiv.org/abs/2612.26525) | — |
 | 2026-12-16 | [AcousticCompass: Matched Representations Reveal Gain Direction in Audio Language Models](https://arxiv.org/abs/2612.26262) | — |
 | 2026-12-16 | [Better Selection, Worse Recognition? Joint Relative and Absolute Supervision for N-Best ASR Distillation](https://arxiv.org/abs/2612.26096) | — |
+| 2026-12-16 | [Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech](https://arxiv.org/abs/2612.27098) | — |
+| 2026-12-16 | [StreamRUA: Full-Duplex Streaming Robot-Use Agents](https://arxiv.org/abs/2612.26902) | — |
 | 2026-12-16 | [LIVoice-Simul Technical Report](https://arxiv.org/abs/2612.26159) | — |
 | 2026-12-15 | [Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters](https://arxiv.org/abs/2612.24460) | — |
 | 2026-12-15 | [Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR](https://arxiv.org/abs/2612.25566) | — |
@@ -100,9 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-15 | [Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue](https://arxiv.org/abs/2612.23558) | — |
 | 2026-12-15 | [Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](https://arxiv.org/abs/2612.25128) | — |
 | 2026-12-14 | [Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models](https://arxiv.org/abs/2612.21820) | — |
-| 2026-12-14 | [Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition](https://arxiv.org/abs/2612.21339) | — |
-| 2026-12-14 | [BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment](https://arxiv.org/abs/2612.21810) | — |
-| 2026-12-14 | [Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue](https://arxiv.org/abs/2612.21454) | AAAI |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **386** |
-| 近 30 天 / 前 30 天 | 120 / 117 |
+| 近 90 天论文数 | **387** |
+| 近 30 天 / 前 30 天 | 121 / 117 |
 | 环比 | **+3%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-09:55 · 2026-10:146 · 2026-11:125 · 2026-12:60 |
+| 月度分布 | 2026-09:55 · 2026-10:146 · 2026-11:125 · 2026-12:61 |
 
 ## 为什么现在热
 
@@ -87,6 +87,7 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167) | — |
 | 2026-12-15 | [Belief Probes Can Read Outdated Photographs Too: A False-Photograph Control for Story-Level Belief Decoding in LLMs](https://arxiv.org/abs/2612.24521) | — |
 | 2026-12-14 | [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282) | NeurIPS 2026 |
 | 2026-12-14 | [SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](https://arxiv.org/abs/2612.21562) | — |
@@ -98,7 +99,6 @@
 | 2026-12-13 | [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](https://arxiv.org/abs/2612.20485) | — |
 | 2026-12-13 | [CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set](https://arxiv.org/abs/2612.20402) | — |
 | 2026-12-13 | [Audio Event Retrieval using Latent Sparse Terms](https://arxiv.org/abs/2612.20996) | — |
-| 2026-12-13 | [Tunable Unbound Clouds for Interatomic Potentials](https://arxiv.org/abs/2612.21153) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

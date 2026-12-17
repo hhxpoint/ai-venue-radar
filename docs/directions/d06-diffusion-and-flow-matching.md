@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,868** |
-| 近 30 天 / 前 30 天 | 674 / 491 |
-| 环比 | **+37%** |
+| 近 90 天论文数 | **1,875** |
+| 近 30 天 / 前 30 天 | 681 / 491 |
+| 环比 | **+39%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:283 · 2026-10:661 · 2026-11:574 · 2026-12:350 |
+| 月度分布 | 2026-09:283 · 2026-10:661 · 2026-11:574 · 2026-12:357 |
 
 ## 为什么现在热
 
@@ -93,16 +93,16 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 | --- | --- | --- |
 | 2026-12-16 | [Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting](https://arxiv.org/abs/2612.25664) | — |
 | 2026-12-16 | [CMDiff: Cross Modality Guidance for Guided Thermal Super-Resolution with Diffusion Models](https://arxiv.org/abs/2612.25995) | — |
+| 2026-12-16 | [Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series](https://arxiv.org/abs/2612.26460) | — |
+| 2026-12-16 | [Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation](https://arxiv.org/abs/2612.26806) | — |
+| 2026-12-16 | [Conditioning Placement and Inter-Agent Propagation in Joint Diffusion Models](https://arxiv.org/abs/2612.26556) | — |
 | 2026-12-16 | [Noise Control in Conditional Diffusion Models: Theoretical Optimal Structure, Smoothed Schedules, and Experimental Validation](https://arxiv.org/abs/2612.26144) | — |
 | 2026-12-16 | [Semantic Geometries of Data via Speciation Transitions in Diffusion Models](https://arxiv.org/abs/2612.25919) | — |
 | 2026-12-16 | [CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.25814) | — |
 | 2026-12-16 | [Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples](https://arxiv.org/abs/2612.26309) | — |
 | 2026-12-16 | [RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising](https://arxiv.org/abs/2612.25853) | — |
-| 2026-12-16 | [Raster or Random? Let the Data Decide](https://arxiv.org/abs/2612.26031) | — |
-| 2026-12-16 | [SNAP-BBDM: Surface-Guided Native-Resolution Anchored Patching for Brownian Bridge OCT-to-OCTA Translation](https://arxiv.org/abs/2612.25921) | — |
-| 2026-12-16 | [Hyperspectral Image Restoration with Co-Regularization of Frequency-Specialized Diffusion and Adaptive Graph Group Sparsity](https://arxiv.org/abs/2612.25868) | — |
-| 2026-12-16 | [Demand-Aware Mixed Resolution Diffusion for Scene Text Image Restoration](https://arxiv.org/abs/2612.25817) | AAAI |
-| 2026-12-16 | [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656) | — |
+| 2026-12-16 | [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](https://arxiv.org/abs/2612.27231) | — |
+| 2026-12-16 | [Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models](https://arxiv.org/abs/2612.26432) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

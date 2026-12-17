@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,706** |
-| 近 30 天 / 前 30 天 | 540 / 478 |
-| 环比 | **+13%** |
+| 近 90 天论文数 | **1,713** |
+| 近 30 天 / 前 30 天 | 547 / 478 |
+| 环比 | **+14%** |
 | 占全部论文 | 7.1% |
-| 月度分布 | 2026-09:298 · 2026-10:619 · 2026-11:486 · 2026-12:303 |
+| 月度分布 | 2026-09:298 · 2026-10:619 · 2026-11:486 · 2026-12:310 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 102 | 58.3% |
-| AAAI | 33 | 18.9% |
-| EMNLP | 17 | 9.7% |
+| NeurIPS | 102 | 57.6% |
+| AAAI | 35 | 19.8% |
+| EMNLP | 17 | 9.6% |
 | ICLR | 6 | 3.4% |
 | WWW | 4 | 2.3% |
 | ACM MM | 4 | 2.3% |
@@ -94,16 +94,16 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 | --- | --- | --- |
 | 2026-12-16 | [Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761) | — |
 | 2026-12-16 | [Closing the Loop: Training-Aware Active Preference Querying for Offline Preference-Based RL](https://arxiv.org/abs/2612.26113) | AAAI 2027 |
+| 2026-12-16 | [Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay](https://arxiv.org/abs/2612.27006) | — |
+| 2026-12-16 | [Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit](https://arxiv.org/abs/2612.26595) | — |
+| 2026-12-16 | [Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability](https://arxiv.org/abs/2612.26537) | — |
 | 2026-12-16 | [Conditional Generative Alignment for Non-Aligned RGB-T Tracking](https://arxiv.org/abs/2612.26086) | — |
 | 2026-12-16 | [DTS2: A Decoupled Two-Stage Semantic Alignment Framework for Nighttime Infrared and Visible Image Fusion](https://arxiv.org/abs/2612.25844) | — |
 | 2026-12-16 | [Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment](https://arxiv.org/abs/2612.25747) | — |
-| 2026-12-16 | [Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts](https://arxiv.org/abs/2612.26341) | NeurIPS 2026 |
-| 2026-12-16 | [AlignDeformer: Learning Aligned Deformation Spaces for 3D Shapes](https://arxiv.org/abs/2612.26059) | — |
-| 2026-12-15 | [From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation](https://arxiv.org/abs/2612.24442) | NeurIPS 2026 |
-| 2026-12-15 | [Benchmarking Video Reward Models Against Human Preference](https://arxiv.org/abs/2612.24019) | — |
-| 2026-12-15 | [Uncertainty-Aware Reward Modeling for Partial Label Disambiguation](https://arxiv.org/abs/2612.23790) | — |
-| 2026-12-15 | [An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL](https://arxiv.org/abs/2612.23605) | — |
-| 2026-12-15 | [Certifying and Correcting Silent MCMC Failures: From Variable Selection to Protein Alignment](https://arxiv.org/abs/2612.25593) | — |
+| 2026-12-16 | [Are we aligned yet?](https://arxiv.org/abs/2612.27075) | — |
+| 2026-12-16 | [The Finite Convex Geometry of Text Embeddings](https://arxiv.org/abs/2612.26809) | — |
+| 2026-12-16 | [DELTA: Dense Long-Term Action Anticipation from Procedural Transcripts](https://arxiv.org/abs/2612.26522) | AAAI 2027 |
+| 2026-12-16 | [Two-Time-Scale Weight Adaptation and Evolutionary Genome Search for Pareto Front Coverage](https://arxiv.org/abs/2612.26415) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

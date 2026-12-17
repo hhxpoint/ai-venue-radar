@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **584** |
-| 近 30 天 / 前 30 天 | 181 / 179 |
-| 环比 | **+1%** |
+| 近 90 天论文数 | **586** |
+| 近 30 天 / 前 30 天 | 183 / 179 |
+| 环比 | **+2%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:107 · 2026-10:206 · 2026-11:167 · 2026-12:104 |
+| 月度分布 | 2026-09:107 · 2026-10:206 · 2026-11:167 · 2026-12:106 |
 
 ## 为什么现在热
 
@@ -90,7 +90,9 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Efficient Graph-based Tactile Processing with Canonical Marker Coding](https://arxiv.org/abs/2612.26967) | — |
 | 2026-12-16 | [Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains](https://arxiv.org/abs/2612.26150) | — |
+| 2026-12-16 | [Semantics over structure - on the importance of Grounding Concept Embeddings](https://arxiv.org/abs/2612.26993) | — |
 | 2026-12-15 | [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112) | — |
 | 2026-12-15 | [Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC](https://arxiv.org/abs/2612.23586) | — |
 | 2026-12-15 | [MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation](https://arxiv.org/abs/2612.24963) | — |
@@ -100,8 +102,6 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 2026-12-14 | [Lifted Geometry-Aligned GNNs for Max-k-Cut](https://arxiv.org/abs/2612.22340) | — |
 | 2026-12-14 | [Graph Neural Network-based Quantification of the Reserve Capacity of Steel Beams](https://arxiv.org/abs/2612.22307) | — |
 | 2026-12-14 | [Kirchhoff-inspired Graph Neural Network for Building Energy Modeling](https://arxiv.org/abs/2612.22185) | — |
-| 2026-12-14 | [SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models](https://arxiv.org/abs/2612.21571) | AAAI 2027 |
-| 2026-12-14 | [CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs](https://arxiv.org/abs/2612.22468) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

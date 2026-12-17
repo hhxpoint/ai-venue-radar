@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **972** |
-| 近 30 天 / 前 30 天 | 437 / 220 |
-| 环比 | **+99%** |
-| 占全部论文 | 4.0% |
-| 月度分布 | 2026-09:140 · 2026-10:287 · 2026-11:325 · 2026-12:220 |
+| 近 90 天论文数 | **979** |
+| 近 30 天 / 前 30 天 | 444 / 220 |
+| 环比 | **+102%** |
+| 占全部论文 | 4.1% |
+| 月度分布 | 2026-09:140 · 2026-10:287 · 2026-11:325 · 2026-12:227 |
 
 ## 为什么现在热
 
@@ -92,17 +92,17 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-16 | [WorldMax: Agentic Long Video Generation from a Code World](https://arxiv.org/abs/2612.25832) | — |
+| 2026-12-16 | [VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding](https://arxiv.org/abs/2612.26985) | — |
+| 2026-12-16 | [Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](https://arxiv.org/abs/2612.27215) | — |
+| 2026-12-16 | [Timing Is Not Enough: Mitigating Concurrent Action Omission in Video Generation](https://arxiv.org/abs/2612.26978) | — |
+| 2026-12-16 | [Improving Video Generation with Learned Dense Rewards](https://arxiv.org/abs/2612.26930) | — |
+| 2026-12-16 | [Comparing Blind Restoration and Image-to-Video Generation for Identity Verification under Face Degradation](https://arxiv.org/abs/2612.26883) | — |
+| 2026-12-16 | [Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers](https://arxiv.org/abs/2612.26568) | — |
 | 2026-12-16 | [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958) | — |
 | 2026-12-16 | [ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation](https://arxiv.org/abs/2612.25882) | — |
 | 2026-12-16 | [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075) | — |
 | 2026-12-16 | [$C^2$: Content-Aware Token Compression for Efficient Video LLMs](https://arxiv.org/abs/2612.26061) | AAAI 2027 |
 | 2026-12-16 | [ASA-Prune: Adaptive Frame Sampling and Token Allocation via Query-Frame Affinity for Video LLMs](https://arxiv.org/abs/2612.25709) | AAAI 2027 |
-| 2026-12-16 | [SCOUT: Segment Curation for Optimal Understanding of Long-Form Videos](https://arxiv.org/abs/2612.26133) | — |
-| 2026-12-15 | [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502) | — |
-| 2026-12-15 | [Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation](https://arxiv.org/abs/2612.25314) | — |
-| 2026-12-15 | [Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans](https://arxiv.org/abs/2612.24569) | — |
-| 2026-12-15 | [HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation](https://arxiv.org/abs/2612.24081) | AAAI |
-| 2026-12-15 | [MOSAICache: Heterogeneous Memory for Long-Video Generation](https://arxiv.org/abs/2612.23678) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

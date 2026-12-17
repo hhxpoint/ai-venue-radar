@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,019** |
-| 近 30 天 / 前 30 天 | 432 / 250 |
-| 环比 | **+73%** |
+| 近 90 天论文数 | **1,025** |
+| 近 30 天 / 前 30 天 | 438 / 250 |
+| 环比 | **+75%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:147 · 2026-10:302 · 2026-11:315 · 2026-12:255 |
+| 月度分布 | 2026-09:147 · 2026-10:302 · 2026-11:315 · 2026-12:261 |
 
 ## 为什么现在热
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485) | — |
 | 2026-12-16 | [Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors](https://arxiv.org/abs/2612.25705) | — |
 | 2026-12-16 | [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825) | — |
+| 2026-12-16 | [GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging](https://arxiv.org/abs/2612.27041) | — |
+| 2026-12-16 | [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](https://arxiv.org/abs/2612.26984) | — |
 | 2026-12-16 | [PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting](https://arxiv.org/abs/2612.26152) | AAAI 2027 |
 | 2026-12-16 | [ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy](https://arxiv.org/abs/2612.25685) | AAAI 2027 |
+| 2026-12-16 | [LORE: Streaming 3D Reconstruction with Local Recurrent Memory](https://arxiv.org/abs/2612.26849) | — |
 | 2026-12-16 | [InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images](https://arxiv.org/abs/2612.26194) | — |
+| 2026-12-16 | [SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar](https://arxiv.org/abs/2612.26667) | — |
 | 2026-12-16 | [PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation](https://arxiv.org/abs/2612.26339) | — |
 | 2026-12-16 | [MVSPro: Multi-View Stereo with Probability Volume Diffusion](https://arxiv.org/abs/2612.25898) | AAAI 2027 |
-| 2026-12-16 | [Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration](https://arxiv.org/abs/2612.26093) | NeurIPS 2026 |
-| 2026-12-16 | [Fast-SAM3Dv2: 3Dfy Anything in Images Faster with High-Fidelity Reconstruction](https://arxiv.org/abs/2612.25956) | — |
-| 2026-12-16 | [Reinforcement Learning for Spatial Decision Making: Methodological Gaps in GIScience and a Research Agenda](https://arxiv.org/abs/2612.25789) | — |
-| 2026-12-16 | [Beyond Token Counts: Efficient Video Encoding Across Tasks](https://arxiv.org/abs/2612.26345) | — |
-| 2026-12-16 | [MITE: Mutual Information Tracking with Event Cameras](https://arxiv.org/abs/2612.25667) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
