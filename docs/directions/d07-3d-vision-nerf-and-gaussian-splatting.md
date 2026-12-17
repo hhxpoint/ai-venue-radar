@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,021** |
-| 近 30 天 / 前 30 天 | 430 / 246 |
-| 环比 | **+75%** |
+| 近 90 天论文数 | **1,012** |
+| 近 30 天 / 前 30 天 | 425 / 250 |
+| 环比 | **+70%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:163 · 2026-10:302 · 2026-11:315 · 2026-12:241 |
+| 月度分布 | 2026-09:147 · 2026-10:302 · 2026-11:315 · 2026-12:248 |
 
 ## 为什么现在热
 
@@ -25,10 +25,10 @@
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
 | NeurIPS | 52 | 54.2% |
-| AAAI | 18 | 18.8% |
+| AAAI | 19 | 19.8% |
 | SIGGRAPH | 10 | 10.4% |
-| ECCV | 5 | 5.2% |
 | WWW | 4 | 4.2% |
+| ECCV | 4 | 4.2% |
 | CVPR | 2 | 2.1% |
 | ACM MM | 2 | 2.1% |
 | IJCAI | 1 | 1.0% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors](https://arxiv.org/abs/2612.25705) | — |
+| 2026-12-16 | [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825) | — |
+| 2026-12-16 | [ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy](https://arxiv.org/abs/2612.25685) | AAAI 2027 |
+| 2026-12-16 | [Reinforcement Learning for Spatial Decision Making: Methodological Gaps in GIScience and a Research Agenda](https://arxiv.org/abs/2612.25789) | — |
+| 2026-12-16 | [MITE: Mutual Information Tracking with Event Cameras](https://arxiv.org/abs/2612.25667) | — |
 | 2026-12-15 | [PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views](https://arxiv.org/abs/2612.23577) | — |
 | 2026-12-15 | [LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction](https://arxiv.org/abs/2612.23870) | — |
 | 2026-12-15 | [On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery](https://arxiv.org/abs/2612.24560) | — |
 | 2026-12-15 | [CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction](https://arxiv.org/abs/2612.24299) | — |
 | 2026-12-15 | [Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction](https://arxiv.org/abs/2612.23658) | — |
+| 2026-12-15 | [RT-Sculpt: Real-Time Sculpting Framework for Signed Distance Fields](https://arxiv.org/abs/2612.25433) | — |
 | 2026-12-15 | [Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle](https://arxiv.org/abs/2612.24753) | — |
-| 2026-12-15 | [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](https://arxiv.org/abs/2612.24706) | — |
-| 2026-12-15 | [RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation](https://arxiv.org/abs/2612.24555) | — |
-| 2026-12-15 | [Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation](https://arxiv.org/abs/2612.25124) | — |
-| 2026-12-15 | [UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body](https://arxiv.org/abs/2612.24195) | — |
-| 2026-12-15 | [Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery](https://arxiv.org/abs/2612.24119) | — |
-| 2026-12-15 | [TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization](https://arxiv.org/abs/2612.25006) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

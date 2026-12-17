@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **868** |
-| 近 30 天 / 前 30 天 | 267 / 267 |
-| 环比 | **+0%** |
+| 近 90 天论文数 | **859** |
+| 近 30 天 / 前 30 天 | 261 / 264 |
+| 环比 | **-1%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:159 · 2026-10:329 · 2026-11:242 · 2026-12:138 |
+| 月度分布 | 2026-09:148 · 2026-10:329 · 2026-11:242 · 2026-12:140 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 25 | 34.7% |
-| EMNLP | 21 | 29.2% |
-| AAAI | 15 | 20.8% |
-| ACL | 3 | 4.2% |
-| ICML | 2 | 2.8% |
-| SIGIR | 2 | 2.8% |
+| NeurIPS | 25 | 35.7% |
+| EMNLP | 19 | 27.1% |
+| AAAI | 15 | 21.4% |
+| ACL | 3 | 4.3% |
+| ICML | 2 | 2.9% |
+| SIGIR | 2 | 2.9% |
 | KDD | 1 | 1.4% |
 | WWW | 1 | 1.4% |
 
@@ -93,6 +93,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation](https://arxiv.org/abs/2612.25729) | — |
+| 2026-12-15 | [Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering](https://arxiv.org/abs/2612.25581) | — |
 | 2026-12-15 | [Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges](https://arxiv.org/abs/2612.24877) | — |
 | 2026-12-15 | [Facet: Query-Anchored Tangent Summaries of Skipped Chunks for Long-Context Attention](https://arxiv.org/abs/2612.23927) | — |
 | 2026-12-15 | [Rebase, Don't Re-Anchor: Exact Route Reuse for Long-Context Decoding without Full Rescoring](https://arxiv.org/abs/2612.23896) | — |
@@ -103,8 +105,6 @@
 | 2026-12-15 | [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](https://arxiv.org/abs/2612.24958) | — |
 | 2026-12-15 | [T$^2$-Cache: Selective Procedural Memory Intervention for Search Agents](https://arxiv.org/abs/2612.24730) | — |
 | 2026-12-15 | [Are LLM Rankers Worth It? Compact Fine-Tuned Rankers on Two Financial Retrieval Tasks](https://arxiv.org/abs/2612.23681) | — |
-| 2026-12-15 | [SPECTER3: Embeddings for Scientific Search and Patent Retrieval](https://arxiv.org/abs/2612.23488) | — |
-| 2026-12-14 | [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets](https://arxiv.org/abs/2612.22023) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

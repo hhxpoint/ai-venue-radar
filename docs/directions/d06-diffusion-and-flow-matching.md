@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,865** |
-| 近 30 天 / 前 30 天 | 685 / 470 |
-| 环比 | **+46%** |
+| 近 90 天论文数 | **1,860** |
+| 近 30 天 / 前 30 天 | 666 / 491 |
+| 环比 | **+36%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:295 · 2026-10:661 · 2026-11:574 · 2026-12:335 |
+| 月度分布 | 2026-09:283 · 2026-10:661 · 2026-11:574 · 2026-12:342 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 63.2% |
-| AAAI | 22 | 12.1% |
-| ICLR | 10 | 5.5% |
-| ECCV | 8 | 4.4% |
+| NeurIPS | 116 | 63.0% |
+| AAAI | 23 | 12.5% |
+| ICLR | 10 | 5.4% |
+| ECCV | 8 | 4.3% |
 | TMLR | 7 | 3.8% |
 | ACM MM | 6 | 3.3% |
 | SIGGRAPH | 5 | 2.7% |
@@ -91,6 +91,10 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting](https://arxiv.org/abs/2612.25664) | — |
+| 2026-12-16 | [CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.25814) | — |
+| 2026-12-16 | [Demand-Aware Mixed Resolution Diffusion for Scene Text Image Restoration](https://arxiv.org/abs/2612.25817) | AAAI |
+| 2026-12-16 | [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656) | — |
 | 2026-12-15 | [IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation](https://arxiv.org/abs/2612.23917) | — |
 | 2026-12-15 | [Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.24234) | — |
 | 2026-12-15 | [C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis](https://arxiv.org/abs/2612.23492) | — |
@@ -99,10 +103,6 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 | 2026-12-15 | [Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets](https://arxiv.org/abs/2612.24199) | — |
 | 2026-12-15 | [FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI](https://arxiv.org/abs/2612.24425) | AAAI |
 | 2026-12-15 | [Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification](https://arxiv.org/abs/2612.24355) | — |
-| 2026-12-15 | [Optimal Rates for Distribution Learning with Flow Matching on Compact Domains](https://arxiv.org/abs/2612.24225) | — |
-| 2026-12-15 | [Delay-Doppler-Aware Latent Flow Matching for Time-Varying Underwater Acoustic Channel Generation and Replay](https://arxiv.org/abs/2612.24006) | — |
-| 2026-12-15 | [ParkFlow: Stabilization-Aware Flow Matching for End-to-End Autonomous Parking](https://arxiv.org/abs/2612.23959) | — |
-| 2026-12-15 | [DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG](https://arxiv.org/abs/2612.23737) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

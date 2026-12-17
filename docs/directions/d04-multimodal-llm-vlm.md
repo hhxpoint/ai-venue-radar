@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,544** |
-| 近 30 天 / 前 30 天 | 1,100 / 618 |
-| 环比 | **+78%** |
+| 近 90 天论文数 | **2,527** |
+| 近 30 天 / 前 30 天 | 1,071 / 641 |
+| 环比 | **+67%** |
 | 占全部论文 | 10.6% |
-| 月度分布 | 2026-09:396 · 2026-10:747 · 2026-11:848 · 2026-12:553 |
+| 月度分布 | 2026-09:375 · 2026-10:747 · 2026-11:848 · 2026-12:557 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 113 | 48.3% |
-| AAAI | 56 | 23.9% |
-| EMNLP | 27 | 11.5% |
-| ACM MM | 15 | 6.4% |
+| NeurIPS | 113 | 48.5% |
+| AAAI | 56 | 24.0% |
+| EMNLP | 27 | 11.6% |
+| ACM MM | 14 | 6.0% |
 | ECCV | 10 | 4.3% |
 | ICLR | 5 | 2.1% |
 | KDD | 2 | 0.9% |
@@ -92,6 +92,10 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768) | — |
+| 2026-12-15 | [Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface](https://arxiv.org/abs/2612.25271) | — |
+| 2026-12-15 | [LesionRG: Quantitative-Aware, Lesion-Grounded 3D Vision-Language Modeling for PSMA PET/CT Report Generation](https://arxiv.org/abs/2612.25596) | — |
+| 2026-12-15 | [Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs](https://arxiv.org/abs/2612.25499) | — |
 | 2026-12-15 | [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045) | — |
 | 2026-12-15 | [Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning](https://arxiv.org/abs/2612.25035) | — |
 | 2026-12-15 | [Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links](https://arxiv.org/abs/2612.24993) | — |
@@ -100,10 +104,6 @@
 | 2026-12-15 | [How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences](https://arxiv.org/abs/2612.24717) | — |
 | 2026-12-15 | [Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models](https://arxiv.org/abs/2612.24609) | — |
 | 2026-12-15 | [Beyond the Diagram: Probing VLMs on Bangla Geometry](https://arxiv.org/abs/2612.24448) | — |
-| 2026-12-15 | [Tangram-DGU: Benchmarking Design Generation and Understanding in Multimodal Large Language Models](https://arxiv.org/abs/2612.24433) | — |
-| 2026-12-15 | [HotSwap-VLM: Adaptive Token Reactivation via Dynamic Masking for Video-LLMs Under Extreme Compute Budgets](https://arxiv.org/abs/2612.24366) | — |
-| 2026-12-15 | [OmniMRExam: A Comprehensive Multimodal Benchmark and a Vision-Language Model for Multi-Sequence MRI Understanding](https://arxiv.org/abs/2612.24124) | — |
-| 2026-12-15 | [Modular OCR Using Web Scraping Data](https://arxiv.org/abs/2612.24110) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

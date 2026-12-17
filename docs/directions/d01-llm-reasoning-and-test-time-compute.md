@@ -9,10 +9,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 近 90 天论文数 | **1,212** |
-| 近 30 天 / 前 30 天 | 374 / 355 |
-| 环比 | **+5%** |
-| 占全部论文 | 5.0% |
-| 月度分布 | 2026-09:221 · 2026-10:461 · 2026-11:333 · 2026-12:197 |
+| 近 30 天 / 前 30 天 | 365 / 365 |
+| 环比 | **+0%** |
+| 占全部论文 | 5.1% |
+| 月度分布 | 2026-09:216 · 2026-10:461 · 2026-11:333 · 2026-12:202 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 60 | 57.7% |
-| EMNLP | 21 | 20.2% |
-| AAAI | 9 | 8.7% |
+| NeurIPS | 61 | 58.1% |
+| EMNLP | 21 | 20.0% |
+| AAAI | 9 | 8.6% |
 | ICLR | 5 | 4.8% |
 | ACL | 2 | 1.9% |
 | ICML | 2 | 1.9% |
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO](https://arxiv.org/abs/2612.25732) | — |
+| 2026-12-16 | [Smaller, Cheaper, Faster: Small Language Models Are Competent Chest CT Report Generators](https://arxiv.org/abs/2612.25678) | — |
 | 2026-12-15 | [VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images](https://arxiv.org/abs/2612.24740) | — |
 | 2026-12-15 | [ConciseQuant: Suppressing Redundant Reflection in Post-Training Quantization for Reasoning Models](https://arxiv.org/abs/2612.24291) | — |
 | 2026-12-15 | [Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry](https://arxiv.org/abs/2612.24033) | — |
+| 2026-12-15 | [SkipStop: Self-Distilling Whether and How Long to Think without a Verifier](https://arxiv.org/abs/2612.25461) | — |
+| 2026-12-15 | [Can LLMs Plan Without PDDL Post-Training?](https://arxiv.org/abs/2612.25471) | — |
 | 2026-12-15 | [Measurable planning signals rarely govern action in chain-of-thought language agents](https://arxiv.org/abs/2612.24075) | — |
 | 2026-12-15 | [Unlocking the Embedding Potential of MLLMs through Causal Reasoning](https://arxiv.org/abs/2612.24726) | — |
 | 2026-12-15 | [The Fidelity-Resolution Principle: When Fine-Grained Credit Helps or Hurts Reinforcement Learning](https://arxiv.org/abs/2612.24328) | — |
 | 2026-12-15 | [Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality](https://arxiv.org/abs/2612.24210) | — |
 | 2026-12-15 | [CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?](https://arxiv.org/abs/2612.23691) | — |
-| 2026-12-15 | [Reasoning Length, Calculation Errors and Condition Dilution on WindBench](https://arxiv.org/abs/2612.24519) | — |
-| 2026-12-14 | [Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards](https://arxiv.org/abs/2612.23441) | — |
-| 2026-12-14 | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://arxiv.org/abs/2612.21487) | — |
-| 2026-12-14 | [Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR](https://arxiv.org/abs/2612.22800) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

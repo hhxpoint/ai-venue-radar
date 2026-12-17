@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **728** |
-| 近 30 天 / 前 30 天 | 221 / 230 |
-| 环比 | **-4%** |
+| 近 90 天论文数 | **719** |
+| 近 30 天 / 前 30 天 | 217 / 230 |
+| 环比 | **-6%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:130 · 2026-10:270 · 2026-11:213 · 2026-12:115 |
+| 月度分布 | 2026-09:119 · 2026-10:270 · 2026-11:213 · 2026-12:117 |
 
 ## 为什么现在热
 
@@ -92,7 +92,9 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | --- | --- | --- |
 | 2026-12-15 | [Multi-Step Data Forging and Sequential Auditing for Machine Unlearning](https://arxiv.org/abs/2612.23851) | — |
 | 2026-12-15 | [Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout](https://arxiv.org/abs/2612.24288) | — |
+| 2026-12-15 | [Auditing Backdoors in Quantum Learning Models with Queries and State Copies](https://arxiv.org/abs/2612.25424) | — |
 | 2026-12-15 | [A Novel Framework for Decentralized Hybrid Federated and Split Learning](https://arxiv.org/abs/2612.24797) | — |
+| 2026-12-15 | [Privacy risks and glycaemic fidelity of synthetic continuous glucose monitoring data](https://arxiv.org/abs/2612.25773) | — |
 | 2026-12-15 | [FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients](https://arxiv.org/abs/2612.24852) | — |
 | 2026-12-14 | [Offline Reinforcement Unlearning via Relative Advantage Function](https://arxiv.org/abs/2612.21416) | — |
 | 2026-12-14 | [Forget-Set-Free Offline Reinforcement Unlearning via Reducing Reward-Conditional Correlation](https://arxiv.org/abs/2612.21388) | AAAI |
@@ -100,8 +102,6 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-14 | [ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federated Learning](https://arxiv.org/abs/2612.21835) | — |
 | 2026-12-14 | [HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster](https://arxiv.org/abs/2612.23255) | — |
 | 2026-12-14 | [Locally Private Multi-Sampling](https://arxiv.org/abs/2612.22436) | — |
-| 2026-12-14 | [Survival Is Not Enough: Trigger-Specific Federated Watermarking under Robust Aggregation](https://arxiv.org/abs/2612.22252) | AAAI 2027 |
-| 2026-12-14 | [Subset Selection Techniques for Robust and Efficient Machine Learning](https://arxiv.org/abs/2612.21772) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,826** |
-| 近 30 天 / 前 30 天 | 1,207 / 1,100 |
-| 环比 | **+10%** |
+| 近 90 天论文数 | **3,810** |
+| 近 30 天 / 前 30 天 | 1,180 / 1,115 |
+| 环比 | **+6%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:679 · 2026-10:1445 · 2026-11:1088 · 2026-12:614 |
+| 月度分布 | 2026-09:646 · 2026-10:1445 · 2026-11:1088 · 2026-12:631 |
 
 ## 为什么现在热
 
@@ -25,8 +25,8 @@
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
 | NeurIPS | 81 | 42.9% |
-| AAAI | 43 | 22.8% |
-| EMNLP | 32 | 16.9% |
+| AAAI | 44 | 23.3% |
+| EMNLP | 31 | 16.4% |
 | ICLR | 8 | 4.2% |
 | ACL | 7 | 3.7% |
 | WWW | 5 | 2.6% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory](https://arxiv.org/abs/2612.25673) | — |
+| 2026-12-16 | [DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design](https://arxiv.org/abs/2612.25718) | AAAI 2027 |
+| 2026-12-16 | [Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers](https://arxiv.org/abs/2612.25687) | — |
 | 2026-12-15 | [Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL](https://arxiv.org/abs/2612.24687) | — |
 | 2026-12-15 | [AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents](https://arxiv.org/abs/2612.23942) | AAAI 2027 |
 | 2026-12-15 | [How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents](https://arxiv.org/abs/2612.24761) | — |
-| 2026-12-15 | [ReSight: Agentic Tracking for Referring Video Object Segmentation](https://arxiv.org/abs/2612.25148) | — |
-| 2026-12-15 | [CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context](https://arxiv.org/abs/2612.25099) | — |
-| 2026-12-15 | [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](https://arxiv.org/abs/2612.24939) | — |
-| 2026-12-15 | [AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout](https://arxiv.org/abs/2612.24915) | — |
-| 2026-12-15 | [Mind the Cache: Agentic KV Memory Control for World Action Models](https://arxiv.org/abs/2612.24836) | — |
-| 2026-12-15 | [Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization](https://arxiv.org/abs/2612.24630) | — |
-| 2026-12-15 | [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](https://arxiv.org/abs/2612.24625) | — |
-| 2026-12-15 | [Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling](https://arxiv.org/abs/2612.24593) | — |
-| 2026-12-15 | [From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM](https://arxiv.org/abs/2612.24427) | — |
+| 2026-12-15 | [Automated Space Mission Design via Agentic Loops](https://arxiv.org/abs/2612.25639) | — |
+| 2026-12-15 | [AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models](https://arxiv.org/abs/2612.25630) | — |
+| 2026-12-15 | [FEAL: The First Exam for Agentic Laboratories](https://arxiv.org/abs/2612.25628) | — |
+| 2026-12-15 | [Model Specializer: An Agentic System to Democratize LLM Fine-Tuning](https://arxiv.org/abs/2612.25603) | — |
+| 2026-12-15 | [SafeServe: Securing LLM Agents via Introspective Serving](https://arxiv.org/abs/2612.25579) | — |
+| 2026-12-15 | [Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation](https://arxiv.org/abs/2612.25475) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

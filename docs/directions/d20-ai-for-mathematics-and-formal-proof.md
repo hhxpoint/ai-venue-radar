@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **222** |
-| 近 30 天 / 前 30 天 | 83 / 73 |
-| 环比 | **+14%** |
+| 近 90 天论文数 | **223** |
+| 近 30 天 / 前 30 天 | 84 / 73 |
+| 环比 | **+15%** |
 | 占全部论文 | 0.9% |
-| 月度分布 | 2026-09:22 · 2026-10:81 · 2026-11:78 · 2026-12:41 |
+| 月度分布 | 2026-09:20 · 2026-10:81 · 2026-11:78 · 2026-12:44 |
 
 ## 为什么现在热
 
@@ -87,8 +87,11 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-16 | [Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs](https://arxiv.org/abs/2612.25779) | — |
 | 2026-12-15 | [FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory](https://arxiv.org/abs/2612.23709) | — |
+| 2026-12-15 | [FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory](https://arxiv.org/abs/2612.25641) | — |
 | 2026-12-15 | [ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4](https://arxiv.org/abs/2612.24774) | — |
+| 2026-12-15 | [Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449) | — |
 | 2026-12-14 | [From general-purpose software to laboratory-specific methods: coding-agent-assisted animal tracking](https://arxiv.org/abs/2612.21387) | — |
 | 2026-12-13 | [Continuous Formal Verification of Control Planes in Reinforcement Learning Systems](https://arxiv.org/abs/2612.20562) | — |
 | 2026-12-13 | [Neural Certificate Distillation](https://arxiv.org/abs/2612.21096) | — |
@@ -96,9 +99,6 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 2026-12-12 | [No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement](https://arxiv.org/abs/2612.19713) | — |
 | 2026-12-12 | [The Problem Is the Problem: REDUCE to Easier Representations for LLM Reasoning](https://arxiv.org/abs/2612.20119) | — |
 | 2026-12-11 | [Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind](https://arxiv.org/abs/2612.18066) | — |
-| 2026-12-10 | [LeanNTBench: A Lean 4 Benchmark of Textbook and Monograph Number Theory](https://arxiv.org/abs/2612.16713) | — |
-| 2026-12-10 | [RF-Keypoint: Continuous Density for Efficient Pose Estimation](https://arxiv.org/abs/2612.15952) | — |
-| 2026-12-09 | [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
