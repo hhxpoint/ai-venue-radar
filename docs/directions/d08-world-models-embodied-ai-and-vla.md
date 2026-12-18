@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,115** |
-| 近 30 天 / 前 30 天 | 1,300 / 714 |
-| 环比 | **+82%** |
+| 近 90 天论文数 | **3,129** |
+| 近 30 天 / 前 30 天 | 1,316 / 733 |
+| 环比 | **+80%** |
 | 占全部论文 | 12.9% |
-| 月度分布 | 2026-09:512 · 2026-10:955 · 2026-11:967 · 2026-12:681 |
+| 月度分布 | 2026-09:474 · 2026-10:955 · 2026-11:967 · 2026-12:733 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 56.2% |
-| AAAI | 32 | 26.4% |
-| WWW | 8 | 6.6% |
-| ICLR | 4 | 3.3% |
-| ECCV | 3 | 2.5% |
-| CVPR | 2 | 1.7% |
+| NeurIPS | 68 | 55.3% |
+| AAAI | 32 | 26.0% |
+| WWW | 8 | 6.5% |
+| ICLR | 5 | 4.1% |
+| ECCV | 3 | 2.4% |
+| SIGGRAPH | 2 | 1.6% |
+| CVPR | 2 | 1.6% |
 | TPAMI | 1 | 0.8% |
-| TMLR | 1 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-16 | [Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425) | — |
-| 2026-12-16 | [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742) | — |
-| 2026-12-16 | [HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction](https://arxiv.org/abs/2612.27022) | — |
-| 2026-12-16 | [Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459) | — |
-| 2026-12-16 | [SeamPrune: One Visual-Token Pruner for Any Driving VLA](https://arxiv.org/abs/2612.25979) | — |
-| 2026-12-16 | [Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing](https://arxiv.org/abs/2612.25949) | — |
-| 2026-12-16 | [LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving](https://arxiv.org/abs/2612.25945) | — |
-| 2026-12-16 | [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745) | — |
-| 2026-12-16 | [PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination](https://arxiv.org/abs/2612.26977) | — |
-| 2026-12-16 | [EtherWM: Large Video Models for Minute-Long Robot World Modeling](https://arxiv.org/abs/2612.26939) | — |
-| 2026-12-16 | [Towards a medical world model: architecture, roadmap and endgame](https://arxiv.org/abs/2612.26808) | — |
-| 2026-12-16 | [Context as Action: Composable Language Interventions for Time-Series World Models](https://arxiv.org/abs/2612.26681) | AAAI 2027 |
+| 2026-12-17 | [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](https://arxiv.org/abs/2612.28983) | — |
+| 2026-12-17 | [RoboForcing: Streaming Action-Conditioned World Models across Embodiments](https://arxiv.org/abs/2612.28590) | — |
+| 2026-12-17 | [Imitative Autonomous Play for Robotic World Model Data Collection](https://arxiv.org/abs/2612.29261) | — |
+| 2026-12-17 | [PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models](https://arxiv.org/abs/2612.28310) | — |
+| 2026-12-17 | [When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators](https://arxiv.org/abs/2612.28750) | — |
+| 2026-12-17 | [SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation](https://arxiv.org/abs/2612.28667) | — |
+| 2026-12-17 | [Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](https://arxiv.org/abs/2612.28606) | — |
+| 2026-12-17 | [One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses](https://arxiv.org/abs/2612.28459) | — |
+| 2026-12-17 | [Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference](https://arxiv.org/abs/2612.28082) | — |
+| 2026-12-17 | [KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms](https://arxiv.org/abs/2612.28003) | — |
+| 2026-12-17 | [Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies](https://arxiv.org/abs/2612.27871) | — |
+| 2026-12-17 | [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](https://arxiv.org/abs/2612.29444) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

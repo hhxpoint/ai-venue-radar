@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,713** |
-| 近 30 天 / 前 30 天 | 547 / 478 |
-| 环比 | **+14%** |
+| 近 90 天论文数 | **1,729** |
+| 近 30 天 / 前 30 天 | 551 / 490 |
+| 环比 | **+12%** |
 | 占全部论文 | 7.1% |
-| 月度分布 | 2026-09:298 · 2026-10:619 · 2026-11:486 · 2026-12:310 |
+| 月度分布 | 2026-09:287 · 2026-10:619 · 2026-11:486 · 2026-12:337 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 102 | 57.6% |
-| AAAI | 35 | 19.8% |
-| EMNLP | 17 | 9.6% |
-| ICLR | 6 | 3.4% |
-| WWW | 4 | 2.3% |
-| ACM MM | 4 | 2.3% |
+| NeurIPS | 102 | 56.4% |
+| AAAI | 38 | 21.0% |
+| EMNLP | 17 | 9.4% |
+| ICLR | 7 | 3.9% |
+| WWW | 4 | 2.2% |
+| ACM MM | 4 | 2.2% |
 | CVPR | 3 | 1.7% |
 | ACL | 2 | 1.1% |
 
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-16 | [Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761) | — |
-| 2026-12-16 | [Closing the Loop: Training-Aware Active Preference Querying for Offline Preference-Based RL](https://arxiv.org/abs/2612.26113) | AAAI 2027 |
-| 2026-12-16 | [Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay](https://arxiv.org/abs/2612.27006) | — |
-| 2026-12-16 | [Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit](https://arxiv.org/abs/2612.26595) | — |
-| 2026-12-16 | [Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability](https://arxiv.org/abs/2612.26537) | — |
-| 2026-12-16 | [Conditional Generative Alignment for Non-Aligned RGB-T Tracking](https://arxiv.org/abs/2612.26086) | — |
-| 2026-12-16 | [DTS2: A Decoupled Two-Stage Semantic Alignment Framework for Nighttime Infrared and Visible Image Fusion](https://arxiv.org/abs/2612.25844) | — |
-| 2026-12-16 | [Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment](https://arxiv.org/abs/2612.25747) | — |
-| 2026-12-16 | [Are we aligned yet?](https://arxiv.org/abs/2612.27075) | — |
-| 2026-12-16 | [The Finite Convex Geometry of Text Embeddings](https://arxiv.org/abs/2612.26809) | — |
-| 2026-12-16 | [DELTA: Dense Long-Term Action Anticipation from Procedural Transcripts](https://arxiv.org/abs/2612.26522) | AAAI 2027 |
-| 2026-12-16 | [Two-Time-Scale Weight Adaptation and Evolutionary Genome Search for Pareto Front Coverage](https://arxiv.org/abs/2612.26415) | — |
+| 2026-12-17 | [RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](https://arxiv.org/abs/2612.29448) | AAAI |
+| 2026-12-17 | [JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation](https://arxiv.org/abs/2612.29057) | — |
+| 2026-12-17 | [Form, Shape, Alignment: What Should 3D Face Distances Preserve?](https://arxiv.org/abs/2612.29015) | — |
+| 2026-12-17 | [Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning](https://arxiv.org/abs/2612.28849) | — |
+| 2026-12-17 | [Copying Verbatim Is Not Trivial: Token Misalignment in Substring-Constrained Decoding](https://arxiv.org/abs/2612.28536) | — |
+| 2026-12-17 | [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](https://arxiv.org/abs/2612.28320) | — |
+| 2026-12-17 | [IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation](https://arxiv.org/abs/2612.28156) | AAAI 2027 |
+| 2026-12-17 | [SAKI-RL: Kernel-Independent Sampling-Time Alignment for Aggressive Reinforcement Learning Rollouts](https://arxiv.org/abs/2612.28051) | — |
+| 2026-12-17 | [Representation Regularization and Human Alignment in Embedding-Based Text Evaluation](https://arxiv.org/abs/2612.27932) | — |
+| 2026-12-17 | [Structured Brain-to-Image Decoding via Manifold Alignment](https://arxiv.org/abs/2612.27718) | — |
+| 2026-12-17 | [What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models](https://arxiv.org/abs/2612.29446) | ICLR 2027 |
+| 2026-12-17 | [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](https://arxiv.org/abs/2612.29372) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

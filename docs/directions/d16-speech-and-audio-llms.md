@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **767** |
-| 近 30 天 / 前 30 天 | 200 / 197 |
-| 环比 | **+2%** |
+| 近 90 天论文数 | **769** |
+| 近 30 天 / 前 30 天 | 211 / 193 |
+| 环比 | **+9%** |
 | 占全部论文 | 3.2% |
-| 月度分布 | 2026-09:199 · 2026-10:274 · 2026-11:173 · 2026-12:121 |
+| 月度分布 | 2026-09:189 · 2026-10:274 · 2026-11:173 · 2026-12:133 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 11 | 26.8% |
-| AAAI | 10 | 24.4% |
-| EMNLP | 9 | 22.0% |
-| ACL | 3 | 7.3% |
-| TMLR | 2 | 4.9% |
-| ICLR | 2 | 4.9% |
-| TPAMI | 1 | 2.4% |
-| NAACL | 1 | 2.4% |
+| NeurIPS | 11 | 27.5% |
+| AAAI | 10 | 25.0% |
+| EMNLP | 8 | 20.0% |
+| ACL | 3 | 7.5% |
+| TMLR | 2 | 5.0% |
+| ICLR | 2 | 5.0% |
+| TPAMI | 1 | 2.5% |
+| NAACL | 1 | 2.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-17 | [Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data](https://arxiv.org/abs/2612.28904) | — |
+| 2026-12-17 | [How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words](https://arxiv.org/abs/2612.29323) | — |
+| 2026-12-17 | [Pushing the Limits of Compression: Sub-1-Bit Conformer via Variable-Rank Binary Decomposition](https://arxiv.org/abs/2612.28813) | — |
+| 2026-12-17 | [Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks](https://arxiv.org/abs/2612.28729) | — |
+| 2026-12-17 | [WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors](https://arxiv.org/abs/2612.29162) | — |
+| 2026-12-17 | [Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing](https://arxiv.org/abs/2612.29100) | — |
+| 2026-12-17 | [DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106) | — |
+| 2026-12-17 | [Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion](https://arxiv.org/abs/2612.28111) | — |
+| 2026-12-17 | [DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER](https://arxiv.org/abs/2612.28286) | — |
+| 2026-12-17 | [MMAX-ja: A Japanese Audio Benchmark that Localizes, Extends, and Audits Its Source Benchmarks](https://arxiv.org/abs/2612.28201) | — |
 | 2026-12-16 | [A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR](https://arxiv.org/abs/2612.26525) | — |
-| 2026-12-16 | [AcousticCompass: Matched Representations Reveal Gain Direction in Audio Language Models](https://arxiv.org/abs/2612.26262) | — |
-| 2026-12-16 | [Better Selection, Worse Recognition? Joint Relative and Absolute Supervision for N-Best ASR Distillation](https://arxiv.org/abs/2612.26096) | — |
-| 2026-12-16 | [Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech](https://arxiv.org/abs/2612.27098) | — |
-| 2026-12-16 | [StreamRUA: Full-Duplex Streaming Robot-Use Agents](https://arxiv.org/abs/2612.26902) | — |
-| 2026-12-16 | [LIVoice-Simul Technical Report](https://arxiv.org/abs/2612.26159) | — |
-| 2026-12-15 | [Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters](https://arxiv.org/abs/2612.24460) | — |
-| 2026-12-15 | [Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR](https://arxiv.org/abs/2612.25566) | — |
-| 2026-12-15 | [Note to Self: Grounded Entity Memory for Conversational ASR](https://arxiv.org/abs/2612.23471) | AAAI 2027 |
-| 2026-12-15 | [Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue](https://arxiv.org/abs/2612.23558) | — |
-| 2026-12-15 | [Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](https://arxiv.org/abs/2612.25128) | — |
-| 2026-12-14 | [Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models](https://arxiv.org/abs/2612.21820) | — |
+| 2026-12-16 | [Streaming Contextual Biasing for On-Device Speech LLMs](https://arxiv.org/abs/2612.27663) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

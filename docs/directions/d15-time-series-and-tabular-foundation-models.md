@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **689** |
-| 近 30 天 / 前 30 天 | 219 / 200 |
-| 环比 | **+10%** |
+| 近 90 天论文数 | **693** |
+| 近 30 天 / 前 30 天 | 227 / 196 |
+| 环比 | **+16%** |
 | 占全部论文 | 2.9% |
-| 月度分布 | 2026-09:118 · 2026-10:248 · 2026-11:202 · 2026-12:121 |
+| 月度分布 | 2026-09:112 · 2026-10:248 · 2026-11:202 · 2026-12:131 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 28 | 46.7% |
-| AAAI | 19 | 31.7% |
-| KDD | 3 | 5.0% |
-| EMNLP | 3 | 5.0% |
-| TMLR | 2 | 3.3% |
-| ICML | 1 | 1.7% |
-| ACM MM | 1 | 1.7% |
-| TPAMI | 1 | 1.7% |
+| NeurIPS | 29 | 44.6% |
+| AAAI | 19 | 29.2% |
+| KDD | 4 | 6.2% |
+| ICLR | 3 | 4.6% |
+| EMNLP | 3 | 4.6% |
+| CIKM | 2 | 3.1% |
+| TMLR | 2 | 3.1% |
+| ICML | 1 | 1.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-17 | [Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28937) | ICLR 2027 |
+| 2026-12-17 | [Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28196) | KDD 2027 |
+| 2026-12-17 | [Koopman-Guided Diffusion for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2612.28221) | CIKM 2026 |
+| 2026-12-17 | [Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting](https://arxiv.org/abs/2612.27960) | NeurIPS 2026 |
+| 2026-12-17 | [The Supervision Ladder for Tabular Foundation Models](https://arxiv.org/abs/2612.28081) | — |
+| 2026-12-17 | [Forecasting a Gannon: Does a Time-Series Foundation Model Know a Superstorm When It Sees One?](https://arxiv.org/abs/2612.28912) | — |
+| 2026-12-17 | [MirageBench: When Does Lagged Causal Discovery Survive Latent Confounding?](https://arxiv.org/abs/2612.29138) | ICLR 2027 |
 | 2026-12-16 | [PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.26795) | AAAI 2027 |
+| 2026-12-16 | [Training-Free Label Ranking with Tabular Foundation Models](https://arxiv.org/abs/2612.27505) | — |
 | 2026-12-16 | [Looking One Row Ahead: Posterior Uncertainty within Tabular Foundation Models](https://arxiv.org/abs/2612.26375) | — |
 | 2026-12-16 | [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234) | — |
 | 2026-12-16 | [Tabular Foundation Models Across Data Regimes: A Multi-Dimensional Comparison with Traditional Learners](https://arxiv.org/abs/2612.25964) | — |
-| 2026-12-16 | [Channel-Partitioned Neural Models for Irregular Multivariate Time Series Prediction](https://arxiv.org/abs/2612.26980) | AAAI 2027 |
-| 2026-12-16 | [Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series](https://arxiv.org/abs/2612.26644) | AAAI 2027 |
-| 2026-12-16 | [LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection](https://arxiv.org/abs/2612.25968) | — |
-| 2026-12-16 | [NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex](https://arxiv.org/abs/2612.27110) | — |
-| 2026-12-16 | [Exact Learning of Time Series Graphs via Integer Programming](https://arxiv.org/abs/2612.26653) | — |
-| 2026-12-15 | [Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition](https://arxiv.org/abs/2612.24290) | AAAI 2027 |
-| 2026-12-15 | [AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.23687) | — |
-| 2026-12-14 | [PatchMend: Backbone-Preserving Representation Adaptation for PatchTST under Block Missingness](https://arxiv.org/abs/2612.21592) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

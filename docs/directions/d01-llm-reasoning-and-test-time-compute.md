@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,224** |
-| 近 30 天 / 前 30 天 | 377 / 365 |
-| 环比 | **+3%** |
+| 近 90 天论文数 | **1,234** |
+| 近 30 天 / 前 30 天 | 388 / 362 |
+| 环比 | **+7%** |
 | 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:216 · 2026-10:461 · 2026-11:333 · 2026-12:214 |
+| 月度分布 | 2026-09:204 · 2026-10:461 · 2026-11:333 · 2026-12:236 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 61 | 57.5% |
-| EMNLP | 21 | 19.8% |
-| AAAI | 10 | 9.4% |
-| ICLR | 5 | 4.7% |
+| NeurIPS | 60 | 55.6% |
+| EMNLP | 19 | 17.6% |
+| AAAI | 11 | 10.2% |
+| ICLR | 9 | 8.3% |
 | ACL | 2 | 1.9% |
 | ICML | 2 | 1.9% |
 | TMLR | 2 | 1.9% |
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-16 | [Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO](https://arxiv.org/abs/2612.26338) | — |
-| 2026-12-16 | [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872) | — |
-| 2026-12-16 | [Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO](https://arxiv.org/abs/2612.25732) | — |
-| 2026-12-16 | [Structural Limits of Parallel Search in Continuous Chain-of-Thought](https://arxiv.org/abs/2612.26327) | — |
-| 2026-12-16 | [How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models](https://arxiv.org/abs/2612.25904) | — |
-| 2026-12-16 | [CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning](https://arxiv.org/abs/2612.27114) | AAAI 2027 |
-| 2026-12-16 | [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](https://arxiv.org/abs/2612.27068) | — |
-| 2026-12-16 | [Studying Mathematical Reasoning through the Gadget Game](https://arxiv.org/abs/2612.26859) | — |
-| 2026-12-16 | [Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence](https://arxiv.org/abs/2612.26966) | — |
-| 2026-12-16 | [EventReasoner: Event-based Visual Reasoning with Verifiable Rewards](https://arxiv.org/abs/2612.26759) | — |
-| 2026-12-16 | [When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning](https://arxiv.org/abs/2612.26098) | — |
-| 2026-12-16 | [Smaller, Cheaper, Faster: Small Language Models Are Competent Chest CT Report Generators](https://arxiv.org/abs/2612.25678) | — |
+| 2026-12-17 | [APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR](https://arxiv.org/abs/2612.28864) | — |
+| 2026-12-17 | [Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs](https://arxiv.org/abs/2612.28028) | — |
+| 2026-12-17 | [Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback](https://arxiv.org/abs/2612.29096) | — |
+| 2026-12-17 | [VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization](https://arxiv.org/abs/2612.28305) | — |
+| 2026-12-17 | [CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness](https://arxiv.org/abs/2612.29399) | ICLR 2027 |
+| 2026-12-17 | [To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](https://arxiv.org/abs/2612.29341) | — |
+| 2026-12-17 | [Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning](https://arxiv.org/abs/2612.28370) | — |
+| 2026-12-17 | [Curse of Corpus: Do Models Reason Beyond Counting and Composition?](https://arxiv.org/abs/2612.29403) | ICLR 2027 |
+| 2026-12-17 | [PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072) | — |
+| 2026-12-17 | [Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair](https://arxiv.org/abs/2612.28808) | ICLR 2027 |
+| 2026-12-17 | [Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding](https://arxiv.org/abs/2612.28647) | — |
+| 2026-12-17 | [Inference Scaling](https://arxiv.org/abs/2612.27736) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

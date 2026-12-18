@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **573** |
-| 近 30 天 / 前 30 天 | 196 / 156 |
-| 环比 | **+26%** |
+| 近 90 天论文数 | **574** |
+| 近 30 天 / 前 30 天 | 194 / 158 |
+| 环比 | **+23%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:83 · 2026-10:222 · 2026-11:158 · 2026-12:110 |
+| 月度分布 | 2026-09:81 · 2026-10:222 · 2026-11:158 · 2026-12:113 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 21 | 45.7% |
-| AAAI | 6 | 13.0% |
-| EMNLP | 6 | 13.0% |
-| ICML | 4 | 8.7% |
-| ACM MM | 3 | 6.5% |
-| ACL | 2 | 4.3% |
+| NeurIPS | 21 | 46.7% |
+| AAAI | 6 | 13.3% |
+| EMNLP | 5 | 11.1% |
+| ICML | 4 | 8.9% |
+| ACM MM | 3 | 6.7% |
+| ACL | 2 | 4.4% |
 | NAACL | 1 | 2.2% |
 | CVPR | 1 | 2.2% |
 
@@ -91,6 +91,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-17 | [Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies](https://arxiv.org/abs/2612.28322) | — |
+| 2026-12-17 | [Coordinating AI Agent Emergency Shutdowns](https://arxiv.org/abs/2612.29291) | — |
+| 2026-12-17 | [Differential-Inclusion-Robust Control Barrier Functions for Safe Control with On-the-Fly Learning](https://arxiv.org/abs/2612.28358) | — |
 | 2026-12-16 | [Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127) | — |
 | 2026-12-16 | [Closed-Loop Physical Adversarial Attacks Against SAR Target Recognition via Incremental 3-D Coherent Scattering](https://arxiv.org/abs/2612.25684) | — |
 | 2026-12-16 | [High-Order Adaptive Inverse Optimal Safety Filters For Uncertain Robotic Manipulators](https://arxiv.org/abs/2612.26747) | — |
@@ -100,9 +103,6 @@
 | 2026-12-15 | [Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy](https://arxiv.org/abs/2612.23993) | AAAI |
 | 2026-12-15 | [Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts](https://arxiv.org/abs/2612.24715) | — |
 | 2026-12-15 | [Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2](https://arxiv.org/abs/2612.23786) | — |
-| 2026-12-15 | [Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment](https://arxiv.org/abs/2612.25563) | — |
-| 2026-12-15 | [SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards](https://arxiv.org/abs/2612.25141) | — |
-| 2026-12-15 | [ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security](https://arxiv.org/abs/2612.25451) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

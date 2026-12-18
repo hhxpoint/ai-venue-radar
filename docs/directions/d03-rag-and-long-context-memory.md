@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **866** |
-| 近 30 天 / 前 30 天 | 268 / 264 |
-| 环比 | **+2%** |
+| 近 90 天论文数 | **869** |
+| 近 30 天 / 前 30 天 | 269 / 271 |
+| 环比 | **-1%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:148 · 2026-10:329 · 2026-11:242 · 2026-12:147 |
+| 月度分布 | 2026-09:140 · 2026-10:329 · 2026-11:242 · 2026-12:158 |
 
 ## 为什么现在热
 
@@ -25,11 +25,11 @@
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
 | NeurIPS | 25 | 35.7% |
-| EMNLP | 19 | 27.1% |
+| EMNLP | 18 | 25.7% |
 | AAAI | 15 | 21.4% |
+| SIGIR | 3 | 4.3% |
 | ACL | 3 | 4.3% |
 | ICML | 2 | 2.9% |
-| SIGIR | 2 | 2.9% |
 | KDD | 1 | 1.4% |
 | WWW | 1 | 1.4% |
 
@@ -93,18 +93,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-17 | [QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation](https://arxiv.org/abs/2612.28510) | — |
+| 2026-12-17 | [Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations](https://arxiv.org/abs/2612.28115) | — |
+| 2026-12-17 | [Closed-Book Thinking: Cutting the Decoding Cost of Long-Context Reasoning with Notes](https://arxiv.org/abs/2612.28085) | — |
+| 2026-12-17 | [MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management](https://arxiv.org/abs/2612.29028) | — |
+| 2026-12-17 | [Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech](https://arxiv.org/abs/2612.28911) | — |
+| 2026-12-17 | [On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score](https://arxiv.org/abs/2612.28503) | — |
+| 2026-12-17 | [Query-Aware Truncation and Evidence Recall for Long Inputs](https://arxiv.org/abs/2612.27807) | — |
+| 2026-12-17 | [Selecting Conversational History for Retrieval under Tight Context Budgets with ROCC](https://arxiv.org/abs/2612.28417) | — |
+| 2026-12-17 | [AI-Powered Text-to-SQL System for Large Databases](https://arxiv.org/abs/2612.28376) | — |
+| 2026-12-17 | [Consensus-Anchored Expansion for Noise-Resilient Re-ranking](https://arxiv.org/abs/2612.27849) | SIGIR 2026 |
 | 2026-12-16 | [Optimizing RAG Performance through Regime-Dependent Causal Modeling](https://arxiv.org/abs/2612.26285) | — |
-| 2026-12-16 | [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song](https://arxiv.org/abs/2612.26528) | — |
-| 2026-12-16 | [Alambic: Open Medical Rerankers](https://arxiv.org/abs/2612.26959) | — |
-| 2026-12-16 | [Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments](https://arxiv.org/abs/2612.26796) | — |
-| 2026-12-16 | [Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments](https://arxiv.org/abs/2612.26491) | — |
-| 2026-12-16 | [Fast Weight External Memory](https://arxiv.org/abs/2612.27029) | — |
-| 2026-12-16 | [LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation](https://arxiv.org/abs/2612.26010) | — |
-| 2026-12-16 | [From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation](https://arxiv.org/abs/2612.25729) | — |
-| 2026-12-15 | [Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering](https://arxiv.org/abs/2612.25581) | — |
-| 2026-12-15 | [Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges](https://arxiv.org/abs/2612.24877) | — |
-| 2026-12-15 | [Facet: Query-Anchored Tangent Summaries of Skipped Chunks for Long-Context Attention](https://arxiv.org/abs/2612.23927) | — |
-| 2026-12-15 | [Rebase, Don't Re-Anchor: Exact Route Reuse for Long-Context Decoding without Full Rescoring](https://arxiv.org/abs/2612.23896) | — |
+| 2026-12-16 | [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models](https://arxiv.org/abs/2612.26528) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

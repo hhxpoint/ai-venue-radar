@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,845** |
-| 近 30 天 / 前 30 天 | 1,215 / 1,115 |
-| 环比 | **+9%** |
+| 近 90 天论文数 | **3,865** |
+| 近 30 天 / 前 30 天 | 1,214 / 1,134 |
+| 环比 | **+7%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:646 · 2026-10:1445 · 2026-11:1088 · 2026-12:666 |
+| 月度分布 | 2026-09:621 · 2026-10:1445 · 2026-11:1088 · 2026-12:711 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 82 | 43.2% |
-| AAAI | 44 | 23.2% |
-| EMNLP | 31 | 16.3% |
-| ICLR | 8 | 4.2% |
-| ACL | 7 | 3.7% |
+| NeurIPS | 82 | 42.7% |
+| AAAI | 46 | 24.0% |
+| EMNLP | 30 | 15.6% |
+| ICLR | 10 | 5.2% |
+| ACL | 7 | 3.6% |
 | WWW | 5 | 2.6% |
-| KDD | 5 | 2.6% |
 | ACM MM | 4 | 2.1% |
+| KDD | 4 | 2.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-16 | [TrialCopilot: An agentic AI system for target trial emulation using real-world data](https://arxiv.org/abs/2612.27064) | — |
-| 2026-12-16 | [Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents](https://arxiv.org/abs/2612.26947) | — |
-| 2026-12-16 | [TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning](https://arxiv.org/abs/2612.26920) | — |
-| 2026-12-16 | [WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search](https://arxiv.org/abs/2612.26861) | — |
-| 2026-12-16 | [Silent Failures in Tool-Using LLM Agents](https://arxiv.org/abs/2612.26750) | — |
-| 2026-12-16 | [BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement](https://arxiv.org/abs/2612.26389) | — |
-| 2026-12-16 | [Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies](https://arxiv.org/abs/2612.26367) | — |
-| 2026-12-16 | [STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning](https://arxiv.org/abs/2612.26329) | — |
-| 2026-12-16 | [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](https://arxiv.org/abs/2612.26283) | — |
-| 2026-12-16 | [VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation](https://arxiv.org/abs/2612.26190) | — |
-| 2026-12-16 | [Price of Anarchy in First-Price Agentic Markets under Distributional Ambiguity](https://arxiv.org/abs/2612.26081) | — |
-| 2026-12-16 | [SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design](https://arxiv.org/abs/2612.26037) | — |
+| 2026-12-17 | [LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools](https://arxiv.org/abs/2612.28703) | — |
+| 2026-12-17 | [Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717) | — |
+| 2026-12-17 | [Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility](https://arxiv.org/abs/2612.29395) | — |
+| 2026-12-17 | [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](https://arxiv.org/abs/2612.29390) | — |
+| 2026-12-17 | [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) | — |
+| 2026-12-17 | [Negotiation-Based Attacks on Language Model Agents](https://arxiv.org/abs/2612.29325) | — |
+| 2026-12-17 | [ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation](https://arxiv.org/abs/2612.29305) | — |
+| 2026-12-17 | [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](https://arxiv.org/abs/2612.29183) | ICLR 2027 |
+| 2026-12-17 | [Building Agentic Inference Platforms: The Case for Storage](https://arxiv.org/abs/2612.29155) | — |
+| 2026-12-17 | [CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](https://arxiv.org/abs/2612.29125) | — |
+| 2026-12-17 | [From Relevance to Utility: Yuanbao Search for LLM Agents](https://arxiv.org/abs/2612.29115) | — |
+| 2026-12-17 | [HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

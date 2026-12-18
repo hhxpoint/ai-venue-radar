@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **387** |
-| 近 30 天 / 前 30 天 | 121 / 117 |
+| 近 90 天论文数 | **391** |
+| 近 30 天 / 前 30 天 | 124 / 120 |
 | 环比 | **+3%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-09:55 · 2026-10:146 · 2026-11:125 · 2026-12:61 |
+| 月度分布 | 2026-09:53 · 2026-10:146 · 2026-11:125 · 2026-12:67 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 26 | 65.0% |
-| AAAI | 7 | 17.5% |
-| ICLR | 3 | 7.5% |
-| EMNLP | 3 | 7.5% |
-| WWW | 1 | 2.5% |
+| NeurIPS | 26 | 63.4% |
+| AAAI | 7 | 17.1% |
+| ICLR | 4 | 9.8% |
+| EMNLP | 3 | 7.3% |
+| WWW | 1 | 2.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -87,18 +87,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-17 | [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) | ICLR 2027 |
+| 2026-12-17 | [Difficulty-Aware Inference-Time Steering for Large Language Models](https://arxiv.org/abs/2612.27847) | — |
+| 2026-12-17 | [Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection](https://arxiv.org/abs/2612.28147) | — |
+| 2026-12-17 | [What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models](https://arxiv.org/abs/2612.27951) | — |
+| 2026-12-16 | [Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior](https://arxiv.org/abs/2612.27328) | — |
+| 2026-12-16 | [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282) | — |
 | 2026-12-16 | [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167) | — |
 | 2026-12-15 | [Belief Probes Can Read Outdated Photographs Too: A False-Photograph Control for Story-Level Belief Decoding in LLMs](https://arxiv.org/abs/2612.24521) | — |
 | 2026-12-14 | [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282) | NeurIPS 2026 |
 | 2026-12-14 | [SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](https://arxiv.org/abs/2612.21562) | — |
 | 2026-12-14 | [Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs](https://arxiv.org/abs/2612.21710) | AAAI 2027 |
 | 2026-12-14 | [Interpretability (Propositional and Mechanistic) Needs Behavior](https://arxiv.org/abs/2612.22864) | AAAI |
-| 2026-12-14 | [Looped Transformers Share One Feature Space and Repair Removed Features](https://arxiv.org/abs/2612.21288) | — |
-| 2026-12-14 | [White-Box Model Serving at Scale](https://arxiv.org/abs/2612.21589) | — |
-| 2026-12-14 | [Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout](https://arxiv.org/abs/2612.21602) | — |
-| 2026-12-13 | [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](https://arxiv.org/abs/2612.20485) | — |
-| 2026-12-13 | [CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set](https://arxiv.org/abs/2612.20402) | — |
-| 2026-12-13 | [Audio Event Retrieval using Latent Sparse Terms](https://arxiv.org/abs/2612.20996) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

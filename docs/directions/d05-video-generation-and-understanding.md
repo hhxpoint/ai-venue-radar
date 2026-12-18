@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **979** |
-| 近 30 天 / 前 30 天 | 444 / 220 |
-| 环比 | **+102%** |
+| 近 90 天论文数 | **988** |
+| 近 30 天 / 前 30 天 | 443 / 226 |
+| 环比 | **+96%** |
 | 占全部论文 | 4.1% |
-| 月度分布 | 2026-09:140 · 2026-10:287 · 2026-11:325 · 2026-12:227 |
+| 月度分布 | 2026-09:134 · 2026-10:287 · 2026-11:325 · 2026-12:242 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 46 | 56.1% |
+| NeurIPS | 45 | 54.9% |
 | AAAI | 15 | 18.3% |
+| WWW | 7 | 8.5% |
 | ACM MM | 7 | 8.5% |
-| WWW | 6 | 7.3% |
 | IJCV | 2 | 2.4% |
-| SIGGRAPH | 2 | 2.4% |
+| ICLR | 2 | 2.4% |
 | ECCV | 2 | 2.4% |
-| ICLR | 1 | 1.2% |
+| SIGGRAPH | 1 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-16 | [WorldMax: Agentic Long Video Generation from a Code World](https://arxiv.org/abs/2612.25832) | — |
-| 2026-12-16 | [VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding](https://arxiv.org/abs/2612.26985) | — |
-| 2026-12-16 | [Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](https://arxiv.org/abs/2612.27215) | — |
-| 2026-12-16 | [Timing Is Not Enough: Mitigating Concurrent Action Omission in Video Generation](https://arxiv.org/abs/2612.26978) | — |
-| 2026-12-16 | [Improving Video Generation with Learned Dense Rewards](https://arxiv.org/abs/2612.26930) | — |
-| 2026-12-16 | [Comparing Blind Restoration and Image-to-Video Generation for Identity Verification under Face Degradation](https://arxiv.org/abs/2612.26883) | — |
-| 2026-12-16 | [Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers](https://arxiv.org/abs/2612.26568) | — |
-| 2026-12-16 | [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958) | — |
-| 2026-12-16 | [ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation](https://arxiv.org/abs/2612.25882) | — |
-| 2026-12-16 | [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075) | — |
-| 2026-12-16 | [$C^2$: Content-Aware Token Compression for Efficient Video LLMs](https://arxiv.org/abs/2612.26061) | AAAI 2027 |
-| 2026-12-16 | [ASA-Prune: Adaptive Frame Sampling and Token Allocation via Query-Frame Affinity for Video LLMs](https://arxiv.org/abs/2612.25709) | AAAI 2027 |
+| 2026-12-17 | [OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation](https://arxiv.org/abs/2612.29445) | — |
+| 2026-12-17 | [DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network](https://arxiv.org/abs/2612.29191) | — |
+| 2026-12-17 | [StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching](https://arxiv.org/abs/2612.29130) | WWW |
+| 2026-12-17 | [Rollout Endpoint Supervision for Image and Video Generation with Flow Matching](https://arxiv.org/abs/2612.28260) | — |
+| 2026-12-17 | [Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis](https://arxiv.org/abs/2612.28176) | — |
+| 2026-12-17 | [GenLoop: Adaptive Looped Diffusion Transformer for Video Generation](https://arxiv.org/abs/2612.28061) | — |
+| 2026-12-17 | [StreamDelta: Computing Only What Changes in Streaming Video LLMs](https://arxiv.org/abs/2612.28013) | — |
+| 2026-12-17 | [TimeCheck: What Really Improves Video Temporal Grounding in Multimodal LLMs?](https://arxiv.org/abs/2612.27970) | — |
+| 2026-12-17 | [AMoMo: The Future as a Query for World Motion Models](https://arxiv.org/abs/2612.29449) | — |
+| 2026-12-17 | [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238) | — |
+| 2026-12-17 | [Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL](https://arxiv.org/abs/2612.28916) | — |
+| 2026-12-17 | [Panode: World Exploration via Incremental Panoramic Node Generation](https://arxiv.org/abs/2612.28675) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

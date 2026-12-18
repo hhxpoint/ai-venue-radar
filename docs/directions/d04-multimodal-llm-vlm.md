@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,548** |
-| 近 30 天 / 前 30 天 | 1,092 / 641 |
-| 环比 | **+70%** |
-| 占全部论文 | 10.6% |
-| 月度分布 | 2026-09:375 · 2026-10:747 · 2026-11:848 · 2026-12:578 |
+| 近 90 天论文数 | **2,558** |
+| 近 30 天 / 前 30 天 | 1,077 / 675 |
+| 环比 | **+60%** |
+| 占全部论文 | 10.5% |
+| 月度分布 | 2026-09:352 · 2026-10:747 · 2026-11:848 · 2026-12:611 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 48.5% |
-| AAAI | 58 | 24.5% |
-| EMNLP | 27 | 11.4% |
-| ACM MM | 14 | 5.9% |
+| NeurIPS | 115 | 48.1% |
+| AAAI | 60 | 25.1% |
+| EMNLP | 25 | 10.5% |
+| ACM MM | 13 | 5.4% |
 | ECCV | 10 | 4.2% |
-| ICLR | 5 | 2.1% |
-| KDD | 2 | 0.8% |
+| ICLR | 7 | 2.9% |
+| KDD | 3 | 1.3% |
 | IJCV | 2 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-16 | [Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models](https://arxiv.org/abs/2612.25911) | — |
-| 2026-12-16 | [Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking](https://arxiv.org/abs/2612.27166) | — |
-| 2026-12-16 | [BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI](https://arxiv.org/abs/2612.27086) | — |
-| 2026-12-16 | [General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models](https://arxiv.org/abs/2612.26839) | — |
-| 2026-12-16 | [Modality-Depth Routing for Visual Reasoning in VLM Post-Training](https://arxiv.org/abs/2612.26203) | NeurIPS 2026 |
-| 2026-12-16 | [Underreporting Bias in Medical Vision-Language Models When Reporting Intracranial Hemorrhage on Head CT](https://arxiv.org/abs/2612.26134) | — |
-| 2026-12-16 | [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](https://arxiv.org/abs/2612.26032) | — |
-| 2026-12-16 | [Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding](https://arxiv.org/abs/2612.25971) | — |
-| 2026-12-16 | [Do Vision-Language Models Already Know When They Need More Pixels?](https://arxiv.org/abs/2612.25938) | — |
-| 2026-12-16 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768) | — |
-| 2026-12-16 | [MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids](https://arxiv.org/abs/2612.26521) | — |
-| 2026-12-16 | [Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](https://arxiv.org/abs/2612.26249) | — |
+| 2026-12-17 | [Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question Answering](https://arxiv.org/abs/2612.28042) | — |
+| 2026-12-17 | [Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models](https://arxiv.org/abs/2612.28714) | ICLR 2027 |
+| 2026-12-17 | [Your Large Vision-Language Model Already Knows How to Localize Changes](https://arxiv.org/abs/2612.28977) | ICLR 2027 |
+| 2026-12-17 | [InMem: Your VLM Already Knows What to Remember in Streaming Video](https://arxiv.org/abs/2612.28931) | — |
+| 2026-12-17 | [$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models](https://arxiv.org/abs/2612.28670) | AAAI 2027 |
+| 2026-12-17 | [OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs](https://arxiv.org/abs/2612.28616) | — |
+| 2026-12-17 | [SightLine: What a Vision-Language Model Reads From an Image Is Not What It Answers From](https://arxiv.org/abs/2612.28565) | — |
+| 2026-12-17 | [Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection](https://arxiv.org/abs/2612.28369) | — |
+| 2026-12-17 | [Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task](https://arxiv.org/abs/2612.28098) | — |
+| 2026-12-17 | [Provenance Verification for Vision-Language Models Robust to Downstream Adaptation](https://arxiv.org/abs/2612.28008) | — |
+| 2026-12-17 | [Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report?](https://arxiv.org/abs/2612.27774) | — |
+| 2026-12-17 | [Zero-Shot Document Image Quality Assessment from a Vision-Language Model's Internal States](https://arxiv.org/abs/2612.27669) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

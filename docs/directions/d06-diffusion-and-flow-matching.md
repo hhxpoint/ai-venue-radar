@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,875** |
-| 近 30 天 / 前 30 天 | 681 / 491 |
-| 环比 | **+39%** |
+| 近 90 天论文数 | **1,886** |
+| 近 30 天 / 前 30 天 | 672 / 509 |
+| 环比 | **+32%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:283 · 2026-10:661 · 2026-11:574 · 2026-12:357 |
+| 月度分布 | 2026-09:273 · 2026-10:661 · 2026-11:574 · 2026-12:378 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 116 | 63.0% |
-| AAAI | 23 | 12.5% |
-| ICLR | 10 | 5.4% |
-| ECCV | 8 | 4.3% |
+| NeurIPS | 116 | 62.7% |
+| AAAI | 23 | 12.4% |
+| ICLR | 12 | 6.5% |
 | TMLR | 7 | 3.8% |
-| ACM MM | 6 | 3.3% |
+| ECCV | 7 | 3.8% |
+| ACM MM | 6 | 3.2% |
 | SIGGRAPH | 5 | 2.7% |
 | WWW | 4 | 2.2% |
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-16 | [Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting](https://arxiv.org/abs/2612.25664) | — |
-| 2026-12-16 | [CMDiff: Cross Modality Guidance for Guided Thermal Super-Resolution with Diffusion Models](https://arxiv.org/abs/2612.25995) | — |
-| 2026-12-16 | [Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series](https://arxiv.org/abs/2612.26460) | — |
-| 2026-12-16 | [Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation](https://arxiv.org/abs/2612.26806) | — |
-| 2026-12-16 | [Conditioning Placement and Inter-Agent Propagation in Joint Diffusion Models](https://arxiv.org/abs/2612.26556) | — |
-| 2026-12-16 | [Noise Control in Conditional Diffusion Models: Theoretical Optimal Structure, Smoothed Schedules, and Experimental Validation](https://arxiv.org/abs/2612.26144) | — |
-| 2026-12-16 | [Semantic Geometries of Data via Speciation Transitions in Diffusion Models](https://arxiv.org/abs/2612.25919) | — |
-| 2026-12-16 | [CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.25814) | — |
-| 2026-12-16 | [Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples](https://arxiv.org/abs/2612.26309) | — |
-| 2026-12-16 | [RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising](https://arxiv.org/abs/2612.25853) | — |
-| 2026-12-16 | [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](https://arxiv.org/abs/2612.27231) | — |
-| 2026-12-16 | [Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models](https://arxiv.org/abs/2612.26432) | — |
+| 2026-12-17 | [Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.29242) | ICLR 2027 |
+| 2026-12-17 | [Evaluating Semantic Reliability of Text-to-Image Diffusion Models via Compact Adversarial Triggers](https://arxiv.org/abs/2612.28092) | — |
+| 2026-12-17 | [One Flow, Two Tasks: Direct Classification from Class-Structured Flow Matching](https://arxiv.org/abs/2612.28154) | — |
+| 2026-12-17 | [Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks](https://arxiv.org/abs/2612.27854) | — |
+| 2026-12-17 | [MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention](https://arxiv.org/abs/2612.27995) | — |
+| 2026-12-17 | [PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models](https://arxiv.org/abs/2612.29356) | ICLR 2027 |
+| 2026-12-17 | [OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers](https://arxiv.org/abs/2612.28420) | — |
+| 2026-12-17 | [Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model](https://arxiv.org/abs/2612.27969) | — |
+| 2026-12-17 | [Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models](https://arxiv.org/abs/2612.28284) | — |
+| 2026-12-17 | [AffectEdit: What Should an Affective Image Editing Metric Measure?](https://arxiv.org/abs/2612.28798) | — |
+| 2026-12-17 | [CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination](https://arxiv.org/abs/2612.29413) | — |
+| 2026-12-17 | [Denoising Lévy Scores for Generative Modeling](https://arxiv.org/abs/2612.28815) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

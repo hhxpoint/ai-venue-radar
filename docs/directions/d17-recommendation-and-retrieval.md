@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **407** |
-| 近 30 天 / 前 30 天 | 122 / 146 |
-| 环比 | **-16%** |
+| 近 90 天论文数 | **409** |
+| 近 30 天 / 前 30 天 | 117 / 152 |
+| 环比 | **-23%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:69 · 2026-10:139 · 2026-11:136 · 2026-12:63 |
+| 月度分布 | 2026-09:65 · 2026-10:139 · 2026-11:136 · 2026-12:69 |
 
 ## 为什么现在热
 
@@ -25,10 +25,10 @@
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
 | CIKM | 13 | 29.5% |
-| RecSys | 8 | 18.2% |
 | AAAI | 7 | 15.9% |
 | NeurIPS | 7 | 15.9% |
-| KDD | 2 | 4.5% |
+| RecSys | 7 | 15.9% |
+| KDD | 3 | 6.8% |
 | EMNLP | 2 | 4.5% |
 | SIGIR | 2 | 4.5% |
 | TMLR | 1 | 2.3% |
@@ -92,6 +92,11 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-17 | [FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation](https://arxiv.org/abs/2612.28814) | KDD 2027 |
+| 2026-12-17 | [Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective](https://arxiv.org/abs/2612.28748) | — |
+| 2026-12-17 | [J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking](https://arxiv.org/abs/2612.29110) | — |
+| 2026-12-17 | [Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation](https://arxiv.org/abs/2612.28530) | — |
+| 2026-12-16 | [Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation](https://arxiv.org/abs/2612.27576) | — |
 | 2026-12-16 | [Multi-Dimensional Graph Fourier Transform on the Cartesian Product of Directed Graphs](https://arxiv.org/abs/2612.26069) | — |
 | 2026-12-15 | [Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates](https://arxiv.org/abs/2612.25623) | — |
 | 2026-12-15 | [Dual-Fovea Retrieval and the Role of Object Scale in Frozen Vision Encoders](https://arxiv.org/abs/2612.24025) | — |
@@ -99,11 +104,6 @@
 | 2026-12-14 | [Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation](https://arxiv.org/abs/2612.21865) | — |
 | 2026-12-14 | [Latent Readouts for LLM-Based Recommendation](https://arxiv.org/abs/2612.21451) | — |
 | 2026-12-14 | [Neighborhood-Based Collaborative Filtering Bandits](https://arxiv.org/abs/2612.22584) | — |
-| 2026-12-14 | [BlitzRank++ with Decision Models: Effective Reranking at Lower Cost](https://arxiv.org/abs/2612.22833) | — |
-| 2026-12-14 | [Evolving Structural Unfairness Diagnosis in Dynamic Recommendation Graphs via Counterfactual Learning](https://arxiv.org/abs/2612.22090) | — |
-| 2026-12-14 | [Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation](https://arxiv.org/abs/2612.21696) | — |
-| 2026-12-13 | [CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems](https://arxiv.org/abs/2612.20940) | AAAI 2027 |
-| 2026-12-13 | [Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems](https://arxiv.org/abs/2612.20728) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
