@@ -24,14 +24,14 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 45 | 55.6% |
-| AAAI | 15 | 18.5% |
-| WWW | 7 | 8.6% |
-| ACM MM | 7 | 8.6% |
-| IJCV | 2 | 2.5% |
-| ECCV | 2 | 2.5% |
+| NeurIPS | 45 | 54.9% |
+| AAAI | 15 | 18.3% |
+| WWW | 7 | 8.5% |
+| ACM MM | 7 | 8.5% |
+| IJCV | 2 | 2.4% |
+| ICLR | 2 | 2.4% |
+| ECCV | 2 | 2.4% |
 | SIGGRAPH | 1 | 1.2% |
-| ICLR | 1 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 

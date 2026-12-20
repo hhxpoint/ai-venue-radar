@@ -6625,8 +6625,8 @@ z
    </g>
    <g id="patch_13">
     <path d="M 429.12 135.430552 
-L 570.808889 135.430552 
-L 570.808889 115.544763 
+L 570.453333 135.430552 
+L 570.453333 115.544763 
 L 429.12 115.544763 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
@@ -6901,7 +6901,7 @@ z
    </g>
    <g id="text_29">
     <!-- +80% -->
-    <g style="fill: #059669" transform="translate(572.942222 128.038595) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(572.586667 128.038595) scale(0.09 -0.09)">
      <defs>
       <path id="NotoSansSC-Thin-38" d="M 1792 -83 
 Q 1357 -83 1017 77 
