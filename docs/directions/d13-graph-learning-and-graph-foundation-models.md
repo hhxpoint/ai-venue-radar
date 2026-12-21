@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **584** |
-| 近 30 天 / 前 30 天 | 177 / 179 |
-| 环比 | **-1%** |
+| 近 90 天论文数 | **590** |
+| 近 30 天 / 前 30 天 | 183 / 179 |
+| 环比 | **+2%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:100 · 2026-10:206 · 2026-11:167 · 2026-12:111 |
+| 月度分布 | 2026-09:100 · 2026-10:206 · 2026-11:167 · 2026-12:117 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 34 | 54.0% |
-| AAAI | 14 | 22.2% |
-| CIKM | 4 | 6.3% |
-| ICLR | 3 | 4.8% |
-| KDD | 3 | 4.8% |
-| TPAMI | 2 | 3.2% |
+| NeurIPS | 35 | 54.7% |
+| AAAI | 14 | 21.9% |
+| CIKM | 4 | 6.2% |
+| ICLR | 3 | 4.7% |
+| KDD | 3 | 4.7% |
+| TPAMI | 2 | 3.1% |
 | TKDE | 1 | 1.6% |
 | ICML | 1 | 1.6% |
 
@@ -90,18 +90,18 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Online Graph Classification with One-Bit Feedback: A Graph Convolutional Bandit Approach](https://arxiv.org/abs/2612.30104) | — |
+| 2026-12-18 | [Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data](https://arxiv.org/abs/2612.30936) | — |
+| 2026-12-18 | [Edge-Aware Constrained Graph Hamiltonian Networks for Chaotic Dynamics Prediction](https://arxiv.org/abs/2612.30612) | — |
+| 2026-12-18 | [The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks](https://arxiv.org/abs/2612.30403) | NeurIPS 2026 |
+| 2026-12-18 | [Causal Subgraph Identification with Minimal Assumptions: A Unified Principle for Graph Generalization](https://arxiv.org/abs/2612.30253) | — |
+| 2026-12-18 | [BeliefFlow: Continuous-Time BP-Structured Neural Decoding for LDPC Codes](https://arxiv.org/abs/2612.30168) | — |
 | 2026-12-17 | [EpiSTAGE-Net: An Epidemic Spatial-Temporal Age-Aware Graph Network for Direct Multi-Horizon Forecasting](https://arxiv.org/abs/2612.29196) | — |
 | 2026-12-17 | [Discovering internal states for multi-scale constitutive modelling of granular materials](https://arxiv.org/abs/2612.28812) | — |
 | 2026-12-17 | [Learning Self-Explainable Edge Representations via Compositional Geometry](https://arxiv.org/abs/2612.28869) | ICLR 2027 |
 | 2026-12-16 | [Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization](https://arxiv.org/abs/2612.27307) | — |
 | 2026-12-16 | [Representation Matters: Multi-View Code Representations for More Effective AI-Assisted Refactoring Detection](https://arxiv.org/abs/2612.27236) | — |
 | 2026-12-16 | [Efficient Graph-based Tactile Processing with Canonical Marker Coding](https://arxiv.org/abs/2612.26967) | — |
-| 2026-12-16 | [Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains](https://arxiv.org/abs/2612.26150) | — |
-| 2026-12-16 | [Semantics over structure - on the importance of Grounding Concept Embeddings](https://arxiv.org/abs/2612.26993) | — |
-| 2026-12-15 | [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112) | — |
-| 2026-12-15 | [Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC](https://arxiv.org/abs/2612.23586) | — |
-| 2026-12-15 | [MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation](https://arxiv.org/abs/2612.24963) | — |
-| 2026-12-15 | [Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions](https://arxiv.org/abs/2612.25133) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

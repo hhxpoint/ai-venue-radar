@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,119** |
-| 近 30 天 / 前 30 天 | 1,271 / 747 |
-| 环比 | **+70%** |
+| 近 90 天论文数 | **3,157** |
+| 近 30 天 / 前 30 天 | 1,309 / 747 |
+| 环比 | **+75%** |
 | 占全部论文 | 12.9% |
-| 月度分布 | 2026-09:454 · 2026-10:955 · 2026-11:967 · 2026-12:743 |
+| 月度分布 | 2026-09:454 · 2026-10:955 · 2026-11:967 · 2026-12:781 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 54.0% |
-| AAAI | 33 | 26.2% |
-| WWW | 8 | 6.3% |
-| ICLR | 7 | 5.6% |
-| ECCV | 3 | 2.4% |
-| SIGGRAPH | 2 | 1.6% |
-| CVPR | 2 | 1.6% |
+| NeurIPS | 68 | 51.9% |
+| AAAI | 35 | 26.7% |
+| ICLR | 10 | 7.6% |
+| WWW | 8 | 6.1% |
+| ECCV | 3 | 2.3% |
+| SIGGRAPH | 2 | 1.5% |
+| CVPR | 2 | 1.5% |
 | TPAMI | 1 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control](https://arxiv.org/abs/2612.30622) | — |
+| 2026-12-18 | [RoLT: Robot Learning with Text](https://arxiv.org/abs/2612.30082) | — |
 | 2026-12-18 | [DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs](https://arxiv.org/abs/2612.29869) | — |
 | 2026-12-18 | [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](https://arxiv.org/abs/2612.29886) | — |
-| 2026-12-18 | [CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting](https://arxiv.org/abs/2612.29959) | AAAI 2027 |
-| 2026-12-18 | [EventVLA: Where Actions Meet the World](https://arxiv.org/abs/2612.29910) | — |
-| 2026-12-18 | [Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction](https://arxiv.org/abs/2612.30000) | ICLR 2027 |
-| 2026-12-18 | [Masked Video-Action Prediction](https://arxiv.org/abs/2612.29977) | — |
-| 2026-12-18 | [Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning](https://arxiv.org/abs/2612.30012) | — |
-| 2026-12-18 | [ForgeLM: a solver-grounded language model for steel frame design](https://arxiv.org/abs/2612.29850) | — |
-| 2026-12-17 | [DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling](https://arxiv.org/abs/2612.29789) | ICLR 2027 |
-| 2026-12-17 | [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](https://arxiv.org/abs/2612.28983) | — |
-| 2026-12-17 | [RoboForcing: Streaming Action-Conditioned World Models across Embodiments](https://arxiv.org/abs/2612.28590) | — |
-| 2026-12-17 | [Imitative Autonomous Play for Robotic World Model Data Collection](https://arxiv.org/abs/2612.29261) | — |
+| 2026-12-18 | [Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models](https://arxiv.org/abs/2612.30686) | — |
+| 2026-12-18 | [ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2612.30528) | — |
+| 2026-12-18 | [Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models](https://arxiv.org/abs/2612.30380) | — |
+| 2026-12-18 | [CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models](https://arxiv.org/abs/2612.30283) | — |
+| 2026-12-18 | [R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs](https://arxiv.org/abs/2612.30211) | — |
+| 2026-12-18 | [RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications](https://arxiv.org/abs/2612.30140) | AAAI 2027 |
+| 2026-12-18 | [One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning](https://arxiv.org/abs/2612.30083) | — |
+| 2026-12-18 | [TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models](https://arxiv.org/abs/2612.30045) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

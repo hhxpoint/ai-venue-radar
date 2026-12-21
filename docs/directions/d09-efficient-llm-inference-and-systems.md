@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,464** |
-| 近 30 天 / 前 30 天 | 495 / 408 |
-| 环比 | **+21%** |
-| 占全部论文 | 6.0% |
-| 月度分布 | 2026-09:218 · 2026-10:506 · 2026-11:435 · 2026-12:305 |
+| 近 90 天论文数 | **1,482** |
+| 近 30 天 / 前 30 天 | 513 / 408 |
+| 环比 | **+26%** |
+| 占全部论文 | 6.1% |
+| 月度分布 | 2026-09:218 · 2026-10:506 · 2026-11:435 · 2026-12:323 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 40 | 45.5% |
-| AAAI | 17 | 19.3% |
-| EMNLP | 12 | 13.6% |
-| ICLR | 9 | 10.2% |
-| KDD | 2 | 2.3% |
-| ICML | 2 | 2.3% |
-| ACL | 2 | 2.3% |
-| WWW | 2 | 2.3% |
+| NeurIPS | 40 | 44.4% |
+| AAAI | 17 | 18.9% |
+| EMNLP | 12 | 13.3% |
+| ICLR | 11 | 12.2% |
+| KDD | 2 | 2.2% |
+| ICML | 2 | 2.2% |
+| ACL | 2 | 2.2% |
+| WWW | 2 | 2.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,17 +91,17 @@
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-18 | [No Expert Left Behind: Calibrating MoE Quantization from the Router Itself](https://arxiv.org/abs/2612.29854) | — |
-| 2026-12-18 | [FutureBench: Temporal Generalization and Encoding Sensitivity in AI-Generated Image Detection](https://arxiv.org/abs/2612.30021) | — |
-| 2026-12-17 | [Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference](https://arxiv.org/abs/2612.28329) | — |
-| 2026-12-17 | [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://arxiv.org/abs/2612.29415) | ICLR 2027 |
-| 2026-12-17 | [FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration](https://arxiv.org/abs/2612.28330) | — |
-| 2026-12-17 | [Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression](https://arxiv.org/abs/2612.27983) | — |
-| 2026-12-17 | [Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression](https://arxiv.org/abs/2612.27765) | — |
-| 2026-12-17 | [LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding](https://arxiv.org/abs/2612.28261) | — |
-| 2026-12-17 | [ReAdam: Reformulating Adam for Low-bit Quantization](https://arxiv.org/abs/2612.29311) | — |
-| 2026-12-17 | [HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis](https://arxiv.org/abs/2612.29280) | — |
-| 2026-12-17 | [How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits](https://arxiv.org/abs/2612.28906) | — |
-| 2026-12-17 | [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](https://arxiv.org/abs/2612.28716) | — |
+| 2026-12-18 | [Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](https://arxiv.org/abs/2612.31105) | — |
+| 2026-12-18 | [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](https://arxiv.org/abs/2612.31103) | — |
+| 2026-12-18 | [EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding](https://arxiv.org/abs/2612.30841) | — |
+| 2026-12-18 | [QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding](https://arxiv.org/abs/2612.31275) | — |
+| 2026-12-18 | [Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding](https://arxiv.org/abs/2612.31111) | — |
+| 2026-12-18 | [Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning](https://arxiv.org/abs/2612.30824) | — |
+| 2026-12-18 | [SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding](https://arxiv.org/abs/2612.30324) | ICLR 2027 |
+| 2026-12-18 | [Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator](https://arxiv.org/abs/2612.31117) | — |
+| 2026-12-18 | [Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](https://arxiv.org/abs/2612.30929) | ICLR 2027 |
+| 2026-12-18 | [FlashAttention Backward Pass on a NoC-Connected Core Grid](https://arxiv.org/abs/2612.30497) | — |
+| 2026-12-18 | [BBQ: Regularizing Binary Scalar Quantization via Batch Normalization](https://arxiv.org/abs/2612.30238) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

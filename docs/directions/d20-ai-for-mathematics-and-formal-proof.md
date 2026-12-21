@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **229** |
-| 近 30 天 / 前 30 天 | 85 / 72 |
-| 环比 | **+18%** |
-| 占全部论文 | 0.9% |
-| 月度分布 | 2026-09:20 · 2026-10:81 · 2026-11:78 · 2026-12:50 |
+| 近 90 天论文数 | **234** |
+| 近 30 天 / 前 30 天 | 90 / 72 |
+| 环比 | **+25%** |
+| 占全部论文 | 1.0% |
+| 月度分布 | 2026-09:20 · 2026-10:81 · 2026-11:78 · 2026-12:55 |
 
 ## 为什么现在热
 
@@ -87,18 +87,18 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](https://arxiv.org/abs/2612.30879) | — |
+| 2026-12-18 | [What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores](https://arxiv.org/abs/2612.30549) | — |
+| 2026-12-18 | [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) | — |
+| 2026-12-17 | [Cut Generation with Large Language Models and Formal Verification](https://arxiv.org/abs/2612.29783) | — |
 | 2026-12-17 | [Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice](https://arxiv.org/abs/2612.28835) | — |
 | 2026-12-17 | [Refuto: Testing Formalized Mathematics by Interpretation](https://arxiv.org/abs/2612.29792) | — |
+| 2026-12-17 | [Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves](https://arxiv.org/abs/2612.29654) | — |
 | 2026-12-16 | [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424) | — |
 | 2026-12-16 | [Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression](https://arxiv.org/abs/2612.26359) | — |
 | 2026-12-16 | [The Exponent of Sequential Calibration Against Adaptive and Oblivious Adversaries](https://arxiv.org/abs/2612.26869) | — |
 | 2026-12-16 | [AFTD: An Open Programme for Auto-Formalizing Theoretical Domains](https://arxiv.org/abs/2612.25922) | — |
 | 2026-12-16 | [Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs](https://arxiv.org/abs/2612.25779) | — |
-| 2026-12-15 | [FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory](https://arxiv.org/abs/2612.23709) | — |
-| 2026-12-15 | [FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory](https://arxiv.org/abs/2612.25641) | — |
-| 2026-12-15 | [ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4](https://arxiv.org/abs/2612.24774) | — |
-| 2026-12-15 | [Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449) | — |
-| 2026-12-14 | [From general-purpose software to laboratory-specific methods: coding-agent-assisted animal tracking](https://arxiv.org/abs/2612.21387) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

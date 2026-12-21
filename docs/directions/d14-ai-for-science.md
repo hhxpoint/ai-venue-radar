@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **852** |
-| 近 30 天 / 前 30 天 | 238 / 261 |
-| 环比 | **-9%** |
+| 近 90 天论文数 | **864** |
+| 近 30 天 / 前 30 天 | 250 / 261 |
+| 环比 | **-4%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:141 · 2026-10:309 · 2026-11:253 · 2026-12:149 |
+| 月度分布 | 2026-09:141 · 2026-10:309 · 2026-11:253 · 2026-12:161 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 47 | 65.3% |
-| AAAI | 11 | 15.3% |
-| ICML | 4 | 5.6% |
-| KDD | 2 | 2.8% |
-| ICLR | 2 | 2.8% |
-| CIKM | 2 | 2.8% |
-| EMNLP | 2 | 2.8% |
+| NeurIPS | 47 | 63.5% |
+| AAAI | 12 | 16.2% |
+| ICML | 4 | 5.4% |
+| ICLR | 3 | 4.1% |
+| KDD | 2 | 2.7% |
+| CIKM | 2 | 2.7% |
+| EMNLP | 2 | 2.7% |
 | TMLR | 1 | 1.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Representational Similarity Across AI Weather Models](https://arxiv.org/abs/2612.30599) | — |
+| 2026-12-18 | [FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](https://arxiv.org/abs/2612.31316) | — |
+| 2026-12-18 | [BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs](https://arxiv.org/abs/2612.30443) | AAAI 2027 |
+| 2026-12-18 | [FOCO: Test-Time Refinement for PDE Surrogates via Flow Corrector](https://arxiv.org/abs/2612.30221) | — |
+| 2026-12-18 | [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](https://arxiv.org/abs/2612.31051) | ICLR 2027 |
+| 2026-12-18 | [Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs](https://arxiv.org/abs/2612.30682) | — |
+| 2026-12-18 | [A four-branch contrastive learning framework for metabolite identification from tandem mass spectra](https://arxiv.org/abs/2612.30890) | — |
+| 2026-12-18 | [ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland](https://arxiv.org/abs/2612.31163) | — |
+| 2026-12-18 | [Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction](https://arxiv.org/abs/2612.30071) | — |
+| 2026-12-18 | [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](https://arxiv.org/abs/2612.31040) | — |
 | 2026-12-18 | [Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models](https://arxiv.org/abs/2612.29861) | — |
-| 2026-12-17 | [PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models](https://arxiv.org/abs/2612.28043) | — |
-| 2026-12-17 | [Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery](https://arxiv.org/abs/2612.27911) | — |
-| 2026-12-17 | [ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting](https://arxiv.org/abs/2612.28822) | — |
-| 2026-12-17 | [NOMUS-preview, A Neural Operator Model for Universal Simulation](https://arxiv.org/abs/2612.27896) | — |
-| 2026-12-17 | [SOLAR: Neural Operator Training with Solver Online Labeling and Replay](https://arxiv.org/abs/2612.27738) | — |
-| 2026-12-17 | [MisLocus: A single-cell imaging benchmark for protein mislocalization](https://arxiv.org/abs/2612.29218) | — |
-| 2026-12-17 | [Training Thermodynamic Language Models for Code by Semantic Mutational Learning](https://arxiv.org/abs/2612.29391) | — |
-| 2026-12-17 | [Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization](https://arxiv.org/abs/2612.28041) | AAAI 2027 |
-| 2026-12-17 | [Real-Time Residual-Stabilized Cartesian Backbone Dynamics for Planar Tendon-Driven Continuum Robots](https://arxiv.org/abs/2612.28708) | — |
-| 2026-12-17 | [Don't Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs](https://arxiv.org/abs/2612.27907) | — |
-| 2026-12-17 | [Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.27867) | — |
+| 2026-12-18 | [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](https://arxiv.org/abs/2612.31348) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

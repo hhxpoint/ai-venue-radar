@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,225** |
-| 近 30 天 / 前 30 天 | 377 / 339 |
-| 环比 | **+11%** |
+| 近 90 天论文数 | **1,246** |
+| 近 30 天 / 前 30 天 | 398 / 339 |
+| 环比 | **+17%** |
 | 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:197 · 2026-10:461 · 2026-11:333 · 2026-12:234 |
+| 月度分布 | 2026-09:197 · 2026-10:461 · 2026-11:333 · 2026-12:255 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 59 | 55.1% |
-| EMNLP | 18 | 16.8% |
-| AAAI | 11 | 10.3% |
-| ICLR | 10 | 9.3% |
-| ACL | 2 | 1.9% |
-| ICML | 2 | 1.9% |
-| TMLR | 2 | 1.9% |
+| NeurIPS | 60 | 53.6% |
+| EMNLP | 18 | 16.1% |
+| ICLR | 14 | 12.5% |
+| AAAI | 11 | 9.8% |
+| ACL | 2 | 1.8% |
+| ICML | 2 | 1.8% |
+| TMLR | 2 | 1.8% |
 | IJCAI | 1 | 0.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [EviScale: Dynamic Visual Refocusing for Test-Time Scaling in Multimodal Reasoning](https://arxiv.org/abs/2612.30102) | — |
+| 2026-12-18 | [Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models](https://arxiv.org/abs/2612.30508) | ICLR 2027 |
+| 2026-12-18 | [Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation](https://arxiv.org/abs/2612.30338) | — |
+| 2026-12-18 | [CoTWatch: Activation Oracles as Chain-of-Thought Monitors](https://arxiv.org/abs/2612.30946) | — |
+| 2026-12-18 | [DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification](https://arxiv.org/abs/2612.30695) | ICLR 2027 |
 | 2026-12-18 | [Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints](https://arxiv.org/abs/2612.29871) | ICLR 2027 |
-| 2026-12-17 | [APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR](https://arxiv.org/abs/2612.28864) | — |
-| 2026-12-17 | [Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs](https://arxiv.org/abs/2612.28028) | — |
-| 2026-12-17 | [Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback](https://arxiv.org/abs/2612.29096) | — |
-| 2026-12-17 | [VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization](https://arxiv.org/abs/2612.28305) | — |
-| 2026-12-17 | [CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness](https://arxiv.org/abs/2612.29399) | ICLR 2027 |
-| 2026-12-17 | [To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](https://arxiv.org/abs/2612.29341) | — |
-| 2026-12-17 | [Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning](https://arxiv.org/abs/2612.28370) | — |
-| 2026-12-17 | [Curse of Corpus: Do Models Reason Beyond Counting and Composition?](https://arxiv.org/abs/2612.29403) | ICLR 2027 |
-| 2026-12-17 | [PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072) | — |
-| 2026-12-17 | [Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair](https://arxiv.org/abs/2612.28808) | ICLR 2027 |
-| 2026-12-17 | [Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding](https://arxiv.org/abs/2612.28647) | — |
+| 2026-12-18 | [One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes](https://arxiv.org/abs/2612.31084) | — |
+| 2026-12-18 | [Contextual Credit Diffusion for LLM Post-training](https://arxiv.org/abs/2612.30570) | — |
+| 2026-12-18 | [Aligning Flow Models with Pairwise Trajectory Optimization](https://arxiv.org/abs/2612.30285) | — |
+| 2026-12-18 | [Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning](https://arxiv.org/abs/2612.30147) | — |
+| 2026-12-18 | [R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting](https://arxiv.org/abs/2612.30525) | — |
+| 2026-12-18 | [ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing](https://arxiv.org/abs/2612.30834) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

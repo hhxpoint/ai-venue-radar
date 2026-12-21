@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,554** |
-| 近 30 天 / 前 30 天 | 1,044 / 685 |
-| 环比 | **+52%** |
+| 近 90 天论文数 | **2,584** |
+| 近 30 天 / 前 30 天 | 1,074 / 685 |
+| 环比 | **+57%** |
 | 占全部论文 | 10.6% |
-| 月度分布 | 2026-09:339 · 2026-10:747 · 2026-11:848 · 2026-12:620 |
+| 月度分布 | 2026-09:339 · 2026-10:747 · 2026-11:848 · 2026-12:650 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 47.9% |
-| AAAI | 60 | 25.0% |
-| EMNLP | 25 | 10.4% |
-| ACM MM | 13 | 5.4% |
-| ECCV | 10 | 4.2% |
-| ICLR | 8 | 3.3% |
+| NeurIPS | 115 | 47.1% |
+| AAAI | 60 | 24.6% |
+| EMNLP | 25 | 10.2% |
+| ACM MM | 13 | 5.3% |
+| ICLR | 11 | 4.5% |
+| ECCV | 11 | 4.5% |
 | KDD | 3 | 1.2% |
 | TMLR | 2 | 0.8% |
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition](https://arxiv.org/abs/2612.31046) | — |
+| 2026-12-18 | [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) | — |
+| 2026-12-18 | [Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models](https://arxiv.org/abs/2612.31264) | ICLR 2027 |
+| 2026-12-18 | [A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge](https://arxiv.org/abs/2612.31126) | — |
+| 2026-12-18 | [When Medical Attributes Disagree: Testing Query-Specific Visual Judgment in Vision-Language Models](https://arxiv.org/abs/2612.30638) | — |
+| 2026-12-18 | [Normative Reasoning from Humans to Vision-Language Models](https://arxiv.org/abs/2612.30604) | — |
+| 2026-12-18 | [FedTASC: Global VLM Calibration and Tail-Aware Sampling for One-Shot Federated Active Learning](https://arxiv.org/abs/2612.30350) | — |
+| 2026-12-18 | [Semantically Grounded Reliability Estimation for Medical Vision-Language Models](https://arxiv.org/abs/2612.30349) | — |
+| 2026-12-18 | [LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning](https://arxiv.org/abs/2612.30223) | — |
+| 2026-12-18 | [TraceConf: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models](https://arxiv.org/abs/2612.30194) | ICLR 2027 |
 | 2026-12-18 | [SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models](https://arxiv.org/abs/2612.29966) | — |
 | 2026-12-18 | [Which Answers does Option Rotation fix? Reference-dependent Gains after Medical VLM Fine-tuning](https://arxiv.org/abs/2612.29955) | — |
-| 2026-12-18 | [Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning](https://arxiv.org/abs/2612.29898) | — |
-| 2026-12-18 | [PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping](https://arxiv.org/abs/2612.29877) | — |
-| 2026-12-18 | [Coherent but Wrong: Internal Incoherence and Transcript Reliance in Vision-Language Models](https://arxiv.org/abs/2612.29826) | TMLR |
-| 2026-12-18 | [Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models](https://arxiv.org/abs/2612.29883) | — |
-| 2026-12-18 | [Quality Signal Is Already There: Training-Free Cross-Domain IQA by Amplifying latent Quality Direction in Frozen CLIP](https://arxiv.org/abs/2612.29880) | — |
-| 2026-12-18 | [Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection](https://arxiv.org/abs/2612.29801) | — |
-| 2026-12-17 | [Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question Answering](https://arxiv.org/abs/2612.28042) | — |
-| 2026-12-17 | [Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models](https://arxiv.org/abs/2612.28714) | ICLR 2027 |
-| 2026-12-17 | [Your Large Vision-Language Model Already Knows How to Localize Changes](https://arxiv.org/abs/2612.28977) | ICLR 2027 |
-| 2026-12-17 | [InMem: Your VLM Already Knows What to Remember in Streaming Video](https://arxiv.org/abs/2612.28931) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

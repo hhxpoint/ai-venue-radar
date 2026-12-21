@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,850** |
-| 近 30 天 / 前 30 天 | 1,183 / 1,114 |
-| 环比 | **+6%** |
+| 近 90 天论文数 | **3,891** |
+| 近 30 天 / 前 30 天 | 1,224 / 1,114 |
+| 环比 | **+10%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:600 · 2026-10:1445 · 2026-11:1088 · 2026-12:717 |
+| 月度分布 | 2026-09:600 · 2026-10:1445 · 2026-11:1088 · 2026-12:758 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 82 | 42.5% |
-| AAAI | 46 | 23.8% |
-| EMNLP | 30 | 15.5% |
-| ICLR | 11 | 5.7% |
-| ACL | 7 | 3.6% |
-| WWW | 5 | 2.6% |
-| ACM MM | 4 | 2.1% |
-| KDD | 4 | 2.1% |
+| NeurIPS | 82 | 41.2% |
+| AAAI | 47 | 23.6% |
+| EMNLP | 30 | 15.1% |
+| ICLR | 16 | 8.0% |
+| ACL | 7 | 3.5% |
+| WWW | 5 | 2.5% |
+| ACM MM | 4 | 2.0% |
+| KDD | 4 | 2.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-18 | [DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents](https://arxiv.org/abs/2612.30014) | — |
-| 2026-12-18 | [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980) | — |
-| 2026-12-18 | [AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents](https://arxiv.org/abs/2612.29904) | ICLR 2027 |
-| 2026-12-18 | [Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment](https://arxiv.org/abs/2612.29823) | — |
-| 2026-12-18 | [Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents](https://arxiv.org/abs/2612.29911) | — |
-| 2026-12-18 | [iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices](https://arxiv.org/abs/2612.29803) | — |
-| 2026-12-18 | [DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806) | — |
-| 2026-12-17 | [LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools](https://arxiv.org/abs/2612.28703) | — |
-| 2026-12-17 | [Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717) | — |
-| 2026-12-17 | [Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility](https://arxiv.org/abs/2612.29395) | — |
-| 2026-12-17 | [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](https://arxiv.org/abs/2612.29390) | — |
-| 2026-12-17 | [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) | — |
+| 2026-12-18 | [InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning](https://arxiv.org/abs/2612.30546) | ICLR 2027 |
+| 2026-12-18 | [BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?](https://arxiv.org/abs/2612.30162) | — |
+| 2026-12-18 | [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](https://arxiv.org/abs/2612.31359) | — |
+| 2026-12-18 | [Certified Taps: Private White-Box Monitoring for Agentic Supply Chains](https://arxiv.org/abs/2612.31144) | — |
+| 2026-12-18 | [ReFactor: Reflection-Augmented Agentic Video Generation](https://arxiv.org/abs/2612.30972) | — |
+| 2026-12-18 | [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](https://arxiv.org/abs/2612.30927) | — |
+| 2026-12-18 | [SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination](https://arxiv.org/abs/2612.30897) | ICLR 2027 |
+| 2026-12-18 | [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](https://arxiv.org/abs/2612.30753) | — |
+| 2026-12-18 | [Agentic Proofreading for Live-Cell Microscopy Tracking](https://arxiv.org/abs/2612.30657) | — |
+| 2026-12-18 | [From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot](https://arxiv.org/abs/2612.30628) | — |
+| 2026-12-18 | [THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules](https://arxiv.org/abs/2612.30616) | — |
+| 2026-12-18 | [Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene](https://arxiv.org/abs/2612.30598) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

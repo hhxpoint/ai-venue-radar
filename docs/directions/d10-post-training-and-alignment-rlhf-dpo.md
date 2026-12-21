@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,718** |
-| 近 30 天 / 前 30 天 | 534 / 482 |
-| 环比 | **+11%** |
+| 近 90 天论文数 | **1,732** |
+| 近 30 天 / 前 30 天 | 548 / 482 |
+| 环比 | **+14%** |
 | 占全部论文 | 7.1% |
-| 月度分布 | 2026-09:274 · 2026-10:619 · 2026-11:486 · 2026-12:339 |
+| 月度分布 | 2026-09:274 · 2026-10:619 · 2026-11:486 · 2026-12:353 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 102 | 56.7% |
-| AAAI | 37 | 20.6% |
-| EMNLP | 17 | 9.4% |
-| ICLR | 7 | 3.9% |
+| NeurIPS | 102 | 55.4% |
+| AAAI | 38 | 20.7% |
+| EMNLP | 17 | 9.2% |
+| ICLR | 10 | 5.4% |
 | WWW | 4 | 2.2% |
 | ACM MM | 4 | 2.2% |
-| CVPR | 3 | 1.7% |
+| CVPR | 3 | 1.6% |
 | ACL | 2 | 1.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-18 | [Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models](https://arxiv.org/abs/2612.29867) | — |
-| 2026-12-17 | [RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](https://arxiv.org/abs/2612.29448) | AAAI |
-| 2026-12-17 | [JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation](https://arxiv.org/abs/2612.29057) | — |
-| 2026-12-17 | [Form, Shape, Alignment: What Should 3D Face Distances Preserve?](https://arxiv.org/abs/2612.29015) | — |
-| 2026-12-17 | [Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning](https://arxiv.org/abs/2612.28849) | — |
-| 2026-12-17 | [Copying Verbatim Is Not Trivial: Token Misalignment in Substring-Constrained Decoding](https://arxiv.org/abs/2612.28536) | — |
-| 2026-12-17 | [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](https://arxiv.org/abs/2612.28320) | — |
-| 2026-12-17 | [IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation](https://arxiv.org/abs/2612.28156) | AAAI 2027 |
-| 2026-12-17 | [SAKI-RL: Kernel-Independent Sampling-Time Alignment for Aggressive Reinforcement Learning Rollouts](https://arxiv.org/abs/2612.28051) | — |
-| 2026-12-17 | [Representation Regularization and Human Alignment in Embedding-Based Text Evaluation](https://arxiv.org/abs/2612.27932) | — |
-| 2026-12-17 | [Structured Brain-to-Image Decoding via Manifold Alignment](https://arxiv.org/abs/2612.27718) | — |
-| 2026-12-17 | [What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models](https://arxiv.org/abs/2612.29446) | ICLR 2027 |
+| 2026-12-18 | [Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization](https://arxiv.org/abs/2612.30959) | — |
+| 2026-12-18 | [LCPO: Towards Addressing Reward Degeneration in Direct Preference Optimization](https://arxiv.org/abs/2612.30352) | — |
+| 2026-12-18 | [KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$](https://arxiv.org/abs/2612.30260) | ICLR 2027 |
+| 2026-12-18 | [A Unified Random-Utility View of Heterogeneity in Direct Preference Optimization](https://arxiv.org/abs/2612.30134) | — |
+| 2026-12-18 | [Can Misalignment Spiral out of Control in AI Agent Teams?](https://arxiv.org/abs/2612.31309) | — |
+| 2026-12-18 | [Multiple frozen encoders with language nuisance projection and supervised contrastive alignment for cross-lingual face-voice association](https://arxiv.org/abs/2612.31077) | — |
+| 2026-12-18 | [OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification](https://arxiv.org/abs/2612.30227) | — |
+| 2026-12-18 | [WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](https://arxiv.org/abs/2612.31360) | ICLR 2027 |
+| 2026-12-18 | [From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration](https://arxiv.org/abs/2612.31243) | — |
+| 2026-12-18 | [Testing the Platonic Representation Hypothesis with Life-Event Models](https://arxiv.org/abs/2612.30490) | ICLR 2027 |
+| 2026-12-18 | [One Lesion, Many Views: Disentangled Vision-Language Pretraining for Multi-Dimensional Lesion Understanding](https://arxiv.org/abs/2612.30409) | — |
+| 2026-12-18 | [The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models](https://arxiv.org/abs/2612.30320) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

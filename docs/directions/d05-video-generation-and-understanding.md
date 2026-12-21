@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **989** |
-| 近 30 天 / 前 30 天 | 433 / 223 |
-| 环比 | **+94%** |
+| 近 90 天论文数 | **998** |
+| 近 30 天 / 前 30 天 | 442 / 223 |
+| 环比 | **+98%** |
 | 占全部论文 | 4.1% |
-| 月度分布 | 2026-09:133 · 2026-10:287 · 2026-11:325 · 2026-12:244 |
+| 月度分布 | 2026-09:133 · 2026-10:287 · 2026-11:325 · 2026-12:253 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 45 | 55.6% |
-| AAAI | 15 | 18.5% |
-| WWW | 7 | 8.6% |
-| ACM MM | 7 | 8.6% |
-| IJCV | 2 | 2.5% |
-| ECCV | 2 | 2.5% |
+| NeurIPS | 45 | 52.9% |
+| AAAI | 16 | 18.8% |
+| WWW | 7 | 8.2% |
+| ACM MM | 7 | 8.2% |
+| ICLR | 4 | 4.7% |
+| IJCV | 2 | 2.4% |
+| ECCV | 2 | 2.4% |
 | SIGGRAPH | 1 | 1.2% |
-| ICLR | 1 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [ViSPaC: Visual Spatial Pose Codec for Camera-Controlled Video Generation](https://arxiv.org/abs/2612.30852) | ICLR 2027 |
+| 2026-12-18 | [PaperContract: Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State](https://arxiv.org/abs/2612.30112) | AAAI 2027 |
 | 2026-12-18 | [EnactPhys: Executing Evolving Physical Processes in Video Diffusion](https://arxiv.org/abs/2612.29952) | — |
+| 2026-12-18 | [VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding](https://arxiv.org/abs/2612.30523) | — |
 | 2026-12-18 | [VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents](https://arxiv.org/abs/2612.30006) | — |
+| 2026-12-18 | [ForceWorld: A Force World Simulator with Visual and Force Feedback](https://arxiv.org/abs/2612.30334) | ICLR 2027 |
+| 2026-12-18 | [Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer](https://arxiv.org/abs/2612.30295) | — |
+| 2026-12-18 | [PhysEvent: Learning Physical Dynamics from Privileged Event Observations](https://arxiv.org/abs/2612.30109) | — |
+| 2026-12-18 | [Simple Baselines for Action Recognition Under Visual Detail Loss: Training, Capacity, and Fusion](https://arxiv.org/abs/2612.30940) | — |
+| 2026-12-18 | [A re-identification layer for long-term camera tracking of group-housed farm animals: towards longitudinal analysis](https://arxiv.org/abs/2612.30284) | — |
 | 2026-12-17 | [OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation](https://arxiv.org/abs/2612.29445) | — |
 | 2026-12-17 | [DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network](https://arxiv.org/abs/2612.29191) | — |
-| 2026-12-17 | [StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching](https://arxiv.org/abs/2612.29130) | WWW |
-| 2026-12-17 | [Rollout Endpoint Supervision for Image and Video Generation with Flow Matching](https://arxiv.org/abs/2612.28260) | — |
-| 2026-12-17 | [Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis](https://arxiv.org/abs/2612.28176) | — |
-| 2026-12-17 | [GenLoop: Adaptive Looped Diffusion Transformer for Video Generation](https://arxiv.org/abs/2612.28061) | — |
-| 2026-12-17 | [StreamDelta: Computing Only What Changes in Streaming Video LLMs](https://arxiv.org/abs/2612.28013) | — |
-| 2026-12-17 | [TimeCheck: What Really Improves Video Temporal Grounding in Multimodal LLMs?](https://arxiv.org/abs/2612.27970) | — |
-| 2026-12-17 | [AMoMo: The Future as a Query for World Motion Models](https://arxiv.org/abs/2612.29449) | — |
-| 2026-12-17 | [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

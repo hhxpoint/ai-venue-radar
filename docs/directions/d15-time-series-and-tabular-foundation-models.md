@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **689** |
-| 近 30 天 / 前 30 天 | 221 / 194 |
-| 环比 | **+14%** |
-| 占全部论文 | 2.9% |
-| 月度分布 | 2026-09:107 · 2026-10:248 · 2026-11:202 · 2026-12:132 |
+| 近 90 天论文数 | **693** |
+| 近 30 天 / 前 30 天 | 225 / 194 |
+| 环比 | **+16%** |
+| 占全部论文 | 2.8% |
+| 月度分布 | 2026-09:107 · 2026-10:248 · 2026-11:202 · 2026-12:136 |
 
 ## 为什么现在热
 
@@ -92,17 +92,17 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-18 | [SpadeTS: Stable Pattern-Guided Delay Estimation for Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.29960) | AAAI 2027 |
+| 2026-12-18 | [VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](https://arxiv.org/abs/2612.30433) | — |
+| 2026-12-18 | [External Knowledge Augmented Anomaly Detection](https://arxiv.org/abs/2612.31122) | — |
+| 2026-12-18 | [CNS-Adapter: Exploring Cross-View Normal Support in Industrial Anomaly Detection](https://arxiv.org/abs/2612.30461) | — |
 | 2026-12-17 | [Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28937) | ICLR 2027 |
 | 2026-12-17 | [Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28196) | KDD 2027 |
+| 2026-12-17 | [Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series](https://arxiv.org/abs/2612.29573) | — |
 | 2026-12-17 | [Koopman-Guided Diffusion for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2612.28221) | CIKM 2026 |
 | 2026-12-17 | [Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting](https://arxiv.org/abs/2612.27960) | NeurIPS 2026 |
 | 2026-12-17 | [The Supervision Ladder for Tabular Foundation Models](https://arxiv.org/abs/2612.28081) | — |
 | 2026-12-17 | [Forecasting a Gannon: Does a Time-Series Foundation Model Know a Superstorm When It Sees One?](https://arxiv.org/abs/2612.28912) | — |
 | 2026-12-17 | [MirageBench: When Does Lagged Causal Discovery Survive Latent Confounding?](https://arxiv.org/abs/2612.29138) | ICLR 2027 |
-| 2026-12-16 | [PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.26795) | AAAI 2027 |
-| 2026-12-16 | [Training-Free Label Ranking with Tabular Foundation Models](https://arxiv.org/abs/2612.27505) | — |
-| 2026-12-16 | [Looking One Row Ahead: Posterior Uncertainty within Tabular Foundation Models](https://arxiv.org/abs/2612.26375) | — |
-| 2026-12-16 | [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

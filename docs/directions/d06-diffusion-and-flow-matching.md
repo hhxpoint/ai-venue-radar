@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,884** |
-| 近 30 天 / 前 30 天 | 656 / 508 |
-| 环比 | **+29%** |
+| 近 90 天论文数 | **1,905** |
+| 近 30 天 / 前 30 天 | 677 / 508 |
+| 环比 | **+33%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:267 · 2026-10:661 · 2026-11:574 · 2026-12:382 |
+| 月度分布 | 2026-09:267 · 2026-10:661 · 2026-11:574 · 2026-12:403 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 116 | 62.7% |
-| AAAI | 23 | 12.4% |
-| ICLR | 12 | 6.5% |
-| TMLR | 7 | 3.8% |
-| ECCV | 7 | 3.8% |
+| NeurIPS | 116 | 61.7% |
+| AAAI | 23 | 12.2% |
+| ICLR | 15 | 8.0% |
+| TMLR | 7 | 3.7% |
+| ECCV | 7 | 3.7% |
 | ACM MM | 6 | 3.2% |
 | SIGGRAPH | 5 | 2.7% |
-| WWW | 4 | 2.2% |
+| WWW | 4 | 2.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [A Bias-Variance Perspective on Diffusion Models and Flow Matching](https://arxiv.org/abs/2612.30701) | — |
+| 2026-12-18 | [EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding](https://arxiv.org/abs/2612.30935) | — |
+| 2026-12-18 | [Score Learning for Riemannian Diffusion Models via Malliavin Calculus](https://arxiv.org/abs/2612.30829) | — |
+| 2026-12-18 | [From Generalization to Memorization: Training Regimes of Diffusion Models for Scientific Datasets](https://arxiv.org/abs/2612.30415) | — |
+| 2026-12-18 | [ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing](https://arxiv.org/abs/2612.30273) | — |
 | 2026-12-18 | [ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models](https://arxiv.org/abs/2612.30031) | — |
 | 2026-12-18 | [pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis](https://arxiv.org/abs/2612.30026) | — |
 | 2026-12-18 | [KDDM:Kuramoto Decision Diffusion Models](https://arxiv.org/abs/2612.29864) | — |
-| 2026-12-17 | [Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.29242) | ICLR 2027 |
-| 2026-12-17 | [Evaluating Semantic Reliability of Text-to-Image Diffusion Models via Compact Adversarial Triggers](https://arxiv.org/abs/2612.28092) | — |
-| 2026-12-17 | [One Flow, Two Tasks: Direct Classification from Class-Structured Flow Matching](https://arxiv.org/abs/2612.28154) | — |
-| 2026-12-17 | [Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks](https://arxiv.org/abs/2612.27854) | — |
-| 2026-12-17 | [MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention](https://arxiv.org/abs/2612.27995) | — |
-| 2026-12-17 | [PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models](https://arxiv.org/abs/2612.29356) | ICLR 2027 |
-| 2026-12-17 | [OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers](https://arxiv.org/abs/2612.28420) | — |
-| 2026-12-17 | [Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model](https://arxiv.org/abs/2612.27969) | — |
-| 2026-12-17 | [Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models](https://arxiv.org/abs/2612.28284) | — |
+| 2026-12-18 | [A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2](https://arxiv.org/abs/2612.31026) | — |
+| 2026-12-18 | [Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing](https://arxiv.org/abs/2612.30364) | — |
+| 2026-12-18 | [SphereSplint: Fuse the Signal, Not the Noise, for $360^\circ$ Panorama Generation](https://arxiv.org/abs/2612.30847) | — |
+| 2026-12-18 | [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](https://arxiv.org/abs/2612.30683) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

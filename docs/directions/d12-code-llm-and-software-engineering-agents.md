@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **281** |
-| 近 30 天 / 前 30 天 | 83 / 83 |
-| 环比 | **+0%** |
+| 近 90 天论文数 | **284** |
+| 近 30 天 / 前 30 天 | 86 / 83 |
+| 环比 | **+4%** |
 | 占全部论文 | 1.2% |
-| 月度分布 | 2026-09:39 · 2026-10:107 · 2026-11:88 · 2026-12:47 |
+| 月度分布 | 2026-09:39 · 2026-10:107 · 2026-11:88 · 2026-12:50 |
 
 ## 为什么现在热
 
@@ -89,6 +89,9 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Which Function First? Evaluating Code LLMs for Pre-Confirmation Security Review Prioritisation](https://arxiv.org/abs/2612.30962) | — |
+| 2026-12-18 | [DeeperSWE: Same Repository, Deeper Tasks for Coding Agents](https://arxiv.org/abs/2612.30583) | — |
+| 2026-12-18 | [Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks](https://arxiv.org/abs/2612.30224) | — |
 | 2026-12-17 | [Generative Verification of Evolving Code States for Early Feedback and RL Rewards](https://arxiv.org/abs/2612.29253) | — |
 | 2026-12-17 | [Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations](https://arxiv.org/abs/2612.27804) | — |
 | 2026-12-17 | [Runtime Performance Introspection for Specialized OS Policies](https://arxiv.org/abs/2612.29785) | — |
@@ -98,9 +101,6 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-16 | [AsmScout: Learning What to Inspect in Assembly Code under an Evidence Budget](https://arxiv.org/abs/2612.25829) | — |
 | 2026-12-15 | [Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and Repair](https://arxiv.org/abs/2612.24854) | — |
 | 2026-12-15 | [Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](https://arxiv.org/abs/2612.23859) | — |
-| 2026-12-14 | [From Tasks to Projects: Long-Horizon Software Engineering Agents](https://arxiv.org/abs/2612.21569) | — |
-| 2026-12-14 | [From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing](https://arxiv.org/abs/2612.21797) | — |
-| 2026-12-14 | [LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages](https://arxiv.org/abs/2612.22722) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

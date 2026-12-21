@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **389** |
-| 近 30 天 / 前 30 天 | 120 / 117 |
-| 环比 | **+3%** |
+| 近 90 天论文数 | **391** |
+| 近 30 天 / 前 30 天 | 122 / 117 |
+| 环比 | **+4%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-09:51 · 2026-10:146 · 2026-11:125 · 2026-12:67 |
+| 月度分布 | 2026-09:51 · 2026-10:146 · 2026-11:125 · 2026-12:69 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 26 | 63.4% |
-| AAAI | 7 | 17.1% |
-| ICLR | 4 | 9.8% |
-| EMNLP | 3 | 7.3% |
-| WWW | 1 | 2.4% |
+| NeurIPS | 26 | 60.5% |
+| AAAI | 7 | 16.3% |
+| ICLR | 6 | 14.0% |
+| EMNLP | 3 | 7.0% |
+| WWW | 1 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -87,7 +87,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing](https://arxiv.org/abs/2612.31107) | ICLR 2027 |
 | 2026-12-17 | [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) | ICLR 2027 |
+| 2026-12-17 | [ActivationSMC: Sequential Monte Carlo for Optimizing Activation Steering](https://arxiv.org/abs/2612.29686) | ICLR 2027 |
 | 2026-12-17 | [Difficulty-Aware Inference-Time Steering for Large Language Models](https://arxiv.org/abs/2612.27847) | — |
 | 2026-12-17 | [Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection](https://arxiv.org/abs/2612.28147) | — |
 | 2026-12-17 | [What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models](https://arxiv.org/abs/2612.27951) | — |
@@ -97,8 +99,6 @@
 | 2026-12-15 | [Belief Probes Can Read Outdated Photographs Too: A False-Photograph Control for Story-Level Belief Decoding in LLMs](https://arxiv.org/abs/2612.24521) | — |
 | 2026-12-14 | [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282) | NeurIPS 2026 |
 | 2026-12-14 | [SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](https://arxiv.org/abs/2612.21562) | — |
-| 2026-12-14 | [Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs](https://arxiv.org/abs/2612.21710) | AAAI 2027 |
-| 2026-12-14 | [Interpretability (Propositional and Mechanistic) Needs Behavior](https://arxiv.org/abs/2612.22864) | AAAI |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

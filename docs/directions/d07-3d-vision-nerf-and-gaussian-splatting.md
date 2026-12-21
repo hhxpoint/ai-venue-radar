@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,026** |
-| 近 30 天 / 前 30 天 | 429 / 266 |
-| 环比 | **+61%** |
+| 近 90 天论文数 | **1,039** |
+| 近 30 天 / 前 30 天 | 442 / 266 |
+| 环比 | **+66%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:132 · 2026-10:302 · 2026-11:315 · 2026-12:277 |
+| 月度分布 | 2026-09:132 · 2026-10:302 · 2026-11:315 · 2026-12:290 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 53 | 53.5% |
-| AAAI | 21 | 21.2% |
-| SIGGRAPH | 10 | 10.1% |
+| NeurIPS | 53 | 52.5% |
+| AAAI | 21 | 20.8% |
+| SIGGRAPH | 10 | 9.9% |
+| ICLR | 4 | 4.0% |
 | WWW | 4 | 4.0% |
 | ECCV | 3 | 3.0% |
-| ICLR | 2 | 2.0% |
 | CVPR | 2 | 2.0% |
 | ACM MM | 2 | 2.0% |
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting](https://arxiv.org/abs/2612.30187) | ICLR 2027 |
+| 2026-12-18 | [UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images](https://arxiv.org/abs/2612.30578) | — |
+| 2026-12-18 | [Higher Order Gaussian Splatting](https://arxiv.org/abs/2612.30342) | — |
 | 2026-12-18 | [Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering](https://arxiv.org/abs/2612.30011) | ICLR 2027 |
+| 2026-12-18 | [Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363) | — |
+| 2026-12-18 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758) | — |
+| 2026-12-18 | [MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM](https://arxiv.org/abs/2612.30703) | — |
+| 2026-12-18 | [TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation](https://arxiv.org/abs/2612.30232) | — |
+| 2026-12-18 | [SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation](https://arxiv.org/abs/2612.30118) | — |
 | 2026-12-18 | [R3DBridge: Structured-Latent Bridge for 3D Restoration](https://arxiv.org/abs/2612.29992) | — |
-| 2026-12-17 | [SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing](https://arxiv.org/abs/2612.29054) | — |
-| 2026-12-17 | [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](https://arxiv.org/abs/2612.29009) | — |
-| 2026-12-17 | [Graft: Scaling Gaussian Splatting Training through Gradient Factorization](https://arxiv.org/abs/2612.28181) | — |
-| 2026-12-17 | [High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence](https://arxiv.org/abs/2612.28722) | — |
-| 2026-12-17 | [SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps](https://arxiv.org/abs/2612.28188) | — |
-| 2026-12-17 | [E-SDS: Energy-guided Score Distillation Sampling for Realistic Text-to-3D Synthesis](https://arxiv.org/abs/2612.27926) | — |
-| 2026-12-17 | [Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images](https://arxiv.org/abs/2612.29443) | — |
-| 2026-12-17 | [MoM: Metric World Mapping on Maps](https://arxiv.org/abs/2612.28885) | — |
-| 2026-12-17 | [Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences](https://arxiv.org/abs/2612.28724) | — |
-| 2026-12-17 | [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](https://arxiv.org/abs/2612.28251) | — |
+| 2026-12-18 | [Fast Normal Integration for Photometric Stereo Using Coarse-to-Fine Meshing](https://arxiv.org/abs/2612.30313) | — |
+| 2026-12-18 | [WebSfM: photogrammetry in a browser tab](https://arxiv.org/abs/2612.31255) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

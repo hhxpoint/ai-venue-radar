@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **728** |
-| 近 30 天 / 前 30 天 | 215 / 229 |
-| 环比 | **-6%** |
+| 近 90 天论文数 | **739** |
+| 近 30 天 / 前 30 天 | 226 / 229 |
+| 环比 | **-1%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:110 · 2026-10:270 · 2026-11:213 · 2026-12:135 |
+| 月度分布 | 2026-09:110 · 2026-10:270 · 2026-11:213 · 2026-12:146 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 38 | 55.9% |
-| AAAI | 18 | 26.5% |
-| ICML | 4 | 5.9% |
+| NeurIPS | 38 | 55.1% |
+| AAAI | 18 | 26.1% |
+| ICML | 4 | 5.8% |
+| KDD | 2 | 2.9% |
 | ICLR | 2 | 2.9% |
-| WWW | 1 | 1.5% |
-| CIKM | 1 | 1.5% |
-| KDD | 1 | 1.5% |
-| EMNLP | 1 | 1.5% |
+| WWW | 1 | 1.4% |
+| CIKM | 1 | 1.4% |
+| EMNLP | 1 | 1.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Federated learning backdoor attack detection with persistence diagram](https://arxiv.org/abs/2612.30767) | — |
+| 2026-12-18 | [A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning](https://arxiv.org/abs/2612.30664) | — |
+| 2026-12-18 | [Communication-Efficient Federated Learning via Global Dynamic Projection](https://arxiv.org/abs/2612.30475) | — |
+| 2026-12-18 | [Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models](https://arxiv.org/abs/2612.30129) | — |
+| 2026-12-18 | [Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification](https://arxiv.org/abs/2612.30059) | — |
 | 2026-12-18 | [Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge](https://arxiv.org/abs/2612.29954) | ICLR 2027 |
+| 2026-12-18 | [Layer-wise Client Geometry for Personalized Federated Learning](https://arxiv.org/abs/2612.30702) | — |
+| 2026-12-18 | [FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation](https://arxiv.org/abs/2612.30132) | — |
+| 2026-12-18 | [Privacy leakage or distribution shift? Post-hoc Privacy Auditing of foundation models](https://arxiv.org/abs/2612.30256) | — |
+| 2026-12-18 | [Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding](https://arxiv.org/abs/2612.30611) | KDD 2027 |
 | 2026-12-18 | [Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?](https://arxiv.org/abs/2612.30024) | — |
-| 2026-12-17 | [GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435) | AAAI 2027 |
-| 2026-12-17 | [Data-Free Backdoor Attack against Split Learning](https://arxiv.org/abs/2612.27974) | AAAI 2027 |
-| 2026-12-17 | [Privacy-Preserving Token Adaptation for Geometric Foundation Models](https://arxiv.org/abs/2612.28099) | — |
-| 2026-12-17 | [Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden](https://arxiv.org/abs/2612.29300) | — |
-| 2026-12-17 | [Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors](https://arxiv.org/abs/2612.28778) | — |
-| 2026-12-17 | [Interpretable backdoor detection using sparse concept representations](https://arxiv.org/abs/2612.28526) | — |
-| 2026-12-17 | [Hidden Malicious Behaviors in Intent-to-Transaction Agents](https://arxiv.org/abs/2612.28362) | — |
-| 2026-12-16 | [HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services](https://arxiv.org/abs/2612.26761) | — |
-| 2026-12-16 | [WOS+: Wait-for-Optimal-Set for Wireless Federated Learning](https://arxiv.org/abs/2612.25876) | — |
-| 2026-12-16 | [Forget the Flames: Machine Unlearning for Fire Detection](https://arxiv.org/abs/2612.26524) | — |
+| 2026-12-18 | [Adaptive Data Analysis Beyond the Privacy Barrier](https://arxiv.org/abs/2612.30694) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

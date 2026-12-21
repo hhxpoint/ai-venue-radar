@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **407** |
-| 近 30 天 / 前 30 天 | 110 / 153 |
-| 环比 | **-28%** |
+| 近 90 天论文数 | **411** |
+| 近 30 天 / 前 30 天 | 114 / 153 |
+| 环比 | **-26%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:63 · 2026-10:139 · 2026-11:136 · 2026-12:69 |
+| 月度分布 | 2026-09:63 · 2026-10:139 · 2026-11:136 · 2026-12:73 |
 
 ## 为什么现在热
 
@@ -92,6 +92,10 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering](https://arxiv.org/abs/2612.30575) | — |
+| 2026-12-18 | [Degree-Corrected Motif Closure for Graph Contrastive Recommendation](https://arxiv.org/abs/2612.30399) | — |
+| 2026-12-17 | [Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693) | — |
+| 2026-12-17 | [Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer](https://arxiv.org/abs/2612.29601) | — |
 | 2026-12-17 | [FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation](https://arxiv.org/abs/2612.28814) | KDD 2027 |
 | 2026-12-17 | [Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective](https://arxiv.org/abs/2612.28748) | — |
 | 2026-12-17 | [J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking](https://arxiv.org/abs/2612.29110) | — |
@@ -100,10 +104,6 @@
 | 2026-12-16 | [Multi-Dimensional Graph Fourier Transform on the Cartesian Product of Directed Graphs](https://arxiv.org/abs/2612.26069) | — |
 | 2026-12-15 | [Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates](https://arxiv.org/abs/2612.25623) | — |
 | 2026-12-15 | [Dual-Fovea Retrieval and the Role of Object Scale in Frozen Vision Encoders](https://arxiv.org/abs/2612.24025) | — |
-| 2026-12-15 | [Beyond Voting: Learning Internal Correction from Answer Competition](https://arxiv.org/abs/2612.23653) | — |
-| 2026-12-14 | [Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation](https://arxiv.org/abs/2612.21865) | — |
-| 2026-12-14 | [Latent Readouts for LLM-Based Recommendation](https://arxiv.org/abs/2612.21451) | — |
-| 2026-12-14 | [Neighborhood-Based Collaborative Filtering Bandits](https://arxiv.org/abs/2612.22584) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
