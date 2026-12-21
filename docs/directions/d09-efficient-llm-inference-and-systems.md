@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,469** |
-| 近 30 天 / 前 30 天 | 504 / 419 |
-| 环比 | **+20%** |
+| 近 90 天论文数 | **1,464** |
+| 近 30 天 / 前 30 天 | 495 / 408 |
+| 环比 | **+21%** |
 | 占全部论文 | 6.0% |
-| 月度分布 | 2026-09:225 · 2026-10:506 · 2026-11:435 · 2026-12:303 |
+| 月度分布 | 2026-09:218 · 2026-10:506 · 2026-11:435 · 2026-12:305 |
 
 ## 为什么现在热
 
@@ -90,6 +90,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [No Expert Left Behind: Calibrating MoE Quantization from the Router Itself](https://arxiv.org/abs/2612.29854) | — |
+| 2026-12-18 | [FutureBench: Temporal Generalization and Encoding Sensitivity in AI-Generated Image Detection](https://arxiv.org/abs/2612.30021) | — |
 | 2026-12-17 | [Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference](https://arxiv.org/abs/2612.28329) | — |
 | 2026-12-17 | [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://arxiv.org/abs/2612.29415) | ICLR 2027 |
 | 2026-12-17 | [FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration](https://arxiv.org/abs/2612.28330) | — |
@@ -100,8 +102,6 @@
 | 2026-12-17 | [HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis](https://arxiv.org/abs/2612.29280) | — |
 | 2026-12-17 | [How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits](https://arxiv.org/abs/2612.28906) | — |
 | 2026-12-17 | [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](https://arxiv.org/abs/2612.28716) | — |
-| 2026-12-17 | [AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression](https://arxiv.org/abs/2612.28368) | — |
-| 2026-12-17 | [SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads](https://arxiv.org/abs/2612.28884) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

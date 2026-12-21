@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **769** |
-| 近 30 天 / 前 30 天 | 211 / 193 |
-| 环比 | **+9%** |
+| 近 90 天论文数 | **767** |
+| 近 30 天 / 前 30 天 | 208 / 182 |
+| 环比 | **+14%** |
 | 占全部论文 | 3.2% |
-| 月度分布 | 2026-09:189 · 2026-10:274 · 2026-11:173 · 2026-12:133 |
+| 月度分布 | 2026-09:186 · 2026-10:274 · 2026-11:173 · 2026-12:134 |
 
 ## 为什么现在热
 
@@ -91,6 +91,7 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis](https://arxiv.org/abs/2612.29967) | — |
 | 2026-12-17 | [Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data](https://arxiv.org/abs/2612.28904) | — |
 | 2026-12-17 | [How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words](https://arxiv.org/abs/2612.29323) | — |
 | 2026-12-17 | [Pushing the Limits of Compression: Sub-1-Bit Conformer via Variable-Rank Binary Decomposition](https://arxiv.org/abs/2612.28813) | — |
@@ -102,7 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-17 | [DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER](https://arxiv.org/abs/2612.28286) | — |
 | 2026-12-17 | [MMAX-ja: A Japanese Audio Benchmark that Localizes, Extends, and Audits Its Source Benchmarks](https://arxiv.org/abs/2612.28201) | — |
 | 2026-12-16 | [A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR](https://arxiv.org/abs/2612.26525) | — |
-| 2026-12-16 | [Streaming Contextual Biasing for On-Device Speech LLMs](https://arxiv.org/abs/2612.27663) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

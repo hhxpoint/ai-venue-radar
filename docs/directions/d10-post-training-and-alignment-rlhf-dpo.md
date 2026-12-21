@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,729** |
-| 近 30 天 / 前 30 天 | 551 / 490 |
-| 环比 | **+12%** |
+| 近 90 天论文数 | **1,718** |
+| 近 30 天 / 前 30 天 | 534 / 482 |
+| 环比 | **+11%** |
 | 占全部论文 | 7.1% |
-| 月度分布 | 2026-09:287 · 2026-10:619 · 2026-11:486 · 2026-12:337 |
+| 月度分布 | 2026-09:274 · 2026-10:619 · 2026-11:486 · 2026-12:339 |
 
 ## 为什么现在热
 
@@ -24,8 +24,8 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 102 | 56.4% |
-| AAAI | 38 | 21.0% |
+| NeurIPS | 102 | 56.7% |
+| AAAI | 37 | 20.6% |
 | EMNLP | 17 | 9.4% |
 | ICLR | 7 | 3.9% |
 | WWW | 4 | 2.2% |
@@ -92,6 +92,7 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models](https://arxiv.org/abs/2612.29867) | — |
 | 2026-12-17 | [RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](https://arxiv.org/abs/2612.29448) | AAAI |
 | 2026-12-17 | [JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation](https://arxiv.org/abs/2612.29057) | — |
 | 2026-12-17 | [Form, Shape, Alignment: What Should 3D Face Distances Preserve?](https://arxiv.org/abs/2612.29015) | — |
@@ -103,7 +104,6 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 | 2026-12-17 | [Representation Regularization and Human Alignment in Embedding-Based Text Evaluation](https://arxiv.org/abs/2612.27932) | — |
 | 2026-12-17 | [Structured Brain-to-Image Decoding via Manifold Alignment](https://arxiv.org/abs/2612.27718) | — |
 | 2026-12-17 | [What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models](https://arxiv.org/abs/2612.29446) | ICLR 2027 |
-| 2026-12-17 | [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](https://arxiv.org/abs/2612.29372) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

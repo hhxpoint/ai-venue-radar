@@ -9,10 +9,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 近 90 天论文数 | **281** |
-| 近 30 天 / 前 30 天 | 87 / 83 |
-| 环比 | **+5%** |
+| 近 30 天 / 前 30 天 | 83 / 83 |
+| 环比 | **+0%** |
 | 占全部论文 | 1.2% |
-| 月度分布 | 2026-09:40 · 2026-10:107 · 2026-11:88 · 2026-12:46 |
+| 月度分布 | 2026-09:39 · 2026-10:107 · 2026-11:88 · 2026-12:47 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 6 | 35.3% |
-| EMNLP | 6 | 35.3% |
-| AAAI | 4 | 23.5% |
-| ICML | 1 | 5.9% |
+| NeurIPS | 6 | 37.5% |
+| EMNLP | 5 | 31.2% |
+| AAAI | 4 | 25.0% |
+| ICML | 1 | 6.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,6 +91,7 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | --- | --- | --- |
 | 2026-12-17 | [Generative Verification of Evolving Code States for Early Feedback and RL Rewards](https://arxiv.org/abs/2612.29253) | — |
 | 2026-12-17 | [Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations](https://arxiv.org/abs/2612.27804) | — |
+| 2026-12-17 | [Runtime Performance Introspection for Specialized OS Policies](https://arxiv.org/abs/2612.29785) | — |
 | 2026-12-17 | [Do LLMs Need a Domain? Learning Action Models for Generalized Planning](https://arxiv.org/abs/2612.28069) | — |
 | 2026-12-16 | [Memorization Diagnostics for Code LLMs Should Be Architecture and Scale Aware](https://arxiv.org/abs/2612.26569) | — |
 | 2026-12-16 | [Why LLM Routing Is Hard](https://arxiv.org/abs/2612.26120) | — |
@@ -100,7 +101,6 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-14 | [From Tasks to Projects: Long-Horizon Software Engineering Agents](https://arxiv.org/abs/2612.21569) | — |
 | 2026-12-14 | [From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing](https://arxiv.org/abs/2612.21797) | — |
 | 2026-12-14 | [LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages](https://arxiv.org/abs/2612.22722) | — |
-| 2026-12-14 | [Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling](https://arxiv.org/abs/2612.22000) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **854** |
-| 近 30 天 / 前 30 天 | 247 / 266 |
-| 环比 | **-7%** |
+| 近 90 天论文数 | **852** |
+| 近 30 天 / 前 30 天 | 238 / 261 |
+| 环比 | **-9%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:144 · 2026-10:309 · 2026-11:253 · 2026-12:148 |
+| 月度分布 | 2026-09:141 · 2026-10:309 · 2026-11:253 · 2026-12:149 |
 
 ## 为什么现在热
 
@@ -92,6 +92,7 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models](https://arxiv.org/abs/2612.29861) | — |
 | 2026-12-17 | [PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models](https://arxiv.org/abs/2612.28043) | — |
 | 2026-12-17 | [Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery](https://arxiv.org/abs/2612.27911) | — |
 | 2026-12-17 | [ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting](https://arxiv.org/abs/2612.28822) | — |
@@ -103,7 +104,6 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 2026-12-17 | [Real-Time Residual-Stabilized Cartesian Backbone Dynamics for Planar Tendon-Driven Continuum Robots](https://arxiv.org/abs/2612.28708) | — |
 | 2026-12-17 | [Don't Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs](https://arxiv.org/abs/2612.27907) | — |
 | 2026-12-17 | [Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.27867) | — |
-| 2026-12-16 | [Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory](https://arxiv.org/abs/2612.27063) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

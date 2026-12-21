@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,129** |
-| 近 30 天 / 前 30 天 | 1,316 / 733 |
-| 环比 | **+80%** |
+| 近 90 天论文数 | **3,119** |
+| 近 30 天 / 前 30 天 | 1,271 / 747 |
+| 环比 | **+70%** |
 | 占全部论文 | 12.9% |
-| 月度分布 | 2026-09:474 · 2026-10:955 · 2026-11:967 · 2026-12:733 |
+| 月度分布 | 2026-09:454 · 2026-10:955 · 2026-11:967 · 2026-12:743 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 55.3% |
-| AAAI | 32 | 26.0% |
-| WWW | 8 | 6.5% |
-| ICLR | 5 | 4.1% |
+| NeurIPS | 68 | 54.0% |
+| AAAI | 33 | 26.2% |
+| WWW | 8 | 6.3% |
+| ICLR | 7 | 5.6% |
 | ECCV | 3 | 2.4% |
 | SIGGRAPH | 2 | 1.6% |
 | CVPR | 2 | 1.6% |
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs](https://arxiv.org/abs/2612.29869) | — |
+| 2026-12-18 | [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](https://arxiv.org/abs/2612.29886) | — |
+| 2026-12-18 | [CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting](https://arxiv.org/abs/2612.29959) | AAAI 2027 |
+| 2026-12-18 | [EventVLA: Where Actions Meet the World](https://arxiv.org/abs/2612.29910) | — |
+| 2026-12-18 | [Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction](https://arxiv.org/abs/2612.30000) | ICLR 2027 |
+| 2026-12-18 | [Masked Video-Action Prediction](https://arxiv.org/abs/2612.29977) | — |
+| 2026-12-18 | [Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning](https://arxiv.org/abs/2612.30012) | — |
+| 2026-12-18 | [ForgeLM: a solver-grounded language model for steel frame design](https://arxiv.org/abs/2612.29850) | — |
+| 2026-12-17 | [DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling](https://arxiv.org/abs/2612.29789) | ICLR 2027 |
 | 2026-12-17 | [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](https://arxiv.org/abs/2612.28983) | — |
 | 2026-12-17 | [RoboForcing: Streaming Action-Conditioned World Models across Embodiments](https://arxiv.org/abs/2612.28590) | — |
 | 2026-12-17 | [Imitative Autonomous Play for Robotic World Model Data Collection](https://arxiv.org/abs/2612.29261) | — |
-| 2026-12-17 | [PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models](https://arxiv.org/abs/2612.28310) | — |
-| 2026-12-17 | [When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators](https://arxiv.org/abs/2612.28750) | — |
-| 2026-12-17 | [SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation](https://arxiv.org/abs/2612.28667) | — |
-| 2026-12-17 | [Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](https://arxiv.org/abs/2612.28606) | — |
-| 2026-12-17 | [One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses](https://arxiv.org/abs/2612.28459) | — |
-| 2026-12-17 | [Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference](https://arxiv.org/abs/2612.28082) | — |
-| 2026-12-17 | [KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms](https://arxiv.org/abs/2612.28003) | — |
-| 2026-12-17 | [Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies](https://arxiv.org/abs/2612.27871) | — |
-| 2026-12-17 | [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](https://arxiv.org/abs/2612.29444) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

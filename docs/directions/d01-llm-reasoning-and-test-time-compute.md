@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,234** |
-| 近 30 天 / 前 30 天 | 388 / 362 |
-| 环比 | **+7%** |
+| 近 90 天论文数 | **1,225** |
+| 近 30 天 / 前 30 天 | 377 / 339 |
+| 环比 | **+11%** |
 | 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:204 · 2026-10:461 · 2026-11:333 · 2026-12:236 |
+| 月度分布 | 2026-09:197 · 2026-10:461 · 2026-11:333 · 2026-12:234 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 60 | 55.6% |
-| EMNLP | 19 | 17.6% |
-| AAAI | 11 | 10.2% |
-| ICLR | 9 | 8.3% |
+| NeurIPS | 59 | 55.1% |
+| EMNLP | 18 | 16.8% |
+| AAAI | 11 | 10.3% |
+| ICLR | 10 | 9.3% |
 | ACL | 2 | 1.9% |
 | ICML | 2 | 1.9% |
 | TMLR | 2 | 1.9% |
@@ -91,6 +91,7 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints](https://arxiv.org/abs/2612.29871) | ICLR 2027 |
 | 2026-12-17 | [APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR](https://arxiv.org/abs/2612.28864) | — |
 | 2026-12-17 | [Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs](https://arxiv.org/abs/2612.28028) | — |
 | 2026-12-17 | [Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback](https://arxiv.org/abs/2612.29096) | — |
@@ -102,7 +103,6 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 | 2026-12-17 | [PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072) | — |
 | 2026-12-17 | [Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair](https://arxiv.org/abs/2612.28808) | ICLR 2027 |
 | 2026-12-17 | [Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding](https://arxiv.org/abs/2612.28647) | — |
-| 2026-12-17 | [Inference Scaling](https://arxiv.org/abs/2612.27736) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,886** |
-| 近 30 天 / 前 30 天 | 672 / 509 |
-| 环比 | **+32%** |
+| 近 90 天论文数 | **1,884** |
+| 近 30 天 / 前 30 天 | 656 / 508 |
+| 环比 | **+29%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:273 · 2026-10:661 · 2026-11:574 · 2026-12:378 |
+| 月度分布 | 2026-09:267 · 2026-10:661 · 2026-11:574 · 2026-12:382 |
 
 ## 为什么现在热
 
@@ -91,6 +91,9 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models](https://arxiv.org/abs/2612.30031) | — |
+| 2026-12-18 | [pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis](https://arxiv.org/abs/2612.30026) | — |
+| 2026-12-18 | [KDDM:Kuramoto Decision Diffusion Models](https://arxiv.org/abs/2612.29864) | — |
 | 2026-12-17 | [Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.29242) | ICLR 2027 |
 | 2026-12-17 | [Evaluating Semantic Reliability of Text-to-Image Diffusion Models via Compact Adversarial Triggers](https://arxiv.org/abs/2612.28092) | — |
 | 2026-12-17 | [One Flow, Two Tasks: Direct Classification from Class-Structured Flow Matching](https://arxiv.org/abs/2612.28154) | — |
@@ -100,9 +103,6 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 | 2026-12-17 | [OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers](https://arxiv.org/abs/2612.28420) | — |
 | 2026-12-17 | [Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model](https://arxiv.org/abs/2612.27969) | — |
 | 2026-12-17 | [Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models](https://arxiv.org/abs/2612.28284) | — |
-| 2026-12-17 | [AffectEdit: What Should an Affective Image Editing Metric Measure?](https://arxiv.org/abs/2612.28798) | — |
-| 2026-12-17 | [CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination](https://arxiv.org/abs/2612.29413) | — |
-| 2026-12-17 | [Denoising Lévy Scores for Generative Modeling](https://arxiv.org/abs/2612.28815) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

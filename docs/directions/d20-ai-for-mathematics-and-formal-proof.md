@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **228** |
-| 近 30 天 / 前 30 天 | 87 / 72 |
-| 环比 | **+21%** |
+| 近 90 天论文数 | **229** |
+| 近 30 天 / 前 30 天 | 85 / 72 |
+| 环比 | **+18%** |
 | 占全部论文 | 0.9% |
-| 月度分布 | 2026-09:20 · 2026-10:81 · 2026-11:78 · 2026-12:49 |
+| 月度分布 | 2026-09:20 · 2026-10:81 · 2026-11:78 · 2026-12:50 |
 
 ## 为什么现在热
 
@@ -88,6 +88,7 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-17 | [Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice](https://arxiv.org/abs/2612.28835) | — |
+| 2026-12-17 | [Refuto: Testing Formalized Mathematics by Interpretation](https://arxiv.org/abs/2612.29792) | — |
 | 2026-12-16 | [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424) | — |
 | 2026-12-16 | [Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression](https://arxiv.org/abs/2612.26359) | — |
 | 2026-12-16 | [The Exponent of Sequential Calibration Against Adaptive and Oblivious Adversaries](https://arxiv.org/abs/2612.26869) | — |
@@ -98,7 +99,6 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 2026-12-15 | [ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4](https://arxiv.org/abs/2612.24774) | — |
 | 2026-12-15 | [Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449) | — |
 | 2026-12-14 | [From general-purpose software to laboratory-specific methods: coding-agent-assisted animal tracking](https://arxiv.org/abs/2612.21387) | — |
-| 2026-12-13 | [Continuous Formal Verification of Control Planes in Reinforcement Learning Systems](https://arxiv.org/abs/2612.20562) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

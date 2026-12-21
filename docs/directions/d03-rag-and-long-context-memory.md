@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **869** |
-| 近 30 天 / 前 30 天 | 269 / 271 |
-| 环比 | **-1%** |
+| 近 90 天论文数 | **866** |
+| 近 30 天 / 前 30 天 | 268 / 263 |
+| 环比 | **+2%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:140 · 2026-10:329 · 2026-11:242 · 2026-12:158 |
+| 月度分布 | 2026-09:133 · 2026-10:329 · 2026-11:242 · 2026-12:162 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 25 | 35.7% |
-| EMNLP | 18 | 25.7% |
-| AAAI | 15 | 21.4% |
+| NeurIPS | 25 | 36.2% |
+| EMNLP | 18 | 26.1% |
+| AAAI | 15 | 21.7% |
 | SIGIR | 3 | 4.3% |
-| ACL | 3 | 4.3% |
+| ICLR | 2 | 2.9% |
 | ICML | 2 | 2.9% |
 | KDD | 1 | 1.4% |
 | WWW | 1 | 1.4% |
@@ -93,6 +93,10 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving](https://arxiv.org/abs/2612.29987) | — |
+| 2026-12-18 | [KNIT: Recovering the Passage That Top-k Truncation Cuts](https://arxiv.org/abs/2612.30020) | ICLR 2027 |
+| 2026-12-18 | [FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine](https://arxiv.org/abs/2612.29975) | — |
+| 2026-12-18 | [TRIM: Training-Free Retrieval from Intermediate Model States](https://arxiv.org/abs/2612.29933) | — |
 | 2026-12-17 | [QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation](https://arxiv.org/abs/2612.28510) | — |
 | 2026-12-17 | [Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations](https://arxiv.org/abs/2612.28115) | — |
 | 2026-12-17 | [Closed-Book Thinking: Cutting the Decoding Cost of Long-Context Reasoning with Notes](https://arxiv.org/abs/2612.28085) | — |
@@ -101,10 +105,6 @@
 | 2026-12-17 | [On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score](https://arxiv.org/abs/2612.28503) | — |
 | 2026-12-17 | [Query-Aware Truncation and Evidence Recall for Long Inputs](https://arxiv.org/abs/2612.27807) | — |
 | 2026-12-17 | [Selecting Conversational History for Retrieval under Tight Context Budgets with ROCC](https://arxiv.org/abs/2612.28417) | — |
-| 2026-12-17 | [AI-Powered Text-to-SQL System for Large Databases](https://arxiv.org/abs/2612.28376) | — |
-| 2026-12-17 | [Consensus-Anchored Expansion for Noise-Resilient Re-ranking](https://arxiv.org/abs/2612.27849) | SIGIR 2026 |
-| 2026-12-16 | [Optimizing RAG Performance through Regime-Dependent Causal Modeling](https://arxiv.org/abs/2612.26285) | — |
-| 2026-12-16 | [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models](https://arxiv.org/abs/2612.26528) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

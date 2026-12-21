@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **988** |
-| 近 30 天 / 前 30 天 | 443 / 226 |
-| 环比 | **+96%** |
+| 近 90 天论文数 | **989** |
+| 近 30 天 / 前 30 天 | 433 / 223 |
+| 环比 | **+94%** |
 | 占全部论文 | 4.1% |
-| 月度分布 | 2026-09:134 · 2026-10:287 · 2026-11:325 · 2026-12:242 |
+| 月度分布 | 2026-09:133 · 2026-10:287 · 2026-11:325 · 2026-12:244 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 45 | 54.9% |
-| AAAI | 15 | 18.3% |
-| WWW | 7 | 8.5% |
-| ACM MM | 7 | 8.5% |
-| IJCV | 2 | 2.4% |
-| ICLR | 2 | 2.4% |
-| ECCV | 2 | 2.4% |
+| NeurIPS | 45 | 55.6% |
+| AAAI | 15 | 18.5% |
+| WWW | 7 | 8.6% |
+| ACM MM | 7 | 8.6% |
+| IJCV | 2 | 2.5% |
+| ECCV | 2 | 2.5% |
 | SIGGRAPH | 1 | 1.2% |
+| ICLR | 1 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,6 +91,8 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [EnactPhys: Executing Evolving Physical Processes in Video Diffusion](https://arxiv.org/abs/2612.29952) | — |
+| 2026-12-18 | [VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents](https://arxiv.org/abs/2612.30006) | — |
 | 2026-12-17 | [OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation](https://arxiv.org/abs/2612.29445) | — |
 | 2026-12-17 | [DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network](https://arxiv.org/abs/2612.29191) | — |
 | 2026-12-17 | [StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching](https://arxiv.org/abs/2612.29130) | WWW |
@@ -101,8 +103,6 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 | 2026-12-17 | [TimeCheck: What Really Improves Video Temporal Grounding in Multimodal LLMs?](https://arxiv.org/abs/2612.27970) | — |
 | 2026-12-17 | [AMoMo: The Future as a Query for World Motion Models](https://arxiv.org/abs/2612.29449) | — |
 | 2026-12-17 | [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238) | — |
-| 2026-12-17 | [Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL](https://arxiv.org/abs/2612.28916) | — |
-| 2026-12-17 | [Panode: World Exploration via Incremental Panoramic Node Generation](https://arxiv.org/abs/2612.28675) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

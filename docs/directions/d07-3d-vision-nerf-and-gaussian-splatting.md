@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,031** |
-| 近 30 天 / 前 30 天 | 436 / 262 |
-| 环比 | **+66%** |
+| 近 90 天论文数 | **1,026** |
+| 近 30 天 / 前 30 天 | 429 / 266 |
+| 环比 | **+61%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:139 · 2026-10:302 · 2026-11:315 · 2026-12:275 |
+| 月度分布 | 2026-09:132 · 2026-10:302 · 2026-11:315 · 2026-12:277 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 53 | 54.1% |
-| AAAI | 21 | 21.4% |
-| SIGGRAPH | 10 | 10.2% |
-| WWW | 4 | 4.1% |
-| ECCV | 3 | 3.1% |
+| NeurIPS | 53 | 53.5% |
+| AAAI | 21 | 21.2% |
+| SIGGRAPH | 10 | 10.1% |
+| WWW | 4 | 4.0% |
+| ECCV | 3 | 3.0% |
+| ICLR | 2 | 2.0% |
 | CVPR | 2 | 2.0% |
 | ACM MM | 2 | 2.0% |
-| IJCAI | 1 | 1.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,6 +92,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering](https://arxiv.org/abs/2612.30011) | ICLR 2027 |
+| 2026-12-18 | [R3DBridge: Structured-Latent Bridge for 3D Restoration](https://arxiv.org/abs/2612.29992) | — |
 | 2026-12-17 | [SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing](https://arxiv.org/abs/2612.29054) | — |
 | 2026-12-17 | [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](https://arxiv.org/abs/2612.29009) | — |
 | 2026-12-17 | [Graft: Scaling Gaussian Splatting Training through Gradient Factorization](https://arxiv.org/abs/2612.28181) | — |
@@ -102,8 +104,6 @@
 | 2026-12-17 | [MoM: Metric World Mapping on Maps](https://arxiv.org/abs/2612.28885) | — |
 | 2026-12-17 | [Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences](https://arxiv.org/abs/2612.28724) | — |
 | 2026-12-17 | [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](https://arxiv.org/abs/2612.28251) | — |
-| 2026-12-17 | [CrossViewReasoner: Spatial Reasoning for Active Perception](https://arxiv.org/abs/2612.28172) | — |
-| 2026-12-16 | [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

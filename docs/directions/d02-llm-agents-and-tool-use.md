@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,865** |
-| 近 30 天 / 前 30 天 | 1,214 / 1,134 |
-| 环比 | **+7%** |
+| 近 90 天论文数 | **3,850** |
+| 近 30 天 / 前 30 天 | 1,183 / 1,114 |
+| 环比 | **+6%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:621 · 2026-10:1445 · 2026-11:1088 · 2026-12:711 |
+| 月度分布 | 2026-09:600 · 2026-10:1445 · 2026-11:1088 · 2026-12:717 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 82 | 42.7% |
-| AAAI | 46 | 24.0% |
-| EMNLP | 30 | 15.6% |
-| ICLR | 10 | 5.2% |
+| NeurIPS | 82 | 42.5% |
+| AAAI | 46 | 23.8% |
+| EMNLP | 30 | 15.5% |
+| ICLR | 11 | 5.7% |
 | ACL | 7 | 3.6% |
 | WWW | 5 | 2.6% |
 | ACM MM | 4 | 2.1% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents](https://arxiv.org/abs/2612.30014) | — |
+| 2026-12-18 | [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980) | — |
+| 2026-12-18 | [AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents](https://arxiv.org/abs/2612.29904) | ICLR 2027 |
+| 2026-12-18 | [Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment](https://arxiv.org/abs/2612.29823) | — |
+| 2026-12-18 | [Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents](https://arxiv.org/abs/2612.29911) | — |
+| 2026-12-18 | [iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices](https://arxiv.org/abs/2612.29803) | — |
+| 2026-12-18 | [DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806) | — |
 | 2026-12-17 | [LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools](https://arxiv.org/abs/2612.28703) | — |
 | 2026-12-17 | [Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717) | — |
 | 2026-12-17 | [Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility](https://arxiv.org/abs/2612.29395) | — |
 | 2026-12-17 | [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](https://arxiv.org/abs/2612.29390) | — |
 | 2026-12-17 | [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) | — |
-| 2026-12-17 | [Negotiation-Based Attacks on Language Model Agents](https://arxiv.org/abs/2612.29325) | — |
-| 2026-12-17 | [ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation](https://arxiv.org/abs/2612.29305) | — |
-| 2026-12-17 | [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](https://arxiv.org/abs/2612.29183) | ICLR 2027 |
-| 2026-12-17 | [Building Agentic Inference Platforms: The Case for Storage](https://arxiv.org/abs/2612.29155) | — |
-| 2026-12-17 | [CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](https://arxiv.org/abs/2612.29125) | — |
-| 2026-12-17 | [From Relevance to Utility: Yuanbao Search for LLM Agents](https://arxiv.org/abs/2612.29115) | — |
-| 2026-12-17 | [HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **730** |
-| 近 30 天 / 前 30 天 | 227 / 230 |
-| 环比 | **-1%** |
+| 近 90 天论文数 | **728** |
+| 近 30 天 / 前 30 天 | 215 / 229 |
+| 环比 | **-6%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:114 · 2026-10:270 · 2026-11:213 · 2026-12:133 |
+| 月度分布 | 2026-09:110 · 2026-10:270 · 2026-11:213 · 2026-12:135 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 38 | 56.7% |
-| AAAI | 18 | 26.9% |
-| ICML | 4 | 6.0% |
-| ICLR | 1 | 1.5% |
+| NeurIPS | 38 | 55.9% |
+| AAAI | 18 | 26.5% |
+| ICML | 4 | 5.9% |
+| ICLR | 2 | 2.9% |
 | WWW | 1 | 1.5% |
 | CIKM | 1 | 1.5% |
 | KDD | 1 | 1.5% |
@@ -90,6 +90,8 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-18 | [Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge](https://arxiv.org/abs/2612.29954) | ICLR 2027 |
+| 2026-12-18 | [Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?](https://arxiv.org/abs/2612.30024) | — |
 | 2026-12-17 | [GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435) | AAAI 2027 |
 | 2026-12-17 | [Data-Free Backdoor Attack against Split Learning](https://arxiv.org/abs/2612.27974) | AAAI 2027 |
 | 2026-12-17 | [Privacy-Preserving Token Adaptation for Geometric Foundation Models](https://arxiv.org/abs/2612.28099) | — |
@@ -100,8 +102,6 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-16 | [HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services](https://arxiv.org/abs/2612.26761) | — |
 | 2026-12-16 | [WOS+: Wait-for-Optimal-Set for Wireless Federated Learning](https://arxiv.org/abs/2612.25876) | — |
 | 2026-12-16 | [Forget the Flames: Machine Unlearning for Fire Detection](https://arxiv.org/abs/2612.26524) | — |
-| 2026-12-16 | [Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private](https://arxiv.org/abs/2612.26614) | — |
-| 2026-12-16 | [Mobilizing Patient Outcome Analysis by Small Language Models](https://arxiv.org/abs/2612.27546) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
