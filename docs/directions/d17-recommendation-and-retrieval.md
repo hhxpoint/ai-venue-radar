@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **411** |
-| 近 30 天 / 前 30 天 | 114 / 153 |
+| 近 90 天论文数 | **409** |
+| 近 30 天 / 前 30 天 | 112 / 151 |
 | 环比 | **-26%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:63 · 2026-10:139 · 2026-11:136 · 2026-12:73 |
+| 月度分布 | 2026-09:59 · 2026-10:139 · 2026-11:136 · 2026-12:75 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| CIKM | 13 | 29.5% |
-| AAAI | 7 | 15.9% |
-| NeurIPS | 7 | 15.9% |
-| RecSys | 7 | 15.9% |
-| KDD | 3 | 6.8% |
-| EMNLP | 2 | 4.5% |
-| SIGIR | 2 | 4.5% |
-| TMLR | 1 | 2.3% |
+| CIKM | 13 | 31.0% |
+| AAAI | 7 | 16.7% |
+| NeurIPS | 7 | 16.7% |
+| RecSys | 6 | 14.3% |
+| KDD | 3 | 7.1% |
+| EMNLP | 2 | 4.8% |
+| TMLR | 1 | 2.4% |
+| CVPR | 1 | 2.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,7 +92,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives](https://arxiv.org/abs/2612.31943) | — |
 | 2026-12-18 | [GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering](https://arxiv.org/abs/2612.30575) | — |
+| 2026-12-18 | [Search-Budget Parity Auditing for AutoResearch in Recommender Systems](https://arxiv.org/abs/2612.31572) | — |
 | 2026-12-18 | [Degree-Corrected Motif Closure for Graph Contrastive Recommendation](https://arxiv.org/abs/2612.30399) | — |
 | 2026-12-17 | [Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693) | — |
 | 2026-12-17 | [Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer](https://arxiv.org/abs/2612.29601) | — |
@@ -102,8 +104,6 @@
 | 2026-12-17 | [Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation](https://arxiv.org/abs/2612.28530) | — |
 | 2026-12-16 | [Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation](https://arxiv.org/abs/2612.27576) | — |
 | 2026-12-16 | [Multi-Dimensional Graph Fourier Transform on the Cartesian Product of Directed Graphs](https://arxiv.org/abs/2612.26069) | — |
-| 2026-12-15 | [Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates](https://arxiv.org/abs/2612.25623) | — |
-| 2026-12-15 | [Dual-Fovea Retrieval and the Role of Object Scale in Frozen Vision Encoders](https://arxiv.org/abs/2612.24025) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

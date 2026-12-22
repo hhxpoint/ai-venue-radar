@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **590** |
-| 近 30 天 / 前 30 天 | 183 / 179 |
-| 环比 | **+2%** |
+| 近 90 天论文数 | **583** |
+| 近 30 天 / 前 30 天 | 171 / 180 |
+| 环比 | **-5%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:100 · 2026-10:206 · 2026-11:167 · 2026-12:117 |
+| 月度分布 | 2026-09:91 · 2026-10:206 · 2026-11:167 · 2026-12:119 |
 
 ## 为什么现在热
 
@@ -26,10 +26,10 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | --- | ---: | ---: |
 | NeurIPS | 35 | 54.7% |
 | AAAI | 14 | 21.9% |
+| ICLR | 4 | 6.2% |
 | CIKM | 4 | 6.2% |
-| ICLR | 3 | 4.7% |
 | KDD | 3 | 4.7% |
-| TPAMI | 2 | 3.1% |
+| TPAMI | 1 | 1.6% |
 | TKDE | 1 | 1.6% |
 | ICML | 1 | 1.6% |
 
@@ -90,6 +90,8 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage](https://arxiv.org/abs/2612.31805) | ICLR 2027 |
+| 2026-12-18 | [Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures](https://arxiv.org/abs/2612.31555) | — |
 | 2026-12-18 | [Online Graph Classification with One-Bit Feedback: A Graph Convolutional Bandit Approach](https://arxiv.org/abs/2612.30104) | — |
 | 2026-12-18 | [Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data](https://arxiv.org/abs/2612.30936) | — |
 | 2026-12-18 | [Edge-Aware Constrained Graph Hamiltonian Networks for Chaotic Dynamics Prediction](https://arxiv.org/abs/2612.30612) | — |
@@ -100,8 +102,6 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 2026-12-17 | [Discovering internal states for multi-scale constitutive modelling of granular materials](https://arxiv.org/abs/2612.28812) | — |
 | 2026-12-17 | [Learning Self-Explainable Edge Representations via Compositional Geometry](https://arxiv.org/abs/2612.28869) | ICLR 2027 |
 | 2026-12-16 | [Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization](https://arxiv.org/abs/2612.27307) | — |
-| 2026-12-16 | [Representation Matters: Multi-View Code Representations for More Effective AI-Assisted Refactoring Detection](https://arxiv.org/abs/2612.27236) | — |
-| 2026-12-16 | [Efficient Graph-based Tactile Processing with Canonical Marker Coding](https://arxiv.org/abs/2612.26967) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

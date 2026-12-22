@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,891** |
-| 近 30 天 / 前 30 天 | 1,224 / 1,114 |
-| 环比 | **+10%** |
+| 近 90 天论文数 | **3,840** |
+| 近 30 天 / 前 30 天 | 1,165 / 1,083 |
+| 环比 | **+8%** |
 | 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:600 · 2026-10:1445 · 2026-11:1088 · 2026-12:758 |
+| 月度分布 | 2026-09:539 · 2026-10:1445 · 2026-11:1088 · 2026-12:768 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 82 | 41.2% |
-| AAAI | 47 | 23.6% |
-| EMNLP | 30 | 15.1% |
-| ICLR | 16 | 8.0% |
-| ACL | 7 | 3.5% |
-| WWW | 5 | 2.5% |
-| ACM MM | 4 | 2.0% |
-| KDD | 4 | 2.0% |
+| NeurIPS | 82 | 42.3% |
+| AAAI | 48 | 24.7% |
+| EMNLP | 26 | 13.4% |
+| ICLR | 16 | 8.2% |
+| WWW | 5 | 2.6% |
+| ACL | 5 | 2.6% |
+| ACM MM | 4 | 2.1% |
+| KDD | 4 | 2.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-20 | [A Graded Delegation Architecture for Agentic Commerce](https://arxiv.org/abs/2612.31368) | — |
+| 2026-12-19 | [Keep Me, Change the Scene: A Preservation-Aware LLM Agent for Prompt-Driven Video Editing](https://arxiv.org/abs/2612.31894) | — |
+| 2026-12-19 | [DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering](https://arxiv.org/abs/2612.31885) | AAAI 2027 |
+| 2026-12-19 | [Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests](https://arxiv.org/abs/2612.31884) | — |
+| 2026-12-19 | [Prompt Injection That Survives Recovery in LLM Agents](https://arxiv.org/abs/2612.31782) | — |
+| 2026-12-19 | [Skill2Env: Reinforcing Agents with Collective Skills](https://arxiv.org/abs/2612.31936) | — |
 | 2026-12-18 | [InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning](https://arxiv.org/abs/2612.30546) | ICLR 2027 |
 | 2026-12-18 | [BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?](https://arxiv.org/abs/2612.30162) | — |
+| 2026-12-18 | [Demystifying the Microarchitectural Bottlenecks of Agentic Coding Workloads using Sisyphus: Characterization, Analysis, and Implications for Future CPUs](https://arxiv.org/abs/2612.31724) | — |
+| 2026-12-18 | [AgentCore RL Toolkit: Scalable and Portable Reinforcement Learning for Long-Horizon LLM Agents](https://arxiv.org/abs/2612.31645) | — |
+| 2026-12-18 | [Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562) | — |
 | 2026-12-18 | [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](https://arxiv.org/abs/2612.31359) | — |
-| 2026-12-18 | [Certified Taps: Private White-Box Monitoring for Agentic Supply Chains](https://arxiv.org/abs/2612.31144) | — |
-| 2026-12-18 | [ReFactor: Reflection-Augmented Agentic Video Generation](https://arxiv.org/abs/2612.30972) | — |
-| 2026-12-18 | [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](https://arxiv.org/abs/2612.30927) | — |
-| 2026-12-18 | [SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination](https://arxiv.org/abs/2612.30897) | ICLR 2027 |
-| 2026-12-18 | [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](https://arxiv.org/abs/2612.30753) | — |
-| 2026-12-18 | [Agentic Proofreading for Live-Cell Microscopy Tracking](https://arxiv.org/abs/2612.30657) | — |
-| 2026-12-18 | [From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot](https://arxiv.org/abs/2612.30628) | — |
-| 2026-12-18 | [THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules](https://arxiv.org/abs/2612.30616) | — |
-| 2026-12-18 | [Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene](https://arxiv.org/abs/2612.30598) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

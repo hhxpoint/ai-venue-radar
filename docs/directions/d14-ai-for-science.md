@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **864** |
-| 近 30 天 / 前 30 天 | 250 / 261 |
-| 环比 | **-4%** |
+| 近 90 天论文数 | **855** |
+| 近 30 天 / 前 30 天 | 234 / 264 |
+| 环比 | **-11%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:141 · 2026-10:309 · 2026-11:253 · 2026-12:161 |
+| 月度分布 | 2026-09:131 · 2026-10:309 · 2026-11:253 · 2026-12:162 |
 
 ## 为什么现在热
 
@@ -101,9 +101,9 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 2026-12-18 | [A four-branch contrastive learning framework for metabolite identification from tandem mass spectra](https://arxiv.org/abs/2612.30890) | — |
 | 2026-12-18 | [ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland](https://arxiv.org/abs/2612.31163) | — |
 | 2026-12-18 | [Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction](https://arxiv.org/abs/2612.30071) | — |
+| 2026-12-18 | [Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields](https://arxiv.org/abs/2612.31495) | — |
 | 2026-12-18 | [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](https://arxiv.org/abs/2612.31040) | — |
 | 2026-12-18 | [Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models](https://arxiv.org/abs/2612.29861) | — |
-| 2026-12-18 | [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](https://arxiv.org/abs/2612.31348) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

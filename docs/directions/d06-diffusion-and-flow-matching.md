@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,905** |
-| 近 30 天 / 前 30 天 | 677 / 508 |
-| 环比 | **+33%** |
+| 近 90 天论文数 | **1,892** |
+| 近 30 天 / 前 30 天 | 636 / 511 |
+| 环比 | **+24%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:267 · 2026-10:661 · 2026-11:574 · 2026-12:403 |
+| 月度分布 | 2026-09:244 · 2026-10:661 · 2026-11:574 · 2026-12:413 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 116 | 61.7% |
-| AAAI | 23 | 12.2% |
-| ICLR | 15 | 8.0% |
-| TMLR | 7 | 3.7% |
-| ECCV | 7 | 3.7% |
+| NeurIPS | 115 | 61.8% |
+| AAAI | 23 | 12.4% |
+| ICLR | 14 | 7.5% |
+| TMLR | 7 | 3.8% |
+| ECCV | 7 | 3.8% |
 | ACM MM | 6 | 3.2% |
 | SIGGRAPH | 5 | 2.7% |
-| WWW | 4 | 2.1% |
+| WWW | 4 | 2.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [Breaking Ties for Free: Probability Read-Outs of Open Multimodal Judges for Best-of-N Text-to-Image Selection](https://arxiv.org/abs/2612.31920) | — |
+| 2026-12-19 | [One-Step Generalization in Continuous Flows for Categorical Data](https://arxiv.org/abs/2612.31842) | — |
+| 2026-12-19 | [InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation](https://arxiv.org/abs/2612.31840) | — |
+| 2026-12-19 | [Does One Model Rule Them All? Energy vs. Quality in Image Generation Models](https://arxiv.org/abs/2612.31924) | — |
 | 2026-12-18 | [A Bias-Variance Perspective on Diffusion Models and Flow Matching](https://arxiv.org/abs/2612.30701) | — |
+| 2026-12-18 | [Tracing Compositional Instability: Temporal Dynamics of Attribute-Object Correspondence in Diffusion Transformers](https://arxiv.org/abs/2612.31664) | — |
+| 2026-12-18 | [Continuously-Augmented Hybrid Masked Diffusion Model for Data Imputation](https://arxiv.org/abs/2612.31654) | — |
+| 2026-12-18 | [Settling the query complexity of diffusion model sampling](https://arxiv.org/abs/2612.31494) | — |
 | 2026-12-18 | [EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding](https://arxiv.org/abs/2612.30935) | — |
 | 2026-12-18 | [Score Learning for Riemannian Diffusion Models via Malliavin Calculus](https://arxiv.org/abs/2612.30829) | — |
 | 2026-12-18 | [From Generalization to Memorization: Training Regimes of Diffusion Models for Scientific Datasets](https://arxiv.org/abs/2612.30415) | — |
 | 2026-12-18 | [ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing](https://arxiv.org/abs/2612.30273) | — |
-| 2026-12-18 | [ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models](https://arxiv.org/abs/2612.30031) | — |
-| 2026-12-18 | [pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis](https://arxiv.org/abs/2612.30026) | — |
-| 2026-12-18 | [KDDM:Kuramoto Decision Diffusion Models](https://arxiv.org/abs/2612.29864) | — |
-| 2026-12-18 | [A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2](https://arxiv.org/abs/2612.31026) | — |
-| 2026-12-18 | [Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing](https://arxiv.org/abs/2612.30364) | — |
-| 2026-12-18 | [SphereSplint: Fuse the Signal, Not the Noise, for $360^\circ$ Panorama Generation](https://arxiv.org/abs/2612.30847) | — |
-| 2026-12-18 | [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](https://arxiv.org/abs/2612.30683) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

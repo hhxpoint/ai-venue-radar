@@ -40,26 +40,26 @@
 
 | 会议/期刊 | 近90天 arXiv 标注论文数 |
 | --- | ---: |
-| NeurIPS | 932 |
+| NeurIPS | 927 |
 | AAAI | 384 |
-| EMNLP | 153 |
-| ICLR | 121 |
-| ACM MM | 46 |
+| EMNLP | 146 |
+| ICLR | 123 |
+| ACM MM | 45 |
 | WWW | 41 |
 | KDD | 29 |
-| CIKM | 29 |
-| ICML | 28 |
-| TMLR | 27 |
-| ECCV | 27 |
-| ACL | 22 |
+| CIKM | 28 |
+| ICML | 27 |
+| TMLR | 24 |
+| ECCV | 24 |
 | SIGGRAPH | 21 |
-| TPAMI | 15 |
+| ACL | 19 |
 | CVPR | 14 |
-| RecSys | 8 |
-| SIGIR | 6 |
+| TPAMI | 13 |
+| RecSys | 7 |
+| SIGIR | 5 |
 | IJCV | 5 |
 | NAACL | 5 |
-| TKDE | 4 |
+| IJCAI | 4 |
 
 > 说明：arXiv 的 `comment` / `journal_ref` 字段由作者填写，覆盖不全；Workshop / Challenge 论文已剔除。
 > 会议规模（DBLP 口径）是可选补充：运行 `python scripts/fetch_dblp.py` 可刷新；DBLP 长期返回 202（排队）时

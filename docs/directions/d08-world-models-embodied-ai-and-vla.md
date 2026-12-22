@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,157** |
-| 近 30 天 / 前 30 天 | 1,309 / 747 |
-| 环比 | **+75%** |
+| 近 90 天论文数 | **3,113** |
+| 近 30 天 / 前 30 天 | 1,219 / 783 |
+| 环比 | **+56%** |
 | 占全部论文 | 12.9% |
-| 月度分布 | 2026-09:454 · 2026-10:955 · 2026-11:967 · 2026-12:781 |
+| 月度分布 | 2026-09:397 · 2026-10:955 · 2026-11:967 · 2026-12:794 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 51.9% |
-| AAAI | 35 | 26.7% |
-| ICLR | 10 | 7.6% |
-| WWW | 8 | 6.1% |
-| ECCV | 3 | 2.3% |
+| NeurIPS | 68 | 52.3% |
+| AAAI | 35 | 26.9% |
+| ICLR | 10 | 7.7% |
+| WWW | 8 | 6.2% |
 | SIGGRAPH | 2 | 1.5% |
 | CVPR | 2 | 1.5% |
+| ECCV | 2 | 1.5% |
 | TPAMI | 1 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization](https://arxiv.org/abs/2612.31800) | — |
+| 2026-12-19 | [HistoDelta: Forecasting Serial Histology by Learning Only What Changes](https://arxiv.org/abs/2612.31846) | — |
+| 2026-12-19 | [Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities](https://arxiv.org/abs/2612.31897) | — |
+| 2026-12-19 | [GIRO: Robust Reinforcement Learning with Generative Model Induced Uncertainty Set](https://arxiv.org/abs/2612.31814) | — |
 | 2026-12-18 | [TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control](https://arxiv.org/abs/2612.30622) | — |
 | 2026-12-18 | [RoLT: Robot Learning with Text](https://arxiv.org/abs/2612.30082) | — |
 | 2026-12-18 | [DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs](https://arxiv.org/abs/2612.29869) | — |
 | 2026-12-18 | [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](https://arxiv.org/abs/2612.29886) | — |
+| 2026-12-18 | [Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation](https://arxiv.org/abs/2612.31680) | — |
 | 2026-12-18 | [Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models](https://arxiv.org/abs/2612.30686) | — |
 | 2026-12-18 | [ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2612.30528) | — |
 | 2026-12-18 | [Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models](https://arxiv.org/abs/2612.30380) | — |
-| 2026-12-18 | [CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models](https://arxiv.org/abs/2612.30283) | — |
-| 2026-12-18 | [R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs](https://arxiv.org/abs/2612.30211) | — |
-| 2026-12-18 | [RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications](https://arxiv.org/abs/2612.30140) | AAAI 2027 |
-| 2026-12-18 | [One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning](https://arxiv.org/abs/2612.30083) | — |
-| 2026-12-18 | [TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models](https://arxiv.org/abs/2612.30045) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

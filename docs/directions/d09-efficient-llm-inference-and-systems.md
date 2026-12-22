@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,482** |
-| 近 30 天 / 前 30 天 | 513 / 408 |
-| 环比 | **+26%** |
+| 近 90 天论文数 | **1,470** |
+| 近 30 天 / 前 30 天 | 484 / 416 |
+| 环比 | **+16%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:218 · 2026-10:506 · 2026-11:435 · 2026-12:323 |
+| 月度分布 | 2026-09:195 · 2026-10:506 · 2026-11:435 · 2026-12:334 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 40 | 44.4% |
-| AAAI | 17 | 18.9% |
-| EMNLP | 12 | 13.3% |
-| ICLR | 11 | 12.2% |
+| NeurIPS | 39 | 43.8% |
+| AAAI | 17 | 19.1% |
+| EMNLP | 12 | 13.5% |
+| ICLR | 11 | 12.4% |
 | KDD | 2 | 2.2% |
 | ICML | 2 | 2.2% |
 | ACL | 2 | 2.2% |
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads](https://arxiv.org/abs/2612.31856) | — |
+| 2026-12-19 | [CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading](https://arxiv.org/abs/2612.31771) | — |
+| 2026-12-19 | [ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving](https://arxiv.org/abs/2612.31797) | — |
+| 2026-12-19 | [Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput](https://arxiv.org/abs/2612.31832) | — |
+| 2026-12-19 | [DRDF-Det: A Mixture-of-Experts Architecture for Aerial Object Detection](https://arxiv.org/abs/2612.31905) | — |
+| 2026-12-19 | [Lower Bounds on Layerwise Calibration Error in Post-Training Neural-Network Weight Quantization](https://arxiv.org/abs/2612.31837) | — |
 | 2026-12-18 | [No Expert Left Behind: Calibrating MoE Quantization from the Router Itself](https://arxiv.org/abs/2612.29854) | — |
 | 2026-12-18 | [Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](https://arxiv.org/abs/2612.31105) | — |
 | 2026-12-18 | [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](https://arxiv.org/abs/2612.31103) | — |
+| 2026-12-18 | [Video KV Cache Compression via Coverage-Aware Selection](https://arxiv.org/abs/2612.31482) | — |
 | 2026-12-18 | [EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding](https://arxiv.org/abs/2612.30841) | — |
 | 2026-12-18 | [QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding](https://arxiv.org/abs/2612.31275) | — |
-| 2026-12-18 | [Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding](https://arxiv.org/abs/2612.31111) | — |
-| 2026-12-18 | [Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning](https://arxiv.org/abs/2612.30824) | — |
-| 2026-12-18 | [SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding](https://arxiv.org/abs/2612.30324) | ICLR 2027 |
-| 2026-12-18 | [Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator](https://arxiv.org/abs/2612.31117) | — |
-| 2026-12-18 | [Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](https://arxiv.org/abs/2612.30929) | ICLR 2027 |
-| 2026-12-18 | [FlashAttention Backward Pass on a NoC-Connected Core Grid](https://arxiv.org/abs/2612.30497) | — |
-| 2026-12-18 | [BBQ: Regularizing Binary Scalar Quantization via Batch Normalization](https://arxiv.org/abs/2612.30238) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

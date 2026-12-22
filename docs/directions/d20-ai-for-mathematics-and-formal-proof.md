@@ -9,10 +9,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 近 90 天论文数 | **234** |
-| 近 30 天 / 前 30 天 | 90 / 72 |
-| 环比 | **+25%** |
+| 近 30 天 / 前 30 天 | 85 / 75 |
+| 环比 | **+13%** |
 | 占全部论文 | 1.0% |
-| 月度分布 | 2026-09:20 · 2026-10:81 · 2026-11:78 · 2026-12:55 |
+| 月度分布 | 2026-09:19 · 2026-10:81 · 2026-11:78 · 2026-12:56 |
 
 ## 为什么现在热
 
@@ -88,6 +88,7 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-18 | [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](https://arxiv.org/abs/2612.30879) | — |
+| 2026-12-18 | [What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis](https://arxiv.org/abs/2612.31683) | — |
 | 2026-12-18 | [What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores](https://arxiv.org/abs/2612.30549) | — |
 | 2026-12-18 | [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) | — |
 | 2026-12-17 | [Cut Generation with Large Language Models and Formal Verification](https://arxiv.org/abs/2612.29783) | — |
@@ -98,7 +99,6 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 2026-12-16 | [Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression](https://arxiv.org/abs/2612.26359) | — |
 | 2026-12-16 | [The Exponent of Sequential Calibration Against Adaptive and Oblivious Adversaries](https://arxiv.org/abs/2612.26869) | — |
 | 2026-12-16 | [AFTD: An Open Programme for Auto-Formalizing Theoretical Domains](https://arxiv.org/abs/2612.25922) | — |
-| 2026-12-16 | [Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs](https://arxiv.org/abs/2612.25779) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

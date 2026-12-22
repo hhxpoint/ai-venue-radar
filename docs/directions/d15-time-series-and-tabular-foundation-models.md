@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **693** |
-| 近 30 天 / 前 30 天 | 225 / 194 |
-| 环比 | **+16%** |
+| 近 90 天论文数 | **683** |
+| 近 30 天 / 前 30 天 | 210 / 198 |
+| 环比 | **+6%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:107 · 2026-10:248 · 2026-11:202 · 2026-12:136 |
+| 月度分布 | 2026-09:95 · 2026-10:248 · 2026-11:202 · 2026-12:138 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 29 | 44.6% |
-| AAAI | 20 | 30.8% |
+| NeurIPS | 29 | 45.3% |
+| AAAI | 20 | 31.2% |
 | KDD | 4 | 6.2% |
-| ICLR | 3 | 4.6% |
-| CIKM | 2 | 3.1% |
+| ICLR | 3 | 4.7% |
+| ICML | 2 | 3.1% |
 | EMNLP | 2 | 3.1% |
-| TMLR | 2 | 3.1% |
-| ICML | 1 | 1.5% |
+| CIKM | 1 | 1.6% |
+| ACM MM | 1 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,8 +91,10 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [RAD-V2: Is Task-Specific Training Necessary for Any-Shot Multimodal 2D/3D Anomaly Detection?](https://arxiv.org/abs/2612.31859) | ICML 2026 |
 | 2026-12-18 | [SpadeTS: Stable Pattern-Guided Delay Estimation for Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.29960) | AAAI 2027 |
 | 2026-12-18 | [VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](https://arxiv.org/abs/2612.30433) | — |
+| 2026-12-18 | [When Does Fine-Tuning Help Tabular Foundation Models?](https://arxiv.org/abs/2612.31665) | — |
 | 2026-12-18 | [External Knowledge Augmented Anomaly Detection](https://arxiv.org/abs/2612.31122) | — |
 | 2026-12-18 | [CNS-Adapter: Exploring Cross-View Normal Support in Industrial Anomaly Detection](https://arxiv.org/abs/2612.30461) | — |
 | 2026-12-17 | [Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28937) | ICLR 2027 |
@@ -101,8 +103,6 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 | 2026-12-17 | [Koopman-Guided Diffusion for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2612.28221) | CIKM 2026 |
 | 2026-12-17 | [Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting](https://arxiv.org/abs/2612.27960) | NeurIPS 2026 |
 | 2026-12-17 | [The Supervision Ladder for Tabular Foundation Models](https://arxiv.org/abs/2612.28081) | — |
-| 2026-12-17 | [Forecasting a Gannon: Does a Time-Series Foundation Model Know a Superstorm When It Sees One?](https://arxiv.org/abs/2612.28912) | — |
-| 2026-12-17 | [MirageBench: When Does Lagged Causal Discovery Survive Latent Confounding?](https://arxiv.org/abs/2612.29138) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

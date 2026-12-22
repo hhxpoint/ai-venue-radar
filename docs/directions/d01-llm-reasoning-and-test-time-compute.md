@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,246** |
-| 近 30 天 / 前 30 天 | 398 / 339 |
-| 环比 | **+17%** |
+| 近 90 天论文数 | **1,233** |
+| 近 30 天 / 前 30 天 | 371 / 340 |
+| 环比 | **+9%** |
 | 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:197 · 2026-10:461 · 2026-11:333 · 2026-12:255 |
+| 月度分布 | 2026-09:184 · 2026-10:461 · 2026-11:333 · 2026-12:255 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 60 | 53.6% |
-| EMNLP | 18 | 16.1% |
-| ICLR | 14 | 12.5% |
-| AAAI | 11 | 9.8% |
+| NeurIPS | 59 | 54.1% |
+| EMNLP | 17 | 15.6% |
+| ICLR | 14 | 12.8% |
+| AAAI | 11 | 10.1% |
 | ACL | 2 | 1.8% |
 | ICML | 2 | 1.8% |
-| TMLR | 2 | 1.8% |
 | IJCAI | 1 | 0.9% |
+| TMLR | 1 | 0.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,8 +91,11 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes](https://arxiv.org/abs/2612.31836) | — |
+| 2026-12-19 | [Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering](https://arxiv.org/abs/2612.31769) | — |
 | 2026-12-18 | [EviScale: Dynamic Visual Refocusing for Test-Time Scaling in Multimodal Reasoning](https://arxiv.org/abs/2612.30102) | — |
 | 2026-12-18 | [Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models](https://arxiv.org/abs/2612.30508) | ICLR 2027 |
+| 2026-12-18 | [A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models](https://arxiv.org/abs/2612.31614) | — |
 | 2026-12-18 | [Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation](https://arxiv.org/abs/2612.30338) | — |
 | 2026-12-18 | [CoTWatch: Activation Oracles as Chain-of-Thought Monitors](https://arxiv.org/abs/2612.30946) | — |
 | 2026-12-18 | [DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification](https://arxiv.org/abs/2612.30695) | ICLR 2027 |
@@ -100,9 +103,6 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 | 2026-12-18 | [One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes](https://arxiv.org/abs/2612.31084) | — |
 | 2026-12-18 | [Contextual Credit Diffusion for LLM Post-training](https://arxiv.org/abs/2612.30570) | — |
 | 2026-12-18 | [Aligning Flow Models with Pairwise Trajectory Optimization](https://arxiv.org/abs/2612.30285) | — |
-| 2026-12-18 | [Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning](https://arxiv.org/abs/2612.30147) | — |
-| 2026-12-18 | [R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting](https://arxiv.org/abs/2612.30525) | — |
-| 2026-12-18 | [ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing](https://arxiv.org/abs/2612.30834) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

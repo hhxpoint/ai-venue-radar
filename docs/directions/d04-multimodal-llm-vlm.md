@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,584** |
-| 近 30 天 / 前 30 天 | 1,074 / 685 |
-| 环比 | **+57%** |
+| 近 90 天论文数 | **2,556** |
+| 近 30 天 / 前 30 天 | 1,005 / 705 |
+| 环比 | **+43%** |
 | 占全部论文 | 10.6% |
-| 月度分布 | 2026-09:339 · 2026-10:747 · 2026-11:848 · 2026-12:650 |
+| 月度分布 | 2026-09:302 · 2026-10:747 · 2026-11:848 · 2026-12:659 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 47.1% |
-| AAAI | 60 | 24.6% |
-| EMNLP | 25 | 10.2% |
-| ACM MM | 13 | 5.3% |
-| ICLR | 11 | 4.5% |
+| NeurIPS | 114 | 47.1% |
+| AAAI | 60 | 24.8% |
+| EMNLP | 24 | 9.9% |
+| ICLR | 12 | 5.0% |
+| ACM MM | 12 | 5.0% |
 | ECCV | 11 | 4.5% |
 | KDD | 3 | 1.2% |
 | TMLR | 2 | 0.8% |
@@ -92,6 +92,11 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [Not Every Change Matters: Selective Visual Alignment in Multimodal Large Language Models](https://arxiv.org/abs/2612.31919) | — |
+| 2026-12-19 | [MXI-RoboICL: Geometry-Aware Embodied In-Context Learning](https://arxiv.org/abs/2612.31854) | — |
+| 2026-12-19 | [LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions](https://arxiv.org/abs/2612.31818) | — |
+| 2026-12-19 | [AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies](https://arxiv.org/abs/2612.31402) | — |
+| 2026-12-18 | [Visual Dependence and Answer-Order Bias in Vision-Language Models for Echocardiographic Question Answering](https://arxiv.org/abs/2612.31439) | — |
 | 2026-12-18 | [Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition](https://arxiv.org/abs/2612.31046) | — |
 | 2026-12-18 | [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) | — |
 | 2026-12-18 | [Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models](https://arxiv.org/abs/2612.31264) | ICLR 2027 |
@@ -99,11 +104,6 @@
 | 2026-12-18 | [When Medical Attributes Disagree: Testing Query-Specific Visual Judgment in Vision-Language Models](https://arxiv.org/abs/2612.30638) | — |
 | 2026-12-18 | [Normative Reasoning from Humans to Vision-Language Models](https://arxiv.org/abs/2612.30604) | — |
 | 2026-12-18 | [FedTASC: Global VLM Calibration and Tail-Aware Sampling for One-Shot Federated Active Learning](https://arxiv.org/abs/2612.30350) | — |
-| 2026-12-18 | [Semantically Grounded Reliability Estimation for Medical Vision-Language Models](https://arxiv.org/abs/2612.30349) | — |
-| 2026-12-18 | [LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning](https://arxiv.org/abs/2612.30223) | — |
-| 2026-12-18 | [TraceConf: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models](https://arxiv.org/abs/2612.30194) | ICLR 2027 |
-| 2026-12-18 | [SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models](https://arxiv.org/abs/2612.29966) | — |
-| 2026-12-18 | [Which Answers does Option Rotation fix? Reference-dependent Gains after Medical VLM Fine-tuning](https://arxiv.org/abs/2612.29955) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

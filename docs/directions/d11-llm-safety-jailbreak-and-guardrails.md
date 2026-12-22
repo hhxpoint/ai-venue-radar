@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **579** |
-| 近 30 天 / 前 30 天 | 190 / 157 |
-| 环比 | **+21%** |
+| 近 90 天论文数 | **580** |
+| 近 30 天 / 前 30 天 | 184 / 155 |
+| 环比 | **+19%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:79 · 2026-10:222 · 2026-11:158 · 2026-12:120 |
+| 月度分布 | 2026-09:75 · 2026-10:222 · 2026-11:158 · 2026-12:125 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [PICLAlign: Safety Alignment for Parametric In-Context Learning](https://arxiv.org/abs/2612.31772) | — |
+| 2026-12-19 | [From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift](https://arxiv.org/abs/2612.31817) | — |
 | 2026-12-18 | [One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates](https://arxiv.org/abs/2612.30987) | ICLR 2027 |
+| 2026-12-18 | [SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels](https://arxiv.org/abs/2612.31640) | — |
 | 2026-12-18 | [Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection](https://arxiv.org/abs/2612.29963) | — |
 | 2026-12-18 | [Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking](https://arxiv.org/abs/2612.30853) | — |
 | 2026-12-18 | [Refusal Does Not Reliably Generalize When Models Are Embodied](https://arxiv.org/abs/2612.31228) | CVPR |
 | 2026-12-18 | [Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal](https://arxiv.org/abs/2612.29802) | ICLR 2027 |
+| 2026-12-18 | [Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning](https://arxiv.org/abs/2612.31553) | — |
 | 2026-12-18 | [Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters](https://arxiv.org/abs/2612.30999) | — |
+| 2026-12-18 | [What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models](https://arxiv.org/abs/2612.31557) | — |
 | 2026-12-17 | [Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies](https://arxiv.org/abs/2612.28322) | — |
-| 2026-12-17 | [ACS-Boot: Efficient Randomized Smoothing for Robustness Certification on Resource-Constrained Edge Devices](https://arxiv.org/abs/2612.29711) | — |
-| 2026-12-17 | [Coordinating AI Agent Emergency Shutdowns](https://arxiv.org/abs/2612.29291) | — |
-| 2026-12-17 | [Differential-Inclusion-Robust Control Barrier Functions for Safe Control with On-the-Fly Learning](https://arxiv.org/abs/2612.28358) | — |
-| 2026-12-16 | [Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127) | — |
-| 2026-12-16 | [Closed-Loop Physical Adversarial Attacks Against SAR Target Recognition via Incremental 3-D Coherent Scattering](https://arxiv.org/abs/2612.25684) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

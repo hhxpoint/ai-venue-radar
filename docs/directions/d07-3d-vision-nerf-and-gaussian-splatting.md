@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,039** |
-| 近 30 天 / 前 30 天 | 442 / 266 |
-| 环比 | **+66%** |
+| 近 90 天论文数 | **1,022** |
+| 近 30 天 / 前 30 天 | 432 / 258 |
+| 环比 | **+67%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:132 · 2026-10:302 · 2026-11:315 · 2026-12:290 |
+| 月度分布 | 2026-09:111 · 2026-10:302 · 2026-11:315 · 2026-12:294 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 53 | 52.5% |
-| AAAI | 21 | 20.8% |
-| SIGGRAPH | 10 | 9.9% |
-| ICLR | 4 | 4.0% |
+| NeurIPS | 52 | 52.0% |
+| AAAI | 21 | 21.0% |
+| SIGGRAPH | 10 | 10.0% |
+| ICLR | 5 | 5.0% |
 | WWW | 4 | 4.0% |
-| ECCV | 3 | 3.0% |
 | CVPR | 2 | 2.0% |
 | ACM MM | 2 | 2.0% |
+| ECCV | 2 | 2.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,6 +92,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-19 | [GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On](https://arxiv.org/abs/2612.31930) | AAAI 2027 |
+| 2026-12-19 | [4DSplatTracker: Self-Supervised Image-Conditioned 4D Gaussian Splatting for Behavioral Tracking of Freely Moving Animals](https://arxiv.org/abs/2612.31825) | — |
+| 2026-12-19 | [R2-PolGS: High-Fidelity Polarimetric Splatting via Roughness-Guided Illumination and Residual-Progressive Densification](https://arxiv.org/abs/2612.31838) | — |
 | 2026-12-18 | [VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting](https://arxiv.org/abs/2612.30187) | ICLR 2027 |
 | 2026-12-18 | [UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images](https://arxiv.org/abs/2612.30578) | — |
 | 2026-12-18 | [Higher Order Gaussian Splatting](https://arxiv.org/abs/2612.30342) | — |
@@ -101,9 +104,6 @@
 | 2026-12-18 | [MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM](https://arxiv.org/abs/2612.30703) | — |
 | 2026-12-18 | [TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation](https://arxiv.org/abs/2612.30232) | — |
 | 2026-12-18 | [SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation](https://arxiv.org/abs/2612.30118) | — |
-| 2026-12-18 | [R3DBridge: Structured-Latent Bridge for 3D Restoration](https://arxiv.org/abs/2612.29992) | — |
-| 2026-12-18 | [Fast Normal Integration for Photometric Stereo Using Coarse-to-Fine Meshing](https://arxiv.org/abs/2612.30313) | — |
-| 2026-12-18 | [WebSfM: photogrammetry in a browser tab](https://arxiv.org/abs/2612.31255) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
