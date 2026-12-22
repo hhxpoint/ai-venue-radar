@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **583** |
-| 近 30 天 / 前 30 天 | 171 / 180 |
-| 环比 | **-5%** |
+| 近 90 天论文数 | **580** |
+| 近 30 天 / 前 30 天 | 180 / 174 |
+| 环比 | **+3%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:91 · 2026-10:206 · 2026-11:167 · 2026-12:119 |
+| 月度分布 | 2026-09:78 · 2026-10:206 · 2026-11:167 · 2026-12:129 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 35 | 54.7% |
-| AAAI | 14 | 21.9% |
-| ICLR | 4 | 6.2% |
-| CIKM | 4 | 6.2% |
-| KDD | 3 | 4.7% |
-| TPAMI | 1 | 1.6% |
-| TKDE | 1 | 1.6% |
-| ICML | 1 | 1.6% |
+| NeurIPS | 35 | 52.2% |
+| AAAI | 15 | 22.4% |
+| ICLR | 6 | 9.0% |
+| KDD | 4 | 6.0% |
+| CIKM | 3 | 4.5% |
+| TPAMI | 1 | 1.5% |
+| TKDE | 1 | 1.5% |
+| ICML | 1 | 1.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-21 | [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730) | KDD 2027 |
+| 2026-12-21 | [Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO2 Across European Monitoring Stations](https://arxiv.org/abs/2612.34496) | — |
+| 2026-12-21 | [Barycentric Prototype Learning for Multilingual EEG Speech Decoding](https://arxiv.org/abs/2612.33839) | — |
+| 2026-12-20 | [Links Are Tokens as Nodes Are: Incidence-Graph Transformers with Editable Walk Encodings for Link Prediction](https://arxiv.org/abs/2612.32783) | ICLR 2027 |
+| 2026-12-20 | [VIOLIN: Variational Perturbation Exploration with Latent Diffusion for Graph Out-of-Distribution Detection](https://arxiv.org/abs/2612.32815) | — |
+| 2026-12-20 | [Deep Graph Coarsening: Learning to Contract Edges](https://arxiv.org/abs/2612.33658) | — |
+| 2026-12-20 | [FloorSDF: Floorplan Reconstruction Through Field Prediction and Geometry-Aware Vectorization](https://arxiv.org/abs/2612.32703) | AAAI 2027 |
 | 2026-12-19 | [FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage](https://arxiv.org/abs/2612.31805) | ICLR 2027 |
+| 2026-12-19 | [Multi-Agent Reinforcement Learning for MLIR Compiler Optimization](https://arxiv.org/abs/2612.32670) | — |
+| 2026-12-19 | [Rigorous State Evolution for General-Core Asymmetric Multilinear AMP](https://arxiv.org/abs/2612.32051) | ICLR 2027 |
+| 2026-12-18 | [Which Aggregation? Algebra--Architecture Alignment for Graph Learning on Circuits](https://arxiv.org/abs/2612.33979) | — |
 | 2026-12-18 | [Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures](https://arxiv.org/abs/2612.31555) | — |
-| 2026-12-18 | [Online Graph Classification with One-Bit Feedback: A Graph Convolutional Bandit Approach](https://arxiv.org/abs/2612.30104) | — |
-| 2026-12-18 | [Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data](https://arxiv.org/abs/2612.30936) | — |
-| 2026-12-18 | [Edge-Aware Constrained Graph Hamiltonian Networks for Chaotic Dynamics Prediction](https://arxiv.org/abs/2612.30612) | — |
-| 2026-12-18 | [The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks](https://arxiv.org/abs/2612.30403) | NeurIPS 2026 |
-| 2026-12-18 | [Causal Subgraph Identification with Minimal Assumptions: A Unified Principle for Graph Generalization](https://arxiv.org/abs/2612.30253) | — |
-| 2026-12-18 | [BeliefFlow: Continuous-Time BP-Structured Neural Decoding for LDPC Codes](https://arxiv.org/abs/2612.30168) | — |
-| 2026-12-17 | [EpiSTAGE-Net: An Epidemic Spatial-Temporal Age-Aware Graph Network for Direct Multi-Horizon Forecasting](https://arxiv.org/abs/2612.29196) | — |
-| 2026-12-17 | [Discovering internal states for multi-scale constitutive modelling of granular materials](https://arxiv.org/abs/2612.28812) | — |
-| 2026-12-17 | [Learning Self-Explainable Edge Representations via Compositional Geometry](https://arxiv.org/abs/2612.28869) | ICLR 2027 |
-| 2026-12-16 | [Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization](https://arxiv.org/abs/2612.27307) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

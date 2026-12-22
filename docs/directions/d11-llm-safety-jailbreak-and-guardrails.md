@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **580** |
-| 近 30 天 / 前 30 天 | 184 / 155 |
-| 环比 | **+19%** |
+| 近 90 天论文数 | **592** |
+| 近 30 天 / 前 30 天 | 197 / 150 |
+| 环比 | **+31%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:75 · 2026-10:222 · 2026-11:158 · 2026-12:125 |
+| 月度分布 | 2026-09:73 · 2026-10:222 · 2026-11:158 · 2026-12:139 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 21 | 43.8% |
-| AAAI | 6 | 12.5% |
-| EMNLP | 5 | 10.4% |
-| ICML | 4 | 8.3% |
-| ICLR | 3 | 6.2% |
-| ACM MM | 3 | 6.2% |
-| CVPR | 2 | 4.2% |
-| ACL | 2 | 4.2% |
+| NeurIPS | 21 | 42.0% |
+| AAAI | 7 | 14.0% |
+| EMNLP | 5 | 10.0% |
+| ICLR | 4 | 8.0% |
+| ICML | 4 | 8.0% |
+| ACM MM | 3 | 6.0% |
+| CVPR | 2 | 4.0% |
+| ACL | 2 | 4.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-21 | [BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327) | ICLR 2027 |
+| 2026-12-21 | [Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.34443) | — |
+| 2026-12-21 | [Guideline Induction from Disagreement for Hate Speech Classification](https://arxiv.org/abs/2612.34692) | — |
+| 2026-12-21 | [Pick Two: Soundness, Depth, and Contraction in Learned Hamilton-Jacobi Safety Values](https://arxiv.org/abs/2612.35355) | — |
+| 2026-12-21 | [BEACON: A Scalable System for Investigating Generative AI Abuse](https://arxiv.org/abs/2612.34309) | — |
+| 2026-12-21 | [Trust, but Verify: Exact Safety Gains from Autonomous Agent Monitoring](https://arxiv.org/abs/2612.34106) | — |
+| 2026-12-20 | [Multi-Hop Semantic Association-based Adversarial Attack and Defense Method for Natural Language Processing Systems](https://arxiv.org/abs/2612.33164) | — |
+| 2026-12-20 | [Modulating LLM Behavioral Preferences by Reweighting Just a Few Weights](https://arxiv.org/abs/2612.32819) | — |
+| 2026-12-19 | [From Causal Fragility to Causal Resilience: Enhancing Jailbreak Transferability](https://arxiv.org/abs/2612.32216) | — |
+| 2026-12-19 | [DISA: A Depth-Indexed Safety Audit for Looped Language Models](https://arxiv.org/abs/2612.32176) | — |
 | 2026-12-19 | [PICLAlign: Safety Alignment for Parametric In-Context Learning](https://arxiv.org/abs/2612.31772) | — |
-| 2026-12-19 | [From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift](https://arxiv.org/abs/2612.31817) | — |
-| 2026-12-18 | [One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates](https://arxiv.org/abs/2612.30987) | ICLR 2027 |
-| 2026-12-18 | [SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels](https://arxiv.org/abs/2612.31640) | — |
-| 2026-12-18 | [Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection](https://arxiv.org/abs/2612.29963) | — |
-| 2026-12-18 | [Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking](https://arxiv.org/abs/2612.30853) | — |
-| 2026-12-18 | [Refusal Does Not Reliably Generalize When Models Are Embodied](https://arxiv.org/abs/2612.31228) | CVPR |
-| 2026-12-18 | [Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal](https://arxiv.org/abs/2612.29802) | ICLR 2027 |
-| 2026-12-18 | [Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning](https://arxiv.org/abs/2612.31553) | — |
-| 2026-12-18 | [Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters](https://arxiv.org/abs/2612.30999) | — |
-| 2026-12-18 | [What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models](https://arxiv.org/abs/2612.31557) | — |
-| 2026-12-17 | [Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies](https://arxiv.org/abs/2612.28322) | — |
+| 2026-12-19 | [Can Small Language Models Detect Hate Speech? When Humans and Models Disagree](https://arxiv.org/abs/2612.32045) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

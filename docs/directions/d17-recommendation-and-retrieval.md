@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **409** |
-| 近 30 天 / 前 30 天 | 112 / 151 |
-| 环比 | **-26%** |
+| 近 90 天论文数 | **413** |
+| 近 30 天 / 前 30 天 | 118 / 145 |
+| 环比 | **-19%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:59 · 2026-10:139 · 2026-11:136 · 2026-12:75 |
+| 月度分布 | 2026-09:56 · 2026-10:139 · 2026-11:136 · 2026-12:82 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| CIKM | 13 | 31.0% |
-| AAAI | 7 | 16.7% |
-| NeurIPS | 7 | 16.7% |
-| RecSys | 6 | 14.3% |
-| KDD | 3 | 7.1% |
-| EMNLP | 2 | 4.8% |
-| TMLR | 1 | 2.4% |
-| CVPR | 1 | 2.4% |
+| CIKM | 13 | 29.5% |
+| AAAI | 7 | 15.9% |
+| NeurIPS | 7 | 15.9% |
+| RecSys | 6 | 13.6% |
+| KDD | 4 | 9.1% |
+| ICLR | 2 | 4.5% |
+| EMNLP | 2 | 4.5% |
+| TMLR | 1 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-21 | [Exploiting Complementary Item Information for Generative Recommendation](https://arxiv.org/abs/2612.35385) | — |
+| 2026-12-21 | [From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation](https://arxiv.org/abs/2612.35210) | KDD 2027 |
+| 2026-12-21 | [DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation](https://arxiv.org/abs/2612.34367) | ICLR 2027 |
+| 2026-12-21 | [DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation](https://arxiv.org/abs/2612.34193) | — |
+| 2026-12-21 | [Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution](https://arxiv.org/abs/2612.34997) | — |
+| 2026-12-21 | [UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders](https://arxiv.org/abs/2612.34300) | — |
+| 2026-12-20 | [JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval](https://arxiv.org/abs/2612.33328) | — |
 | 2026-12-19 | [Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives](https://arxiv.org/abs/2612.31943) | — |
 | 2026-12-18 | [GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering](https://arxiv.org/abs/2612.30575) | — |
 | 2026-12-18 | [Search-Budget Parity Auditing for AutoResearch in Recommender Systems](https://arxiv.org/abs/2612.31572) | — |
 | 2026-12-18 | [Degree-Corrected Motif Closure for Graph Contrastive Recommendation](https://arxiv.org/abs/2612.30399) | — |
 | 2026-12-17 | [Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693) | — |
-| 2026-12-17 | [Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer](https://arxiv.org/abs/2612.29601) | — |
-| 2026-12-17 | [FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation](https://arxiv.org/abs/2612.28814) | KDD 2027 |
-| 2026-12-17 | [Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective](https://arxiv.org/abs/2612.28748) | — |
-| 2026-12-17 | [J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking](https://arxiv.org/abs/2612.29110) | — |
-| 2026-12-17 | [Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation](https://arxiv.org/abs/2612.28530) | — |
-| 2026-12-16 | [Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation](https://arxiv.org/abs/2612.27576) | — |
-| 2026-12-16 | [Multi-Dimensional Graph Fourier Transform on the Cartesian Product of Directed Graphs](https://arxiv.org/abs/2612.26069) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

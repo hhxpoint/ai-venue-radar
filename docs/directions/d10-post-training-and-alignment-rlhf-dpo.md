@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,708** |
-| 近 30 天 / 前 30 天 | 527 / 469 |
-| 环比 | **+12%** |
-| 占全部论文 | 7.1% |
-| 月度分布 | 2026-09:241 · 2026-10:619 · 2026-11:486 · 2026-12:362 |
+| 近 90 天论文数 | **1,732** |
+| 近 30 天 / 前 30 天 | 560 / 463 |
+| 环比 | **+21%** |
+| 占全部论文 | 7.0% |
+| 月度分布 | 2026-09:219 · 2026-10:619 · 2026-11:486 · 2026-12:408 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 102 | 55.4% |
-| AAAI | 37 | 20.1% |
-| EMNLP | 17 | 9.2% |
-| ICLR | 11 | 6.0% |
-| WWW | 4 | 2.2% |
-| ACM MM | 4 | 2.2% |
-| CVPR | 3 | 1.6% |
-| ACL | 2 | 1.1% |
+| NeurIPS | 102 | 52.6% |
+| AAAI | 43 | 22.2% |
+| EMNLP | 17 | 8.8% |
+| ICLR | 14 | 7.2% |
+| WWW | 4 | 2.1% |
+| ACM MM | 4 | 2.1% |
+| SIGGRAPH | 3 | 1.5% |
+| CVPR | 3 | 1.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-19 | [Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models](https://arxiv.org/abs/2612.31834) | — |
-| 2026-12-19 | [Pivot: Pathology Vision Ontology Text Alignment](https://arxiv.org/abs/2612.31811) | — |
-| 2026-12-18 | [Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization](https://arxiv.org/abs/2612.30959) | — |
-| 2026-12-18 | [LCPO: Towards Addressing Reward Degeneration in Direct Preference Optimization](https://arxiv.org/abs/2612.30352) | — |
-| 2026-12-18 | [KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$](https://arxiv.org/abs/2612.30260) | ICLR 2027 |
-| 2026-12-18 | [A Unified Random-Utility View of Heterogeneity in Direct Preference Optimization](https://arxiv.org/abs/2612.30134) | — |
-| 2026-12-18 | [Reinforcement Learning for AI Agents with Frozen LLMs](https://arxiv.org/abs/2612.31743) | — |
-| 2026-12-18 | [Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training](https://arxiv.org/abs/2612.31639) | ICLR 2027 |
-| 2026-12-18 | [Can Misalignment Spiral out of Control in AI Agent Teams?](https://arxiv.org/abs/2612.31309) | — |
-| 2026-12-18 | [Multiple frozen encoders with language nuisance projection and supervised contrastive alignment for cross-lingual face-voice association](https://arxiv.org/abs/2612.31077) | — |
-| 2026-12-18 | [OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification](https://arxiv.org/abs/2612.30227) | — |
-| 2026-12-18 | [Block-matching registration on the sphere using polymöbius transformations](https://arxiv.org/abs/2612.31741) | — |
+| 2026-12-21 | [Value-Flow DPO: Single-Stage Preference Optimization Provably Equivalent to RLHF](https://arxiv.org/abs/2612.34066) | — |
+| 2026-12-21 | [Preference Optimization for LLM-Native Music Recommendation](https://arxiv.org/abs/2612.34227) | — |
+| 2026-12-21 | [Monitoring Reward Hacking in Preference Training and Coding RL](https://arxiv.org/abs/2612.35224) | — |
+| 2026-12-21 | [PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization](https://arxiv.org/abs/2612.35089) | — |
+| 2026-12-21 | [SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization](https://arxiv.org/abs/2612.34791) | AAAI 2027 |
+| 2026-12-21 | [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476) | — |
+| 2026-12-21 | [Dance Like Nobody's Listening: Wrong-Music Controls for the Beat Alignment Score](https://arxiv.org/abs/2612.35127) | — |
+| 2026-12-21 | [Beyond the Cover: Motion Alignment Meets Reference-Guided Refinement for Live Photo Enhancement](https://arxiv.org/abs/2612.35101) | — |
+| 2026-12-21 | [Temporal alignment of Moticon OpenGo sensor insole data in public human motion datasets](https://arxiv.org/abs/2612.34860) | — |
+| 2026-12-21 | [Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection](https://arxiv.org/abs/2612.34654) | ICLR 2027 |
+| 2026-12-21 | [UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.34636) | — |
+| 2026-12-21 | [PAMI-Net: Prototype Alignment and Multimodal Interaction for Cross-Subject EEG--Eye Emotion Recognition](https://arxiv.org/abs/2612.34568) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,556** |
-| 近 30 天 / 前 30 天 | 1,005 / 705 |
-| 环比 | **+43%** |
-| 占全部论文 | 10.6% |
-| 月度分布 | 2026-09:302 · 2026-10:747 · 2026-11:848 · 2026-12:659 |
+| 近 90 天论文数 | **2,631** |
+| 近 30 天 / 前 30 天 | 1,073 / 704 |
+| 环比 | **+52%** |
+| 占全部论文 | 10.7% |
+| 月度分布 | 2026-09:281 · 2026-10:747 · 2026-11:848 · 2026-12:755 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 114 | 47.1% |
-| AAAI | 60 | 24.8% |
-| EMNLP | 24 | 9.9% |
-| ICLR | 12 | 5.0% |
-| ACM MM | 12 | 5.0% |
-| ECCV | 11 | 4.5% |
+| NeurIPS | 115 | 45.8% |
+| AAAI | 66 | 26.3% |
+| EMNLP | 23 | 9.2% |
+| ICLR | 16 | 6.4% |
+| ACM MM | 12 | 4.8% |
+| ECCV | 10 | 4.0% |
 | KDD | 3 | 1.2% |
-| TMLR | 2 | 0.8% |
+| WWW | 2 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-19 | [Not Every Change Matters: Selective Visual Alignment in Multimodal Large Language Models](https://arxiv.org/abs/2612.31919) | — |
-| 2026-12-19 | [MXI-RoboICL: Geometry-Aware Embodied In-Context Learning](https://arxiv.org/abs/2612.31854) | — |
-| 2026-12-19 | [LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions](https://arxiv.org/abs/2612.31818) | — |
-| 2026-12-19 | [AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies](https://arxiv.org/abs/2612.31402) | — |
-| 2026-12-18 | [Visual Dependence and Answer-Order Bias in Vision-Language Models for Echocardiographic Question Answering](https://arxiv.org/abs/2612.31439) | — |
-| 2026-12-18 | [Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition](https://arxiv.org/abs/2612.31046) | — |
-| 2026-12-18 | [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) | — |
-| 2026-12-18 | [Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models](https://arxiv.org/abs/2612.31264) | ICLR 2027 |
-| 2026-12-18 | [A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge](https://arxiv.org/abs/2612.31126) | — |
-| 2026-12-18 | [When Medical Attributes Disagree: Testing Query-Specific Visual Judgment in Vision-Language Models](https://arxiv.org/abs/2612.30638) | — |
-| 2026-12-18 | [Normative Reasoning from Humans to Vision-Language Models](https://arxiv.org/abs/2612.30604) | — |
-| 2026-12-18 | [FedTASC: Global VLM Calibration and Tail-Aware Sampling for One-Shot Federated Active Learning](https://arxiv.org/abs/2612.30350) | — |
+| 2026-12-21 | [BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs](https://arxiv.org/abs/2612.33950) | AAAI 2027 |
+| 2026-12-21 | [Enhancing Circuit Diagram Understanding via Near Sight Correction Using VLMs](https://arxiv.org/abs/2612.34335) | — |
+| 2026-12-21 | [Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models](https://arxiv.org/abs/2612.35462) | — |
+| 2026-12-21 | [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](https://arxiv.org/abs/2612.35226) | — |
+| 2026-12-21 | [The Noise Blind Spot in Detecting Targeted Transfer Attacks on Vision-Language Models](https://arxiv.org/abs/2612.35116) | — |
+| 2026-12-21 | [SEAR-VLM: Semantic Embedding for Any Region Learned with Structured MLLM Annotations](https://arxiv.org/abs/2612.35003) | AAAI |
+| 2026-12-21 | [Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs](https://arxiv.org/abs/2612.34850) | NeurIPS 2026 |
+| 2026-12-21 | [Do World Models Help Vision Language Models Anticipate Driving Risks](https://arxiv.org/abs/2612.34715) | — |
+| 2026-12-21 | [Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs](https://arxiv.org/abs/2612.33987) | AAAI |
+| 2026-12-21 | [PartGround: Benchmarking, Analyzing, and Improving VLM-Based 3D Generation](https://arxiv.org/abs/2612.33941) | — |
+| 2026-12-21 | [Beyond Visual Recognition: Image-Defined Traversal in Vision-Language Models](https://arxiv.org/abs/2612.33940) | — |
+| 2026-12-21 | [EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience](https://arxiv.org/abs/2612.35248) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

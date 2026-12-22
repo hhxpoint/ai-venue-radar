@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **862** |
-| 近 30 天 / 前 30 天 | 260 / 258 |
-| 环比 | **+1%** |
+| 近 90 天论文数 | **883** |
+| 近 30 天 / 前 30 天 | 282 / 252 |
+| 环比 | **+12%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:120 · 2026-10:329 · 2026-11:242 · 2026-12:171 |
+| 月度分布 | 2026-09:112 · 2026-10:329 · 2026-11:242 · 2026-12:200 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 25 | 36.8% |
-| EMNLP | 17 | 25.0% |
-| AAAI | 15 | 22.1% |
-| SIGIR | 3 | 4.4% |
-| TMLR | 2 | 2.9% |
-| ICLR | 2 | 2.9% |
-| KDD | 1 | 1.5% |
-| WWW | 1 | 1.5% |
+| NeurIPS | 25 | 34.7% |
+| AAAI | 17 | 23.6% |
+| EMNLP | 16 | 22.2% |
+| ICLR | 4 | 5.6% |
+| SIGIR | 3 | 4.2% |
+| KDD | 2 | 2.8% |
+| TMLR | 2 | 2.8% |
+| WWW | 1 | 1.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -93,18 +93,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-19 | [PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG](https://arxiv.org/abs/2612.31845) | — |
-| 2026-12-18 | [Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation](https://arxiv.org/abs/2612.30830) | TMLR 2026 |
-| 2026-12-18 | [Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation](https://arxiv.org/abs/2612.30538) | — |
-| 2026-12-18 | [ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving](https://arxiv.org/abs/2612.29987) | — |
-| 2026-12-18 | [CertK: Distributed Certified Indexing for Sharded Sparse Attention in Long-Context Language Models](https://arxiv.org/abs/2612.31652) | — |
-| 2026-12-18 | [MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay](https://arxiv.org/abs/2612.30181) | — |
-| 2026-12-18 | [When Does Reranking Resolve Conflicts in Conversational Memory?](https://arxiv.org/abs/2612.30091) | — |
-| 2026-12-18 | [Design Debt in Neural Retrieval: Encoders Should Read Like BM25](https://arxiv.org/abs/2612.31336) | — |
-| 2026-12-18 | [KNIT: Recovering the Passage That Top-k Truncation Cuts](https://arxiv.org/abs/2612.30020) | ICLR 2027 |
-| 2026-12-18 | [Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging](https://arxiv.org/abs/2612.30355) | — |
-| 2026-12-18 | [Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support](https://arxiv.org/abs/2612.30884) | — |
-| 2026-12-18 | [FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine](https://arxiv.org/abs/2612.29975) | — |
+| 2026-12-21 | [HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing](https://arxiv.org/abs/2612.34002) | AAAI 2027 |
+| 2026-12-21 | [Do RAG pipelines benefit from query-biased snippets?](https://arxiv.org/abs/2612.33889) | — |
+| 2026-12-21 | [RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling](https://arxiv.org/abs/2612.35420) | — |
+| 2026-12-21 | [SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs](https://arxiv.org/abs/2612.35317) | — |
+| 2026-12-21 | [When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.34833) | — |
+| 2026-12-21 | [A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark](https://arxiv.org/abs/2612.34231) | — |
+| 2026-12-21 | [ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation](https://arxiv.org/abs/2612.33760) | — |
+| 2026-12-21 | [Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps](https://arxiv.org/abs/2612.34777) | — |
+| 2026-12-21 | [LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference](https://arxiv.org/abs/2612.34279) | — |
+| 2026-12-21 | [Online Retriever Selection from Large Pools under Partial Feedback](https://arxiv.org/abs/2612.35104) | — |
+| 2026-12-21 | [Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity](https://arxiv.org/abs/2612.34436) | — |
+| 2026-12-21 | [Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs](https://arxiv.org/abs/2612.34434) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

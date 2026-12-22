@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **683** |
-| 近 30 天 / 前 30 天 | 210 / 198 |
-| 环比 | **+6%** |
+| 近 90 天论文数 | **696** |
+| 近 30 天 / 前 30 天 | 228 / 188 |
+| 环比 | **+21%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:95 · 2026-10:248 · 2026-11:202 · 2026-12:138 |
+| 月度分布 | 2026-09:87 · 2026-10:248 · 2026-11:202 · 2026-12:159 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 29 | 45.3% |
-| AAAI | 20 | 31.2% |
-| KDD | 4 | 6.2% |
-| ICLR | 3 | 4.7% |
-| ICML | 2 | 3.1% |
-| EMNLP | 2 | 3.1% |
-| CIKM | 1 | 1.6% |
-| ACM MM | 1 | 1.6% |
+| NeurIPS | 29 | 42.6% |
+| AAAI | 20 | 29.4% |
+| ICLR | 6 | 8.8% |
+| KDD | 5 | 7.4% |
+| ICML | 2 | 2.9% |
+| EMNLP | 2 | 2.9% |
+| CIKM | 1 | 1.5% |
+| ACM MM | 1 | 1.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-19 | [RAD-V2: Is Task-Specific Training Necessary for Any-Shot Multimodal 2D/3D Anomaly Detection?](https://arxiv.org/abs/2612.31859) | ICML 2026 |
-| 2026-12-18 | [SpadeTS: Stable Pattern-Guided Delay Estimation for Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.29960) | AAAI 2027 |
-| 2026-12-18 | [VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](https://arxiv.org/abs/2612.30433) | — |
-| 2026-12-18 | [When Does Fine-Tuning Help Tabular Foundation Models?](https://arxiv.org/abs/2612.31665) | — |
-| 2026-12-18 | [External Knowledge Augmented Anomaly Detection](https://arxiv.org/abs/2612.31122) | — |
-| 2026-12-18 | [CNS-Adapter: Exploring Cross-View Normal Support in Industrial Anomaly Detection](https://arxiv.org/abs/2612.30461) | — |
-| 2026-12-17 | [Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28937) | ICLR 2027 |
-| 2026-12-17 | [Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28196) | KDD 2027 |
-| 2026-12-17 | [Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series](https://arxiv.org/abs/2612.29573) | — |
-| 2026-12-17 | [Koopman-Guided Diffusion for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2612.28221) | CIKM 2026 |
-| 2026-12-17 | [Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting](https://arxiv.org/abs/2612.27960) | NeurIPS 2026 |
-| 2026-12-17 | [The Supervision Ladder for Tabular Foundation Models](https://arxiv.org/abs/2612.28081) | — |
+| 2026-12-21 | [Retrieving Historical Forecast Errors for Time Series Anomaly Detection](https://arxiv.org/abs/2612.34302) | — |
+| 2026-12-21 | [Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification](https://arxiv.org/abs/2612.34534) | — |
+| 2026-12-21 | [Adaptive Correction Learning for Time Series Forecasting with Future Exogenous Variables](https://arxiv.org/abs/2612.34208) | — |
+| 2026-12-21 | [When Context Matters: Addressing Contextual Heterogeneity in Time Series Classification](https://arxiv.org/abs/2612.34192) | KDD 2027 |
+| 2026-12-21 | [Unlocking Prefix Sharing in Time Series Foundation Models](https://arxiv.org/abs/2612.34053) | — |
+| 2026-12-21 | [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](https://arxiv.org/abs/2612.35368) | — |
+| 2026-12-21 | [CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification](https://arxiv.org/abs/2612.34981) | — |
+| 2026-12-21 | [From Which to When: Multiple Instance Learning for Temporal Localization in Time Series](https://arxiv.org/abs/2612.34242) | ICLR 2027 |
+| 2026-12-21 | [LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.35470) | — |
+| 2026-12-21 | [Multiscale Surface Equilibrium Responses for Unified 3D Anomaly Detection](https://arxiv.org/abs/2612.34086) | ICLR 2027 |
+| 2026-12-21 | [AR-PFlowAD: Anchor-Guided Residual Modeling via Parallel Flows for 3D Anomaly Detection](https://arxiv.org/abs/2612.33952) | — |
+| 2026-12-21 | [XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions](https://arxiv.org/abs/2612.34571) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

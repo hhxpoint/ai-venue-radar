@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **279** |
-| 近 30 天 / 前 30 天 | 81 / 78 |
-| 环比 | **+4%** |
+| 近 90 天论文数 | **284** |
+| 近 30 天 / 前 30 天 | 86 / 78 |
+| 环比 | **+10%** |
 | 占全部论文 | 1.1% |
-| 月度分布 | 2026-09:34 · 2026-10:107 · 2026-11:88 · 2026-12:50 |
+| 月度分布 | 2026-09:32 · 2026-10:107 · 2026-11:88 · 2026-12:57 |
 
 ## 为什么现在热
 
@@ -24,10 +24,11 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 6 | 37.5% |
-| EMNLP | 5 | 31.2% |
-| AAAI | 4 | 25.0% |
-| ICML | 1 | 6.2% |
+| NeurIPS | 6 | 33.3% |
+| AAAI | 5 | 27.8% |
+| EMNLP | 5 | 27.8% |
+| ICLR | 1 | 5.6% |
+| ICML | 1 | 5.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -89,18 +90,18 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-21 | [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](https://arxiv.org/abs/2612.34655) | — |
+| 2026-12-21 | [Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers](https://arxiv.org/abs/2612.35119) | ICLR 2027 |
+| 2026-12-21 | [Paradigm Bias in Code Generation: Diagnosing and Mitigating the Iterative-Recursive Asymmetry in LLMs with LRLBench](https://arxiv.org/abs/2612.34275) | — |
+| 2026-12-21 | [SpanBench: When Does Bidirectional Generation Help? Masked Diffusion for Multi-Span Infilling and Local Editing](https://arxiv.org/abs/2612.34167) | — |
+| 2026-12-20 | [QADA: Quality-Aware Data Augmentation for Verilog Code Generation](https://arxiv.org/abs/2612.33301) | AAAI 2027 |
+| 2026-12-20 | [SSP: Self-Speculative Prefill](https://arxiv.org/abs/2612.33266) | — |
+| 2026-12-19 | [Runtime Intervention for Reliable Coding Agents](https://arxiv.org/abs/2612.32257) | — |
 | 2026-12-18 | [Which Function First? Evaluating Code LLMs for Pre-Confirmation Security Review Prioritisation](https://arxiv.org/abs/2612.30962) | — |
 | 2026-12-18 | [DeeperSWE: Same Repository, Deeper Tasks for Coding Agents](https://arxiv.org/abs/2612.30583) | — |
 | 2026-12-18 | [Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks](https://arxiv.org/abs/2612.30224) | — |
 | 2026-12-17 | [Generative Verification of Evolving Code States for Early Feedback and RL Rewards](https://arxiv.org/abs/2612.29253) | — |
 | 2026-12-17 | [Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations](https://arxiv.org/abs/2612.27804) | — |
-| 2026-12-17 | [Runtime Performance Introspection for Specialized OS Policies](https://arxiv.org/abs/2612.29785) | — |
-| 2026-12-17 | [Do LLMs Need a Domain? Learning Action Models for Generalized Planning](https://arxiv.org/abs/2612.28069) | — |
-| 2026-12-16 | [Memorization Diagnostics for Code LLMs Should Be Architecture and Scale Aware](https://arxiv.org/abs/2612.26569) | — |
-| 2026-12-16 | [Why LLM Routing Is Hard](https://arxiv.org/abs/2612.26120) | — |
-| 2026-12-16 | [AsmScout: Learning What to Inspect in Assembly Code under an Evidence Budget](https://arxiv.org/abs/2612.25829) | — |
-| 2026-12-15 | [Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and Repair](https://arxiv.org/abs/2612.24854) | — |
-| 2026-12-15 | [Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](https://arxiv.org/abs/2612.23859) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

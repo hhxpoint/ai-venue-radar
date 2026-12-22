@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **855** |
-| 近 30 天 / 前 30 天 | 234 / 264 |
-| 环比 | **-11%** |
+| 近 90 天论文数 | **869** |
+| 近 30 天 / 前 30 天 | 252 / 259 |
+| 环比 | **-3%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:131 · 2026-10:309 · 2026-11:253 · 2026-12:162 |
+| 月度分布 | 2026-09:126 · 2026-10:309 · 2026-11:253 · 2026-12:181 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 47 | 63.5% |
-| AAAI | 12 | 16.2% |
-| ICML | 4 | 5.4% |
-| ICLR | 3 | 4.1% |
-| KDD | 2 | 2.7% |
-| CIKM | 2 | 2.7% |
-| EMNLP | 2 | 2.7% |
-| TMLR | 1 | 1.4% |
+| NeurIPS | 47 | 61.0% |
+| AAAI | 13 | 16.9% |
+| ICLR | 4 | 5.2% |
+| ICML | 4 | 5.2% |
+| KDD | 3 | 3.9% |
+| CIKM | 2 | 2.6% |
+| EMNLP | 2 | 2.6% |
+| TMLR | 1 | 1.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-18 | [Representational Similarity Across AI Weather Models](https://arxiv.org/abs/2612.30599) | — |
-| 2026-12-18 | [FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](https://arxiv.org/abs/2612.31316) | — |
-| 2026-12-18 | [BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs](https://arxiv.org/abs/2612.30443) | AAAI 2027 |
-| 2026-12-18 | [FOCO: Test-Time Refinement for PDE Surrogates via Flow Corrector](https://arxiv.org/abs/2612.30221) | — |
-| 2026-12-18 | [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](https://arxiv.org/abs/2612.31051) | ICLR 2027 |
-| 2026-12-18 | [Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs](https://arxiv.org/abs/2612.30682) | — |
-| 2026-12-18 | [A four-branch contrastive learning framework for metabolite identification from tandem mass spectra](https://arxiv.org/abs/2612.30890) | — |
-| 2026-12-18 | [ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland](https://arxiv.org/abs/2612.31163) | — |
-| 2026-12-18 | [Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction](https://arxiv.org/abs/2612.30071) | — |
-| 2026-12-18 | [Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields](https://arxiv.org/abs/2612.31495) | — |
-| 2026-12-18 | [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](https://arxiv.org/abs/2612.31040) | — |
-| 2026-12-18 | [Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models](https://arxiv.org/abs/2612.29861) | — |
+| 2026-12-21 | [Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design](https://arxiv.org/abs/2612.33788) | — |
+| 2026-12-21 | [Analytical Neural Operator (ANNO): Learning Reusable Analytical Structures for Time Evolution in PDE Families](https://arxiv.org/abs/2612.34523) | — |
+| 2026-12-21 | [PDE-Codesign: A Unified Framework for Joint Design-Control Optimization in PDE-Governed Systems](https://arxiv.org/abs/2612.34102) | AAAI 2027 |
+| 2026-12-21 | [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](https://arxiv.org/abs/2612.33829) | — |
+| 2026-12-21 | [Design-Space Analysis of Plug-and-Play Diffusion for PDE-Constrained Inverse Problems](https://arxiv.org/abs/2612.33764) | — |
+| 2026-12-21 | [SPORE: Semantic-Aware Global Post-Training for Reusable Single-Cell Representations](https://arxiv.org/abs/2612.34783) | ICLR 2027 |
+| 2026-12-21 | [LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation](https://arxiv.org/abs/2612.34691) | — |
+| 2026-12-21 | [Double Blindness and Parsimony in Heterogeneous Molecular Ensembles under Scaffold Shift](https://arxiv.org/abs/2612.34657) | — |
+| 2026-12-21 | [STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations](https://arxiv.org/abs/2612.35090) | — |
+| 2026-12-21 | [Bayesian optimization of synthesis trees without offline pretraining](https://arxiv.org/abs/2612.34604) | — |
+| 2026-12-21 | [Neural Time-Spectral Compensation for Uniformly Accurate Integrators from Relativistic to Nonrelativistic Multiscale Regimes](https://arxiv.org/abs/2612.34668) | — |
+| 2026-12-21 | [Learning When to Stop: Adaptive Depth for Spatial Gene Expression Prediction from Histology](https://arxiv.org/abs/2612.33832) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

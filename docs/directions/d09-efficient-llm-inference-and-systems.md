@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,470** |
-| 近 30 天 / 前 30 天 | 484 / 416 |
-| 环比 | **+16%** |
+| 近 90 天论文数 | **1,491** |
+| 近 30 天 / 前 30 天 | 509 / 410 |
+| 环比 | **+24%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:195 · 2026-10:506 · 2026-11:435 · 2026-12:334 |
+| 月度分布 | 2026-09:180 · 2026-10:506 · 2026-11:435 · 2026-12:370 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 39 | 43.8% |
-| AAAI | 17 | 19.1% |
-| EMNLP | 12 | 13.5% |
-| ICLR | 11 | 12.4% |
-| KDD | 2 | 2.2% |
-| ICML | 2 | 2.2% |
-| ACL | 2 | 2.2% |
-| WWW | 2 | 2.2% |
+| NeurIPS | 40 | 42.1% |
+| AAAI | 17 | 17.9% |
+| ICLR | 16 | 16.8% |
+| EMNLP | 12 | 12.6% |
+| KDD | 2 | 2.1% |
+| ICML | 2 | 2.1% |
+| ACL | 2 | 2.1% |
+| WWW | 2 | 2.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-19 | [Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads](https://arxiv.org/abs/2612.31856) | — |
-| 2026-12-19 | [CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading](https://arxiv.org/abs/2612.31771) | — |
-| 2026-12-19 | [ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving](https://arxiv.org/abs/2612.31797) | — |
-| 2026-12-19 | [Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput](https://arxiv.org/abs/2612.31832) | — |
-| 2026-12-19 | [DRDF-Det: A Mixture-of-Experts Architecture for Aerial Object Detection](https://arxiv.org/abs/2612.31905) | — |
-| 2026-12-19 | [Lower Bounds on Layerwise Calibration Error in Post-Training Neural-Network Weight Quantization](https://arxiv.org/abs/2612.31837) | — |
-| 2026-12-18 | [No Expert Left Behind: Calibrating MoE Quantization from the Router Itself](https://arxiv.org/abs/2612.29854) | — |
-| 2026-12-18 | [Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](https://arxiv.org/abs/2612.31105) | — |
-| 2026-12-18 | [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](https://arxiv.org/abs/2612.31103) | — |
-| 2026-12-18 | [Video KV Cache Compression via Coverage-Aware Selection](https://arxiv.org/abs/2612.31482) | — |
-| 2026-12-18 | [EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding](https://arxiv.org/abs/2612.30841) | — |
-| 2026-12-18 | [QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding](https://arxiv.org/abs/2612.31275) | — |
+| 2026-12-21 | [Speculative Decoding Already Knows Where Your Model Is Unsure](https://arxiv.org/abs/2612.35041) | — |
+| 2026-12-21 | [Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference](https://arxiv.org/abs/2612.35034) | — |
+| 2026-12-21 | [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](https://arxiv.org/abs/2612.35527) | — |
+| 2026-12-21 | [REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches](https://arxiv.org/abs/2612.34146) | ICLR 2027 |
+| 2026-12-21 | [VAE-Loop: Reducing Reconstruction Drift in Autoencoders via Efficient Inference-Time Scaling](https://arxiv.org/abs/2612.35139) | — |
+| 2026-12-21 | [PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model](https://arxiv.org/abs/2612.35145) | — |
+| 2026-12-21 | [Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference](https://arxiv.org/abs/2612.34507) | — |
+| 2026-12-21 | [FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.34079) | — |
+| 2026-12-21 | [How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence](https://arxiv.org/abs/2612.33896) | — |
+| 2026-12-21 | [TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation](https://arxiv.org/abs/2612.35191) | — |
+| 2026-12-21 | [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](https://arxiv.org/abs/2612.35161) | — |
+| 2026-12-21 | [On the Interaction of Tokens in a Dynamic Field](https://arxiv.org/abs/2612.34778) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

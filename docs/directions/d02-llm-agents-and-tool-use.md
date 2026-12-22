@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,840** |
-| 近 30 天 / 前 30 天 | 1,165 / 1,083 |
-| 环比 | **+8%** |
-| 占全部论文 | 15.9% |
-| 月度分布 | 2026-09:539 · 2026-10:1445 · 2026-11:1088 · 2026-12:768 |
+| 近 90 天论文数 | **3,902** |
+| 近 30 天 / 前 30 天 | 1,232 / 1,047 |
+| 环比 | **+18%** |
+| 占全部论文 | 15.8% |
+| 月度分布 | 2026-09:515 · 2026-10:1445 · 2026-11:1088 · 2026-12:854 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 82 | 42.3% |
-| AAAI | 48 | 24.7% |
-| EMNLP | 26 | 13.4% |
-| ICLR | 16 | 8.2% |
-| WWW | 5 | 2.6% |
-| ACL | 5 | 2.6% |
-| ACM MM | 4 | 2.1% |
-| KDD | 4 | 2.1% |
+| NeurIPS | 83 | 40.9% |
+| AAAI | 52 | 25.6% |
+| EMNLP | 25 | 12.3% |
+| ICLR | 21 | 10.3% |
+| WWW | 5 | 2.5% |
+| ACL | 5 | 2.5% |
+| ACM MM | 4 | 2.0% |
+| KDD | 4 | 2.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-20 | [A Graded Delegation Architecture for Agentic Commerce](https://arxiv.org/abs/2612.31368) | — |
-| 2026-12-19 | [Keep Me, Change the Scene: A Preservation-Aware LLM Agent for Prompt-Driven Video Editing](https://arxiv.org/abs/2612.31894) | — |
-| 2026-12-19 | [DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering](https://arxiv.org/abs/2612.31885) | AAAI 2027 |
-| 2026-12-19 | [Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests](https://arxiv.org/abs/2612.31884) | — |
-| 2026-12-19 | [Prompt Injection That Survives Recovery in LLM Agents](https://arxiv.org/abs/2612.31782) | — |
-| 2026-12-19 | [Skill2Env: Reinforcing Agents with Collective Skills](https://arxiv.org/abs/2612.31936) | — |
-| 2026-12-18 | [InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning](https://arxiv.org/abs/2612.30546) | ICLR 2027 |
-| 2026-12-18 | [BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?](https://arxiv.org/abs/2612.30162) | — |
-| 2026-12-18 | [Demystifying the Microarchitectural Bottlenecks of Agentic Coding Workloads using Sisyphus: Characterization, Analysis, and Implications for Future CPUs](https://arxiv.org/abs/2612.31724) | — |
-| 2026-12-18 | [AgentCore RL Toolkit: Scalable and Portable Reinforcement Learning for Long-Horizon LLM Agents](https://arxiv.org/abs/2612.31645) | — |
-| 2026-12-18 | [Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562) | — |
-| 2026-12-18 | [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](https://arxiv.org/abs/2612.31359) | — |
+| 2026-12-21 | [Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports](https://arxiv.org/abs/2612.33978) | — |
+| 2026-12-21 | [Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents](https://arxiv.org/abs/2612.34056) | AAAI 2027 |
+| 2026-12-21 | [T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory](https://arxiv.org/abs/2612.34037) | AAAI 2027 |
+| 2026-12-21 | [Rollout Reuse and Allocation in Two-Stage LLM Agent Evaluation](https://arxiv.org/abs/2612.33988) | — |
+| 2026-12-21 | [DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation](https://arxiv.org/abs/2612.34342) | — |
+| 2026-12-21 | [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514) | — |
+| 2026-12-21 | [KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses](https://arxiv.org/abs/2612.33911) | — |
+| 2026-12-21 | [RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory](https://arxiv.org/abs/2612.34253) | — |
+| 2026-12-21 | [LLM Agents Can Beat Commercial EDA Tool from Scratch](https://arxiv.org/abs/2612.35488) | — |
+| 2026-12-21 | [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449) | — |
+| 2026-12-21 | [BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://arxiv.org/abs/2612.35410) | — |
+| 2026-12-21 | [Agentic AI in System Identification: An Extensive Benchmark Study](https://arxiv.org/abs/2612.35346) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

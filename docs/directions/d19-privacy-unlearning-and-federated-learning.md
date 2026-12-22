@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **732** |
-| 近 30 天 / 前 30 天 | 214 / 224 |
-| 环比 | **-4%** |
+| 近 90 天论文数 | **748** |
+| 近 30 天 / 前 30 天 | 228 / 218 |
+| 环比 | **+5%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:101 · 2026-10:270 · 2026-11:213 · 2026-12:148 |
+| 月度分布 | 2026-09:98 · 2026-10:270 · 2026-11:213 · 2026-12:167 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 38 | 55.1% |
-| AAAI | 18 | 26.1% |
-| ICML | 4 | 5.8% |
-| KDD | 2 | 2.9% |
-| ICLR | 2 | 2.9% |
+| NeurIPS | 38 | 52.1% |
+| AAAI | 19 | 26.0% |
+| ICLR | 5 | 6.8% |
+| ICML | 4 | 5.5% |
+| KDD | 2 | 2.7% |
 | WWW | 1 | 1.4% |
 | CIKM | 1 | 1.4% |
 | EMNLP | 1 | 1.4% |
@@ -90,18 +90,18 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-19 | [Statistical Inference for Differentially Private Decentralized Stochastic Gradient Descent with Random Walk Communication](https://arxiv.org/abs/2612.31823) | — |
-| 2026-12-18 | [Federated learning backdoor attack detection with persistence diagram](https://arxiv.org/abs/2612.30767) | — |
-| 2026-12-18 | [A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning](https://arxiv.org/abs/2612.30664) | — |
-| 2026-12-18 | [Communication-Efficient Federated Learning via Global Dynamic Projection](https://arxiv.org/abs/2612.30475) | — |
-| 2026-12-18 | [Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models](https://arxiv.org/abs/2612.30129) | — |
-| 2026-12-18 | [Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification](https://arxiv.org/abs/2612.30059) | — |
-| 2026-12-18 | [Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge](https://arxiv.org/abs/2612.29954) | ICLR 2027 |
-| 2026-12-18 | [Layer-wise Client Geometry for Personalized Federated Learning](https://arxiv.org/abs/2612.30702) | — |
-| 2026-12-18 | [FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation](https://arxiv.org/abs/2612.30132) | — |
-| 2026-12-18 | [Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs](https://arxiv.org/abs/2612.31696) | — |
-| 2026-12-18 | [Privacy leakage or distribution shift? Post-hoc Privacy Auditing of foundation models](https://arxiv.org/abs/2612.30256) | — |
-| 2026-12-18 | [Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding](https://arxiv.org/abs/2612.30611) | KDD 2027 |
+| 2026-12-21 | [Understanding Differential Privacy Guarantees in Split Vertical Federated Learning](https://arxiv.org/abs/2612.34091) | — |
+| 2026-12-21 | [The Shape of Forgetting: Modeling Retrained Outputs for Machine Unlearning](https://arxiv.org/abs/2612.34452) | ICLR 2027 |
+| 2026-12-21 | [Federated Multi-Relational Data Synthesis with Differential Privacy](https://arxiv.org/abs/2612.35274) | — |
+| 2026-12-21 | [Interpretable Client Contribution Evaluation in Federated Learning via Partial Information Decomposition](https://arxiv.org/abs/2612.34685) | ICLR 2027 |
+| 2026-12-21 | [Best-of-Both-Worlds Bandits under Global Differential Privacy](https://arxiv.org/abs/2612.34531) | ICLR 2027 |
+| 2026-12-21 | [FedDAP+: Reliability-Aware Domain-Specific Prototype Learning for Federated Learning](https://arxiv.org/abs/2612.34186) | — |
+| 2026-12-21 | [ADAPT: Change-Point-Aware Client Selection for Byzantine Federated Learning under Non-Stationary Adversaries](https://arxiv.org/abs/2612.34076) | — |
+| 2026-12-21 | [BullsEye: Webcam Eye-Tracking in the Browser with a Hybrid Geometric-Neural Design](https://arxiv.org/abs/2612.35215) | — |
+| 2026-12-21 | [Modern Optimizers as Noise-Shaping Mechanisms: A Stochastic Differential Equation Perspective](https://arxiv.org/abs/2612.35045) | — |
+| 2026-12-21 | [Auditing Causal Teleconnections: An Identification-First Framework for Regional SST and Extreme Precipitation in ERA5](https://arxiv.org/abs/2612.33790) | — |
+| 2026-12-20 | [Proactive Machine Unlearning](https://arxiv.org/abs/2612.33032) | — |
+| 2026-12-20 | [TrustRTL: Trustworthy RTL Code Generation Through Domain-Specific LLM Unlearning](https://arxiv.org/abs/2612.32734) | AAAI |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

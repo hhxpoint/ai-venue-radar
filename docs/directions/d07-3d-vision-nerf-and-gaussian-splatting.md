@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,022** |
-| 近 30 天 / 前 30 天 | 432 / 258 |
-| 环比 | **+67%** |
+| 近 90 天论文数 | **1,044** |
+| 近 30 天 / 前 30 天 | 453 / 258 |
+| 环比 | **+76%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:111 · 2026-10:302 · 2026-11:315 · 2026-12:294 |
+| 月度分布 | 2026-09:101 · 2026-10:302 · 2026-11:315 · 2026-12:326 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 52 | 52.0% |
-| AAAI | 21 | 21.0% |
-| SIGGRAPH | 10 | 10.0% |
-| ICLR | 5 | 5.0% |
-| WWW | 4 | 4.0% |
-| CVPR | 2 | 2.0% |
-| ACM MM | 2 | 2.0% |
-| ECCV | 2 | 2.0% |
+| NeurIPS | 53 | 49.1% |
+| AAAI | 24 | 22.2% |
+| ICLR | 10 | 9.3% |
+| SIGGRAPH | 10 | 9.3% |
+| WWW | 3 | 2.8% |
+| CVPR | 2 | 1.9% |
+| ACM MM | 2 | 1.9% |
+| ECCV | 2 | 1.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-19 | [GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On](https://arxiv.org/abs/2612.31930) | AAAI 2027 |
-| 2026-12-19 | [4DSplatTracker: Self-Supervised Image-Conditioned 4D Gaussian Splatting for Behavioral Tracking of Freely Moving Animals](https://arxiv.org/abs/2612.31825) | — |
-| 2026-12-19 | [R2-PolGS: High-Fidelity Polarimetric Splatting via Roughness-Guided Illumination and Residual-Progressive Densification](https://arxiv.org/abs/2612.31838) | — |
-| 2026-12-18 | [VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting](https://arxiv.org/abs/2612.30187) | ICLR 2027 |
-| 2026-12-18 | [UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images](https://arxiv.org/abs/2612.30578) | — |
-| 2026-12-18 | [Higher Order Gaussian Splatting](https://arxiv.org/abs/2612.30342) | — |
-| 2026-12-18 | [Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering](https://arxiv.org/abs/2612.30011) | ICLR 2027 |
-| 2026-12-18 | [Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363) | — |
-| 2026-12-18 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758) | — |
-| 2026-12-18 | [MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM](https://arxiv.org/abs/2612.30703) | — |
-| 2026-12-18 | [TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation](https://arxiv.org/abs/2612.30232) | — |
-| 2026-12-18 | [SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation](https://arxiv.org/abs/2612.30118) | — |
+| 2026-12-21 | [HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM](https://arxiv.org/abs/2612.34292) | — |
+| 2026-12-21 | [CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.35100) | — |
+| 2026-12-21 | [DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.34987) | — |
+| 2026-12-21 | [SampleSplat: Efficient Feed-Forward 3D Gaussian Splatting via Scene-Aware Spatial Sampling](https://arxiv.org/abs/2612.34595) | — |
+| 2026-12-21 | [3DIS: Real-Time Hybrid Relighting via 3D Importance Sampling from 3DGS Scenes](https://arxiv.org/abs/2612.34372) | — |
+| 2026-12-21 | [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](https://arxiv.org/abs/2612.33815) | AAAI 2027 |
+| 2026-12-21 | [The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian](https://arxiv.org/abs/2612.33904) | AAAI 2027 |
+| 2026-12-21 | [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://arxiv.org/abs/2612.35478) | ICLR 2027 |
+| 2026-12-21 | [MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI](https://arxiv.org/abs/2612.35022) | NeurIPS 2026 |
+| 2026-12-21 | [Latent Bridge Trajectory Distillation for 3D Super-Resolution](https://arxiv.org/abs/2612.34705) | ICLR 2027 |
+| 2026-12-21 | [GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers](https://arxiv.org/abs/2612.33895) | — |
+| 2026-12-21 | [RewriteSLAM: Rewriting Visual Memory for a Changing World](https://arxiv.org/abs/2612.34614) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,892** |
-| 近 30 天 / 前 30 天 | 636 / 511 |
-| 环比 | **+24%** |
+| 近 90 天论文数 | **1,924** |
+| 近 30 天 / 前 30 天 | 670 / 506 |
+| 环比 | **+32%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:244 · 2026-10:661 · 2026-11:574 · 2026-12:413 |
+| 月度分布 | 2026-09:231 · 2026-10:661 · 2026-11:574 · 2026-12:458 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 61.8% |
-| AAAI | 23 | 12.4% |
-| ICLR | 14 | 7.5% |
-| TMLR | 7 | 3.8% |
-| ECCV | 7 | 3.8% |
-| ACM MM | 6 | 3.2% |
-| SIGGRAPH | 5 | 2.7% |
-| WWW | 4 | 2.2% |
+| NeurIPS | 115 | 59.0% |
+| AAAI | 27 | 13.8% |
+| ICLR | 19 | 9.7% |
+| TMLR | 7 | 3.6% |
+| ECCV | 7 | 3.6% |
+| ACM MM | 6 | 3.1% |
+| SIGGRAPH | 5 | 2.6% |
+| WWW | 4 | 2.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-19 | [Breaking Ties for Free: Probability Read-Outs of Open Multimodal Judges for Best-of-N Text-to-Image Selection](https://arxiv.org/abs/2612.31920) | — |
-| 2026-12-19 | [One-Step Generalization in Continuous Flows for Categorical Data](https://arxiv.org/abs/2612.31842) | — |
-| 2026-12-19 | [InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation](https://arxiv.org/abs/2612.31840) | — |
-| 2026-12-19 | [Does One Model Rule Them All? Energy vs. Quality in Image Generation Models](https://arxiv.org/abs/2612.31924) | — |
-| 2026-12-18 | [A Bias-Variance Perspective on Diffusion Models and Flow Matching](https://arxiv.org/abs/2612.30701) | — |
-| 2026-12-18 | [Tracing Compositional Instability: Temporal Dynamics of Attribute-Object Correspondence in Diffusion Transformers](https://arxiv.org/abs/2612.31664) | — |
-| 2026-12-18 | [Continuously-Augmented Hybrid Masked Diffusion Model for Data Imputation](https://arxiv.org/abs/2612.31654) | — |
-| 2026-12-18 | [Settling the query complexity of diffusion model sampling](https://arxiv.org/abs/2612.31494) | — |
-| 2026-12-18 | [EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding](https://arxiv.org/abs/2612.30935) | — |
-| 2026-12-18 | [Score Learning for Riemannian Diffusion Models via Malliavin Calculus](https://arxiv.org/abs/2612.30829) | — |
-| 2026-12-18 | [From Generalization to Memorization: Training Regimes of Diffusion Models for Scientific Datasets](https://arxiv.org/abs/2612.30415) | — |
-| 2026-12-18 | [ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing](https://arxiv.org/abs/2612.30273) | — |
+| 2026-12-21 | [Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.34704) | AAAI 2027 |
+| 2026-12-21 | [FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching](https://arxiv.org/abs/2612.35292) | — |
+| 2026-12-21 | [Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving](https://arxiv.org/abs/2612.34088) | — |
+| 2026-12-21 | [Repulsive Guidance for Memorization Mitigation in Text-to-Music Diffusion Models](https://arxiv.org/abs/2612.34278) | — |
+| 2026-12-21 | [Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis](https://arxiv.org/abs/2612.35009) | — |
+| 2026-12-21 | [High-quality deep learning-based image synthesis for bronchoscopy](https://arxiv.org/abs/2612.34625) | — |
+| 2026-12-21 | [Pairwise-Guided Image Stylization with Dual-Path Pairwise Guidance](https://arxiv.org/abs/2612.35264) | AAAI 2027 |
+| 2026-12-21 | [Spiking Integrated Diffusion Distillation with Memory Consolidation Enhancement](https://arxiv.org/abs/2612.33929) | — |
+| 2026-12-21 | [CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.35354) | — |
+| 2026-12-21 | [ViGen: Learning to Navigate Generated Video Trajectories for Dynamic Image Editing](https://arxiv.org/abs/2612.34284) | AAAI |
+| 2026-12-21 | [Anchor-Constrained Generation for Reusing Sentinel-2 Models on Landsat](https://arxiv.org/abs/2612.34307) | — |
+| 2026-12-21 | [FlowVQ: A Flow-based Speech Quantification and Reconstruction Method for Neural Codec in Speech Communication](https://arxiv.org/abs/2612.34177) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

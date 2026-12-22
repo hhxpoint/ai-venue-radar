@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,233** |
-| 近 30 天 / 前 30 天 | 371 / 340 |
-| 环比 | **+9%** |
+| 近 90 天论文数 | **1,247** |
+| 近 30 天 / 前 30 天 | 394 / 331 |
+| 环比 | **+19%** |
 | 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:184 · 2026-10:461 · 2026-11:333 · 2026-12:255 |
+| 月度分布 | 2026-09:170 · 2026-10:461 · 2026-11:333 · 2026-12:283 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 59 | 54.1% |
-| EMNLP | 17 | 15.6% |
-| ICLR | 14 | 12.8% |
-| AAAI | 11 | 10.1% |
+| NeurIPS | 59 | 51.8% |
+| ICLR | 18 | 15.8% |
+| EMNLP | 17 | 14.9% |
+| AAAI | 12 | 10.5% |
 | ACL | 2 | 1.8% |
 | ICML | 2 | 1.8% |
 | IJCAI | 1 | 0.9% |
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-19 | [Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes](https://arxiv.org/abs/2612.31836) | — |
-| 2026-12-19 | [Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering](https://arxiv.org/abs/2612.31769) | — |
-| 2026-12-18 | [EviScale: Dynamic Visual Refocusing for Test-Time Scaling in Multimodal Reasoning](https://arxiv.org/abs/2612.30102) | — |
-| 2026-12-18 | [Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models](https://arxiv.org/abs/2612.30508) | ICLR 2027 |
-| 2026-12-18 | [A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models](https://arxiv.org/abs/2612.31614) | — |
-| 2026-12-18 | [Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation](https://arxiv.org/abs/2612.30338) | — |
-| 2026-12-18 | [CoTWatch: Activation Oracles as Chain-of-Thought Monitors](https://arxiv.org/abs/2612.30946) | — |
-| 2026-12-18 | [DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification](https://arxiv.org/abs/2612.30695) | ICLR 2027 |
-| 2026-12-18 | [Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints](https://arxiv.org/abs/2612.29871) | ICLR 2027 |
-| 2026-12-18 | [One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes](https://arxiv.org/abs/2612.31084) | — |
-| 2026-12-18 | [Contextual Credit Diffusion for LLM Post-training](https://arxiv.org/abs/2612.30570) | — |
-| 2026-12-18 | [Aligning Flow Models with Pairwise Trajectory Optimization](https://arxiv.org/abs/2612.30285) | — |
+| 2026-12-21 | [Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks](https://arxiv.org/abs/2612.35406) | — |
+| 2026-12-21 | [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](https://arxiv.org/abs/2612.35187) | — |
+| 2026-12-21 | [BalPRM: Balanced Multi-Domain Adaptation of Process Reward Models](https://arxiv.org/abs/2612.34913) | — |
+| 2026-12-21 | [Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges](https://arxiv.org/abs/2612.33793) | AAAI 2027 |
+| 2026-12-21 | [PAP-ACE: Intra-Round Early Stopping for Token-Efficient Reasoning in Search Agents](https://arxiv.org/abs/2612.35059) | — |
+| 2026-12-21 | [From Evidence Conflict to Self-Correction in Multimodal Diagnostic Agents](https://arxiv.org/abs/2612.34191) | — |
+| 2026-12-21 | [SyncStream: Implicit Two-View Video Streaming](https://arxiv.org/abs/2612.35477) | — |
+| 2026-12-21 | [Isothermal Policy Gradients: Eliminating Cross-Task Mode-Sharpening Collapse in Continual LLM Self-Improvement](https://arxiv.org/abs/2612.34288) | — |
+| 2026-12-21 | [ZymPro: Transition-Aware Generative Modeling of Enzymatic Reaction Processes](https://arxiv.org/abs/2612.34323) | — |
+| 2026-12-21 | [ImmuneCoT: Learning Reasoning Immunity via Privileged On-Policy Self-Distillation](https://arxiv.org/abs/2612.34353) | ICLR 2027 |
+| 2026-12-21 | [Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices](https://arxiv.org/abs/2612.34295) | — |
+| 2026-12-21 | [Shorter Answers Do Not Imply Less Generation: A Channel-Separated Analysis of Prompt-Level Cost Controls](https://arxiv.org/abs/2612.33786) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

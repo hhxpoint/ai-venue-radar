@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **749** |
-| 近 30 天 / 前 30 天 | 198 / 176 |
-| 环比 | **+12%** |
-| 占全部论文 | 3.1% |
-| 月度分布 | 2026-09:165 · 2026-10:274 · 2026-11:173 · 2026-12:137 |
+| 近 90 天论文数 | **748** |
+| 近 30 天 / 前 30 天 | 202 / 173 |
+| 环比 | **+17%** |
+| 占全部论文 | 3.0% |
+| 月度分布 | 2026-09:156 · 2026-10:274 · 2026-11:173 · 2026-12:145 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 11 | 26.8% |
-| AAAI | 10 | 24.4% |
-| EMNLP | 8 | 19.5% |
-| ICLR | 3 | 7.3% |
-| ACL | 3 | 7.3% |
-| TMLR | 2 | 4.9% |
-| TPAMI | 1 | 2.4% |
-| NAACL | 1 | 2.4% |
+| AAAI | 11 | 25.6% |
+| NeurIPS | 11 | 25.6% |
+| EMNLP | 8 | 18.6% |
+| ICLR | 4 | 9.3% |
+| ACL | 3 | 7.0% |
+| TMLR | 2 | 4.7% |
+| TPAMI | 1 | 2.3% |
+| NAACL | 1 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-21 | [Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony](https://arxiv.org/abs/2612.34401) | — |
+| 2026-12-21 | [TABS: A Dual-Track Training Algorithm Benchmark Suite across Classical and Foundation Models](https://arxiv.org/abs/2612.34407) | — |
+| 2026-12-21 | [FocusMe: Bone-Conduction-Guided Speech Enhancement in Challenging Acoustic Scenarios](https://arxiv.org/abs/2612.34137) | ICLR 2027 |
+| 2026-12-20 | [PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning](https://arxiv.org/abs/2612.33294) | AAAI 2027 |
+| 2026-12-20 | [TS-Encoder: Target-Speaker-Aware Speech Encoding for Speech LLMs in Overlapping Speech](https://arxiv.org/abs/2612.33382) | — |
+| 2026-12-20 | [Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion](https://arxiv.org/abs/2612.33213) | — |
+| 2026-12-19 | [Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French](https://arxiv.org/abs/2612.32234) | — |
+| 2026-12-19 | [Can Your Large Language Model Play Rock Paper Scissors with You?](https://arxiv.org/abs/2612.31981) | — |
 | 2026-12-18 | [FlashTransducer: Memory-Efficient RNN-T with IO Awareness](https://arxiv.org/abs/2612.31146) | — |
 | 2026-12-18 | [Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation](https://arxiv.org/abs/2612.30247) | ICLR 2027 |
 | 2026-12-18 | [PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis](https://arxiv.org/abs/2612.29967) | — |
 | 2026-12-18 | [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293) | — |
-| 2026-12-17 | [Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data](https://arxiv.org/abs/2612.28904) | — |
-| 2026-12-17 | [How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words](https://arxiv.org/abs/2612.29323) | — |
-| 2026-12-17 | [Pushing the Limits of Compression: Sub-1-Bit Conformer via Variable-Rank Binary Decomposition](https://arxiv.org/abs/2612.28813) | — |
-| 2026-12-17 | [Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks](https://arxiv.org/abs/2612.28729) | — |
-| 2026-12-17 | [WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors](https://arxiv.org/abs/2612.29162) | — |
-| 2026-12-17 | [Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing](https://arxiv.org/abs/2612.29100) | — |
-| 2026-12-17 | [DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106) | — |
-| 2026-12-17 | [Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion](https://arxiv.org/abs/2612.28111) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
