@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,044** |
-| 近 30 天 / 前 30 天 | 453 / 258 |
-| 环比 | **+76%** |
+| 近 90 天论文数 | **1,037** |
+| 近 30 天 / 前 30 天 | 448 / 260 |
+| 环比 | **+72%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:101 · 2026-10:302 · 2026-11:315 · 2026-12:326 |
+| 月度分布 | 2026-09:94 · 2026-10:302 · 2026-11:315 · 2026-12:326 |
 
 ## 为什么现在热
 
@@ -93,6 +93,7 @@
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-21 | [HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM](https://arxiv.org/abs/2612.34292) | — |
+| 2026-12-21 | [StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection](https://arxiv.org/abs/2612.35960) | — |
 | 2026-12-21 | [CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.35100) | — |
 | 2026-12-21 | [DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.34987) | — |
 | 2026-12-21 | [SampleSplat: Efficient Feed-Forward 3D Gaussian Splatting via Scene-Aware Spatial Sampling](https://arxiv.org/abs/2612.34595) | — |
@@ -103,7 +104,6 @@
 | 2026-12-21 | [MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI](https://arxiv.org/abs/2612.35022) | NeurIPS 2026 |
 | 2026-12-21 | [Latent Bridge Trajectory Distillation for 3D Super-Resolution](https://arxiv.org/abs/2612.34705) | ICLR 2027 |
 | 2026-12-21 | [GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers](https://arxiv.org/abs/2612.33895) | — |
-| 2026-12-21 | [RewriteSLAM: Rewriting Visual Memory for a Changing World](https://arxiv.org/abs/2612.34614) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

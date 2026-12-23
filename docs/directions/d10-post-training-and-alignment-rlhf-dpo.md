@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,732** |
-| 近 30 天 / 前 30 天 | 560 / 463 |
-| 环比 | **+21%** |
+| 近 90 天论文数 | **1,717** |
+| 近 30 天 / 前 30 天 | 559 / 451 |
+| 环比 | **+24%** |
 | 占全部论文 | 7.0% |
-| 月度分布 | 2026-09:219 · 2026-10:619 · 2026-11:486 · 2026-12:408 |
+| 月度分布 | 2026-09:199 · 2026-10:619 · 2026-11:486 · 2026-12:413 |
 
 ## 为什么现在热
 
@@ -92,6 +92,7 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [Social Deduction Games for LLM Social Skills Improvement](https://arxiv.org/abs/2612.36107) | AAAI 2027 |
 | 2026-12-21 | [Value-Flow DPO: Single-Stage Preference Optimization Provably Equivalent to RLHF](https://arxiv.org/abs/2612.34066) | — |
 | 2026-12-21 | [Preference Optimization for LLM-Native Music Recommendation](https://arxiv.org/abs/2612.34227) | — |
 | 2026-12-21 | [Monitoring Reward Hacking in Preference Training and Coding RL](https://arxiv.org/abs/2612.35224) | — |
@@ -103,7 +104,6 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 | 2026-12-21 | [Temporal alignment of Moticon OpenGo sensor insole data in public human motion datasets](https://arxiv.org/abs/2612.34860) | — |
 | 2026-12-21 | [Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection](https://arxiv.org/abs/2612.34654) | ICLR 2027 |
 | 2026-12-21 | [UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.34636) | — |
-| 2026-12-21 | [PAMI-Net: Prototype Alignment and Multimodal Interaction for Cross-Subject EEG--Eye Emotion Recognition](https://arxiv.org/abs/2612.34568) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

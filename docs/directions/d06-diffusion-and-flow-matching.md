@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,924** |
-| 近 30 天 / 前 30 天 | 670 / 506 |
+| 近 90 天论文数 | **1,913** |
+| 近 30 天 / 前 30 天 | 661 / 501 |
 | 环比 | **+32%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:231 · 2026-10:661 · 2026-11:574 · 2026-12:458 |
+| 月度分布 | 2026-09:214 · 2026-10:661 · 2026-11:574 · 2026-12:464 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 59.0% |
-| AAAI | 27 | 13.8% |
-| ICLR | 19 | 9.7% |
+| NeurIPS | 115 | 59.3% |
+| AAAI | 27 | 13.9% |
+| ICLR | 19 | 9.8% |
 | TMLR | 7 | 3.6% |
-| ECCV | 7 | 3.6% |
 | ACM MM | 6 | 3.1% |
+| ECCV | 6 | 3.1% |
 | SIGGRAPH | 5 | 2.6% |
 | WWW | 4 | 2.1% |
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [Image Keys and Values are Asymmetric in MLLM Text-to-Image Attention](https://arxiv.org/abs/2612.36056) | — |
+| 2026-12-22 | [Graph Diffusion Generates Biological Pathways Supported by Independent Transcriptomic Evidence](https://arxiv.org/abs/2612.36060) | — |
 | 2026-12-21 | [Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.34704) | AAAI 2027 |
+| 2026-12-21 | [From Adaptive Filtering to Diffusion Models on Natural Image Manifolds: A Primer](https://arxiv.org/abs/2612.35771) | — |
+| 2026-12-21 | [Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching](https://arxiv.org/abs/2612.35874) | — |
+| 2026-12-21 | [Arrow Flow Matching for Reaction Mechanisms](https://arxiv.org/abs/2612.35855) | — |
 | 2026-12-21 | [FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching](https://arxiv.org/abs/2612.35292) | — |
 | 2026-12-21 | [Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving](https://arxiv.org/abs/2612.34088) | — |
+| 2026-12-21 | [ScorePlace: Physical-Feedback Score-Based Diffusion for Timing-Aware Chip Placement](https://arxiv.org/abs/2612.35839) | — |
 | 2026-12-21 | [Repulsive Guidance for Memorization Mitigation in Text-to-Music Diffusion Models](https://arxiv.org/abs/2612.34278) | — |
 | 2026-12-21 | [Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis](https://arxiv.org/abs/2612.35009) | — |
 | 2026-12-21 | [High-quality deep learning-based image synthesis for bronchoscopy](https://arxiv.org/abs/2612.34625) | — |
-| 2026-12-21 | [Pairwise-Guided Image Stylization with Dual-Path Pairwise Guidance](https://arxiv.org/abs/2612.35264) | AAAI 2027 |
-| 2026-12-21 | [Spiking Integrated Diffusion Distillation with Memory Consolidation Enhancement](https://arxiv.org/abs/2612.33929) | — |
-| 2026-12-21 | [CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.35354) | — |
-| 2026-12-21 | [ViGen: Learning to Navigate Generated Video Trajectories for Dynamic Image Editing](https://arxiv.org/abs/2612.34284) | AAAI |
-| 2026-12-21 | [Anchor-Constrained Generation for Reusing Sentinel-2 Models on Landsat](https://arxiv.org/abs/2612.34307) | — |
-| 2026-12-21 | [FlowVQ: A Flow-based Speech Quantification and Reconstruction Method for Neural Codec in Speech Communication](https://arxiv.org/abs/2612.34177) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

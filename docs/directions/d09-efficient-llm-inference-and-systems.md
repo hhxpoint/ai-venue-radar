@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,491** |
-| 近 30 天 / 前 30 天 | 509 / 410 |
-| 环比 | **+24%** |
+| 近 90 天论文数 | **1,485** |
+| 近 30 天 / 前 30 天 | 510 / 402 |
+| 环比 | **+27%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:180 · 2026-10:506 · 2026-11:435 · 2026-12:370 |
+| 月度分布 | 2026-09:168 · 2026-10:506 · 2026-11:435 · 2026-12:376 |
 
 ## 为什么现在热
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression](https://arxiv.org/abs/2612.36074) | — |
+| 2026-12-22 | [DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone](https://arxiv.org/abs/2612.36106) | — |
 | 2026-12-21 | [Speculative Decoding Already Knows Where Your Model Is Unsure](https://arxiv.org/abs/2612.35041) | — |
 | 2026-12-21 | [Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference](https://arxiv.org/abs/2612.35034) | — |
 | 2026-12-21 | [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](https://arxiv.org/abs/2612.35527) | — |
 | 2026-12-21 | [REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches](https://arxiv.org/abs/2612.34146) | ICLR 2027 |
+| 2026-12-21 | [Just-in-Time Speculative Decoding](https://arxiv.org/abs/2612.35758) | — |
 | 2026-12-21 | [VAE-Loop: Reducing Reconstruction Drift in Autoencoders via Efficient Inference-Time Scaling](https://arxiv.org/abs/2612.35139) | — |
 | 2026-12-21 | [PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model](https://arxiv.org/abs/2612.35145) | — |
 | 2026-12-21 | [Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference](https://arxiv.org/abs/2612.34507) | — |
 | 2026-12-21 | [FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.34079) | — |
 | 2026-12-21 | [How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence](https://arxiv.org/abs/2612.33896) | — |
-| 2026-12-21 | [TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation](https://arxiv.org/abs/2612.35191) | — |
-| 2026-12-21 | [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](https://arxiv.org/abs/2612.35161) | — |
-| 2026-12-21 | [On the Interaction of Tokens in a Dynamic Field](https://arxiv.org/abs/2612.34778) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

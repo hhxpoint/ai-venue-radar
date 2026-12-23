@@ -9,10 +9,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 近 90 天论文数 | **284** |
-| 近 30 天 / 前 30 天 | 86 / 78 |
-| 环比 | **+10%** |
-| 占全部论文 | 1.1% |
-| 月度分布 | 2026-09:32 · 2026-10:107 · 2026-11:88 · 2026-12:57 |
+| 近 30 天 / 前 30 天 | 86 / 77 |
+| 环比 | **+12%** |
+| 占全部论文 | 1.2% |
+| 月度分布 | 2026-09:31 · 2026-10:107 · 2026-11:88 · 2026-12:58 |
 
 ## 为什么现在热
 
@@ -95,13 +95,13 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-21 | [Paradigm Bias in Code Generation: Diagnosing and Mitigating the Iterative-Recursive Asymmetry in LLMs with LRLBench](https://arxiv.org/abs/2612.34275) | — |
 | 2026-12-21 | [SpanBench: When Does Bidirectional Generation Help? Masked Diffusion for Multi-Span Infilling and Local Editing](https://arxiv.org/abs/2612.34167) | — |
 | 2026-12-20 | [QADA: Quality-Aware Data Augmentation for Verilog Code Generation](https://arxiv.org/abs/2612.33301) | AAAI 2027 |
+| 2026-12-20 | [Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains](https://arxiv.org/abs/2612.35537) | — |
 | 2026-12-20 | [SSP: Self-Speculative Prefill](https://arxiv.org/abs/2612.33266) | — |
 | 2026-12-19 | [Runtime Intervention for Reliable Coding Agents](https://arxiv.org/abs/2612.32257) | — |
 | 2026-12-18 | [Which Function First? Evaluating Code LLMs for Pre-Confirmation Security Review Prioritisation](https://arxiv.org/abs/2612.30962) | — |
 | 2026-12-18 | [DeeperSWE: Same Repository, Deeper Tasks for Coding Agents](https://arxiv.org/abs/2612.30583) | — |
 | 2026-12-18 | [Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks](https://arxiv.org/abs/2612.30224) | — |
 | 2026-12-17 | [Generative Verification of Evolving Code States for Early Feedback and RL Rewards](https://arxiv.org/abs/2612.29253) | — |
-| 2026-12-17 | [Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations](https://arxiv.org/abs/2612.27804) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

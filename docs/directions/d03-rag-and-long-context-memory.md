@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **883** |
-| 近 30 天 / 前 30 天 | 282 / 252 |
+| 近 90 天论文数 | **872** |
+| 近 30 天 / 前 30 天 | 277 / 248 |
 | 环比 | **+12%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:112 · 2026-10:329 · 2026-11:242 · 2026-12:200 |
+| 月度分布 | 2026-09:99 · 2026-10:329 · 2026-11:242 · 2026-12:202 |
 
 ## 为什么现在热
 
@@ -94,7 +94,9 @@
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-21 | [HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing](https://arxiv.org/abs/2612.34002) | AAAI 2027 |
+| 2026-12-21 | [Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks](https://arxiv.org/abs/2612.35738) | — |
 | 2026-12-21 | [Do RAG pipelines benefit from query-biased snippets?](https://arxiv.org/abs/2612.33889) | — |
+| 2026-12-21 | [The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation](https://arxiv.org/abs/2612.35915) | — |
 | 2026-12-21 | [RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling](https://arxiv.org/abs/2612.35420) | — |
 | 2026-12-21 | [SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs](https://arxiv.org/abs/2612.35317) | — |
 | 2026-12-21 | [When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.34833) | — |
@@ -103,8 +105,6 @@
 | 2026-12-21 | [Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps](https://arxiv.org/abs/2612.34777) | — |
 | 2026-12-21 | [LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference](https://arxiv.org/abs/2612.34279) | — |
 | 2026-12-21 | [Online Retriever Selection from Large Pools under Partial Feedback](https://arxiv.org/abs/2612.35104) | — |
-| 2026-12-21 | [Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity](https://arxiv.org/abs/2612.34436) | — |
-| 2026-12-21 | [Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs](https://arxiv.org/abs/2612.34434) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

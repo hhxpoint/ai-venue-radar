@@ -40,25 +40,25 @@
 
 | 会议/期刊 | 近90天 arXiv 标注论文数 |
 | --- | ---: |
-| NeurIPS | 932 |
+| NeurIPS | 931 |
 | AAAI | 419 |
-| ICLR | 180 |
-| EMNLP | 143 |
-| ACM MM | 45 |
+| ICLR | 178 |
+| EMNLP | 138 |
+| ACM MM | 44 |
 | WWW | 41 |
 | KDD | 34 |
 | CIKM | 28 |
 | ICML | 27 |
-| ECCV | 24 |
 | TMLR | 24 |
+| ECCV | 22 |
 | SIGGRAPH | 21 |
 | ACL | 19 |
 | CVPR | 14 |
 | TPAMI | 13 |
-| RecSys | 7 |
 | SIGIR | 5 |
 | IJCV | 5 |
 | NAACL | 5 |
+| RecSys | 5 |
 | IJCAI | 4 |
 
 > 说明：arXiv 的 `comment` / `journal_ref` 字段由作者填写，覆盖不全；Workshop / Challenge 论文已剔除。

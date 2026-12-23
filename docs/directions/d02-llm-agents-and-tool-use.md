@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,902** |
-| 近 30 天 / 前 30 天 | 1,232 / 1,047 |
+| 近 90 天论文数 | **3,880** |
+| 近 30 天 / 前 30 天 | 1,222 / 1,032 |
 | 环比 | **+18%** |
-| 占全部论文 | 15.8% |
-| 月度分布 | 2026-09:515 · 2026-10:1445 · 2026-11:1088 · 2026-12:854 |
+| 占全部论文 | 15.9% |
+| 月度分布 | 2026-09:475 · 2026-10:1445 · 2026-11:1088 · 2026-12:872 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 83 | 40.9% |
-| AAAI | 52 | 25.6% |
-| EMNLP | 25 | 12.3% |
-| ICLR | 21 | 10.3% |
+| NeurIPS | 83 | 41.3% |
+| AAAI | 52 | 25.9% |
+| EMNLP | 25 | 12.4% |
+| ICLR | 20 | 10.0% |
 | WWW | 5 | 2.5% |
 | ACL | 5 | 2.5% |
-| ACM MM | 4 | 2.0% |
 | KDD | 4 | 2.0% |
+| ACM MM | 3 | 1.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](https://arxiv.org/abs/2612.36145) | — |
+| 2026-12-22 | [LEAH: Jointly Training LLM Agents to Act and Revise Their Harness](https://arxiv.org/abs/2612.36154) | — |
+| 2026-12-22 | [Agentic Optimization for Hardware-Aware Large Language Model Compression](https://arxiv.org/abs/2612.36110) | — |
+| 2026-12-22 | [Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception](https://arxiv.org/abs/2612.36094) | — |
+| 2026-12-22 | [MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI](https://arxiv.org/abs/2612.36086) | — |
+| 2026-12-22 | [The Winner Effect in LLM Multi-Agent Systems](https://arxiv.org/abs/2612.36104) | — |
+| 2026-12-22 | [EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics](https://arxiv.org/abs/2612.36140) | — |
+| 2026-12-22 | [ARTISAN: Unlocking LLM Kernel Optimization on Hardware Agents Have Yet to Master](https://arxiv.org/abs/2612.36066) | — |
 | 2026-12-21 | [Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports](https://arxiv.org/abs/2612.33978) | — |
 | 2026-12-21 | [Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents](https://arxiv.org/abs/2612.34056) | AAAI 2027 |
 | 2026-12-21 | [T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory](https://arxiv.org/abs/2612.34037) | AAAI 2027 |
 | 2026-12-21 | [Rollout Reuse and Allocation in Two-Stage LLM Agent Evaluation](https://arxiv.org/abs/2612.33988) | — |
-| 2026-12-21 | [DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation](https://arxiv.org/abs/2612.34342) | — |
-| 2026-12-21 | [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514) | — |
-| 2026-12-21 | [KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses](https://arxiv.org/abs/2612.33911) | — |
-| 2026-12-21 | [RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory](https://arxiv.org/abs/2612.34253) | — |
-| 2026-12-21 | [LLM Agents Can Beat Commercial EDA Tool from Scratch](https://arxiv.org/abs/2612.35488) | — |
-| 2026-12-21 | [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449) | — |
-| 2026-12-21 | [BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://arxiv.org/abs/2612.35410) | — |
-| 2026-12-21 | [Agentic AI in System Identification: An Extensive Benchmark Study](https://arxiv.org/abs/2612.35346) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

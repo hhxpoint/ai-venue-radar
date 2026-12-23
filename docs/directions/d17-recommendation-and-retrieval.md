@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **413** |
-| 近 30 天 / 前 30 天 | 118 / 145 |
-| 环比 | **-19%** |
+| 近 90 天论文数 | **414** |
+| 近 30 天 / 前 30 天 | 122 / 141 |
+| 环比 | **-14%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:56 · 2026-10:139 · 2026-11:136 · 2026-12:82 |
+| 月度分布 | 2026-09:52 · 2026-10:139 · 2026-11:136 · 2026-12:87 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| CIKM | 13 | 29.5% |
-| AAAI | 7 | 15.9% |
-| NeurIPS | 7 | 15.9% |
-| RecSys | 6 | 13.6% |
-| KDD | 4 | 9.1% |
-| ICLR | 2 | 4.5% |
-| EMNLP | 2 | 4.5% |
-| TMLR | 1 | 2.3% |
+| CIKM | 13 | 31.0% |
+| AAAI | 7 | 16.7% |
+| NeurIPS | 7 | 16.7% |
+| KDD | 4 | 9.5% |
+| RecSys | 4 | 9.5% |
+| ICLR | 2 | 4.8% |
+| EMNLP | 2 | 4.8% |
+| TMLR | 1 | 2.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [Large Decision Model and JEV as Recommender System: A Diagnostic Perspective](https://arxiv.org/abs/2612.36042) | — |
+| 2026-12-22 | [Scale-aware Identifiers for Generative Recommendation](https://arxiv.org/abs/2612.36146) | — |
+| 2026-12-22 | [Do Neurons Stay Clean When a Language Model Becomes a Retriever?](https://arxiv.org/abs/2612.36120) | — |
+| 2026-12-22 | [CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders](https://arxiv.org/abs/2612.36097) | — |
 | 2026-12-21 | [Exploiting Complementary Item Information for Generative Recommendation](https://arxiv.org/abs/2612.35385) | — |
 | 2026-12-21 | [From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation](https://arxiv.org/abs/2612.35210) | KDD 2027 |
 | 2026-12-21 | [DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation](https://arxiv.org/abs/2612.34367) | ICLR 2027 |
 | 2026-12-21 | [DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation](https://arxiv.org/abs/2612.34193) | — |
 | 2026-12-21 | [Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution](https://arxiv.org/abs/2612.34997) | — |
 | 2026-12-21 | [UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders](https://arxiv.org/abs/2612.34300) | — |
+| 2026-12-21 | [Improving Both Active and New Shopping Mission Engagement with Lightweight Interest Modeling](https://arxiv.org/abs/2612.35836) | — |
 | 2026-12-20 | [JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval](https://arxiv.org/abs/2612.33328) | — |
-| 2026-12-19 | [Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives](https://arxiv.org/abs/2612.31943) | — |
-| 2026-12-18 | [GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering](https://arxiv.org/abs/2612.30575) | — |
-| 2026-12-18 | [Search-Budget Parity Auditing for AutoResearch in Recommender Systems](https://arxiv.org/abs/2612.31572) | — |
-| 2026-12-18 | [Degree-Corrected Motif Closure for Graph Contrastive Recommendation](https://arxiv.org/abs/2612.30399) | — |
-| 2026-12-17 | [Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,019** |
-| 近 30 天 / 前 30 天 | 428 / 231 |
-| 环比 | **+85%** |
-| 占全部论文 | 4.1% |
-| 月度分布 | 2026-09:124 · 2026-10:287 · 2026-11:325 · 2026-12:283 |
+| 近 90 天论文数 | **1,015** |
+| 近 30 天 / 前 30 天 | 423 / 235 |
+| 环比 | **+80%** |
+| 占全部论文 | 4.2% |
+| 月度分布 | 2026-09:118 · 2026-10:287 · 2026-11:325 · 2026-12:285 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 45 | 51.7% |
-| AAAI | 17 | 19.5% |
-| WWW | 7 | 8.0% |
-| ACM MM | 7 | 8.0% |
-| ICLR | 5 | 5.7% |
+| NeurIPS | 45 | 52.3% |
+| AAAI | 17 | 19.8% |
+| WWW | 7 | 8.1% |
+| ACM MM | 7 | 8.1% |
+| ICLR | 4 | 4.7% |
 | IJCV | 2 | 2.3% |
 | ECCV | 2 | 2.3% |
-| SIGGRAPH | 1 | 1.1% |
+| SIGGRAPH | 1 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,7 +91,9 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-21 | [The Pygmalion Problem in Video Generation Models](https://arxiv.org/abs/2612.35704) | — |
 | 2026-12-21 | [Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding](https://arxiv.org/abs/2612.34834) | — |
+| 2026-12-21 | [MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation](https://arxiv.org/abs/2612.35659) | — |
 | 2026-12-21 | [States Before Pixels: Large-scale Text-to-Video Generation in Representation Space](https://arxiv.org/abs/2612.35523) | — |
 | 2026-12-21 | [GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors](https://arxiv.org/abs/2612.35497) | — |
 | 2026-12-21 | [View4D: Synchronized Multi-View Video Generation in the Open World](https://arxiv.org/abs/2612.35197) | — |
@@ -101,8 +103,6 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 | 2026-12-21 | [Motion Planning Before Pixel Synthesis in Image-to-Video Generation](https://arxiv.org/abs/2612.34189) | — |
 | 2026-12-21 | [DragAV: Motion-Controllable Joint Audio-Video Generation](https://arxiv.org/abs/2612.34078) | — |
 | 2026-12-21 | [MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation](https://arxiv.org/abs/2612.33958) | — |
-| 2026-12-21 | [LiveRefer: Towards Object-Centric Streaming Video Understanding](https://arxiv.org/abs/2612.33881) | — |
-| 2026-12-21 | [CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](https://arxiv.org/abs/2612.35237) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

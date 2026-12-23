@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **397** |
-| 近 30 天 / 前 30 天 | 121 / 115 |
-| 环比 | **+5%** |
+| 近 90 天论文数 | **396** |
+| 近 30 天 / 前 30 天 | 117 / 116 |
+| 环比 | **+1%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-09:47 · 2026-10:146 · 2026-11:125 · 2026-12:79 |
+| 月度分布 | 2026-09:45 · 2026-10:146 · 2026-11:125 · 2026-12:80 |
 
 ## 为什么现在热
 
@@ -93,12 +93,12 @@
 | 2026-12-21 | [Detecting Hallucinations on the Fly with Ensembles of Linear Probes](https://arxiv.org/abs/2612.34542) | — |
 | 2026-12-21 | [Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task](https://arxiv.org/abs/2612.35319) | — |
 | 2026-12-21 | [Are Feature Discovery Algorithms Geometrically Biased?](https://arxiv.org/abs/2612.35140) | — |
+| 2026-12-21 | [Evolutionary Search for Epistatic Circuits in LLMs](https://arxiv.org/abs/2612.35760) | — |
 | 2026-12-20 | [Affine Concept Fields: A Unified Framework for Activation Steering](https://arxiv.org/abs/2612.33654) | — |
 | 2026-12-19 | [Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data](https://arxiv.org/abs/2612.32645) | — |
 | 2026-12-19 | [Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior](https://arxiv.org/abs/2612.31979) | — |
 | 2026-12-19 | [Beyond the Residual Stream: Concept Steering through Recurrent States](https://arxiv.org/abs/2612.32584) | — |
 | 2026-12-18 | [SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing](https://arxiv.org/abs/2612.31107) | ICLR 2027 |
-| 2026-12-17 | [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

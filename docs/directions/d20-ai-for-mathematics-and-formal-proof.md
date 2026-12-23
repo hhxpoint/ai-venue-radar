@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **237** |
-| 近 30 天 / 前 30 天 | 85 / 74 |
-| 环比 | **+15%** |
+| 近 90 天论文数 | **238** |
+| 近 30 天 / 前 30 天 | 86 / 73 |
+| 环比 | **+18%** |
 | 占全部论文 | 1.0% |
-| 月度分布 | 2026-09:18 · 2026-10:81 · 2026-11:78 · 2026-12:60 |
+| 月度分布 | 2026-09:18 · 2026-10:81 · 2026-11:78 · 2026-12:61 |
 
 ## 为什么现在热
 
@@ -89,6 +89,7 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-21 | [Formal Theorem Proving with Lean World Models](https://arxiv.org/abs/2612.34760) | ICLR 2027 |
+| 2026-12-21 | [Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus](https://arxiv.org/abs/2612.35870) | — |
 | 2026-12-19 | [Theorem Reuse and the Language of a Formalization](https://arxiv.org/abs/2612.32601) | — |
 | 2026-12-19 | [How Software Will Get So Reliable With Proof](https://arxiv.org/abs/2612.32531) | — |
 | 2026-12-19 | [Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://arxiv.org/abs/2612.32252) | — |
@@ -99,7 +100,6 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 2026-12-17 | [Cut Generation with Large Language Models and Formal Verification](https://arxiv.org/abs/2612.29783) | — |
 | 2026-12-17 | [Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice](https://arxiv.org/abs/2612.28835) | — |
 | 2026-12-17 | [Refuto: Testing Formalized Mathematics by Interpretation](https://arxiv.org/abs/2612.29792) | — |
-| 2026-12-17 | [Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves](https://arxiv.org/abs/2612.29654) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,631** |
-| 近 30 天 / 前 30 天 | 1,073 / 704 |
-| 环比 | **+52%** |
+| 近 90 天论文数 | **2,614** |
+| 近 30 天 / 前 30 天 | 1,062 / 692 |
+| 环比 | **+54%** |
 | 占全部论文 | 10.7% |
-| 月度分布 | 2026-09:281 · 2026-10:747 · 2026-11:848 · 2026-12:755 |
+| 月度分布 | 2026-09:260 · 2026-10:747 · 2026-11:848 · 2026-12:759 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 45.8% |
-| AAAI | 66 | 26.3% |
-| EMNLP | 23 | 9.2% |
-| ICLR | 16 | 6.4% |
+| NeurIPS | 115 | 46.4% |
+| AAAI | 66 | 26.6% |
+| EMNLP | 21 | 8.5% |
+| ICLR | 16 | 6.5% |
 | ACM MM | 12 | 4.8% |
-| ECCV | 10 | 4.0% |
+| ECCV | 9 | 3.6% |
 | KDD | 3 | 1.2% |
 | WWW | 2 | 0.8% |
 
@@ -92,8 +92,11 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models](https://arxiv.org/abs/2612.36063) | — |
+| 2026-12-22 | [Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning](https://arxiv.org/abs/2612.36105) | — |
 | 2026-12-21 | [BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs](https://arxiv.org/abs/2612.33950) | AAAI 2027 |
 | 2026-12-21 | [Enhancing Circuit Diagram Understanding via Near Sight Correction Using VLMs](https://arxiv.org/abs/2612.34335) | — |
+| 2026-12-21 | [The Pixel Tax for Vision-Language Models](https://arxiv.org/abs/2612.35654) | — |
 | 2026-12-21 | [Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models](https://arxiv.org/abs/2612.35462) | — |
 | 2026-12-21 | [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](https://arxiv.org/abs/2612.35226) | — |
 | 2026-12-21 | [The Noise Blind Spot in Detecting Targeted Transfer Attacks on Vision-Language Models](https://arxiv.org/abs/2612.35116) | — |
@@ -101,9 +104,6 @@
 | 2026-12-21 | [Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs](https://arxiv.org/abs/2612.34850) | NeurIPS 2026 |
 | 2026-12-21 | [Do World Models Help Vision Language Models Anticipate Driving Risks](https://arxiv.org/abs/2612.34715) | — |
 | 2026-12-21 | [Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs](https://arxiv.org/abs/2612.33987) | AAAI |
-| 2026-12-21 | [PartGround: Benchmarking, Analyzing, and Improving VLM-Based 3D Generation](https://arxiv.org/abs/2612.33941) | — |
-| 2026-12-21 | [Beyond Visual Recognition: Image-Defined Traversal in Vision-Language Models](https://arxiv.org/abs/2612.33940) | — |
-| 2026-12-21 | [EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience](https://arxiv.org/abs/2612.35248) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

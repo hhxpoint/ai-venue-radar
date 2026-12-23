@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **869** |
-| 近 30 天 / 前 30 天 | 252 / 259 |
-| 环比 | **-3%** |
+| 近 90 天论文数 | **861** |
+| 近 30 天 / 前 30 天 | 248 / 251 |
+| 环比 | **-1%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:126 · 2026-10:309 · 2026-11:253 · 2026-12:181 |
+| 月度分布 | 2026-09:117 · 2026-10:309 · 2026-11:253 · 2026-12:182 |
 
 ## 为什么现在热
 
@@ -100,10 +100,10 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 2026-12-21 | [SPORE: Semantic-Aware Global Post-Training for Reusable Single-Cell Representations](https://arxiv.org/abs/2612.34783) | ICLR 2027 |
 | 2026-12-21 | [LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation](https://arxiv.org/abs/2612.34691) | — |
 | 2026-12-21 | [Double Blindness and Parsimony in Heterogeneous Molecular Ensembles under Scaffold Shift](https://arxiv.org/abs/2612.34657) | — |
+| 2026-12-21 | [Geometric Deep Learning for Molecular Modelling and Design](https://arxiv.org/abs/2612.35952) | — |
 | 2026-12-21 | [STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations](https://arxiv.org/abs/2612.35090) | — |
 | 2026-12-21 | [Bayesian optimization of synthesis trees without offline pretraining](https://arxiv.org/abs/2612.34604) | — |
 | 2026-12-21 | [Neural Time-Spectral Compensation for Uniformly Accurate Integrators from Relativistic to Nonrelativistic Multiscale Regimes](https://arxiv.org/abs/2612.34668) | — |
-| 2026-12-21 | [Learning When to Stop: Adaptive Depth for Spatial Gene Expression Prediction from Histology](https://arxiv.org/abs/2612.33832) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

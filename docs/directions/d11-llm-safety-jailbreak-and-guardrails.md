@@ -9,10 +9,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 近 90 天论文数 | **592** |
-| 近 30 天 / 前 30 天 | 197 / 150 |
-| 环比 | **+31%** |
+| 近 30 天 / 前 30 天 | 200 / 148 |
+| 环比 | **+35%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:73 · 2026-10:222 · 2026-11:158 · 2026-12:139 |
+| 月度分布 | 2026-09:67 · 2026-10:222 · 2026-11:158 · 2026-12:145 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks](https://arxiv.org/abs/2612.36128) | — |
+| 2026-12-22 | [Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models](https://arxiv.org/abs/2612.36131) | — |
+| 2026-12-22 | [Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated](https://arxiv.org/abs/2612.36092) | — |
 | 2026-12-21 | [BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327) | ICLR 2027 |
 | 2026-12-21 | [Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.34443) | — |
+| 2026-12-21 | [Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior](https://arxiv.org/abs/2612.35721) | — |
 | 2026-12-21 | [Guideline Induction from Disagreement for Hate Speech Classification](https://arxiv.org/abs/2612.34692) | — |
+| 2026-12-21 | [MARVEL: Safe and Resilient Multi-Agent Reinforcement Learning under Actuator-Side Attacks](https://arxiv.org/abs/2612.35837) | — |
 | 2026-12-21 | [Pick Two: Soundness, Depth, and Contraction in Learned Hamilton-Jacobi Safety Values](https://arxiv.org/abs/2612.35355) | — |
 | 2026-12-21 | [BEACON: A Scalable System for Investigating Generative AI Abuse](https://arxiv.org/abs/2612.34309) | — |
+| 2026-12-21 | [When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model](https://arxiv.org/abs/2612.35770) | — |
 | 2026-12-21 | [Trust, but Verify: Exact Safety Gains from Autonomous Agent Monitoring](https://arxiv.org/abs/2612.34106) | — |
-| 2026-12-20 | [Multi-Hop Semantic Association-based Adversarial Attack and Defense Method for Natural Language Processing Systems](https://arxiv.org/abs/2612.33164) | — |
-| 2026-12-20 | [Modulating LLM Behavioral Preferences by Reweighting Just a Few Weights](https://arxiv.org/abs/2612.32819) | — |
-| 2026-12-19 | [From Causal Fragility to Causal Resilience: Enhancing Jailbreak Transferability](https://arxiv.org/abs/2612.32216) | — |
-| 2026-12-19 | [DISA: A Depth-Indexed Safety Audit for Looped Language Models](https://arxiv.org/abs/2612.32176) | — |
-| 2026-12-19 | [PICLAlign: Safety Alignment for Parametric In-Context Learning](https://arxiv.org/abs/2612.31772) | — |
-| 2026-12-19 | [Can Small Language Models Detect Hate Speech? When Humans and Models Disagree](https://arxiv.org/abs/2612.32045) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

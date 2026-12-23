@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **696** |
-| 近 30 天 / 前 30 天 | 228 / 188 |
-| 环比 | **+21%** |
+| 近 90 天论文数 | **693** |
+| 近 30 天 / 前 30 天 | 226 / 184 |
+| 环比 | **+23%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:87 · 2026-10:248 · 2026-11:202 · 2026-12:159 |
+| 月度分布 | 2026-09:81 · 2026-10:248 · 2026-11:202 · 2026-12:162 |
 
 ## 为什么现在热
 
@@ -98,11 +98,11 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 | 2026-12-21 | [Unlocking Prefix Sharing in Time Series Foundation Models](https://arxiv.org/abs/2612.34053) | — |
 | 2026-12-21 | [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](https://arxiv.org/abs/2612.35368) | — |
 | 2026-12-21 | [CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification](https://arxiv.org/abs/2612.34981) | — |
+| 2026-12-21 | [Deconstructing Time-Series Foundation Model: From Architecture to Attribution](https://arxiv.org/abs/2612.35789) | — |
 | 2026-12-21 | [From Which to When: Multiple Instance Learning for Temporal Localization in Time Series](https://arxiv.org/abs/2612.34242) | ICLR 2027 |
 | 2026-12-21 | [LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.35470) | — |
 | 2026-12-21 | [Multiscale Surface Equilibrium Responses for Unified 3D Anomaly Detection](https://arxiv.org/abs/2612.34086) | ICLR 2027 |
 | 2026-12-21 | [AR-PFlowAD: Anchor-Guided Residual Modeling via Parallel Flows for 3D Anomaly Detection](https://arxiv.org/abs/2612.33952) | — |
-| 2026-12-21 | [XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions](https://arxiv.org/abs/2612.34571) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
