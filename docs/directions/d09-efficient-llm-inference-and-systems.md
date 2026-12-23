@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,485** |
-| 近 30 天 / 前 30 天 | 510 / 402 |
-| 环比 | **+27%** |
+| 近 90 天论文数 | **1,499** |
+| 近 30 天 / 前 30 天 | 524 / 402 |
+| 环比 | **+30%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:168 · 2026-10:506 · 2026-11:435 · 2026-12:376 |
+| 月度分布 | 2026-09:168 · 2026-10:506 · 2026-11:435 · 2026-12:390 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 40 | 42.1% |
-| AAAI | 17 | 17.9% |
-| ICLR | 16 | 16.8% |
-| EMNLP | 12 | 12.6% |
-| KDD | 2 | 2.1% |
-| ICML | 2 | 2.1% |
-| ACL | 2 | 2.1% |
-| WWW | 2 | 2.1% |
+| NeurIPS | 40 | 39.6% |
+| ICLR | 21 | 20.8% |
+| AAAI | 18 | 17.8% |
+| EMNLP | 12 | 11.9% |
+| KDD | 2 | 2.0% |
+| ICML | 2 | 2.0% |
+| ACL | 2 | 2.0% |
+| WWW | 2 | 2.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://arxiv.org/abs/2612.37607) | ICLR 2027 |
 | 2026-12-22 | [BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression](https://arxiv.org/abs/2612.36074) | — |
+| 2026-12-22 | [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](https://arxiv.org/abs/2612.37709) | — |
+| 2026-12-22 | [RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech](https://arxiv.org/abs/2612.36890) | — |
+| 2026-12-22 | [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657) | — |
+| 2026-12-22 | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744) | — |
+| 2026-12-22 | [Two-pass Trajectory Calibration for Post-training Quantization](https://arxiv.org/abs/2612.37417) | ICLR 2027 |
+| 2026-12-22 | [SFFS: Sparse FlashAttention with FP8 Softmax](https://arxiv.org/abs/2612.36450) | — |
+| 2026-12-22 | [AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation](https://arxiv.org/abs/2612.36316) | ICLR 2027 |
+| 2026-12-22 | [G-ECVQ: Generative Entropy-Constrained Vector Quantization for Ultra-Low-Rate Image Compression](https://arxiv.org/abs/2612.36247) | — |
 | 2026-12-22 | [DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone](https://arxiv.org/abs/2612.36106) | — |
-| 2026-12-21 | [Speculative Decoding Already Knows Where Your Model Is Unsure](https://arxiv.org/abs/2612.35041) | — |
-| 2026-12-21 | [Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference](https://arxiv.org/abs/2612.35034) | — |
-| 2026-12-21 | [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](https://arxiv.org/abs/2612.35527) | — |
-| 2026-12-21 | [REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches](https://arxiv.org/abs/2612.34146) | ICLR 2027 |
-| 2026-12-21 | [Just-in-Time Speculative Decoding](https://arxiv.org/abs/2612.35758) | — |
-| 2026-12-21 | [VAE-Loop: Reducing Reconstruction Drift in Autoencoders via Efficient Inference-Time Scaling](https://arxiv.org/abs/2612.35139) | — |
-| 2026-12-21 | [PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model](https://arxiv.org/abs/2612.35145) | — |
-| 2026-12-21 | [Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference](https://arxiv.org/abs/2612.34507) | — |
-| 2026-12-21 | [FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.34079) | — |
-| 2026-12-21 | [How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence](https://arxiv.org/abs/2612.33896) | — |
+| 2026-12-22 | [DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation](https://arxiv.org/abs/2612.36908) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,037** |
-| 近 30 天 / 前 30 天 | 448 / 260 |
-| 环比 | **+72%** |
-| 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:94 · 2026-10:302 · 2026-11:315 · 2026-12:326 |
+| 近 90 天论文数 | **1,054** |
+| 近 30 天 / 前 30 天 | 465 / 260 |
+| 环比 | **+79%** |
+| 占全部论文 | 4.3% |
+| 月度分布 | 2026-09:94 · 2026-10:302 · 2026-11:315 · 2026-12:343 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 53 | 49.1% |
-| AAAI | 24 | 22.2% |
-| ICLR | 10 | 9.3% |
-| SIGGRAPH | 10 | 9.3% |
-| WWW | 3 | 2.8% |
-| CVPR | 2 | 1.9% |
-| ACM MM | 2 | 1.9% |
-| ECCV | 2 | 1.9% |
+| NeurIPS | 53 | 47.3% |
+| AAAI | 24 | 21.4% |
+| ICLR | 13 | 11.6% |
+| SIGGRAPH | 10 | 8.9% |
+| ACM MM | 3 | 2.7% |
+| WWW | 3 | 2.7% |
+| CVPR | 2 | 1.8% |
+| ECCV | 2 | 1.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-21 | [HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM](https://arxiv.org/abs/2612.34292) | — |
-| 2026-12-21 | [StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection](https://arxiv.org/abs/2612.35960) | — |
-| 2026-12-21 | [CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.35100) | — |
-| 2026-12-21 | [DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.34987) | — |
-| 2026-12-21 | [SampleSplat: Efficient Feed-Forward 3D Gaussian Splatting via Scene-Aware Spatial Sampling](https://arxiv.org/abs/2612.34595) | — |
-| 2026-12-21 | [3DIS: Real-Time Hybrid Relighting via 3D Importance Sampling from 3DGS Scenes](https://arxiv.org/abs/2612.34372) | — |
-| 2026-12-21 | [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](https://arxiv.org/abs/2612.33815) | AAAI 2027 |
-| 2026-12-21 | [The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian](https://arxiv.org/abs/2612.33904) | AAAI 2027 |
-| 2026-12-21 | [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://arxiv.org/abs/2612.35478) | ICLR 2027 |
-| 2026-12-21 | [MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI](https://arxiv.org/abs/2612.35022) | NeurIPS 2026 |
-| 2026-12-21 | [Latent Bridge Trajectory Distillation for 3D Super-Resolution](https://arxiv.org/abs/2612.34705) | ICLR 2027 |
-| 2026-12-21 | [GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers](https://arxiv.org/abs/2612.33895) | — |
+| 2026-12-22 | [3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis](https://arxiv.org/abs/2612.37198) | — |
+| 2026-12-22 | [OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting](https://arxiv.org/abs/2612.36625) | — |
+| 2026-12-22 | [Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization](https://arxiv.org/abs/2612.37525) | ICLR 2027 |
+| 2026-12-22 | [DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset](https://arxiv.org/abs/2612.37418) | ACM MM 2026 |
+| 2026-12-22 | [SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting](https://arxiv.org/abs/2612.37051) | — |
+| 2026-12-22 | [EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition](https://arxiv.org/abs/2612.36877) | — |
+| 2026-12-22 | [CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy](https://arxiv.org/abs/2612.37408) | ICLR 2027 |
+| 2026-12-22 | [Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.37177) | — |
+| 2026-12-22 | [VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction](https://arxiv.org/abs/2612.36944) | — |
+| 2026-12-22 | [SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction](https://arxiv.org/abs/2612.36188) | — |
+| 2026-12-22 | [Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map](https://arxiv.org/abs/2612.36778) | — |
+| 2026-12-22 | [Taming TRELLIS.2: Topology-Aware Online Post-Training for 3D Mesh Generation](https://arxiv.org/abs/2612.36843) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

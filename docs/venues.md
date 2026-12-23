@@ -40,13 +40,13 @@
 
 | 会议/期刊 | 近90天 arXiv 标注论文数 |
 | --- | ---: |
-| NeurIPS | 931 |
-| AAAI | 419 |
-| ICLR | 178 |
-| EMNLP | 138 |
-| ACM MM | 44 |
-| WWW | 41 |
-| KDD | 34 |
+| NeurIPS | 935 |
+| AAAI | 426 |
+| ICLR | 202 |
+| EMNLP | 139 |
+| ACM MM | 45 |
+| WWW | 42 |
+| KDD | 35 |
 | CIKM | 28 |
 | ICML | 27 |
 | TMLR | 24 |

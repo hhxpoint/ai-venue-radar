@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **592** |
-| 近 30 天 / 前 30 天 | 200 / 148 |
-| 环比 | **+35%** |
+| 近 90 天论文数 | **595** |
+| 近 30 天 / 前 30 天 | 203 / 148 |
+| 环比 | **+37%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:67 · 2026-10:222 · 2026-11:158 · 2026-12:145 |
+| 月度分布 | 2026-09:67 · 2026-10:222 · 2026-11:158 · 2026-12:148 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 21 | 42.0% |
-| AAAI | 7 | 14.0% |
-| EMNLP | 5 | 10.0% |
-| ICLR | 4 | 8.0% |
-| ICML | 4 | 8.0% |
-| ACM MM | 3 | 6.0% |
-| CVPR | 2 | 4.0% |
-| ACL | 2 | 4.0% |
+| NeurIPS | 21 | 41.2% |
+| AAAI | 7 | 13.7% |
+| ICLR | 5 | 9.8% |
+| EMNLP | 5 | 9.8% |
+| ICML | 4 | 7.8% |
+| ACM MM | 3 | 5.9% |
+| CVPR | 2 | 3.9% |
+| ACL | 2 | 3.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -93,6 +93,9 @@
 | --- | --- | --- |
 | 2026-12-22 | [CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks](https://arxiv.org/abs/2612.36128) | — |
 | 2026-12-22 | [Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models](https://arxiv.org/abs/2612.36131) | — |
+| 2026-12-22 | [BASH@GermEval Shared Task 2026: Transformer Ensembles for German Harmful Content Detection in Social Media](https://arxiv.org/abs/2612.36733) | — |
+| 2026-12-22 | [DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs](https://arxiv.org/abs/2612.36208) | ICLR 2027 |
+| 2026-12-22 | [One Model, Two Roles: Integrating Input Moderation into Conversational Language Models](https://arxiv.org/abs/2612.36593) | — |
 | 2026-12-22 | [Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated](https://arxiv.org/abs/2612.36092) | — |
 | 2026-12-21 | [BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327) | ICLR 2027 |
 | 2026-12-21 | [Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.34443) | — |
@@ -100,9 +103,6 @@
 | 2026-12-21 | [Guideline Induction from Disagreement for Hate Speech Classification](https://arxiv.org/abs/2612.34692) | — |
 | 2026-12-21 | [MARVEL: Safe and Resilient Multi-Agent Reinforcement Learning under Actuator-Side Attacks](https://arxiv.org/abs/2612.35837) | — |
 | 2026-12-21 | [Pick Two: Soundness, Depth, and Contraction in Learned Hamilton-Jacobi Safety Values](https://arxiv.org/abs/2612.35355) | — |
-| 2026-12-21 | [BEACON: A Scalable System for Investigating Generative AI Abuse](https://arxiv.org/abs/2612.34309) | — |
-| 2026-12-21 | [When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model](https://arxiv.org/abs/2612.35770) | — |
-| 2026-12-21 | [Trust, but Verify: Exact Safety Gains from Autonomous Agent Monitoring](https://arxiv.org/abs/2612.34106) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

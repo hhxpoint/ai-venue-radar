@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **396** |
-| 近 30 天 / 前 30 天 | 117 / 116 |
-| 环比 | **+1%** |
+| 近 90 天论文数 | **402** |
+| 近 30 天 / 前 30 天 | 123 / 116 |
+| 环比 | **+6%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-09:45 · 2026-10:146 · 2026-11:125 · 2026-12:80 |
+| 月度分布 | 2026-09:45 · 2026-10:146 · 2026-11:125 · 2026-12:86 |
 
 ## 为什么现在热
 
@@ -87,18 +87,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745) | — |
+| 2026-12-22 | [RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models](https://arxiv.org/abs/2612.36331) | — |
+| 2026-12-22 | [SPARK: From foundation-model representations to controllable feedback for creative ideation](https://arxiv.org/abs/2612.36348) | — |
+| 2026-12-22 | [Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains](https://arxiv.org/abs/2612.36266) | — |
+| 2026-12-22 | [Efficient Adaptation of EEG Foundation Models: Exact Subspace Bayes and Calibrated Fusion](https://arxiv.org/abs/2612.37154) | — |
+| 2026-12-22 | [What Do Linear Deception Probes Actually~Detect?](https://arxiv.org/abs/2612.36358) | — |
 | 2026-12-21 | [Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders](https://arxiv.org/abs/2612.34948) | — |
 | 2026-12-21 | [Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders](https://arxiv.org/abs/2612.35258) | — |
 | 2026-12-21 | [CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency](https://arxiv.org/abs/2612.34516) | — |
 | 2026-12-21 | [Detecting Hallucinations on the Fly with Ensembles of Linear Probes](https://arxiv.org/abs/2612.34542) | — |
 | 2026-12-21 | [Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task](https://arxiv.org/abs/2612.35319) | — |
 | 2026-12-21 | [Are Feature Discovery Algorithms Geometrically Biased?](https://arxiv.org/abs/2612.35140) | — |
-| 2026-12-21 | [Evolutionary Search for Epistatic Circuits in LLMs](https://arxiv.org/abs/2612.35760) | — |
-| 2026-12-20 | [Affine Concept Fields: A Unified Framework for Activation Steering](https://arxiv.org/abs/2612.33654) | — |
-| 2026-12-19 | [Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data](https://arxiv.org/abs/2612.32645) | — |
-| 2026-12-19 | [Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior](https://arxiv.org/abs/2612.31979) | — |
-| 2026-12-19 | [Beyond the Residual Stream: Concept Steering through Recurrent States](https://arxiv.org/abs/2612.32584) | — |
-| 2026-12-18 | [SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing](https://arxiv.org/abs/2612.31107) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

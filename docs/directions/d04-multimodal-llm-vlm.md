@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,614** |
-| 近 30 天 / 前 30 天 | 1,062 / 692 |
-| 环比 | **+54%** |
+| 近 90 天论文数 | **2,649** |
+| 近 30 天 / 前 30 天 | 1,097 / 692 |
+| 环比 | **+58%** |
 | 占全部论文 | 10.7% |
-| 月度分布 | 2026-09:260 · 2026-10:747 · 2026-11:848 · 2026-12:759 |
+| 月度分布 | 2026-09:260 · 2026-10:747 · 2026-11:848 · 2026-12:794 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 46.4% |
-| AAAI | 66 | 26.6% |
-| EMNLP | 21 | 8.5% |
-| ICLR | 16 | 6.5% |
+| NeurIPS | 115 | 45.8% |
+| AAAI | 67 | 26.7% |
+| EMNLP | 21 | 8.4% |
+| ICLR | 18 | 7.2% |
 | ACM MM | 12 | 4.8% |
 | ECCV | 9 | 3.6% |
 | KDD | 3 | 1.2% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [CourtCode: When and What - Thinking with a Spatiotemporal Code for VLM-Grounded Basketball Event Understanding](https://arxiv.org/abs/2612.37331) | — |
+| 2026-12-22 | [Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models](https://arxiv.org/abs/2612.37250) | — |
+| 2026-12-22 | [Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition](https://arxiv.org/abs/2612.37223) | — |
+| 2026-12-22 | [Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation](https://arxiv.org/abs/2612.36975) | — |
+| 2026-12-22 | [CoRE: Training-Free Failure Detection for Zero-Shot Vision-Language Models](https://arxiv.org/abs/2612.36964) | — |
+| 2026-12-22 | [Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs](https://arxiv.org/abs/2612.36849) | — |
+| 2026-12-22 | [When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs](https://arxiv.org/abs/2612.36839) | — |
+| 2026-12-22 | [Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets](https://arxiv.org/abs/2612.36639) | — |
+| 2026-12-22 | [FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://arxiv.org/abs/2612.36461) | — |
+| 2026-12-22 | [RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?](https://arxiv.org/abs/2612.36406) | — |
+| 2026-12-22 | [Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology](https://arxiv.org/abs/2612.36374) | — |
 | 2026-12-22 | [Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models](https://arxiv.org/abs/2612.36063) | — |
-| 2026-12-22 | [Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning](https://arxiv.org/abs/2612.36105) | — |
-| 2026-12-21 | [BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs](https://arxiv.org/abs/2612.33950) | AAAI 2027 |
-| 2026-12-21 | [Enhancing Circuit Diagram Understanding via Near Sight Correction Using VLMs](https://arxiv.org/abs/2612.34335) | — |
-| 2026-12-21 | [The Pixel Tax for Vision-Language Models](https://arxiv.org/abs/2612.35654) | — |
-| 2026-12-21 | [Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models](https://arxiv.org/abs/2612.35462) | — |
-| 2026-12-21 | [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](https://arxiv.org/abs/2612.35226) | — |
-| 2026-12-21 | [The Noise Blind Spot in Detecting Targeted Transfer Attacks on Vision-Language Models](https://arxiv.org/abs/2612.35116) | — |
-| 2026-12-21 | [SEAR-VLM: Semantic Embedding for Any Region Learned with Structured MLLM Annotations](https://arxiv.org/abs/2612.35003) | AAAI |
-| 2026-12-21 | [Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs](https://arxiv.org/abs/2612.34850) | NeurIPS 2026 |
-| 2026-12-21 | [Do World Models Help Vision Language Models Anticipate Driving Risks](https://arxiv.org/abs/2612.34715) | — |
-| 2026-12-21 | [Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs](https://arxiv.org/abs/2612.33987) | AAAI |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

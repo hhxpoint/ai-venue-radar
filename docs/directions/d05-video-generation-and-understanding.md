@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,015** |
-| 近 30 天 / 前 30 天 | 423 / 235 |
-| 环比 | **+80%** |
+| 近 90 天论文数 | **1,028** |
+| 近 30 天 / 前 30 天 | 436 / 235 |
+| 环比 | **+86%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:118 · 2026-10:287 · 2026-11:325 · 2026-12:285 |
+| 月度分布 | 2026-09:118 · 2026-10:287 · 2026-11:325 · 2026-12:298 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 45 | 52.3% |
-| AAAI | 17 | 19.8% |
-| WWW | 7 | 8.1% |
-| ACM MM | 7 | 8.1% |
-| ICLR | 4 | 4.7% |
+| NeurIPS | 45 | 51.1% |
+| AAAI | 17 | 19.3% |
+| WWW | 7 | 8.0% |
+| ACM MM | 7 | 8.0% |
+| ICLR | 6 | 6.8% |
 | IJCV | 2 | 2.3% |
 | ECCV | 2 | 2.3% |
-| SIGGRAPH | 1 | 1.2% |
+| SIGGRAPH | 1 | 1.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-21 | [The Pygmalion Problem in Video Generation Models](https://arxiv.org/abs/2612.35704) | — |
-| 2026-12-21 | [Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding](https://arxiv.org/abs/2612.34834) | — |
-| 2026-12-21 | [MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation](https://arxiv.org/abs/2612.35659) | — |
-| 2026-12-21 | [States Before Pixels: Large-scale Text-to-Video Generation in Representation Space](https://arxiv.org/abs/2612.35523) | — |
-| 2026-12-21 | [GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors](https://arxiv.org/abs/2612.35497) | — |
-| 2026-12-21 | [View4D: Synchronized Multi-View Video Generation in the Open World](https://arxiv.org/abs/2612.35197) | — |
-| 2026-12-21 | [PixWorld4D: Unified Video Generation and 4D Reconstruction through Gaussian Transport](https://arxiv.org/abs/2612.34562) | — |
-| 2026-12-21 | [Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion](https://arxiv.org/abs/2612.34419) | — |
-| 2026-12-21 | [DemoChain: Decoupled Motion-Chain for Multi-Action Video Generation](https://arxiv.org/abs/2612.34196) | — |
-| 2026-12-21 | [Motion Planning Before Pixel Synthesis in Image-to-Video Generation](https://arxiv.org/abs/2612.34189) | — |
-| 2026-12-21 | [DragAV: Motion-Controllable Joint Audio-Video Generation](https://arxiv.org/abs/2612.34078) | — |
-| 2026-12-21 | [MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation](https://arxiv.org/abs/2612.33958) | — |
+| 2026-12-22 | [POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation](https://arxiv.org/abs/2612.37429) | — |
+| 2026-12-22 | [VoxelMem: video generation with 4D voxel control and memory](https://arxiv.org/abs/2612.36479) | — |
+| 2026-12-22 | [vFedBench: An Auditable Manipulation-Resistant Leaderboard for Image-to-Video Models](https://arxiv.org/abs/2612.37224) | — |
+| 2026-12-22 | [VicoBenchmark: a routing benchmark for commercial video generation, built on large-scale real production tasks](https://arxiv.org/abs/2612.36772) | — |
+| 2026-12-22 | [Event-Guided Preference Optimization for Laboratory Video Generation](https://arxiv.org/abs/2612.36521) | — |
+| 2026-12-22 | [SAX: Advancing Video Diffusion Models for Sequential Action Execution](https://arxiv.org/abs/2612.36432) | — |
+| 2026-12-22 | [Code as Memory: Succinct World Modeling for Long-Horizon Video Generation](https://arxiv.org/abs/2612.36366) | — |
+| 2026-12-22 | [Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing](https://arxiv.org/abs/2612.37715) | — |
+| 2026-12-22 | [VAgentX: Unifying Video Agent Capabilities and Evaluation](https://arxiv.org/abs/2612.37373) | — |
+| 2026-12-22 | [Ego4Wrist: What the Wrist Sees from Egocentric Videos](https://arxiv.org/abs/2612.37306) | — |
+| 2026-12-22 | [WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur](https://arxiv.org/abs/2612.36837) | — |
+| 2026-12-22 | [Does One Prompt Represent a Physical Scenario? Physics Evaluation through Prompt Sets](https://arxiv.org/abs/2612.36424) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

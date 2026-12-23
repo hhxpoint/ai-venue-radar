@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,240** |
-| 近 30 天 / 前 30 天 | 391 / 325 |
-| 环比 | **+20%** |
-| 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:158 · 2026-10:461 · 2026-11:333 · 2026-12:288 |
+| 近 90 天论文数 | **1,248** |
+| 近 30 天 / 前 30 天 | 399 / 325 |
+| 环比 | **+23%** |
+| 占全部论文 | 5.0% |
+| 月度分布 | 2026-09:158 · 2026-10:461 · 2026-11:333 · 2026-12:296 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 58 | 51.8% |
-| ICLR | 18 | 16.1% |
-| EMNLP | 16 | 14.3% |
-| AAAI | 12 | 10.7% |
+| NeurIPS | 59 | 52.2% |
+| ICLR | 18 | 15.9% |
+| EMNLP | 16 | 14.2% |
+| AAAI | 12 | 10.6% |
 | ACL | 2 | 1.8% |
 | ICML | 2 | 1.8% |
 | IJCAI | 1 | 0.9% |
@@ -92,17 +92,17 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-22 | [Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1](https://arxiv.org/abs/2612.36112) | — |
+| 2026-12-22 | [CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards](https://arxiv.org/abs/2612.36549) | — |
 | 2026-12-22 | [MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations](https://arxiv.org/abs/2612.36143) | — |
+| 2026-12-22 | [InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation](https://arxiv.org/abs/2612.36803) | — |
+| 2026-12-22 | [Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning](https://arxiv.org/abs/2612.36734) | — |
+| 2026-12-22 | [Ambiguity Is Not Difficulty: Benchmarking Ambiguous Natural-Language-to-LTL Translation](https://arxiv.org/abs/2612.36541) | — |
+| 2026-12-22 | [RLPgR: Reinforcement Learning from Dependency-Aware Progress Rewards](https://arxiv.org/abs/2612.36261) | — |
+| 2026-12-22 | [LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking](https://arxiv.org/abs/2612.37273) | — |
 | 2026-12-21 | [Chain-of-Thought Controllability Evaluations are Underelicited](https://arxiv.org/abs/2612.35873) | — |
 | 2026-12-21 | [Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks](https://arxiv.org/abs/2612.35406) | — |
 | 2026-12-21 | [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](https://arxiv.org/abs/2612.35187) | — |
 | 2026-12-21 | [BalPRM: Balanced Multi-Domain Adaptation of Process Reward Models](https://arxiv.org/abs/2612.34913) | — |
-| 2026-12-21 | [Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution](https://arxiv.org/abs/2612.35640) | — |
-| 2026-12-21 | [Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges](https://arxiv.org/abs/2612.33793) | AAAI 2027 |
-| 2026-12-21 | [Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency](https://arxiv.org/abs/2612.35831) | — |
-| 2026-12-21 | [PAP-ACE: Intra-Round Early Stopping for Token-Efficient Reasoning in Search Agents](https://arxiv.org/abs/2612.35059) | — |
-| 2026-12-21 | [One Model, Many Minds: Strategy-Diversified Reasoning Is a Cross-Model Ensemble in Disguise](https://arxiv.org/abs/2612.35785) | — |
-| 2026-12-21 | [From Evidence Conflict to Self-Correction in Multimodal Diagnostic Agents](https://arxiv.org/abs/2612.34191) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

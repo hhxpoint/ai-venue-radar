@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **238** |
-| 近 30 天 / 前 30 天 | 86 / 73 |
-| 环比 | **+18%** |
+| 近 90 天论文数 | **239** |
+| 近 30 天 / 前 30 天 | 87 / 73 |
+| 环比 | **+19%** |
 | 占全部论文 | 1.0% |
-| 月度分布 | 2026-09:18 · 2026-10:81 · 2026-11:78 · 2026-12:61 |
+| 月度分布 | 2026-09:18 · 2026-10:81 · 2026-11:78 · 2026-12:62 |
 
 ## 为什么现在热
 
@@ -88,6 +88,7 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [FinLean: Towards Autonomous Discovery and Formal Verification of Financial Theories](https://arxiv.org/abs/2612.36966) | — |
 | 2026-12-21 | [Formal Theorem Proving with Lean World Models](https://arxiv.org/abs/2612.34760) | ICLR 2027 |
 | 2026-12-21 | [Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus](https://arxiv.org/abs/2612.35870) | — |
 | 2026-12-19 | [Theorem Reuse and the Language of a Formalization](https://arxiv.org/abs/2612.32601) | — |
@@ -99,7 +100,6 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 2026-12-18 | [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) | — |
 | 2026-12-17 | [Cut Generation with Large Language Models and Formal Verification](https://arxiv.org/abs/2612.29783) | — |
 | 2026-12-17 | [Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice](https://arxiv.org/abs/2612.28835) | — |
-| 2026-12-17 | [Refuto: Testing Formalized Mathematics by Interpretation](https://arxiv.org/abs/2612.29792) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

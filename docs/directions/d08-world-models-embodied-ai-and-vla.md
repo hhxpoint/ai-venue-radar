@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,166** |
-| 近 30 天 / 前 30 天 | 1,282 / 772 |
-| 环比 | **+66%** |
-| 占全部论文 | 12.9% |
-| 月度分布 | 2026-09:344 · 2026-10:955 · 2026-11:967 · 2026-12:900 |
+| 近 90 天论文数 | **3,209** |
+| 近 30 天 / 前 30 天 | 1,325 / 772 |
+| 环比 | **+72%** |
+| 占全部论文 | 13.0% |
+| 月度分布 | 2026-09:344 · 2026-10:955 · 2026-11:967 · 2026-12:943 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 69 | 48.6% |
-| AAAI | 37 | 26.1% |
-| ICLR | 18 | 12.7% |
+| NeurIPS | 70 | 48.6% |
+| AAAI | 37 | 25.7% |
+| ICLR | 19 | 13.2% |
 | WWW | 8 | 5.6% |
 | ECCV | 3 | 2.1% |
 | SIGGRAPH | 2 | 1.4% |
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](https://arxiv.org/abs/2612.36783) | — |
+| 2026-12-22 | [PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations](https://arxiv.org/abs/2612.36440) | — |
+| 2026-12-22 | [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227) | — |
+| 2026-12-22 | [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](https://arxiv.org/abs/2612.37085) | — |
+| 2026-12-22 | [Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models](https://arxiv.org/abs/2612.36454) | — |
+| 2026-12-22 | [PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models](https://arxiv.org/abs/2612.36206) | — |
 | 2026-12-22 | [Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting](https://arxiv.org/abs/2612.36153) | — |
-| 2026-12-22 | [Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances](https://arxiv.org/abs/2612.36147) | — |
-| 2026-12-22 | [Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision](https://arxiv.org/abs/2612.36065) | — |
-| 2026-12-21 | [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592) | — |
-| 2026-12-21 | [VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference](https://arxiv.org/abs/2612.34230) | — |
-| 2026-12-21 | [Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial](https://arxiv.org/abs/2612.35884) | — |
-| 2026-12-21 | [Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model](https://arxiv.org/abs/2612.34746) | — |
-| 2026-12-21 | [AfterImage: Object-Grounded Attention for Vision-Language-Action Policies](https://arxiv.org/abs/2612.34384) | ICLR 2027 |
-| 2026-12-21 | [DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision](https://arxiv.org/abs/2612.35193) | — |
-| 2026-12-21 | [CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2612.34071) | — |
-| 2026-12-21 | [Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL](https://arxiv.org/abs/2612.33811) | — |
-| 2026-12-21 | [When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models](https://arxiv.org/abs/2612.35168) | — |
+| 2026-12-22 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](https://arxiv.org/abs/2612.37754) | — |
+| 2026-12-22 | [Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models](https://arxiv.org/abs/2612.37707) | — |
+| 2026-12-22 | [VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697) | — |
+| 2026-12-22 | [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](https://arxiv.org/abs/2612.37544) | — |
+| 2026-12-22 | [When World Models Stall: Execution-Conditioned Planning in Latent Space](https://arxiv.org/abs/2612.37206) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

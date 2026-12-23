@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **582** |
-| 近 30 天 / 前 30 天 | 182 / 173 |
-| 环比 | **+5%** |
+| 近 90 天论文数 | **587** |
+| 近 30 天 / 前 30 天 | 187 / 173 |
+| 环比 | **+8%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:74 · 2026-10:206 · 2026-11:167 · 2026-12:135 |
+| 月度分布 | 2026-09:74 · 2026-10:206 · 2026-11:167 · 2026-12:140 |
 
 ## 为什么现在热
 
@@ -90,18 +90,18 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [Spatio-Temporal GraphSAGE Framework for Generalizable Power Grid Representations](https://arxiv.org/abs/2612.36724) | — |
+| 2026-12-22 | [Graph Neural Networks for Capturing System Structure in Surrogate Simulation Models](https://arxiv.org/abs/2612.36302) | — |
+| 2026-12-22 | [ORGANIC-BO: Learning a Non-Additive Coupling-Graph Representation of the Search Space for Chemical Reaction Planning](https://arxiv.org/abs/2612.37281) | — |
 | 2026-12-22 | [Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map](https://arxiv.org/abs/2612.36061) | — |
+| 2026-12-22 | [Scaling Graph Neural Bandits to Million-Molecule Virtual Screening](https://arxiv.org/abs/2612.37496) | — |
+| 2026-12-22 | [Duality-Based Neural Warm Starts for TV-Minimization](https://arxiv.org/abs/2612.37449) | — |
 | 2026-12-21 | [Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers](https://arxiv.org/abs/2612.35924) | — |
 | 2026-12-21 | [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730) | KDD 2027 |
 | 2026-12-21 | [Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning](https://arxiv.org/abs/2612.35751) | — |
-| 2026-12-21 | [Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO2 Across European Monitoring Stations](https://arxiv.org/abs/2612.34496) | — |
+| 2026-12-21 | [CGP: Physics Inspired Spatiotemporal Graph Forecasting of Monthly $NO_2$ across European Monitoring Stations](https://arxiv.org/abs/2612.34496) | — |
 | 2026-12-21 | [On the Robustness of Geometric Graph Neural Networks to Manifold Perturbations](https://arxiv.org/abs/2612.35909) | — |
 | 2026-12-21 | [BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models](https://arxiv.org/abs/2612.35823) | — |
-| 2026-12-21 | [Learning to Warm-Start the Network Pricing Problem](https://arxiv.org/abs/2612.35705) | — |
-| 2026-12-21 | [Barycentric Prototype Learning for Multilingual EEG Speech Decoding](https://arxiv.org/abs/2612.33839) | — |
-| 2026-12-20 | [Links Are Tokens as Nodes Are: Incidence-Graph Transformers with Editable Walk Encodings for Link Prediction](https://arxiv.org/abs/2612.32783) | ICLR 2027 |
-| 2026-12-20 | [VIOLIN: Variational Perturbation Exploration with Latent Diffusion for Graph Out-of-Distribution Detection](https://arxiv.org/abs/2612.32815) | — |
-| 2026-12-20 | [Deep Graph Coarsening: Learning to Contract Edges](https://arxiv.org/abs/2612.33658) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

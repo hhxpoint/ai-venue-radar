@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **738** |
-| 近 30 天 / 前 30 天 | 227 / 212 |
-| 环比 | **+7%** |
+| 近 90 天论文数 | **745** |
+| 近 30 天 / 前 30 天 | 234 / 212 |
+| 环比 | **+10%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:87 · 2026-10:270 · 2026-11:213 · 2026-12:168 |
+| 月度分布 | 2026-09:87 · 2026-10:270 · 2026-11:213 · 2026-12:175 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 38 | 52.1% |
-| AAAI | 19 | 26.0% |
-| ICLR | 5 | 6.8% |
-| ICML | 4 | 5.5% |
+| NeurIPS | 38 | 51.4% |
+| AAAI | 19 | 25.7% |
+| ICLR | 6 | 8.1% |
+| ICML | 4 | 5.4% |
 | KDD | 2 | 2.7% |
 | WWW | 1 | 1.4% |
 | CIKM | 1 | 1.4% |
@@ -90,18 +90,18 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502) | — |
+| 2026-12-22 | [Mode-Avoiding Unlearning via Negative-Order Rényi Divergence](https://arxiv.org/abs/2612.37178) | ICLR 2027 |
+| 2026-12-22 | [Erase Where It Matters: Spatially Targeted Concept Unlearning](https://arxiv.org/abs/2612.36844) | — |
+| 2026-12-22 | [A Geometric Theory of Class Subsetting in Neural Collapse with Applications to Machine Unlearning](https://arxiv.org/abs/2612.36393) | — |
+| 2026-12-22 | [Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?](https://arxiv.org/abs/2612.37342) | — |
+| 2026-12-22 | [Defending Against Partial-Label Backdoor Attacks via Feature Regularization and Label Confusion](https://arxiv.org/abs/2612.37313) | — |
+| 2026-12-22 | [How Cut Layers and Protocols Shape the Generalization of Split Learning](https://arxiv.org/abs/2612.36372) | — |
 | 2026-12-21 | [Understanding Differential Privacy Guarantees in Split Vertical Federated Learning](https://arxiv.org/abs/2612.34091) | — |
 | 2026-12-21 | [Machine Unlearning via Decomposable LoRA Adaptation for Brain MRI Segmentation](https://arxiv.org/abs/2612.36013) | — |
 | 2026-12-21 | [The Shape of Forgetting: Modeling Retrained Outputs for Machine Unlearning](https://arxiv.org/abs/2612.34452) | ICLR 2027 |
 | 2026-12-21 | [Federated Multi-Relational Data Synthesis with Differential Privacy](https://arxiv.org/abs/2612.35274) | — |
 | 2026-12-21 | [Interpretable Client Contribution Evaluation in Federated Learning via Partial Information Decomposition](https://arxiv.org/abs/2612.34685) | ICLR 2027 |
-| 2026-12-21 | [Best-of-Both-Worlds Bandits under Global Differential Privacy](https://arxiv.org/abs/2612.34531) | ICLR 2027 |
-| 2026-12-21 | [FedDAP+: Reliability-Aware Domain-Specific Prototype Learning for Federated Learning](https://arxiv.org/abs/2612.34186) | — |
-| 2026-12-21 | [ADAPT: Change-Point-Aware Client Selection for Byzantine Federated Learning under Non-Stationary Adversaries](https://arxiv.org/abs/2612.34076) | — |
-| 2026-12-21 | [BullsEye: Webcam Eye-Tracking in the Browser with a Hybrid Geometric-Neural Design](https://arxiv.org/abs/2612.35215) | — |
-| 2026-12-21 | [Modern Optimizers as Noise-Shaping Mechanisms: A Stochastic Differential Equation Perspective](https://arxiv.org/abs/2612.35045) | — |
-| 2026-12-21 | [Auditing Causal Teleconnections: An Identification-First Framework for Regional SST and Extreme Precipitation in ERA5](https://arxiv.org/abs/2612.33790) | — |
-| 2026-12-20 | [Proactive Machine Unlearning](https://arxiv.org/abs/2612.33032) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

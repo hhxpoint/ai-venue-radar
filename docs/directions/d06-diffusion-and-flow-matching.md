@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,913** |
-| 近 30 天 / 前 30 天 | 661 / 501 |
-| 环比 | **+32%** |
+| 近 90 天论文数 | **1,936** |
+| 近 30 天 / 前 30 天 | 684 / 501 |
+| 环比 | **+36%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:214 · 2026-10:661 · 2026-11:574 · 2026-12:464 |
+| 月度分布 | 2026-09:214 · 2026-10:661 · 2026-11:574 · 2026-12:487 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 59.3% |
-| AAAI | 27 | 13.9% |
-| ICLR | 19 | 9.8% |
-| TMLR | 7 | 3.6% |
-| ACM MM | 6 | 3.1% |
-| ECCV | 6 | 3.1% |
-| SIGGRAPH | 5 | 2.6% |
-| WWW | 4 | 2.1% |
+| NeurIPS | 116 | 58.3% |
+| AAAI | 28 | 14.1% |
+| ICLR | 22 | 11.1% |
+| TMLR | 7 | 3.5% |
+| ACM MM | 6 | 3.0% |
+| ECCV | 6 | 3.0% |
+| SIGGRAPH | 5 | 2.5% |
+| WWW | 4 | 2.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [Elastic Rank Allocation for Fine-Grained Quality-Latency Control in Diffusion Transformers](https://arxiv.org/abs/2612.36351) | — |
+| 2026-12-22 | [Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation](https://arxiv.org/abs/2612.37739) | — |
+| 2026-12-22 | [FLEX: Online Polygon Exploration on Grids via Flow Matching](https://arxiv.org/abs/2612.36295) | AAAI 2027 |
+| 2026-12-22 | [Sequential Data Assimilation using Rolling Diffusion Models with Editable History](https://arxiv.org/abs/2612.37501) | ICLR 2027 |
+| 2026-12-22 | [Non-parametric diffusion models for proteins](https://arxiv.org/abs/2612.37480) | — |
+| 2026-12-22 | [Does deterministic inversion of diffusion models reproduce human brightness illusions?](https://arxiv.org/abs/2612.36202) | — |
+| 2026-12-22 | [VOVR: Effective Vision-Only Video Restoration](https://arxiv.org/abs/2612.37737) | — |
+| 2026-12-22 | [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](https://arxiv.org/abs/2612.37735) | — |
 | 2026-12-22 | [Image Keys and Values are Asymmetric in MLLM Text-to-Image Attention](https://arxiv.org/abs/2612.36056) | — |
-| 2026-12-22 | [Graph Diffusion Generates Biological Pathways Supported by Independent Transcriptomic Evidence](https://arxiv.org/abs/2612.36060) | — |
-| 2026-12-21 | [Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.34704) | AAAI 2027 |
-| 2026-12-21 | [From Adaptive Filtering to Diffusion Models on Natural Image Manifolds: A Primer](https://arxiv.org/abs/2612.35771) | — |
-| 2026-12-21 | [Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching](https://arxiv.org/abs/2612.35874) | — |
-| 2026-12-21 | [Arrow Flow Matching for Reaction Mechanisms](https://arxiv.org/abs/2612.35855) | — |
-| 2026-12-21 | [FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching](https://arxiv.org/abs/2612.35292) | — |
-| 2026-12-21 | [Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving](https://arxiv.org/abs/2612.34088) | — |
-| 2026-12-21 | [ScorePlace: Physical-Feedback Score-Based Diffusion for Timing-Aware Chip Placement](https://arxiv.org/abs/2612.35839) | — |
-| 2026-12-21 | [Repulsive Guidance for Memorization Mitigation in Text-to-Music Diffusion Models](https://arxiv.org/abs/2612.34278) | — |
-| 2026-12-21 | [Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis](https://arxiv.org/abs/2612.35009) | — |
-| 2026-12-21 | [High-quality deep learning-based image synthesis for bronchoscopy](https://arxiv.org/abs/2612.34625) | — |
+| 2026-12-22 | [UniColorEdit: Unified Image Color Editing with Task-Routed Experts and Color-Aware Policy Optimization](https://arxiv.org/abs/2612.36704) | — |
+| 2026-12-22 | [Fisherprint: Exploring the Structure behind Controllable Image Generation](https://arxiv.org/abs/2612.36179) | — |
+| 2026-12-22 | [DriftRect: Selective Trajectory Rectification for Faithful Flow-Based Image Editing](https://arxiv.org/abs/2612.37181) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

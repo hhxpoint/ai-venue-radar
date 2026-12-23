@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **872** |
-| 近 30 天 / 前 30 天 | 277 / 248 |
-| 环比 | **+12%** |
+| 近 90 天论文数 | **888** |
+| 近 30 天 / 前 30 天 | 293 / 248 |
+| 环比 | **+18%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:99 · 2026-10:329 · 2026-11:242 · 2026-12:202 |
+| 月度分布 | 2026-09:99 · 2026-10:329 · 2026-11:242 · 2026-12:218 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 25 | 34.7% |
-| AAAI | 17 | 23.6% |
-| EMNLP | 16 | 22.2% |
-| ICLR | 4 | 5.6% |
-| SIGIR | 3 | 4.2% |
-| KDD | 2 | 2.8% |
-| TMLR | 2 | 2.8% |
-| WWW | 1 | 1.4% |
+| NeurIPS | 25 | 34.2% |
+| AAAI | 17 | 23.3% |
+| EMNLP | 16 | 21.9% |
+| ICLR | 4 | 5.5% |
+| SIGIR | 3 | 4.1% |
+| WWW | 2 | 2.7% |
+| KDD | 2 | 2.7% |
+| TMLR | 2 | 2.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -93,18 +93,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-21 | [HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing](https://arxiv.org/abs/2612.34002) | AAAI 2027 |
-| 2026-12-21 | [Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks](https://arxiv.org/abs/2612.35738) | — |
-| 2026-12-21 | [Do RAG pipelines benefit from query-biased snippets?](https://arxiv.org/abs/2612.33889) | — |
-| 2026-12-21 | [The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation](https://arxiv.org/abs/2612.35915) | — |
-| 2026-12-21 | [RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling](https://arxiv.org/abs/2612.35420) | — |
-| 2026-12-21 | [SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs](https://arxiv.org/abs/2612.35317) | — |
-| 2026-12-21 | [When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.34833) | — |
-| 2026-12-21 | [A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark](https://arxiv.org/abs/2612.34231) | — |
-| 2026-12-21 | [ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation](https://arxiv.org/abs/2612.33760) | — |
-| 2026-12-21 | [Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps](https://arxiv.org/abs/2612.34777) | — |
-| 2026-12-21 | [LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference](https://arxiv.org/abs/2612.34279) | — |
-| 2026-12-21 | [Online Retriever Selection from Large Pools under Partial Feedback](https://arxiv.org/abs/2612.35104) | — |
+| 2026-12-22 | [HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval](https://arxiv.org/abs/2612.36907) | — |
+| 2026-12-22 | [Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism](https://arxiv.org/abs/2612.37218) | — |
+| 2026-12-22 | [GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings](https://arxiv.org/abs/2612.36676) | — |
+| 2026-12-22 | [RAPM: Retrieval-Augmented Pragmatic Mapper for Speech-to-Speech Translation](https://arxiv.org/abs/2612.36535) | — |
+| 2026-12-22 | [Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers](https://arxiv.org/abs/2612.37426) | — |
+| 2026-12-22 | [Info-Store: Multimodal Information Stores for Long Context Compression](https://arxiv.org/abs/2612.37363) | — |
+| 2026-12-22 | [Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](https://arxiv.org/abs/2612.36815) | — |
+| 2026-12-22 | [Experience-Guided Behavior Adaptation for Large Language Models](https://arxiv.org/abs/2612.37377) | — |
+| 2026-12-22 | [Recursive Label-Driven Retrieval for Multi-Hop Question Answering](https://arxiv.org/abs/2612.37322) | — |
+| 2026-12-22 | [Break the Chain, Gain a Margin: A Theory of Multi-Step Reasoning in LLMs](https://arxiv.org/abs/2612.36729) | — |
+| 2026-12-22 | [Title Anchors Help, Tested Co-occurrence Edges Do Not: A Component Analysis of LLM-Free Entity Graphs on Wikipedia Multi-Hop Benchmarks](https://arxiv.org/abs/2612.36692) | — |
+| 2026-12-22 | [CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction](https://arxiv.org/abs/2612.36662) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

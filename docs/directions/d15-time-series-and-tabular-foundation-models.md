@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **693** |
-| 近 30 天 / 前 30 天 | 226 / 184 |
-| 环比 | **+23%** |
+| 近 90 天论文数 | **697** |
+| 近 30 天 / 前 30 天 | 230 / 184 |
+| 环比 | **+25%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:81 · 2026-10:248 · 2026-11:202 · 2026-12:162 |
+| 月度分布 | 2026-09:81 · 2026-10:248 · 2026-11:202 · 2026-12:166 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 29 | 42.6% |
-| AAAI | 20 | 29.4% |
-| ICLR | 6 | 8.8% |
-| KDD | 5 | 7.4% |
+| NeurIPS | 29 | 42.0% |
+| AAAI | 20 | 29.0% |
+| ICLR | 7 | 10.1% |
+| KDD | 5 | 7.2% |
 | ICML | 2 | 2.9% |
 | EMNLP | 2 | 2.9% |
-| CIKM | 1 | 1.5% |
-| ACM MM | 1 | 1.5% |
+| CIKM | 1 | 1.4% |
+| ACM MM | 1 | 1.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,6 +91,10 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-22 | [Conformal Prediction for Multivariate Time Series over Graphs](https://arxiv.org/abs/2612.36762) | — |
+| 2026-12-22 | [FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection](https://arxiv.org/abs/2612.36502) | — |
+| 2026-12-22 | [KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination](https://arxiv.org/abs/2612.36355) | ICLR 2027 |
+| 2026-12-22 | [Correspondence, Not Similarity: What Transfers in Relational Distillation](https://arxiv.org/abs/2612.36258) | — |
 | 2026-12-21 | [Retrieving Historical Forecast Errors for Time Series Anomaly Detection](https://arxiv.org/abs/2612.34302) | — |
 | 2026-12-21 | [Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification](https://arxiv.org/abs/2612.34534) | — |
 | 2026-12-21 | [Adaptive Correction Learning for Time Series Forecasting with Future Exogenous Variables](https://arxiv.org/abs/2612.34208) | — |
@@ -99,10 +103,6 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 | 2026-12-21 | [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](https://arxiv.org/abs/2612.35368) | — |
 | 2026-12-21 | [CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification](https://arxiv.org/abs/2612.34981) | — |
 | 2026-12-21 | [Deconstructing Time-Series Foundation Model: From Architecture to Attribution](https://arxiv.org/abs/2612.35789) | — |
-| 2026-12-21 | [From Which to When: Multiple Instance Learning for Temporal Localization in Time Series](https://arxiv.org/abs/2612.34242) | ICLR 2027 |
-| 2026-12-21 | [LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.35470) | — |
-| 2026-12-21 | [Multiscale Surface Equilibrium Responses for Unified 3D Anomaly Detection](https://arxiv.org/abs/2612.34086) | ICLR 2027 |
-| 2026-12-21 | [AR-PFlowAD: Anchor-Guided Residual Modeling via Parallel Flows for 3D Anomaly Detection](https://arxiv.org/abs/2612.33952) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
