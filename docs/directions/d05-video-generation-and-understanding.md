@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,028** |
-| 近 30 天 / 前 30 天 | 436 / 235 |
-| 环比 | **+86%** |
+| 近 90 天论文数 | **1,024** |
+| 近 30 天 / 前 30 天 | 425 / 247 |
+| 环比 | **+72%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:118 · 2026-10:287 · 2026-11:325 · 2026-12:298 |
+| 月度分布 | 2026-09:111 · 2026-10:287 · 2026-11:325 · 2026-12:301 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 45 | 51.1% |
-| AAAI | 17 | 19.3% |
+| NeurIPS | 45 | 51.7% |
+| AAAI | 17 | 19.5% |
 | WWW | 7 | 8.0% |
 | ACM MM | 7 | 8.0% |
-| ICLR | 6 | 6.8% |
+| ICLR | 5 | 5.7% |
 | IJCV | 2 | 2.3% |
 | ECCV | 2 | 2.3% |
 | SIGGRAPH | 1 | 1.1% |
@@ -91,6 +91,9 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [Anchor Frame Bridging for Coherent First-Last Frame Video Generation](https://arxiv.org/abs/2612.38254) | — |
+| 2026-12-23 | [BEYOND: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition](https://arxiv.org/abs/2612.38095) | — |
+| 2026-12-22 | [EverMem: Online Updating and Evolving World States for Long Video Generation](https://arxiv.org/abs/2612.37775) | — |
 | 2026-12-22 | [POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation](https://arxiv.org/abs/2612.37429) | — |
 | 2026-12-22 | [VoxelMem: video generation with 4D voxel control and memory](https://arxiv.org/abs/2612.36479) | — |
 | 2026-12-22 | [vFedBench: An Auditable Manipulation-Resistant Leaderboard for Image-to-Video Models](https://arxiv.org/abs/2612.37224) | — |
@@ -100,9 +103,6 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 | 2026-12-22 | [Code as Memory: Succinct World Modeling for Long-Horizon Video Generation](https://arxiv.org/abs/2612.36366) | — |
 | 2026-12-22 | [Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing](https://arxiv.org/abs/2612.37715) | — |
 | 2026-12-22 | [VAgentX: Unifying Video Agent Capabilities and Evaluation](https://arxiv.org/abs/2612.37373) | — |
-| 2026-12-22 | [Ego4Wrist: What the Wrist Sees from Egocentric Videos](https://arxiv.org/abs/2612.37306) | — |
-| 2026-12-22 | [WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur](https://arxiv.org/abs/2612.36837) | — |
-| 2026-12-22 | [Does One Prompt Represent a Physical Scenario? Physics Evaluation through Prompt Sets](https://arxiv.org/abs/2612.36424) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

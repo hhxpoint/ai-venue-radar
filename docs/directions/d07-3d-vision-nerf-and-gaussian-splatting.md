@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,054** |
-| 近 30 天 / 前 30 天 | 465 / 260 |
-| 环比 | **+79%** |
-| 占全部论文 | 4.3% |
-| 月度分布 | 2026-09:94 · 2026-10:302 · 2026-11:315 · 2026-12:343 |
+| 近 90 天论文数 | **1,043** |
+| 近 30 天 / 前 30 天 | 452 / 272 |
+| 环比 | **+66%** |
+| 占全部论文 | 4.2% |
+| 月度分布 | 2026-09:80 · 2026-10:302 · 2026-11:315 · 2026-12:346 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 53 | 47.3% |
-| AAAI | 24 | 21.4% |
-| ICLR | 13 | 11.6% |
-| SIGGRAPH | 10 | 8.9% |
+| NeurIPS | 53 | 48.2% |
+| AAAI | 24 | 21.8% |
+| ICLR | 13 | 11.8% |
+| SIGGRAPH | 9 | 8.2% |
 | ACM MM | 3 | 2.7% |
 | WWW | 3 | 2.7% |
 | CVPR | 2 | 1.8% |
-| ECCV | 2 | 1.8% |
+| IJCAI | 1 | 0.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction](https://arxiv.org/abs/2612.38240) | — |
+| 2026-12-23 | [4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors](https://arxiv.org/abs/2612.38305) | — |
+| 2026-12-23 | [Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting](https://arxiv.org/abs/2612.38309) | — |
 | 2026-12-22 | [3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis](https://arxiv.org/abs/2612.37198) | — |
 | 2026-12-22 | [OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting](https://arxiv.org/abs/2612.36625) | — |
+| 2026-12-22 | [Painter's GS: Progressive Residual Learning for Gaussian Splatting](https://arxiv.org/abs/2612.37777) | — |
 | 2026-12-22 | [Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization](https://arxiv.org/abs/2612.37525) | ICLR 2027 |
 | 2026-12-22 | [DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset](https://arxiv.org/abs/2612.37418) | ACM MM 2026 |
 | 2026-12-22 | [SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting](https://arxiv.org/abs/2612.37051) | — |
 | 2026-12-22 | [EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition](https://arxiv.org/abs/2612.36877) | — |
 | 2026-12-22 | [CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy](https://arxiv.org/abs/2612.37408) | ICLR 2027 |
 | 2026-12-22 | [Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.37177) | — |
-| 2026-12-22 | [VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction](https://arxiv.org/abs/2612.36944) | — |
-| 2026-12-22 | [SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction](https://arxiv.org/abs/2612.36188) | — |
-| 2026-12-22 | [Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map](https://arxiv.org/abs/2612.36778) | — |
-| 2026-12-22 | [Taming TRELLIS.2: Topology-Aware Online Post-Training for 3D Mesh Generation](https://arxiv.org/abs/2612.36843) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

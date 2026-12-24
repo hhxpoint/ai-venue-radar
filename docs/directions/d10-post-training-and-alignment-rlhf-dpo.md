@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,730** |
-| 近 30 天 / 前 30 天 | 572 / 451 |
-| 环比 | **+27%** |
+| 近 90 天论文数 | **1,721** |
+| 近 30 天 / 前 30 天 | 559 / 461 |
+| 环比 | **+21%** |
 | 占全部论文 | 7.0% |
-| 月度分布 | 2026-09:199 · 2026-10:619 · 2026-11:486 · 2026-12:426 |
+| 月度分布 | 2026-09:183 · 2026-10:619 · 2026-11:486 · 2026-12:433 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 103 | 52.3% |
-| AAAI | 44 | 22.3% |
-| EMNLP | 17 | 8.6% |
-| ICLR | 15 | 7.6% |
-| WWW | 4 | 2.0% |
-| ACM MM | 4 | 2.0% |
+| NeurIPS | 102 | 52.3% |
+| AAAI | 43 | 22.1% |
+| EMNLP | 17 | 8.7% |
+| ICLR | 15 | 7.7% |
+| WWW | 4 | 2.1% |
+| ACM MM | 4 | 2.1% |
 | SIGGRAPH | 3 | 1.5% |
 | CVPR | 3 | 1.5% |
 
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [The Limits of PCA for Interpreting Binary Human Preferences](https://arxiv.org/abs/2612.38089) | — |
+| 2026-12-23 | [Self-Distillation for Multi-Objective Alignment](https://arxiv.org/abs/2612.38087) | — |
+| 2026-12-23 | [Geometric Regularization with Optimal Transport for Zero-Shot Cross-Lingual Question Answering](https://arxiv.org/abs/2612.38136) | — |
 | 2026-12-22 | [The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse](https://arxiv.org/abs/2612.36379) | — |
+| 2026-12-22 | [HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset](https://arxiv.org/abs/2612.37883) | — |
 | 2026-12-22 | [Nonmonotone Scaling of Best-of-N under Reward Misalignment](https://arxiv.org/abs/2612.37479) | — |
 | 2026-12-22 | [ProMoA-VPO: Progressive Multi-Objective Alignment for Video Prompt Optimization](https://arxiv.org/abs/2612.37096) | — |
 | 2026-12-22 | [Evidence Grounding Without the Global Caution Shortcut](https://arxiv.org/abs/2612.37616) | — |
 | 2026-12-22 | [Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design](https://arxiv.org/abs/2612.37335) | — |
+| 2026-12-22 | [Source Alignment or Signal Strength? The Value of Side Information in Direction Estimation](https://arxiv.org/abs/2612.37971) | — |
 | 2026-12-22 | [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](https://arxiv.org/abs/2612.37670) | ICLR 2027 |
 | 2026-12-22 | [Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment](https://arxiv.org/abs/2612.37493) | — |
-| 2026-12-22 | [End-to-End Polynomial-Time Deep Neural Network Construction via Cascaded Layer-Wise Extremum Alignment](https://arxiv.org/abs/2612.36560) | — |
-| 2026-12-22 | [SLOVA: Multi-Task Policy Learning via Visual-Action Alignment for Separating Look-Alike Observations Whose Actions Differ](https://arxiv.org/abs/2612.36421) | — |
-| 2026-12-22 | [Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels](https://arxiv.org/abs/2612.36354) | — |
-| 2026-12-22 | [Social Deduction Games for LLM Social Skills Improvement](https://arxiv.org/abs/2612.36107) | AAAI 2027 |
-| 2026-12-22 | [LAMP: Language-Modulated Geometric Preservation for Multi-Modal Object Re-Identification](https://arxiv.org/abs/2612.37443) | NeurIPS 2026 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

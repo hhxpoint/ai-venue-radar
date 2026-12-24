@@ -9,10 +9,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 近 90 天论文数 | **697** |
-| 近 30 天 / 前 30 天 | 230 / 184 |
-| 环比 | **+25%** |
+| 近 30 天 / 前 30 天 | 222 / 190 |
+| 环比 | **+17%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:81 · 2026-10:248 · 2026-11:202 · 2026-12:166 |
+| 月度分布 | 2026-09:79 · 2026-10:248 · 2026-11:202 · 2026-12:168 |
 
 ## 为什么现在热
 
@@ -91,6 +91,8 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [Causal Zero-Shot State Estimation for Irregular Multivariate Time Series](https://arxiv.org/abs/2612.38200) | — |
+| 2026-12-22 | [Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design](https://arxiv.org/abs/2612.37870) | — |
 | 2026-12-22 | [Conformal Prediction for Multivariate Time Series over Graphs](https://arxiv.org/abs/2612.36762) | — |
 | 2026-12-22 | [FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection](https://arxiv.org/abs/2612.36502) | — |
 | 2026-12-22 | [KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination](https://arxiv.org/abs/2612.36355) | ICLR 2027 |
@@ -101,8 +103,6 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 | 2026-12-21 | [When Context Matters: Addressing Contextual Heterogeneity in Time Series Classification](https://arxiv.org/abs/2612.34192) | KDD 2027 |
 | 2026-12-21 | [Unlocking Prefix Sharing in Time Series Foundation Models](https://arxiv.org/abs/2612.34053) | — |
 | 2026-12-21 | [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](https://arxiv.org/abs/2612.35368) | — |
-| 2026-12-21 | [CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification](https://arxiv.org/abs/2612.34981) | — |
-| 2026-12-21 | [Deconstructing Time-Series Foundation Model: From Architecture to Attribution](https://arxiv.org/abs/2612.35789) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

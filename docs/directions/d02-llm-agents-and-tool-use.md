@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,916** |
-| 近 30 天 / 前 30 天 | 1,258 / 1,032 |
-| 环比 | **+22%** |
+| 近 90 天论文数 | **3,878** |
+| 近 30 天 / 前 30 天 | 1,217 / 1,066 |
+| 环比 | **+14%** |
 | 占全部论文 | 15.8% |
-| 月度分布 | 2026-09:475 · 2026-10:1445 · 2026-11:1088 · 2026-12:908 |
+| 月度分布 | 2026-09:424 · 2026-10:1445 · 2026-11:1088 · 2026-12:921 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 83 | 40.3% |
-| AAAI | 54 | 26.2% |
-| EMNLP | 26 | 12.6% |
-| ICLR | 22 | 10.7% |
-| WWW | 5 | 2.4% |
-| ACL | 5 | 2.4% |
-| KDD | 4 | 1.9% |
+| NeurIPS | 81 | 40.1% |
+| AAAI | 54 | 26.7% |
+| EMNLP | 24 | 11.9% |
+| ICLR | 22 | 10.9% |
+| WWW | 5 | 2.5% |
+| ACL | 5 | 2.5% |
+| KDD | 4 | 2.0% |
 | ACM MM | 3 | 1.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation](https://arxiv.org/abs/2612.38307) | — |
+| 2026-12-23 | [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163) | — |
+| 2026-12-23 | [Learning Agentic Vision-Language Game Agents from Trajectory-Derived Supervision](https://arxiv.org/abs/2612.38157) | — |
+| 2026-12-23 | [Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225) | — |
 | 2026-12-22 | [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604) | — |
 | 2026-12-22 | [CatPaw: an agentic system for computational catalysis through graph engineering](https://arxiv.org/abs/2612.37106) | — |
 | 2026-12-22 | [VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation](https://arxiv.org/abs/2612.36946) | — |
 | 2026-12-22 | [OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information](https://arxiv.org/abs/2612.36504) | — |
 | 2026-12-22 | [TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](https://arxiv.org/abs/2612.36145) | — |
-| 2026-12-22 | [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](https://arxiv.org/abs/2612.37731) | — |
-| 2026-12-22 | [Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570) | ICLR 2027 |
-| 2026-12-22 | [A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis](https://arxiv.org/abs/2612.37520) | — |
-| 2026-12-22 | [HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering](https://arxiv.org/abs/2612.37492) | — |
-| 2026-12-22 | [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](https://arxiv.org/abs/2612.37458) | — |
-| 2026-12-22 | [StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations](https://arxiv.org/abs/2612.37361) | — |
-| 2026-12-22 | [World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis](https://arxiv.org/abs/2612.37228) | — |
+| 2026-12-22 | [BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics](https://arxiv.org/abs/2612.38052) | — |
+| 2026-12-22 | [One Session or Many? Comparing How LLM Agents Search Code for Specification Violations](https://arxiv.org/abs/2612.37939) | — |
+| 2026-12-22 | [SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

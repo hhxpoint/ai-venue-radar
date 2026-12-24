@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **869** |
-| 近 30 天 / 前 30 天 | 256 / 251 |
-| 环比 | **+2%** |
+| 近 90 天论文数 | **861** |
+| 近 30 天 / 前 30 天 | 248 / 256 |
+| 环比 | **-3%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:117 · 2026-10:309 · 2026-11:253 · 2026-12:190 |
+| 月度分布 | 2026-09:103 · 2026-10:309 · 2026-11:253 · 2026-12:196 |
 
 ## 为什么现在热
 
@@ -92,18 +92,18 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery](https://arxiv.org/abs/2612.38216) | — |
+| 2026-12-23 | [Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis](https://arxiv.org/abs/2612.38241) | — |
+| 2026-12-23 | [GeoCLNO: Geometry-Conditioned Complex-Linear Neural Operator for Surface Current Prediction Toward RCS Analysis of 3-D PEC Targets](https://arxiv.org/abs/2612.38170) | — |
+| 2026-12-23 | [CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval](https://arxiv.org/abs/2612.38195) | — |
+| 2026-12-23 | [Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids](https://arxiv.org/abs/2612.38293) | — |
 | 2026-12-22 | [Certifying Physics-Informed Surrogates for PDE-Constrained Optimization](https://arxiv.org/abs/2612.36920) | — |
 | 2026-12-22 | [Function-Space Newton Methods for Neural-Network-Parametrized PDE-Constrained Optimization](https://arxiv.org/abs/2612.36709) | — |
+| 2026-12-22 | [StrandXAI: Motif Localization, Spacing Generalization, and Strand Robustness in Genomics](https://arxiv.org/abs/2612.37993) | — |
 | 2026-12-22 | [LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model](https://arxiv.org/abs/2612.37338) | — |
 | 2026-12-22 | [OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design](https://arxiv.org/abs/2612.36282) | — |
 | 2026-12-22 | [Error analysis of PINNs for HJB equations via forward-backward splitting](https://arxiv.org/abs/2612.37292) | — |
 | 2026-12-22 | [DRAFT-Solver: Dynamic spaRse Attention via node draFTing](https://arxiv.org/abs/2612.36698) | ICLR 2027 |
-| 2026-12-22 | [Morphogenesis as Attractor Dynamics in a Learned Cellular Medium](https://arxiv.org/abs/2612.36814) | — |
-| 2026-12-22 | [GeneMorphGen: Gene Expression-Aware Reference-Guided Conditional Generation for 3D Neuron Morphology](https://arxiv.org/abs/2612.36609) | — |
-| 2026-12-21 | [Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design](https://arxiv.org/abs/2612.33788) | — |
-| 2026-12-21 | [Analytical Neural Operator (ANNO): Learning Reusable Analytical Structures for Time Evolution in PDE Families](https://arxiv.org/abs/2612.34523) | — |
-| 2026-12-21 | [PDE-Codesign: A Unified Framework for Joint Design-Control Optimization in PDE-Governed Systems](https://arxiv.org/abs/2612.34102) | AAAI 2027 |
-| 2026-12-21 | [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](https://arxiv.org/abs/2612.33829) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

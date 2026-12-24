@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,499** |
-| 近 30 天 / 前 30 天 | 524 / 402 |
-| 环比 | **+30%** |
+| 近 90 天论文数 | **1,494** |
+| 近 30 天 / 前 30 天 | 505 / 419 |
+| 环比 | **+20%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:168 · 2026-10:506 · 2026-11:435 · 2026-12:390 |
+| 月度分布 | 2026-09:158 · 2026-10:506 · 2026-11:435 · 2026-12:395 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 40 | 39.6% |
-| ICLR | 21 | 20.8% |
-| AAAI | 18 | 17.8% |
-| EMNLP | 12 | 11.9% |
+| NeurIPS | 40 | 39.2% |
+| ICLR | 22 | 21.6% |
+| AAAI | 18 | 17.6% |
+| EMNLP | 12 | 11.8% |
 | KDD | 2 | 2.0% |
 | ICML | 2 | 2.0% |
 | ACL | 2 | 2.0% |
@@ -90,6 +90,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation](https://arxiv.org/abs/2612.38243) | — |
+| 2026-12-23 | [DASH: Drafting from Activations and State of Hybrids](https://arxiv.org/abs/2612.38234) | — |
+| 2026-12-23 | [Agreeing on Allocation: Shared-Prefix Selective Adaptation for Frozen Speech Codecs](https://arxiv.org/abs/2612.38256) | ICLR 2027 |
 | 2026-12-22 | [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://arxiv.org/abs/2612.37607) | ICLR 2027 |
 | 2026-12-22 | [BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression](https://arxiv.org/abs/2612.36074) | — |
 | 2026-12-22 | [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](https://arxiv.org/abs/2612.37709) | — |
@@ -99,9 +102,6 @@
 | 2026-12-22 | [Two-pass Trajectory Calibration for Post-training Quantization](https://arxiv.org/abs/2612.37417) | ICLR 2027 |
 | 2026-12-22 | [SFFS: Sparse FlashAttention with FP8 Softmax](https://arxiv.org/abs/2612.36450) | — |
 | 2026-12-22 | [AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation](https://arxiv.org/abs/2612.36316) | ICLR 2027 |
-| 2026-12-22 | [G-ECVQ: Generative Entropy-Constrained Vector Quantization for Ultra-Low-Rate Image Compression](https://arxiv.org/abs/2612.36247) | — |
-| 2026-12-22 | [DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone](https://arxiv.org/abs/2612.36106) | — |
-| 2026-12-22 | [DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation](https://arxiv.org/abs/2612.36908) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

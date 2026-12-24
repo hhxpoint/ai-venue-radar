@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,209** |
-| 近 30 天 / 前 30 天 | 1,325 / 772 |
-| 环比 | **+72%** |
+| 近 90 天论文数 | **3,185** |
+| 近 30 天 / 前 30 天 | 1,285 / 801 |
+| 环比 | **+60%** |
 | 占全部论文 | 13.0% |
-| 月度分布 | 2026-09:344 · 2026-10:955 · 2026-11:967 · 2026-12:943 |
+| 月度分布 | 2026-09:311 · 2026-10:955 · 2026-11:967 · 2026-12:952 |
 
 ## 为什么现在热
 
@@ -24,8 +24,8 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 70 | 48.6% |
-| AAAI | 37 | 25.7% |
+| NeurIPS | 69 | 47.9% |
+| AAAI | 38 | 26.4% |
 | ICLR | 19 | 13.2% |
 | WWW | 8 | 5.6% |
 | ECCV | 3 | 2.1% |
@@ -92,6 +92,10 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306) | — |
+| 2026-12-23 | [The Price of Noise in Online Imitation Learning](https://arxiv.org/abs/2612.38141) | — |
+| 2026-12-23 | [DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success](https://arxiv.org/abs/2612.38303) | — |
+| 2026-12-23 | [Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert](https://arxiv.org/abs/2612.38187) | — |
 | 2026-12-22 | [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](https://arxiv.org/abs/2612.36783) | — |
 | 2026-12-22 | [PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations](https://arxiv.org/abs/2612.36440) | — |
 | 2026-12-22 | [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227) | — |
@@ -99,11 +103,7 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 | 2026-12-22 | [Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models](https://arxiv.org/abs/2612.36454) | — |
 | 2026-12-22 | [PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models](https://arxiv.org/abs/2612.36206) | — |
 | 2026-12-22 | [Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting](https://arxiv.org/abs/2612.36153) | — |
-| 2026-12-22 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](https://arxiv.org/abs/2612.37754) | — |
-| 2026-12-22 | [Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models](https://arxiv.org/abs/2612.37707) | — |
-| 2026-12-22 | [VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697) | — |
-| 2026-12-22 | [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](https://arxiv.org/abs/2612.37544) | — |
-| 2026-12-22 | [When World Models Stall: Execution-Conditioned Planning in Latent Space](https://arxiv.org/abs/2612.37206) | — |
+| 2026-12-22 | [Spectral Latent World Models for Cadence-Flexible Planning](https://arxiv.org/abs/2612.37900) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
