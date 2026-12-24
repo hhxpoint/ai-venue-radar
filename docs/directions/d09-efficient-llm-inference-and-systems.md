@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,494** |
-| 近 30 天 / 前 30 天 | 505 / 419 |
-| 环比 | **+20%** |
+| 近 90 天论文数 | **1,502** |
+| 近 30 天 / 前 30 天 | 513 / 419 |
+| 环比 | **+22%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:158 · 2026-10:506 · 2026-11:435 · 2026-12:395 |
+| 月度分布 | 2026-09:158 · 2026-10:506 · 2026-11:435 · 2026-12:403 |
 
 ## 为什么现在热
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)](https://arxiv.org/abs/2612.38937) | — |
+| 2026-12-23 | [Locating the Errors That Matter in a Quantized KV Cache](https://arxiv.org/abs/2612.38796) | — |
+| 2026-12-23 | [Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding](https://arxiv.org/abs/2612.39087) | — |
+| 2026-12-23 | [PASTree: Pairwise-Scored Tree-Based Speculative Decoding for Block-Parallel Drafters](https://arxiv.org/abs/2612.38485) | — |
 | 2026-12-23 | [DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation](https://arxiv.org/abs/2612.38243) | — |
+| 2026-12-23 | [Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery](https://arxiv.org/abs/2612.39059) | — |
+| 2026-12-23 | [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](https://arxiv.org/abs/2612.38926) | — |
+| 2026-12-23 | [ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models](https://arxiv.org/abs/2612.38535) | — |
 | 2026-12-23 | [DASH: Drafting from Activations and State of Hybrids](https://arxiv.org/abs/2612.38234) | — |
+| 2026-12-23 | [EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems](https://arxiv.org/abs/2612.38323) | — |
 | 2026-12-23 | [Agreeing on Allocation: Shared-Prefix Selective Adaptation for Frozen Speech Codecs](https://arxiv.org/abs/2612.38256) | ICLR 2027 |
 | 2026-12-22 | [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://arxiv.org/abs/2612.37607) | ICLR 2027 |
-| 2026-12-22 | [BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression](https://arxiv.org/abs/2612.36074) | — |
-| 2026-12-22 | [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](https://arxiv.org/abs/2612.37709) | — |
-| 2026-12-22 | [RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech](https://arxiv.org/abs/2612.36890) | — |
-| 2026-12-22 | [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657) | — |
-| 2026-12-22 | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744) | — |
-| 2026-12-22 | [Two-pass Trajectory Calibration for Post-training Quantization](https://arxiv.org/abs/2612.37417) | ICLR 2027 |
-| 2026-12-22 | [SFFS: Sparse FlashAttention with FP8 Softmax](https://arxiv.org/abs/2612.36450) | — |
-| 2026-12-22 | [AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation](https://arxiv.org/abs/2612.36316) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

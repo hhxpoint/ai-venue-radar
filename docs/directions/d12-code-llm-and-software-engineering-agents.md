@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **288** |
-| 近 30 天 / 前 30 天 | 90 / 79 |
-| 环比 | **+14%** |
+| 近 90 天论文数 | **289** |
+| 近 30 天 / 前 30 天 | 91 / 79 |
+| 环比 | **+15%** |
 | 占全部论文 | 1.2% |
-| 月度分布 | 2026-09:27 · 2026-10:107 · 2026-11:88 · 2026-12:66 |
+| 月度分布 | 2026-09:27 · 2026-10:107 · 2026-11:88 · 2026-12:67 |
 
 ## 为什么现在热
 
@@ -90,18 +90,18 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State](https://arxiv.org/abs/2612.39669) | — |
 | 2026-12-22 | [Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation](https://arxiv.org/abs/2612.37932) | — |
 | 2026-12-22 | [When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair](https://arxiv.org/abs/2612.37761) | — |
 | 2026-12-22 | [Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios](https://arxiv.org/abs/2612.38031) | — |
 | 2026-12-22 | [PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science](https://arxiv.org/abs/2612.37372) | — |
 | 2026-12-22 | [Auditable Metric-Blind 3D Program Repair: Evaluator Leakage and Abstention Fragility under Group-Relative RL](https://arxiv.org/abs/2612.36324) | — |
-| 2026-12-22 | [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | — |
+| 2026-12-22 | [AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | — |
 | 2026-12-22 | [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](https://arxiv.org/abs/2612.37611) | — |
 | 2026-12-22 | [TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](https://arxiv.org/abs/2612.36513) | — |
 | 2026-12-21 | [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](https://arxiv.org/abs/2612.34655) | — |
 | 2026-12-21 | [Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers](https://arxiv.org/abs/2612.35119) | ICLR 2027 |
 | 2026-12-21 | [Paradigm Bias in Code Generation: Diagnosing and Mitigating the Iterative-Recursive Asymmetry in LLMs with LRLBench](https://arxiv.org/abs/2612.34275) | — |
-| 2026-12-21 | [SpanBench: When Does Bidirectional Generation Help? Masked Diffusion for Multi-Span Infilling and Local Editing](https://arxiv.org/abs/2612.34167) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

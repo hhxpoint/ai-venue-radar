@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,632** |
-| 近 30 天 / 前 30 天 | 1,058 / 724 |
-| 环比 | **+46%** |
+| 近 90 天论文数 | **2,654** |
+| 近 30 天 / 前 30 天 | 1,080 / 724 |
+| 环比 | **+49%** |
 | 占全部论文 | 10.7% |
-| 月度分布 | 2026-09:239 · 2026-10:747 · 2026-11:848 · 2026-12:798 |
+| 月度分布 | 2026-09:239 · 2026-10:747 · 2026-11:848 · 2026-12:820 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 46.2% |
-| AAAI | 67 | 26.9% |
+| NeurIPS | 115 | 45.8% |
+| AAAI | 68 | 27.1% |
+| ICLR | 19 | 7.6% |
 | EMNLP | 19 | 7.6% |
-| ICLR | 18 | 7.2% |
 | ACM MM | 12 | 4.8% |
 | ECCV | 9 | 3.6% |
 | KDD | 3 | 1.2% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [SPAR: Learning VLM Risk from Structured Peer Agreement](https://arxiv.org/abs/2612.39637) | ICLR 2027 |
+| 2026-12-23 | [BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models](https://arxiv.org/abs/2612.39449) | — |
+| 2026-12-23 | [Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model](https://arxiv.org/abs/2612.39360) | — |
+| 2026-12-23 | [ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation](https://arxiv.org/abs/2612.39196) | — |
+| 2026-12-23 | [Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints](https://arxiv.org/abs/2612.39045) | — |
+| 2026-12-23 | [Steering Biased Neurons in Vision-Language Models across Multiple Tasks](https://arxiv.org/abs/2612.38784) | — |
+| 2026-12-23 | [TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models](https://arxiv.org/abs/2612.38659) | — |
+| 2026-12-23 | [S3D-CLIP: Syntactically-Steered Subspace Distillation for Compositional Vision-Language Models](https://arxiv.org/abs/2612.38390) | — |
+| 2026-12-23 | [Boosting Class-Incremental Learning with Vision-Language Model via Test-Time Calibration](https://arxiv.org/abs/2612.38324) | AAAI 2027 |
 | 2026-12-23 | [Trust Me, I'm the Chief: Rank Overrides Relevant Expertise in VLMs on Brain MRI](https://arxiv.org/abs/2612.38134) | — |
 | 2026-12-23 | [Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN](https://arxiv.org/abs/2612.38127) | — |
-| 2026-12-23 | [Self-Taught Policy Improvement for Vision-Language Game Agents](https://arxiv.org/abs/2612.38204) | — |
-| 2026-12-23 | [SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval](https://arxiv.org/abs/2612.38192) | NeurIPS 2026 |
-| 2026-12-23 | [Learning Paired Image-Text Modes for Multimodal Dataset Distillation](https://arxiv.org/abs/2612.38161) | — |
-| 2026-12-23 | [Introducing the Legislative and Parliamentary (L&P) Submissions Corpus](https://arxiv.org/abs/2612.38190) | — |
-| 2026-12-22 | [CourtCode: When and What - Thinking with a Spatiotemporal Code for VLM-Grounded Basketball Event Understanding](https://arxiv.org/abs/2612.37331) | — |
-| 2026-12-22 | [Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models](https://arxiv.org/abs/2612.37250) | — |
-| 2026-12-22 | [Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition](https://arxiv.org/abs/2612.37223) | — |
-| 2026-12-22 | [Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation](https://arxiv.org/abs/2612.36975) | — |
-| 2026-12-22 | [CoRE: Training-Free Failure Detection for Zero-Shot Vision-Language Models](https://arxiv.org/abs/2612.36964) | — |
-| 2026-12-22 | [Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs](https://arxiv.org/abs/2612.36849) | — |
+| 2026-12-23 | [FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding](https://arxiv.org/abs/2612.38426) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

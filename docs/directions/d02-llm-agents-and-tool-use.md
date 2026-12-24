@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,878** |
-| 近 30 天 / 前 30 天 | 1,217 / 1,066 |
-| 环比 | **+14%** |
+| 近 90 天论文数 | **3,917** |
+| 近 30 天 / 前 30 天 | 1,256 / 1,066 |
+| 环比 | **+18%** |
 | 占全部论文 | 15.8% |
-| 月度分布 | 2026-09:424 · 2026-10:1445 · 2026-11:1088 · 2026-12:921 |
+| 月度分布 | 2026-09:424 · 2026-10:1445 · 2026-11:1088 · 2026-12:960 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 81 | 40.1% |
-| AAAI | 54 | 26.7% |
-| EMNLP | 24 | 11.9% |
-| ICLR | 22 | 10.9% |
-| WWW | 5 | 2.5% |
+| NeurIPS | 81 | 39.7% |
+| AAAI | 54 | 26.5% |
+| EMNLP | 24 | 11.8% |
+| ICLR | 23 | 11.3% |
+| WWW | 6 | 2.9% |
 | ACL | 5 | 2.5% |
 | KDD | 4 | 2.0% |
 | ACM MM | 3 | 1.5% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-23 | [MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation](https://arxiv.org/abs/2612.38307) | — |
-| 2026-12-23 | [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163) | — |
-| 2026-12-23 | [Learning Agentic Vision-Language Game Agents from Trajectory-Derived Supervision](https://arxiv.org/abs/2612.38157) | — |
-| 2026-12-23 | [Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225) | — |
-| 2026-12-22 | [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604) | — |
-| 2026-12-22 | [CatPaw: an agentic system for computational catalysis through graph engineering](https://arxiv.org/abs/2612.37106) | — |
-| 2026-12-22 | [VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation](https://arxiv.org/abs/2612.36946) | — |
-| 2026-12-22 | [OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information](https://arxiv.org/abs/2612.36504) | — |
-| 2026-12-22 | [TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](https://arxiv.org/abs/2612.36145) | — |
-| 2026-12-22 | [BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics](https://arxiv.org/abs/2612.38052) | — |
-| 2026-12-22 | [One Session or Many? Comparing How LLM Agents Search Code for Specification Violations](https://arxiv.org/abs/2612.37939) | — |
-| 2026-12-22 | [SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911) | — |
+| 2026-12-23 | [BayesReAct: A Sequential Decision-Making Framework for LLM Agents](https://arxiv.org/abs/2612.38526) | — |
+| 2026-12-23 | [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](https://arxiv.org/abs/2612.38409) | — |
+| 2026-12-23 | [Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation](https://arxiv.org/abs/2612.39734) | — |
+| 2026-12-23 | [Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://arxiv.org/abs/2612.39625) | WWW |
+| 2026-12-23 | [Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning](https://arxiv.org/abs/2612.39379) | — |
+| 2026-12-23 | [Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems](https://arxiv.org/abs/2612.39325) | — |
+| 2026-12-23 | [Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](https://arxiv.org/abs/2612.39241) | — |
+| 2026-12-23 | [CAMSPER: a governed agentic AI platform for data-intensive science](https://arxiv.org/abs/2612.39236) | — |
+| 2026-12-23 | [Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](https://arxiv.org/abs/2612.39166) | — |
+| 2026-12-23 | [The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence](https://arxiv.org/abs/2612.39165) | — |
+| 2026-12-23 | [Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization](https://arxiv.org/abs/2612.39160) | — |
+| 2026-12-23 | [Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG](https://arxiv.org/abs/2612.39079) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

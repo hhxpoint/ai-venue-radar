@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **697** |
-| 近 30 天 / 前 30 天 | 222 / 190 |
-| 环比 | **+17%** |
-| 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:79 · 2026-10:248 · 2026-11:202 · 2026-12:168 |
+| 近 90 天论文数 | **705** |
+| 近 30 天 / 前 30 天 | 230 / 190 |
+| 环比 | **+21%** |
+| 占全部论文 | 2.9% |
+| 月度分布 | 2026-09:79 · 2026-10:248 · 2026-11:202 · 2026-12:176 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 29 | 42.0% |
-| AAAI | 20 | 29.0% |
-| ICLR | 7 | 10.1% |
-| KDD | 5 | 7.2% |
-| ICML | 2 | 2.9% |
-| EMNLP | 2 | 2.9% |
+| NeurIPS | 29 | 40.8% |
+| AAAI | 20 | 28.2% |
+| ICLR | 9 | 12.7% |
+| KDD | 5 | 7.0% |
+| ICML | 2 | 2.8% |
+| EMNLP | 2 | 2.8% |
 | CIKM | 1 | 1.4% |
 | ACM MM | 1 | 1.4% |
 
@@ -91,18 +91,18 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts](https://arxiv.org/abs/2612.38617) | ICLR 2027 |
+| 2026-12-23 | [Finding the Zeitgeist in Time Series Foundation Models](https://arxiv.org/abs/2612.39630) | ICLR 2027 |
+| 2026-12-23 | [SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting](https://arxiv.org/abs/2612.39054) | — |
 | 2026-12-23 | [Causal Zero-Shot State Estimation for Irregular Multivariate Time Series](https://arxiv.org/abs/2612.38200) | — |
+| 2026-12-23 | [ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration](https://arxiv.org/abs/2612.38336) | — |
+| 2026-12-23 | [SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection](https://arxiv.org/abs/2612.39027) | — |
+| 2026-12-23 | [Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series](https://arxiv.org/abs/2612.38862) | — |
 | 2026-12-22 | [Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design](https://arxiv.org/abs/2612.37870) | — |
 | 2026-12-22 | [Conformal Prediction for Multivariate Time Series over Graphs](https://arxiv.org/abs/2612.36762) | — |
+| 2026-12-22 | [Anomaly Detection in Industrial Settings: Are Autoencoders Still Enough?](https://arxiv.org/abs/2612.38447) | — |
 | 2026-12-22 | [FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection](https://arxiv.org/abs/2612.36502) | — |
 | 2026-12-22 | [KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination](https://arxiv.org/abs/2612.36355) | ICLR 2027 |
-| 2026-12-22 | [Correspondence, Not Similarity: What Transfers in Relational Distillation](https://arxiv.org/abs/2612.36258) | — |
-| 2026-12-21 | [Retrieving Historical Forecast Errors for Time Series Anomaly Detection](https://arxiv.org/abs/2612.34302) | — |
-| 2026-12-21 | [Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification](https://arxiv.org/abs/2612.34534) | — |
-| 2026-12-21 | [Adaptive Correction Learning for Time Series Forecasting with Future Exogenous Variables](https://arxiv.org/abs/2612.34208) | — |
-| 2026-12-21 | [When Context Matters: Addressing Contextual Heterogeneity in Time Series Classification](https://arxiv.org/abs/2612.34192) | KDD 2027 |
-| 2026-12-21 | [Unlocking Prefix Sharing in Time Series Foundation Models](https://arxiv.org/abs/2612.34053) | — |
-| 2026-12-21 | [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](https://arxiv.org/abs/2612.35368) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

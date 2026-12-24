@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **578** |
-| 近 30 天 / 前 30 天 | 180 / 178 |
-| 环比 | **+1%** |
-| 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:63 · 2026-10:206 · 2026-11:167 · 2026-12:142 |
+| 近 90 天论文数 | **579** |
+| 近 30 天 / 前 30 天 | 181 / 178 |
+| 环比 | **+2%** |
+| 占全部论文 | 2.3% |
+| 月度分布 | 2026-09:63 · 2026-10:206 · 2026-11:167 · 2026-12:143 |
 
 ## 为什么现在热
 
@@ -90,6 +90,7 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [Cluster Structure Predicts and Improves Transfer Across Graphs](https://arxiv.org/abs/2612.39367) | — |
 | 2026-12-22 | [Spatio-Temporal GraphSAGE Framework for Generalizable Power Grid Representations](https://arxiv.org/abs/2612.36724) | — |
 | 2026-12-22 | [Graph Neural Networks for Capturing System Structure in Surrogate Simulation Models](https://arxiv.org/abs/2612.36302) | — |
 | 2026-12-22 | [Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks](https://arxiv.org/abs/2612.38039) | — |
@@ -101,7 +102,6 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 2026-12-21 | [Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers](https://arxiv.org/abs/2612.35924) | — |
 | 2026-12-21 | [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730) | KDD 2027 |
 | 2026-12-21 | [Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning](https://arxiv.org/abs/2612.35751) | — |
-| 2026-12-21 | [Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO2 Across European Monitoring Stations](https://arxiv.org/abs/2612.34496) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

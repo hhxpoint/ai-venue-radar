@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **883** |
-| 近 30 天 / 前 30 天 | 287 / 253 |
-| 环比 | **+13%** |
+| 近 90 天论文数 | **895** |
+| 近 30 天 / 前 30 天 | 299 / 253 |
+| 环比 | **+18%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:89 · 2026-10:329 · 2026-11:242 · 2026-12:223 |
+| 月度分布 | 2026-09:89 · 2026-10:329 · 2026-11:242 · 2026-12:235 |
 
 ## 为什么现在热
 
@@ -93,18 +93,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](https://arxiv.org/abs/2612.39410) | — |
+| 2026-12-23 | [The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer](https://arxiv.org/abs/2612.39682) | — |
+| 2026-12-23 | [BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning](https://arxiv.org/abs/2612.39217) | — |
+| 2026-12-23 | [DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation](https://arxiv.org/abs/2612.38955) | — |
+| 2026-12-23 | [BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation](https://arxiv.org/abs/2612.38516) | — |
 | 2026-12-23 | [Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task](https://arxiv.org/abs/2612.38304) | — |
+| 2026-12-23 | [KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration](https://arxiv.org/abs/2612.38596) | — |
 | 2026-12-23 | [Edit-Path Cache Repair for Long-Context Editing](https://arxiv.org/abs/2612.38268) | — |
 | 2026-12-23 | [Self-Sampling Guess-Verify-Refine: Fast and Exact Top-K Selection for Long-Context Sparse Attention across GPU Generations](https://arxiv.org/abs/2612.38217) | — |
+| 2026-12-23 | [When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search](https://arxiv.org/abs/2612.38552) | — |
+| 2026-12-23 | [Right Paper, Wrong Answer: Evidence Use and Computational Intelligence in Scientific Question Answering](https://arxiv.org/abs/2612.38531) | — |
 | 2026-12-23 | [ReSpecMo: Retrieval Spec-Motion guided for Piano Hand Motion Generation](https://arxiv.org/abs/2612.38242) | — |
-| 2026-12-22 | [HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval](https://arxiv.org/abs/2612.36907) | — |
-| 2026-12-22 | [Mapper-Based Chunking for Retrieval-Augmented Generation: A Topological Approach to Text Segmentation](https://arxiv.org/abs/2612.37936) | — |
-| 2026-12-22 | [Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions](https://arxiv.org/abs/2612.37853) | — |
-| 2026-12-22 | [Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism](https://arxiv.org/abs/2612.37218) | — |
-| 2026-12-22 | [GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings](https://arxiv.org/abs/2612.36676) | — |
-| 2026-12-22 | [RAPM: Retrieval-Augmented Pragmatic Mapper for Speech-to-Speech Translation](https://arxiv.org/abs/2612.36535) | — |
-| 2026-12-22 | [Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers](https://arxiv.org/abs/2612.37426) | — |
-| 2026-12-22 | [Info-Store: Multimodal Information Stores for Long Context Compression](https://arxiv.org/abs/2612.37363) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,244** |
-| 近 30 天 / 前 30 天 | 384 / 337 |
-| 环比 | **+14%** |
+| 近 90 天论文数 | **1,259** |
+| 近 30 天 / 前 30 天 | 399 / 337 |
+| 环比 | **+18%** |
 | 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:153 · 2026-10:461 · 2026-11:333 · 2026-12:297 |
+| 月度分布 | 2026-09:153 · 2026-10:461 · 2026-11:333 · 2026-12:312 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 58 | 51.8% |
-| ICLR | 19 | 17.0% |
-| EMNLP | 15 | 13.4% |
-| AAAI | 12 | 10.7% |
-| ACL | 2 | 1.8% |
-| ICML | 2 | 1.8% |
+| NeurIPS | 59 | 50.9% |
+| ICLR | 22 | 19.0% |
+| EMNLP | 15 | 12.9% |
+| AAAI | 12 | 10.3% |
+| ACL | 2 | 1.7% |
+| ICML | 2 | 1.7% |
 | IJCAI | 1 | 0.9% |
 | TMLR | 1 | 0.9% |
 
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models](https://arxiv.org/abs/2612.38979) | — |
+| 2026-12-23 | [Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act](https://arxiv.org/abs/2612.38635) | ICLR 2027 |
+| 2026-12-23 | [S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor](https://arxiv.org/abs/2612.39510) | — |
 | 2026-12-23 | [Diversity-Preserving RLVR via Information Projection](https://arxiv.org/abs/2612.38168) | ICLR 2027 |
-| 2026-12-23 | [What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference](https://arxiv.org/abs/2612.38215) | — |
-| 2026-12-22 | [Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1](https://arxiv.org/abs/2612.36112) | — |
-| 2026-12-22 | [CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards](https://arxiv.org/abs/2612.36549) | — |
-| 2026-12-22 | [MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations](https://arxiv.org/abs/2612.36143) | — |
-| 2026-12-22 | [InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation](https://arxiv.org/abs/2612.36803) | — |
-| 2026-12-22 | [Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning](https://arxiv.org/abs/2612.36734) | — |
-| 2026-12-22 | [Ambiguity Is Not Difficulty: Benchmarking Ambiguous Natural-Language-to-LTL Translation](https://arxiv.org/abs/2612.36541) | — |
-| 2026-12-22 | [RLPgR: Reinforcement Learning from Dependency-Aware Progress Rewards](https://arxiv.org/abs/2612.36261) | — |
-| 2026-12-22 | [LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking](https://arxiv.org/abs/2612.37273) | — |
-| 2026-12-22 | [Generating Data for Evidence-Grounded Scientific Question Answering](https://arxiv.org/abs/2612.37856) | — |
-| 2026-12-21 | [Chain-of-Thought Controllability Evaluations are Underelicited](https://arxiv.org/abs/2612.35873) | — |
+| 2026-12-23 | [Did That Step Matter? Placebo-Controlled Discovery of Pivotal Steps in Language Model Reasoning](https://arxiv.org/abs/2612.38375) | — |
+| 2026-12-23 | [Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?](https://arxiv.org/abs/2612.38583) | — |
+| 2026-12-23 | [FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving](https://arxiv.org/abs/2612.39343) | — |
+| 2026-12-23 | [Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks](https://arxiv.org/abs/2612.38902) | — |
+| 2026-12-23 | [What the logit lens shows about continuous thoughts, and what it misses](https://arxiv.org/abs/2612.38452) | — |
+| 2026-12-23 | [Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training](https://arxiv.org/abs/2612.38888) | ICLR 2027 |
+| 2026-12-23 | [Answer Graders in LLM Math Reasoning Repositories](https://arxiv.org/abs/2612.39009) | — |
+| 2026-12-23 | [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

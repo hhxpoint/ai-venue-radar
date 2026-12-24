@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **408** |
-| 近 30 天 / 前 30 天 | 123 / 144 |
-| 环比 | **-15%** |
+| 近 90 天论文数 | **410** |
+| 近 30 天 / 前 30 天 | 125 / 144 |
+| 环比 | **-13%** |
 | 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:42 · 2026-10:139 · 2026-11:136 · 2026-12:91 |
+| 月度分布 | 2026-09:42 · 2026-10:139 · 2026-11:136 · 2026-12:93 |
 
 ## 为什么现在热
 
@@ -31,7 +31,7 @@
 | ICLR | 3 | 7.3% |
 | RecSys | 3 | 7.3% |
 | EMNLP | 2 | 4.9% |
-| TMLR | 1 | 2.4% |
+| ICML | 1 | 2.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,6 +92,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark](https://arxiv.org/abs/2612.38365) | — |
+| 2026-12-23 | [Adaptive Calibration for Reliable Recommendations](https://arxiv.org/abs/2612.38501) | ICML 2026 |
 | 2026-12-22 | [Large Decision Model and JEV as Recommender System: A Diagnostic Perspective](https://arxiv.org/abs/2612.36042) | — |
 | 2026-12-22 | [Scale-aware Identifiers for Generative Recommendation](https://arxiv.org/abs/2612.36146) | — |
 | 2026-12-22 | [MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters](https://arxiv.org/abs/2612.37124) | — |
@@ -102,8 +104,6 @@
 | 2026-12-22 | [CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders](https://arxiv.org/abs/2612.36097) | — |
 | 2026-12-21 | [Exploiting Complementary Item Information for Generative Recommendation](https://arxiv.org/abs/2612.35385) | — |
 | 2026-12-21 | [From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation](https://arxiv.org/abs/2612.35210) | KDD 2027 |
-| 2026-12-21 | [DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation](https://arxiv.org/abs/2612.34367) | ICLR 2027 |
-| 2026-12-21 | [DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation](https://arxiv.org/abs/2612.34193) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

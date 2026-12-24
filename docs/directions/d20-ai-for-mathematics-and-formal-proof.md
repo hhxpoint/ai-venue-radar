@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **238** |
-| 近 30 天 / 前 30 天 | 82 / 77 |
-| 环比 | **+6%** |
+| 近 90 天论文数 | **239** |
+| 近 30 天 / 前 30 天 | 83 / 77 |
+| 环比 | **+8%** |
 | 占全部论文 | 1.0% |
-| 月度分布 | 2026-09:16 · 2026-10:81 · 2026-11:78 · 2026-12:63 |
+| 月度分布 | 2026-09:16 · 2026-10:81 · 2026-11:78 · 2026-12:64 |
 
 ## 为什么现在热
 
@@ -89,6 +89,7 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-23 | [Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier](https://arxiv.org/abs/2612.38135) | — |
+| 2026-12-23 | [Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](https://arxiv.org/abs/2612.39085) | — |
 | 2026-12-22 | [FinLean: Towards Autonomous Discovery and Formal Verification of Financial Theories](https://arxiv.org/abs/2612.36966) | — |
 | 2026-12-21 | [Formal Theorem Proving with Lean World Models](https://arxiv.org/abs/2612.34760) | ICLR 2027 |
 | 2026-12-21 | [Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus](https://arxiv.org/abs/2612.35870) | — |
@@ -99,7 +100,6 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 2026-12-18 | [What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis](https://arxiv.org/abs/2612.31683) | — |
 | 2026-12-18 | [What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores](https://arxiv.org/abs/2612.30549) | — |
 | 2026-12-18 | [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) | — |
-| 2026-12-17 | [Cut Generation with Large Language Models and Formal Verification](https://arxiv.org/abs/2612.29783) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

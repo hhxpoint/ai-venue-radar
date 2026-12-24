@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,185** |
-| 近 30 天 / 前 30 天 | 1,285 / 801 |
-| 环比 | **+60%** |
+| 近 90 天论文数 | **3,221** |
+| 近 30 天 / 前 30 天 | 1,321 / 801 |
+| 环比 | **+65%** |
 | 占全部论文 | 13.0% |
-| 月度分布 | 2026-09:311 · 2026-10:955 · 2026-11:967 · 2026-12:952 |
+| 月度分布 | 2026-09:311 · 2026-10:955 · 2026-11:967 · 2026-12:988 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 69 | 47.9% |
-| AAAI | 38 | 26.4% |
-| ICLR | 19 | 13.2% |
-| WWW | 8 | 5.6% |
-| ECCV | 3 | 2.1% |
-| SIGGRAPH | 2 | 1.4% |
+| NeurIPS | 69 | 46.9% |
+| AAAI | 38 | 25.9% |
+| ICLR | 21 | 14.3% |
+| WWW | 8 | 5.4% |
+| SIGGRAPH | 3 | 2.0% |
+| ECCV | 3 | 2.0% |
 | CVPR | 2 | 1.4% |
 | TPAMI | 1 | 0.7% |
 
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-23 | [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306) | — |
-| 2026-12-23 | [The Price of Noise in Online Imitation Learning](https://arxiv.org/abs/2612.38141) | — |
-| 2026-12-23 | [DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success](https://arxiv.org/abs/2612.38303) | — |
-| 2026-12-23 | [Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert](https://arxiv.org/abs/2612.38187) | — |
-| 2026-12-22 | [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](https://arxiv.org/abs/2612.36783) | — |
-| 2026-12-22 | [PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations](https://arxiv.org/abs/2612.36440) | — |
-| 2026-12-22 | [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227) | — |
-| 2026-12-22 | [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](https://arxiv.org/abs/2612.37085) | — |
-| 2026-12-22 | [Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models](https://arxiv.org/abs/2612.36454) | — |
-| 2026-12-22 | [PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models](https://arxiv.org/abs/2612.36206) | — |
-| 2026-12-22 | [Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting](https://arxiv.org/abs/2612.36153) | — |
-| 2026-12-22 | [Spectral Latent World Models for Cadence-Flexible Planning](https://arxiv.org/abs/2612.37900) | — |
+| 2026-12-23 | [Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](https://arxiv.org/abs/2612.38688) | — |
+| 2026-12-23 | [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048) | — |
+| 2026-12-23 | [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559) | ICLR 2027 |
+| 2026-12-23 | [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](https://arxiv.org/abs/2612.38437) | — |
+| 2026-12-23 | [SolarWM-Lite: Less Is More for Interactive World Models](https://arxiv.org/abs/2612.39765) | — |
+| 2026-12-23 | [Interpretable Speaker Verification via a Structured Speaker World Model](https://arxiv.org/abs/2612.39660) | — |
+| 2026-12-23 | [The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633) | — |
+| 2026-12-23 | [MV-JEPA: A World Model for Planning across Observation Conditions](https://arxiv.org/abs/2612.39254) | — |
+| 2026-12-23 | [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](https://arxiv.org/abs/2612.39173) | — |
+| 2026-12-23 | [CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking](https://arxiv.org/abs/2612.39117) | — |
+| 2026-12-23 | [Fine-Tuning World Models Without Losing Their Sense of External Forces](https://arxiv.org/abs/2612.38820) | — |
+| 2026-12-23 | [IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation](https://arxiv.org/abs/2612.38689) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

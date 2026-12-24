@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,921** |
-| 近 30 天 / 前 30 天 | 653 / 526 |
-| 环比 | **+24%** |
+| 近 90 天论文数 | **1,929** |
+| 近 30 天 / 前 30 天 | 661 / 526 |
+| 环比 | **+26%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:194 · 2026-10:661 · 2026-11:574 · 2026-12:492 |
+| 月度分布 | 2026-09:194 · 2026-10:661 · 2026-11:574 · 2026-12:500 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging](https://arxiv.org/abs/2612.38550) | — |
+| 2026-12-23 | [Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease](https://arxiv.org/abs/2612.38638) | — |
 | 2026-12-23 | [RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching](https://arxiv.org/abs/2612.38131) | — |
+| 2026-12-23 | [Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost](https://arxiv.org/abs/2612.39266) | — |
+| 2026-12-23 | [Least Squares for Robust Value Function Learning](https://arxiv.org/abs/2612.39376) | — |
+| 2026-12-23 | [Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning](https://arxiv.org/abs/2612.38970) | — |
+| 2026-12-23 | [CacheFlow: Unifying Step Distillation and Feature Caching for Few-Step Generation](https://arxiv.org/abs/2612.38695) | — |
+| 2026-12-23 | [AnticipSteer: Closed-Loop Anticipatory Steering of Motion Diffusion in Real Crowds](https://arxiv.org/abs/2612.38400) | — |
 | 2026-12-23 | [Residual Family Augmentation for Detecting Images from High-Fidelity Autoencoders](https://arxiv.org/abs/2612.38249) | ICLR 2027 |
 | 2026-12-23 | [NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking](https://arxiv.org/abs/2612.38113) | — |
 | 2026-12-22 | [Elastic Rank Allocation for Fine-Grained Quality-Latency Control in Diffusion Transformers](https://arxiv.org/abs/2612.36351) | — |
 | 2026-12-22 | [Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation](https://arxiv.org/abs/2612.37739) | — |
-| 2026-12-22 | [FLEX: Online Polygon Exploration on Grids via Flow Matching](https://arxiv.org/abs/2612.36295) | AAAI 2027 |
-| 2026-12-22 | [Distribution-Free Regularity Bounds for Diffusion Models](https://arxiv.org/abs/2612.37978) | — |
-| 2026-12-22 | [Sequential Data Assimilation using Rolling Diffusion Models with Editable History](https://arxiv.org/abs/2612.37501) | ICLR 2027 |
-| 2026-12-22 | [Non-parametric diffusion models for proteins](https://arxiv.org/abs/2612.37480) | — |
-| 2026-12-22 | [Does deterministic inversion of diffusion models reproduce human brightness illusions?](https://arxiv.org/abs/2612.36202) | — |
-| 2026-12-22 | [VOVR: Effective Vision-Only Video Restoration](https://arxiv.org/abs/2612.37737) | — |
-| 2026-12-22 | [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](https://arxiv.org/abs/2612.37735) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

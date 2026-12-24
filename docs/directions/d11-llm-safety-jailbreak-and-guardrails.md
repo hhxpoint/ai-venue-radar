@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **591** |
-| 近 30 天 / 前 30 天 | 200 / 153 |
-| 环比 | **+31%** |
+| 近 90 天论文数 | **596** |
+| 近 30 天 / 前 30 天 | 205 / 153 |
+| 环比 | **+34%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:60 · 2026-10:222 · 2026-11:158 · 2026-12:151 |
+| 月度分布 | 2026-09:60 · 2026-10:222 · 2026-11:158 · 2026-12:156 |
 
 ## 为什么现在热
 
@@ -91,6 +91,11 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](https://arxiv.org/abs/2612.38785) | — |
+| 2026-12-23 | [Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models](https://arxiv.org/abs/2612.39070) | — |
+| 2026-12-23 | [HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs](https://arxiv.org/abs/2612.38990) | — |
+| 2026-12-23 | [IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines](https://arxiv.org/abs/2612.38423) | — |
+| 2026-12-23 | [Reachability-Based Approximation of Control Invariant Sets with Migrating Samples for Control Barrier Function Synthesis](https://arxiv.org/abs/2612.38757) | — |
 | 2026-12-22 | [Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks](https://arxiv.org/abs/2612.37759) | ICLR 2027 |
 | 2026-12-22 | [CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks](https://arxiv.org/abs/2612.36128) | — |
 | 2026-12-22 | [Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models](https://arxiv.org/abs/2612.36131) | — |
@@ -98,11 +103,6 @@
 | 2026-12-22 | [Cross-provider Refusal of AI Agents: Lessons from Revocation in the Web PKI](https://arxiv.org/abs/2612.38116) | — |
 | 2026-12-22 | [Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.37946) | — |
 | 2026-12-22 | [DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs](https://arxiv.org/abs/2612.36208) | ICLR 2027 |
-| 2026-12-22 | [One Model, Two Roles: Integrating Input Moderation into Conversational Language Models](https://arxiv.org/abs/2612.36593) | — |
-| 2026-12-22 | [Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated](https://arxiv.org/abs/2612.36092) | — |
-| 2026-12-21 | [BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327) | ICLR 2027 |
-| 2026-12-21 | [Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.34443) | — |
-| 2026-12-21 | [Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior](https://arxiv.org/abs/2612.35721) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

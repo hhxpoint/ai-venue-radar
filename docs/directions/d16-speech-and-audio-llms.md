@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **707** |
-| 近 30 天 / 前 30 天 | 199 / 177 |
-| 环比 | **+12%** |
+| 近 90 天论文数 | **719** |
+| 近 30 天 / 前 30 天 | 211 / 177 |
+| 环比 | **+19%** |
 | 占全部论文 | 2.9% |
-| 月度分布 | 2026-09:103 · 2026-10:274 · 2026-11:173 · 2026-12:157 |
+| 月度分布 | 2026-09:103 · 2026-10:274 · 2026-11:173 · 2026-12:169 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| AAAI | 12 | 28.6% |
-| NeurIPS | 11 | 26.2% |
-| EMNLP | 6 | 14.3% |
-| ICLR | 4 | 9.5% |
-| ACL | 3 | 7.1% |
-| TMLR | 2 | 4.8% |
-| TPAMI | 1 | 2.4% |
-| NAACL | 1 | 2.4% |
+| AAAI | 12 | 27.3% |
+| NeurIPS | 11 | 25.0% |
+| ICLR | 6 | 13.6% |
+| EMNLP | 6 | 13.6% |
+| ACL | 3 | 6.8% |
+| TMLR | 2 | 4.5% |
+| TPAMI | 1 | 2.3% |
+| NAACL | 1 | 2.3% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-22 | [FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis](https://arxiv.org/abs/2612.36760) | — |
-| 2026-12-22 | [Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent](https://arxiv.org/abs/2612.36607) | — |
-| 2026-12-22 | [ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set](https://arxiv.org/abs/2612.36347) | — |
-| 2026-12-22 | [Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking](https://arxiv.org/abs/2612.37717) | — |
-| 2026-12-22 | [LAST: Towards Unifying Voice Conversion and Speaker Anonymization Across Languages](https://arxiv.org/abs/2612.37696) | AAAI 2027 |
-| 2026-12-22 | [CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue](https://arxiv.org/abs/2612.36528) | — |
-| 2026-12-22 | [ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting](https://arxiv.org/abs/2612.36391) | — |
-| 2026-12-22 | [dots.scribe Technical Report](https://arxiv.org/abs/2612.37240) | — |
-| 2026-12-22 | [ISCMark: Semantic-Guided Watermarking for Proactive Deepfake Forensics in Image Semantic Communication](https://arxiv.org/abs/2612.36707) | — |
-| 2026-12-22 | [Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features](https://arxiv.org/abs/2612.36670) | — |
-| 2026-12-21 | [Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony](https://arxiv.org/abs/2612.34401) | — |
-| 2026-12-21 | [TABS: A Dual-Track Training Algorithm Benchmark Suite across Classical and Foundation Models](https://arxiv.org/abs/2612.34407) | — |
+| 2026-12-23 | [Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot](https://arxiv.org/abs/2612.38800) | — |
+| 2026-12-23 | [Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition](https://arxiv.org/abs/2612.38649) | ICLR 2027 |
+| 2026-12-23 | [Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping](https://arxiv.org/abs/2612.39586) | — |
+| 2026-12-23 | [NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents](https://arxiv.org/abs/2612.39541) | — |
+| 2026-12-23 | [Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition](https://arxiv.org/abs/2612.39523) | — |
+| 2026-12-23 | [Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech](https://arxiv.org/abs/2612.38790) | — |
+| 2026-12-23 | [LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming](https://arxiv.org/abs/2612.38755) | — |
+| 2026-12-23 | [The VoicePrivacy 2026 Challenge: Advancing Privacy and Utility in Multilingual Voice Anonymization](https://arxiv.org/abs/2612.38528) | — |
+| 2026-12-23 | [Positional Inference for Stronger Attacks on Language Models](https://arxiv.org/abs/2612.39591) | ICLR 2027 |
+| 2026-12-23 | [VOX: Language Models Speak in Waveforms](https://arxiv.org/abs/2612.38633) | — |
+| 2026-12-23 | [ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation](https://arxiv.org/abs/2612.38581) | — |
+| 2026-12-23 | [Who Spoke When, Over the Phone](https://arxiv.org/abs/2612.38538) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

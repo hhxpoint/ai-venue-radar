@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,043** |
-| 近 30 天 / 前 30 天 | 452 / 272 |
-| 环比 | **+66%** |
+| 近 90 天论文数 | **1,052** |
+| 近 30 天 / 前 30 天 | 461 / 272 |
+| 环比 | **+70%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:80 · 2026-10:302 · 2026-11:315 · 2026-12:346 |
+| 月度分布 | 2026-09:80 · 2026-10:302 · 2026-11:315 · 2026-12:355 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 53 | 48.2% |
-| AAAI | 24 | 21.8% |
-| ICLR | 13 | 11.8% |
-| SIGGRAPH | 9 | 8.2% |
+| NeurIPS | 53 | 47.7% |
+| AAAI | 25 | 22.5% |
+| ICLR | 13 | 11.7% |
+| SIGGRAPH | 9 | 8.1% |
 | ACM MM | 3 | 2.7% |
 | WWW | 3 | 2.7% |
 | CVPR | 2 | 1.8% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS](https://arxiv.org/abs/2612.39566) | — |
+| 2026-12-23 | [S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes](https://arxiv.org/abs/2612.39461) | AAAI 2027 |
+| 2026-12-23 | [VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.38456) | — |
+| 2026-12-23 | [SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting](https://arxiv.org/abs/2612.38340) | — |
+| 2026-12-23 | [SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting](https://arxiv.org/abs/2612.38330) | — |
+| 2026-12-23 | [GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving](https://arxiv.org/abs/2612.38685) | — |
+| 2026-12-23 | [ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://arxiv.org/abs/2612.38455) | — |
 | 2026-12-23 | [GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction](https://arxiv.org/abs/2612.38240) | — |
 | 2026-12-23 | [4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors](https://arxiv.org/abs/2612.38305) | — |
+| 2026-12-23 | [Spatial Supervision from Reference Masks for 3D Hippocampal Segmentation under Limited Training Budgets](https://arxiv.org/abs/2612.39278) | — |
 | 2026-12-23 | [Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting](https://arxiv.org/abs/2612.38309) | — |
 | 2026-12-22 | [3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis](https://arxiv.org/abs/2612.37198) | — |
-| 2026-12-22 | [OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting](https://arxiv.org/abs/2612.36625) | — |
-| 2026-12-22 | [Painter's GS: Progressive Residual Learning for Gaussian Splatting](https://arxiv.org/abs/2612.37777) | — |
-| 2026-12-22 | [Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization](https://arxiv.org/abs/2612.37525) | ICLR 2027 |
-| 2026-12-22 | [DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset](https://arxiv.org/abs/2612.37418) | ACM MM 2026 |
-| 2026-12-22 | [SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting](https://arxiv.org/abs/2612.37051) | — |
-| 2026-12-22 | [EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition](https://arxiv.org/abs/2612.36877) | — |
-| 2026-12-22 | [CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy](https://arxiv.org/abs/2612.37408) | ICLR 2027 |
-| 2026-12-22 | [Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.37177) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **398** |
-| 近 30 天 / 前 30 天 | 118 / 121 |
+| 近 90 天论文数 | **399** |
+| 近 30 天 / 前 30 天 | 119 / 121 |
 | 环比 | **-2%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-09:41 · 2026-10:146 · 2026-11:125 · 2026-12:86 |
+| 月度分布 | 2026-09:41 · 2026-10:146 · 2026-11:125 · 2026-12:87 |
 
 ## 为什么现在热
 
@@ -87,6 +87,7 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)](https://arxiv.org/abs/2612.39595) | — |
 | 2026-12-22 | [Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745) | — |
 | 2026-12-22 | [RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models](https://arxiv.org/abs/2612.36331) | — |
 | 2026-12-22 | [SPARK: From foundation-model representations to controllable feedback for creative ideation](https://arxiv.org/abs/2612.36348) | — |
@@ -98,7 +99,6 @@
 | 2026-12-21 | [CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency](https://arxiv.org/abs/2612.34516) | — |
 | 2026-12-21 | [Detecting Hallucinations on the Fly with Ensembles of Linear Probes](https://arxiv.org/abs/2612.34542) | — |
 | 2026-12-21 | [Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task](https://arxiv.org/abs/2612.35319) | — |
-| 2026-12-21 | [Are Feature Discovery Algorithms Geometrically Biased?](https://arxiv.org/abs/2612.35140) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

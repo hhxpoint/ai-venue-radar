@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,721** |
-| 近 30 天 / 前 30 天 | 559 / 461 |
-| 环比 | **+21%** |
+| 近 90 天论文数 | **1,739** |
+| 近 30 天 / 前 30 天 | 577 / 461 |
+| 环比 | **+25%** |
 | 占全部论文 | 7.0% |
-| 月度分布 | 2026-09:183 · 2026-10:619 · 2026-11:486 · 2026-12:433 |
+| 月度分布 | 2026-09:183 · 2026-10:619 · 2026-11:486 · 2026-12:451 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 102 | 52.3% |
-| AAAI | 43 | 22.1% |
-| EMNLP | 17 | 8.7% |
-| ICLR | 15 | 7.7% |
-| WWW | 4 | 2.1% |
-| ACM MM | 4 | 2.1% |
+| NeurIPS | 102 | 51.5% |
+| AAAI | 44 | 22.2% |
+| EMNLP | 17 | 8.6% |
+| ICLR | 16 | 8.1% |
+| WWW | 5 | 2.5% |
+| ACM MM | 4 | 2.0% |
 | SIGGRAPH | 3 | 1.5% |
 | CVPR | 3 | 1.5% |
 
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-23 | [Multilingual LLM Judges Reward Agreement with the Prompt's Language](https://arxiv.org/abs/2612.39126) | — |
 | 2026-12-23 | [The Limits of PCA for Interpreting Binary Human Preferences](https://arxiv.org/abs/2612.38089) | — |
+| 2026-12-23 | [AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection](https://arxiv.org/abs/2612.39426) | — |
+| 2026-12-23 | [Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment](https://arxiv.org/abs/2612.39240) | — |
+| 2026-12-23 | [Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography](https://arxiv.org/abs/2612.38935) | — |
+| 2026-12-23 | [Selective Prototypical Alignment with Negative Mixup for Multi-Positive and Unlabeled Learning](https://arxiv.org/abs/2612.38933) | — |
+| 2026-12-23 | [Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment](https://arxiv.org/abs/2612.38706) | — |
+| 2026-12-23 | [Repair Inference after Representation-Alignment Failure](https://arxiv.org/abs/2612.38591) | — |
+| 2026-12-23 | [Zero Total Correlation Is Not Enough: Input Routing Complexity, Projected Prefix Learnability, and Blind MI-Block Decomposition for Few-Step Discrete Alignment](https://arxiv.org/abs/2612.38539) | — |
+| 2026-12-23 | [Rolling the Dice in Parameter Space: Backpropagation-Free Alignment of Flow Models](https://arxiv.org/abs/2612.38514) | — |
+| 2026-12-23 | [CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation](https://arxiv.org/abs/2612.38488) | ICLR 2027 |
 | 2026-12-23 | [Self-Distillation for Multi-Objective Alignment](https://arxiv.org/abs/2612.38087) | — |
-| 2026-12-23 | [Geometric Regularization with Optimal Transport for Zero-Shot Cross-Lingual Question Answering](https://arxiv.org/abs/2612.38136) | — |
-| 2026-12-22 | [The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse](https://arxiv.org/abs/2612.36379) | — |
-| 2026-12-22 | [HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset](https://arxiv.org/abs/2612.37883) | — |
-| 2026-12-22 | [Nonmonotone Scaling of Best-of-N under Reward Misalignment](https://arxiv.org/abs/2612.37479) | — |
-| 2026-12-22 | [ProMoA-VPO: Progressive Multi-Objective Alignment for Video Prompt Optimization](https://arxiv.org/abs/2612.37096) | — |
-| 2026-12-22 | [Evidence Grounding Without the Global Caution Shortcut](https://arxiv.org/abs/2612.37616) | — |
-| 2026-12-22 | [Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design](https://arxiv.org/abs/2612.37335) | — |
-| 2026-12-22 | [Source Alignment or Signal Strength? The Value of Side Information in Direction Estimation](https://arxiv.org/abs/2612.37971) | — |
-| 2026-12-22 | [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](https://arxiv.org/abs/2612.37670) | ICLR 2027 |
-| 2026-12-22 | [Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment](https://arxiv.org/abs/2612.37493) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
