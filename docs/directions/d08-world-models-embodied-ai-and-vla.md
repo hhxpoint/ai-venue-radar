@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,192** |
-| 近 30 天 / 前 30 天 | 1,264 / 852 |
-| 环比 | **+48%** |
+| 近 90 天论文数 | **3,227** |
+| 近 30 天 / 前 30 天 | 1,299 / 852 |
+| 环比 | **+52%** |
 | 占全部论文 | 13.0% |
-| 月度分布 | 2026-09:276 · 2026-10:955 · 2026-11:967 · 2026-12:994 |
+| 月度分布 | 2026-09:276 · 2026-10:955 · 2026-11:967 · 2026-12:1029 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 46.9% |
-| AAAI | 38 | 26.2% |
-| ICLR | 21 | 14.5% |
-| WWW | 8 | 5.5% |
-| SIGGRAPH | 3 | 2.1% |
+| NeurIPS | 68 | 45.9% |
+| AAAI | 39 | 26.4% |
+| ICLR | 22 | 14.9% |
+| WWW | 8 | 5.4% |
+| CVPR | 3 | 2.0% |
+| SIGGRAPH | 3 | 2.0% |
 | ECCV | 2 | 1.4% |
-| CVPR | 2 | 1.4% |
 | TPAMI | 1 | 0.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948) | AAAI 2027 |
+| 2026-12-24 | [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](https://arxiv.org/abs/2612.40834) | CVPR 2027 |
+| 2026-12-24 | [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) | — |
+| 2026-12-24 | [Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448) | — |
+| 2026-12-24 | [LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699) | — |
+| 2026-12-24 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) | — |
+| 2026-12-24 | [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587) | ICLR 2027 |
+| 2026-12-24 | [SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558) | — |
 | 2026-12-24 | [Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving](https://arxiv.org/abs/2612.40282) | — |
-| 2026-12-24 | [Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2612.40207) | — |
-| 2026-12-24 | [UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking](https://arxiv.org/abs/2612.40159) | — |
-| 2026-12-24 | [MemAnchor: Memory-Anchored Denoising for Video World Models](https://arxiv.org/abs/2612.40151) | — |
-| 2026-12-24 | [The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming](https://arxiv.org/abs/2612.40286) | — |
-| 2026-12-23 | [Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](https://arxiv.org/abs/2612.38688) | — |
-| 2026-12-23 | [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048) | — |
-| 2026-12-23 | [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559) | ICLR 2027 |
-| 2026-12-23 | [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](https://arxiv.org/abs/2612.38437) | — |
-| 2026-12-23 | [SolarWM-Lite: Less Is More for Interactive World Models](https://arxiv.org/abs/2612.39765) | — |
-| 2026-12-23 | [Interpretable Speaker Verification via a Structured Speaker World Model](https://arxiv.org/abs/2612.39660) | — |
-| 2026-12-23 | [The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633) | — |
+| 2026-12-24 | [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796) | — |
+| 2026-12-24 | [WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455) | — |
+| 2026-12-24 | [Strongly Language-Centric Causal World Models](https://arxiv.org/abs/2612.41447) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,914** |
-| 近 30 天 / 前 30 天 | 641 / 542 |
-| 环比 | **+18%** |
+| 近 90 天论文数 | **1,923** |
+| 近 30 天 / 前 30 天 | 650 / 542 |
+| 环比 | **+20%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:176 · 2026-10:661 · 2026-11:574 · 2026-12:503 |
+| 月度分布 | 2026-09:176 · 2026-10:661 · 2026-11:574 · 2026-12:512 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](https://arxiv.org/abs/2612.41405) | — |
+| 2026-12-24 | [Correcting Stochastic Sampling in Coupled Flow Matching](https://arxiv.org/abs/2612.40989) | — |
+| 2026-12-24 | [Polarized Prior Guided Diffusion Model for Underwater Image Restoration](https://arxiv.org/abs/2612.40681) | — |
+| 2026-12-24 | [Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees](https://arxiv.org/abs/2612.41004) | — |
 | 2026-12-24 | [Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps](https://arxiv.org/abs/2612.40150) | — |
+| 2026-12-24 | [DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation](https://arxiv.org/abs/2612.40975) | — |
+| 2026-12-24 | [Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration](https://arxiv.org/abs/2612.41124) | — |
+| 2026-12-24 | [Depth beats Breadth: Rethinking Data Curation for SSL](https://arxiv.org/abs/2612.40846) | — |
+| 2026-12-24 | [When Object Replacement Fails: Imaging-Aware Reference Editing for X-ray Security Images](https://arxiv.org/abs/2612.40782) | — |
 | 2026-12-23 | [DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging](https://arxiv.org/abs/2612.38550) | — |
 | 2026-12-23 | [Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease](https://arxiv.org/abs/2612.38638) | — |
 | 2026-12-23 | [RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching](https://arxiv.org/abs/2612.38131) | — |
-| 2026-12-23 | [Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost](https://arxiv.org/abs/2612.39266) | — |
-| 2026-12-23 | ["Draw Me the Moon that Looks Like a Boat": Evaluating Visual Simile Canonicity in Text-to-Image Models](https://arxiv.org/abs/2612.39991) | ICLR 2027 |
-| 2026-12-23 | [VineFuse: Diffusion-Synthesized Leaves for Label-Efficient Disease Recognition in Grapevine Canopies](https://arxiv.org/abs/2612.40080) | — |
-| 2026-12-23 | [MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference](https://arxiv.org/abs/2612.39913) | ICLR 2027 |
-| 2026-12-23 | [Least Squares for Robust Value Function Learning](https://arxiv.org/abs/2612.39376) | — |
-| 2026-12-23 | [Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning](https://arxiv.org/abs/2612.38970) | — |
-| 2026-12-23 | [CacheFlow: Unifying Step Distillation and Feature Caching for Few-Step Generation](https://arxiv.org/abs/2612.38695) | — |
-| 2026-12-23 | [AnticipSteer: Closed-Loop Anticipatory Steering of Motion Diffusion in Real Crowds](https://arxiv.org/abs/2612.38400) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

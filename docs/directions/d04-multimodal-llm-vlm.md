@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,635** |
-| 近 30 天 / 前 30 天 | 1,031 / 758 |
-| 环比 | **+36%** |
+| 近 90 天论文数 | **2,659** |
+| 近 30 天 / 前 30 天 | 1,055 / 758 |
+| 环比 | **+39%** |
 | 占全部论文 | 10.7% |
-| 月度分布 | 2026-09:219 · 2026-10:747 · 2026-11:848 · 2026-12:821 |
+| 月度分布 | 2026-09:219 · 2026-10:747 · 2026-11:848 · 2026-12:845 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 112 | 45.2% |
-| AAAI | 68 | 27.4% |
-| ICLR | 19 | 7.7% |
-| EMNLP | 19 | 7.7% |
+| NeurIPS | 112 | 44.6% |
+| AAAI | 68 | 27.1% |
+| ICLR | 21 | 8.4% |
+| EMNLP | 20 | 8.0% |
 | ACM MM | 12 | 4.8% |
 | ECCV | 9 | 3.6% |
 | KDD | 3 | 1.2% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-24 | [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183) | — |
-| 2026-12-23 | [Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](https://arxiv.org/abs/2612.39846) | — |
-| 2026-12-23 | [SPAR: Learning VLM Risk from Structured Peer Agreement](https://arxiv.org/abs/2612.39637) | ICLR 2027 |
-| 2026-12-23 | [BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models](https://arxiv.org/abs/2612.39449) | — |
-| 2026-12-23 | [Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model](https://arxiv.org/abs/2612.39360) | — |
-| 2026-12-23 | [ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation](https://arxiv.org/abs/2612.39196) | — |
-| 2026-12-23 | [Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints](https://arxiv.org/abs/2612.39045) | — |
-| 2026-12-23 | [Steering Biased Neurons in Vision-Language Models across Multiple Tasks](https://arxiv.org/abs/2612.38784) | — |
-| 2026-12-23 | [TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models](https://arxiv.org/abs/2612.38659) | — |
-| 2026-12-23 | [S3D-CLIP: Syntactically-Steered Subspace Distillation for Compositional Vision-Language Models](https://arxiv.org/abs/2612.38390) | — |
-| 2026-12-23 | [Boosting Class-Incremental Learning with Vision-Language Model via Test-Time Calibration](https://arxiv.org/abs/2612.38324) | AAAI 2027 |
-| 2026-12-23 | [Trust Me, I'm the Chief: Rank Overrides Relevant Expertise in VLMs on Brain MRI](https://arxiv.org/abs/2612.38134) | — |
+| 2026-12-24 | [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283) | ICLR 2027 |
+| 2026-12-24 | [EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding](https://arxiv.org/abs/2612.40991) | — |
+| 2026-12-24 | [OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?](https://arxiv.org/abs/2612.40861) | — |
+| 2026-12-24 | [FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments](https://arxiv.org/abs/2612.40807) | — |
+| 2026-12-24 | [Measure, Then Decide: Small Vision-Language Models for Reading Charts](https://arxiv.org/abs/2612.40490) | — |
+| 2026-12-24 | [A Survey on Knowledge Distillation of Vision-Language Models](https://arxiv.org/abs/2612.40399) | EMNLP 2026 |
+| 2026-12-24 | [Attending Yet Hallucinating: Inhibitory Evidence Deficits in Vision-language Models](https://arxiv.org/abs/2612.40377) | — |
+| 2026-12-24 | [MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models](https://arxiv.org/abs/2612.40296) | — |
+| 2026-12-24 | [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456) | — |
+| 2026-12-24 | [Disease Foundation](https://arxiv.org/abs/2612.41372) | — |
+| 2026-12-24 | [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332) | — |
+| 2026-12-24 | [One-shot contact-rich manipulation via keypoint-anchored retargeting](https://arxiv.org/abs/2612.41192) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

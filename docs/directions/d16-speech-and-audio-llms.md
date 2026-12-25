@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **699** |
-| 近 30 天 / 前 30 天 | 209 / 177 |
-| 环比 | **+18%** |
+| 近 90 天论文数 | **705** |
+| 近 30 天 / 前 30 天 | 215 / 177 |
+| 环比 | **+22%** |
 | 占全部论文 | 2.9% |
-| 月度分布 | 2026-09:80 · 2026-10:274 · 2026-11:173 · 2026-12:172 |
+| 月度分布 | 2026-09:80 · 2026-10:274 · 2026-11:173 · 2026-12:178 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting](https://arxiv.org/abs/2612.40611) | — |
+| 2026-12-24 | [RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction](https://arxiv.org/abs/2612.40614) | — |
+| 2026-12-24 | [Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast](https://arxiv.org/abs/2612.41034) | — |
+| 2026-12-24 | [SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue](https://arxiv.org/abs/2612.40932) | — |
+| 2026-12-24 | [Manushya-7B: Full-Duplex Spoken Dialogue in Hindi](https://arxiv.org/abs/2612.40799) | — |
+| 2026-12-24 | [Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction](https://arxiv.org/abs/2612.40543) | — |
 | 2026-12-24 | [AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents](https://arxiv.org/abs/2612.40235) | — |
 | 2026-12-24 | [InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents](https://arxiv.org/abs/2612.40251) | — |
 | 2026-12-23 | [Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot](https://arxiv.org/abs/2612.38800) | — |
 | 2026-12-23 | [Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition](https://arxiv.org/abs/2612.38649) | ICLR 2027 |
 | 2026-12-23 | [Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping](https://arxiv.org/abs/2612.39586) | — |
 | 2026-12-23 | [NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents](https://arxiv.org/abs/2612.39541) | — |
-| 2026-12-23 | [Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition](https://arxiv.org/abs/2612.39523) | — |
-| 2026-12-23 | [Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech](https://arxiv.org/abs/2612.38790) | — |
-| 2026-12-23 | [LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming](https://arxiv.org/abs/2612.38755) | — |
-| 2026-12-23 | [The VoicePrivacy 2026 Challenge: Advancing Privacy and Utility in Multilingual Voice Anonymization](https://arxiv.org/abs/2612.38528) | — |
-| 2026-12-23 | [SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It](https://arxiv.org/abs/2612.39974) | — |
-| 2026-12-23 | [Positional Inference for Stronger Attacks on Language Models](https://arxiv.org/abs/2612.39591) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

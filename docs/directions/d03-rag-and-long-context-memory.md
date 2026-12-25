@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **889** |
-| 近 30 天 / 前 30 天 | 292 / 259 |
-| 环比 | **+13%** |
+| 近 90 天论文数 | **895** |
+| 近 30 天 / 前 30 天 | 298 / 259 |
+| 环比 | **+15%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:78 · 2026-10:329 · 2026-11:242 · 2026-12:240 |
+| 月度分布 | 2026-09:78 · 2026-10:329 · 2026-11:242 · 2026-12:246 |
 
 ## 为什么现在热
 
@@ -95,16 +95,16 @@
 | --- | --- | --- |
 | 2026-12-24 | [GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine](https://arxiv.org/abs/2612.40121) | — |
 | 2026-12-24 | [Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation](https://arxiv.org/abs/2612.40242) | ACM MM 2026 |
+| 2026-12-24 | [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](https://arxiv.org/abs/2612.40629) | — |
 | 2026-12-24 | [What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval](https://arxiv.org/abs/2612.40094) | — |
+| 2026-12-24 | [TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities](https://arxiv.org/abs/2612.40836) | — |
+| 2026-12-24 | [Reversing the Matthew Split in KV Retention](https://arxiv.org/abs/2612.41245) | — |
+| 2026-12-24 | [Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists](https://arxiv.org/abs/2612.40577) | — |
 | 2026-12-23 | [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](https://arxiv.org/abs/2612.39410) | — |
 | 2026-12-23 | [The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer](https://arxiv.org/abs/2612.39682) | — |
 | 2026-12-23 | [BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning](https://arxiv.org/abs/2612.39217) | — |
 | 2026-12-23 | [DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation](https://arxiv.org/abs/2612.38955) | — |
 | 2026-12-23 | [BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation](https://arxiv.org/abs/2612.38516) | — |
-| 2026-12-23 | [Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task](https://arxiv.org/abs/2612.38304) | — |
-| 2026-12-23 | [Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference](https://arxiv.org/abs/2612.40067) | — |
-| 2026-12-23 | [Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts](https://arxiv.org/abs/2612.39960) | — |
-| 2026-12-23 | [KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration](https://arxiv.org/abs/2612.38596) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

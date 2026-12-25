@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,488** |
-| 近 30 天 / 前 30 天 | 494 / 437 |
-| 环比 | **+13%** |
+| 近 90 天论文数 | **1,504** |
+| 近 30 天 / 前 30 天 | 510 / 437 |
+| 环比 | **+17%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:140 · 2026-10:506 · 2026-11:435 · 2026-12:407 |
+| 月度分布 | 2026-09:140 · 2026-10:506 · 2026-11:435 · 2026-12:423 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 40 | 39.6% |
-| ICLR | 21 | 20.8% |
-| AAAI | 18 | 17.8% |
-| EMNLP | 12 | 11.9% |
+| NeurIPS | 40 | 39.2% |
+| ICLR | 22 | 21.6% |
+| AAAI | 18 | 17.6% |
+| EMNLP | 12 | 11.8% |
 | KDD | 2 | 2.0% |
 | ICML | 2 | 2.0% |
 | ACL | 2 | 2.0% |
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models](https://arxiv.org/abs/2612.40477) | — |
+| 2026-12-24 | [The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache](https://arxiv.org/abs/2612.40502) | — |
+| 2026-12-24 | [TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving](https://arxiv.org/abs/2612.40534) | — |
+| 2026-12-24 | [MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization](https://arxiv.org/abs/2612.40738) | — |
+| 2026-12-24 | [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](https://arxiv.org/abs/2612.41143) | — |
+| 2026-12-24 | [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](https://arxiv.org/abs/2612.40458) | — |
 | 2026-12-24 | [Godwit: Burning Model Weights for KV Cache During a Single Generation](https://arxiv.org/abs/2612.40182) | — |
+| 2026-12-24 | [DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization](https://arxiv.org/abs/2612.41241) | — |
+| 2026-12-24 | [Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse](https://arxiv.org/abs/2612.40938) | — |
 | 2026-12-24 | [Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding](https://arxiv.org/abs/2612.40254) | — |
-| 2026-12-23 | [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](https://arxiv.org/abs/2612.40066) | — |
-| 2026-12-23 | [Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)](https://arxiv.org/abs/2612.38937) | — |
-| 2026-12-23 | [Locating the Errors That Matter in a Quantized KV Cache](https://arxiv.org/abs/2612.38796) | — |
-| 2026-12-23 | [Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding](https://arxiv.org/abs/2612.39087) | — |
-| 2026-12-23 | [PASTree: Pairwise-Scored Tree-Based Speculative Decoding for Block-Parallel Drafters](https://arxiv.org/abs/2612.38485) | — |
-| 2026-12-23 | [DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation](https://arxiv.org/abs/2612.38243) | — |
-| 2026-12-23 | [Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery](https://arxiv.org/abs/2612.39059) | — |
-| 2026-12-23 | [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](https://arxiv.org/abs/2612.38926) | — |
-| 2026-12-23 | [ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models](https://arxiv.org/abs/2612.38535) | — |
-| 2026-12-23 | [DASH: Drafting from Activations and State of Hybrids](https://arxiv.org/abs/2612.38234) | — |
+| 2026-12-24 | [SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models](https://arxiv.org/abs/2612.40980) | — |
+| 2026-12-24 | [SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention](https://arxiv.org/abs/2612.40324) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **576** |
-| 近 30 天 / 前 30 天 | 180 / 177 |
-| 环比 | **+2%** |
-| 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:58 · 2026-10:206 · 2026-11:167 · 2026-12:145 |
+| 近 90 天论文数 | **580** |
+| 近 30 天 / 前 30 天 | 184 / 177 |
+| 环比 | **+4%** |
+| 占全部论文 | 2.3% |
+| 月度分布 | 2026-09:58 · 2026-10:206 · 2026-11:167 · 2026-12:149 |
 
 ## 为什么现在热
 
@@ -91,17 +91,17 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-24 | [Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction](https://arxiv.org/abs/2612.40226) | — |
+| 2026-12-24 | [Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks](https://arxiv.org/abs/2612.41026) | — |
 | 2026-12-24 | [DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception](https://arxiv.org/abs/2612.40135) | — |
+| 2026-12-24 | [Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction](https://arxiv.org/abs/2612.40837) | — |
+| 2026-12-24 | [Explaining Large Entities in Entity Matching](https://arxiv.org/abs/2612.41038) | — |
+| 2026-12-24 | [PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence](https://arxiv.org/abs/2612.40773) | — |
 | 2026-12-23 | [Cluster Structure Predicts and Improves Transfer Across Graphs](https://arxiv.org/abs/2612.39367) | — |
 | 2026-12-22 | [Spatio-Temporal GraphSAGE Framework for Generalizable Power Grid Representations](https://arxiv.org/abs/2612.36724) | — |
 | 2026-12-22 | [Graph Neural Networks for Capturing System Structure in Surrogate Simulation Models](https://arxiv.org/abs/2612.36302) | — |
 | 2026-12-22 | [Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks](https://arxiv.org/abs/2612.38039) | — |
 | 2026-12-22 | [ORGANIC-BO: Learning a Non-Additive Coupling-Graph Representation of the Search Space for Chemical Reaction Planning](https://arxiv.org/abs/2612.37281) | — |
 | 2026-12-22 | [Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map](https://arxiv.org/abs/2612.36061) | — |
-| 2026-12-22 | [Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations](https://arxiv.org/abs/2612.37893) | — |
-| 2026-12-22 | [Scaling Graph Neural Bandits to Million-Molecule Virtual Screening](https://arxiv.org/abs/2612.37496) | — |
-| 2026-12-22 | [Duality-Based Neural Warm Starts for TV-Minimization](https://arxiv.org/abs/2612.37449) | — |
-| 2026-12-21 | [Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers](https://arxiv.org/abs/2612.35924) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

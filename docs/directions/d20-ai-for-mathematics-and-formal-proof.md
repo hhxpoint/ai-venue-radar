@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **238** |
-| 近 30 天 / 前 30 天 | 81 / 77 |
-| 环比 | **+5%** |
+| 近 90 天论文数 | **242** |
+| 近 30 天 / 前 30 天 | 85 / 77 |
+| 环比 | **+10%** |
 | 占全部论文 | 1.0% |
-| 月度分布 | 2026-09:15 · 2026-10:81 · 2026-11:78 · 2026-12:64 |
+| 月度分布 | 2026-09:15 · 2026-10:81 · 2026-11:78 · 2026-12:68 |
 
 ## 为什么现在热
 
@@ -88,18 +88,18 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [PC-LeanQR: Partially Collapsed Lean Gibbs Sampling for High-Dimensional Quantile Regression](https://arxiv.org/abs/2612.40790) | — |
+| 2026-12-24 | [CoreCalc: A Core Sequent Calculus Tool](https://arxiv.org/abs/2612.41391) | — |
+| 2026-12-24 | [A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem](https://arxiv.org/abs/2612.40714) | — |
 | 2026-12-23 | [Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier](https://arxiv.org/abs/2612.38135) | — |
 | 2026-12-23 | [Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](https://arxiv.org/abs/2612.39085) | — |
 | 2026-12-22 | [FinLean: Towards Autonomous Discovery and Formal Verification of Financial Theories](https://arxiv.org/abs/2612.36966) | — |
+| 2026-12-22 | [Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4](https://arxiv.org/abs/2612.39772) | — |
 | 2026-12-21 | [Formal Theorem Proving with Lean World Models](https://arxiv.org/abs/2612.34760) | ICLR 2027 |
 | 2026-12-21 | [Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus](https://arxiv.org/abs/2612.35870) | — |
 | 2026-12-19 | [Theorem Reuse and the Language of a Formalization](https://arxiv.org/abs/2612.32601) | — |
 | 2026-12-19 | [How Software Will Get So Reliable With Proof](https://arxiv.org/abs/2612.32531) | — |
 | 2026-12-19 | [Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://arxiv.org/abs/2612.32252) | — |
-| 2026-12-18 | [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](https://arxiv.org/abs/2612.30879) | — |
-| 2026-12-18 | [What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis](https://arxiv.org/abs/2612.31683) | — |
-| 2026-12-18 | [What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores](https://arxiv.org/abs/2612.30549) | — |
-| 2026-12-18 | [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,880** |
-| 近 30 天 / 前 30 天 | 1,223 / 1,083 |
-| 环比 | **+13%** |
+| 近 90 天论文数 | **3,912** |
+| 近 30 天 / 前 30 天 | 1,255 / 1,083 |
+| 环比 | **+16%** |
 | 占全部论文 | 15.8% |
-| 月度分布 | 2026-09:377 · 2026-10:1445 · 2026-11:1088 · 2026-12:970 |
+| 月度分布 | 2026-09:377 · 2026-10:1445 · 2026-11:1088 · 2026-12:1002 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 79 | 39.7% |
-| AAAI | 54 | 27.1% |
-| ICLR | 22 | 11.1% |
-| EMNLP | 22 | 11.1% |
+| NeurIPS | 79 | 39.5% |
+| AAAI | 54 | 27.0% |
+| ICLR | 23 | 11.5% |
+| EMNLP | 22 | 11.0% |
 | WWW | 6 | 3.0% |
 | ACL | 5 | 2.5% |
 | KDD | 4 | 2.0% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-24 | [Agentic AI in Project Management](https://arxiv.org/abs/2612.40131) | — |
-| 2026-12-24 | [State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://arxiv.org/abs/2612.40097) | — |
-| 2026-12-24 | [Adaptive Macro Learning](https://arxiv.org/abs/2612.40148) | — |
-| 2026-12-24 | [Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift](https://arxiv.org/abs/2612.40208) | — |
-| 2026-12-23 | [BayesReAct: A Sequential Decision-Making Framework for LLM Agents](https://arxiv.org/abs/2612.38526) | — |
-| 2026-12-23 | [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](https://arxiv.org/abs/2612.38409) | — |
-| 2026-12-23 | [MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](https://arxiv.org/abs/2612.40020) | — |
-| 2026-12-23 | [GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907) | — |
-| 2026-12-23 | [TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search](https://arxiv.org/abs/2612.39876) | — |
-| 2026-12-23 | [Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation](https://arxiv.org/abs/2612.39734) | — |
-| 2026-12-23 | [Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://arxiv.org/abs/2612.39625) | WWW |
-| 2026-12-23 | [Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning](https://arxiv.org/abs/2612.39379) | — |
+| 2026-12-24 | [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory](https://arxiv.org/abs/2612.40465) | — |
+| 2026-12-24 | [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869) | — |
+| 2026-12-24 | [Decomposing the Residue of Deletion Requests in Agent Memory](https://arxiv.org/abs/2612.41075) | — |
+| 2026-12-24 | [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434) | — |
+| 2026-12-24 | [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397) | — |
+| 2026-12-24 | [Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers](https://arxiv.org/abs/2612.41316) | — |
+| 2026-12-24 | [Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It](https://arxiv.org/abs/2612.41276) | — |
+| 2026-12-24 | [Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](https://arxiv.org/abs/2612.41273) | — |
+| 2026-12-24 | [Manicraft: Agentic Manipulation of Articulated Objects](https://arxiv.org/abs/2612.41040) | — |
+| 2026-12-24 | [$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://arxiv.org/abs/2612.40976) | — |
+| 2026-12-24 | [Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design](https://arxiv.org/abs/2612.40937) | — |
+| 2026-12-24 | [A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution](https://arxiv.org/abs/2612.40763) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

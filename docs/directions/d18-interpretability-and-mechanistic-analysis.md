@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **394** |
-| 近 30 天 / 前 30 天 | 116 / 123 |
-| 环比 | **-6%** |
+| 近 90 天论文数 | **398** |
+| 近 30 天 / 前 30 天 | 120 / 123 |
+| 环比 | **-2%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-09:36 · 2026-10:146 · 2026-11:125 · 2026-12:87 |
+| 月度分布 | 2026-09:36 · 2026-10:146 · 2026-11:125 · 2026-12:91 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 24 | 58.5% |
-| AAAI | 7 | 17.1% |
-| ICLR | 6 | 14.6% |
-| EMNLP | 3 | 7.3% |
+| NeurIPS | 25 | 59.5% |
+| AAAI | 7 | 16.7% |
+| ICLR | 6 | 14.3% |
+| EMNLP | 3 | 7.1% |
 | WWW | 1 | 2.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -87,6 +87,10 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation](https://arxiv.org/abs/2612.41246) | NeurIPS 2026 |
+| 2026-12-24 | [Does Sparse Attention Fail the Heads That Copy?](https://arxiv.org/abs/2612.40731) | — |
+| 2026-12-24 | [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](https://arxiv.org/abs/2612.41268) | — |
+| 2026-12-24 | [Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models](https://arxiv.org/abs/2612.41252) | — |
 | 2026-12-23 | [Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)](https://arxiv.org/abs/2612.39595) | — |
 | 2026-12-22 | [Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745) | — |
 | 2026-12-22 | [RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models](https://arxiv.org/abs/2612.36331) | — |
@@ -95,10 +99,6 @@
 | 2026-12-22 | [Efficient Adaptation of EEG Foundation Models: Exact Subspace Bayes and Calibrated Fusion](https://arxiv.org/abs/2612.37154) | — |
 | 2026-12-22 | [What Do Linear Deception Probes Actually~Detect?](https://arxiv.org/abs/2612.36358) | — |
 | 2026-12-21 | [Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders](https://arxiv.org/abs/2612.34948) | — |
-| 2026-12-21 | [Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders](https://arxiv.org/abs/2612.35258) | — |
-| 2026-12-21 | [CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency](https://arxiv.org/abs/2612.34516) | — |
-| 2026-12-21 | [Detecting Hallucinations on the Fly with Ensembles of Linear Probes](https://arxiv.org/abs/2612.34542) | — |
-| 2026-12-21 | [Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task](https://arxiv.org/abs/2612.35319) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

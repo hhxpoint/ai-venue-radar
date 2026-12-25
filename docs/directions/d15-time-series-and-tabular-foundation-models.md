@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **697** |
-| 近 30 天 / 前 30 天 | 213 / 204 |
-| 环比 | **+4%** |
-| 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:69 · 2026-10:248 · 2026-11:202 · 2026-12:178 |
+| 近 90 天论文数 | **705** |
+| 近 30 天 / 前 30 天 | 221 / 204 |
+| 环比 | **+8%** |
+| 占全部论文 | 2.9% |
+| 月度分布 | 2026-09:69 · 2026-10:248 · 2026-11:202 · 2026-12:186 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 29 | 40.8% |
-| AAAI | 20 | 28.2% |
-| ICLR | 9 | 12.7% |
-| KDD | 5 | 7.0% |
+| NeurIPS | 29 | 40.3% |
+| AAAI | 20 | 27.8% |
+| ICLR | 10 | 13.9% |
+| KDD | 5 | 6.9% |
 | ICML | 2 | 2.8% |
 | EMNLP | 2 | 2.8% |
 | CIKM | 1 | 1.4% |
@@ -91,18 +91,18 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction](https://arxiv.org/abs/2612.40842) | — |
+| 2026-12-24 | [CISE: Time Series Anomaly Detection as Constrained Initial State Estimation](https://arxiv.org/abs/2612.40863) | — |
+| 2026-12-24 | [ReMaTS: Residual Learning with History-Matched Difference Supervision for Text-Enhanced Time Series Forecasting](https://arxiv.org/abs/2612.40551) | — |
+| 2026-12-24 | [CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting](https://arxiv.org/abs/2612.40413) | — |
+| 2026-12-24 | [Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions](https://arxiv.org/abs/2612.40401) | — |
+| 2026-12-24 | [AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models](https://arxiv.org/abs/2612.40326) | — |
+| 2026-12-24 | [Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection](https://arxiv.org/abs/2612.40301) | ICLR 2027 |
 | 2026-12-24 | [Physics-informed Anomaly Detection for Unmanned Aerial Vehicles](https://arxiv.org/abs/2612.40285) | — |
+| 2026-12-24 | [Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting](https://arxiv.org/abs/2612.40352) | — |
 | 2026-12-23 | [Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts](https://arxiv.org/abs/2612.38617) | ICLR 2027 |
 | 2026-12-23 | [Finding the Zeitgeist in Time Series Foundation Models](https://arxiv.org/abs/2612.39630) | ICLR 2027 |
 | 2026-12-23 | [SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting](https://arxiv.org/abs/2612.39054) | — |
-| 2026-12-23 | [Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning](https://arxiv.org/abs/2612.40043) | — |
-| 2026-12-23 | [Causal Zero-Shot State Estimation for Irregular Multivariate Time Series](https://arxiv.org/abs/2612.38200) | — |
-| 2026-12-23 | [ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration](https://arxiv.org/abs/2612.38336) | — |
-| 2026-12-23 | [SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection](https://arxiv.org/abs/2612.39027) | — |
-| 2026-12-23 | [Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series](https://arxiv.org/abs/2612.38862) | — |
-| 2026-12-22 | [Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design](https://arxiv.org/abs/2612.37870) | — |
-| 2026-12-22 | [Conformal Prediction for Multivariate Time Series over Graphs](https://arxiv.org/abs/2612.36762) | — |
-| 2026-12-22 | [Anomaly Detection in Industrial Settings: Are Autoencoders Still Enough?](https://arxiv.org/abs/2612.38447) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
