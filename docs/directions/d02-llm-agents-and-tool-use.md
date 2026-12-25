@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,917** |
-| 近 30 天 / 前 30 天 | 1,256 / 1,066 |
-| 环比 | **+18%** |
+| 近 90 天论文数 | **3,880** |
+| 近 30 天 / 前 30 天 | 1,223 / 1,083 |
+| 环比 | **+13%** |
 | 占全部论文 | 15.8% |
-| 月度分布 | 2026-09:424 · 2026-10:1445 · 2026-11:1088 · 2026-12:960 |
+| 月度分布 | 2026-09:377 · 2026-10:1445 · 2026-11:1088 · 2026-12:970 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 81 | 39.7% |
-| AAAI | 54 | 26.5% |
-| EMNLP | 24 | 11.8% |
-| ICLR | 23 | 11.3% |
-| WWW | 6 | 2.9% |
+| NeurIPS | 79 | 39.7% |
+| AAAI | 54 | 27.1% |
+| ICLR | 22 | 11.1% |
+| EMNLP | 22 | 11.1% |
+| WWW | 6 | 3.0% |
 | ACL | 5 | 2.5% |
 | KDD | 4 | 2.0% |
 | ACM MM | 3 | 1.5% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Agentic AI in Project Management](https://arxiv.org/abs/2612.40131) | — |
+| 2026-12-24 | [State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://arxiv.org/abs/2612.40097) | — |
+| 2026-12-24 | [Adaptive Macro Learning](https://arxiv.org/abs/2612.40148) | — |
+| 2026-12-24 | [Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift](https://arxiv.org/abs/2612.40208) | — |
 | 2026-12-23 | [BayesReAct: A Sequential Decision-Making Framework for LLM Agents](https://arxiv.org/abs/2612.38526) | — |
 | 2026-12-23 | [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](https://arxiv.org/abs/2612.38409) | — |
+| 2026-12-23 | [MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](https://arxiv.org/abs/2612.40020) | — |
+| 2026-12-23 | [GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907) | — |
+| 2026-12-23 | [TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search](https://arxiv.org/abs/2612.39876) | — |
 | 2026-12-23 | [Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation](https://arxiv.org/abs/2612.39734) | — |
 | 2026-12-23 | [Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://arxiv.org/abs/2612.39625) | WWW |
 | 2026-12-23 | [Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning](https://arxiv.org/abs/2612.39379) | — |
-| 2026-12-23 | [Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems](https://arxiv.org/abs/2612.39325) | — |
-| 2026-12-23 | [Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](https://arxiv.org/abs/2612.39241) | — |
-| 2026-12-23 | [CAMSPER: a governed agentic AI platform for data-intensive science](https://arxiv.org/abs/2612.39236) | — |
-| 2026-12-23 | [Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](https://arxiv.org/abs/2612.39166) | — |
-| 2026-12-23 | [The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence](https://arxiv.org/abs/2612.39165) | — |
-| 2026-12-23 | [Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization](https://arxiv.org/abs/2612.39160) | — |
-| 2026-12-23 | [Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG](https://arxiv.org/abs/2612.39079) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

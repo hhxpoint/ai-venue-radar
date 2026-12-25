@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,654** |
-| 近 30 天 / 前 30 天 | 1,080 / 724 |
-| 环比 | **+49%** |
+| 近 90 天论文数 | **2,635** |
+| 近 30 天 / 前 30 天 | 1,031 / 758 |
+| 环比 | **+36%** |
 | 占全部论文 | 10.7% |
-| 月度分布 | 2026-09:239 · 2026-10:747 · 2026-11:848 · 2026-12:820 |
+| 月度分布 | 2026-09:219 · 2026-10:747 · 2026-11:848 · 2026-12:821 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 115 | 45.8% |
-| AAAI | 68 | 27.1% |
-| ICLR | 19 | 7.6% |
-| EMNLP | 19 | 7.6% |
+| NeurIPS | 112 | 45.2% |
+| AAAI | 68 | 27.4% |
+| ICLR | 19 | 7.7% |
+| EMNLP | 19 | 7.7% |
 | ACM MM | 12 | 4.8% |
 | ECCV | 9 | 3.6% |
 | KDD | 3 | 1.2% |
@@ -92,6 +92,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183) | — |
+| 2026-12-23 | [Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](https://arxiv.org/abs/2612.39846) | — |
 | 2026-12-23 | [SPAR: Learning VLM Risk from Structured Peer Agreement](https://arxiv.org/abs/2612.39637) | ICLR 2027 |
 | 2026-12-23 | [BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models](https://arxiv.org/abs/2612.39449) | — |
 | 2026-12-23 | [Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model](https://arxiv.org/abs/2612.39360) | — |
@@ -102,8 +104,6 @@
 | 2026-12-23 | [S3D-CLIP: Syntactically-Steered Subspace Distillation for Compositional Vision-Language Models](https://arxiv.org/abs/2612.38390) | — |
 | 2026-12-23 | [Boosting Class-Incremental Learning with Vision-Language Model via Test-Time Calibration](https://arxiv.org/abs/2612.38324) | AAAI 2027 |
 | 2026-12-23 | [Trust Me, I'm the Chief: Rank Overrides Relevant Expertise in VLMs on Brain MRI](https://arxiv.org/abs/2612.38134) | — |
-| 2026-12-23 | [Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN](https://arxiv.org/abs/2612.38127) | — |
-| 2026-12-23 | [FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding](https://arxiv.org/abs/2612.38426) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,052** |
-| 近 30 天 / 前 30 天 | 461 / 272 |
-| 环比 | **+70%** |
+| 近 90 天论文数 | **1,041** |
+| 近 30 天 / 前 30 天 | 441 / 287 |
+| 环比 | **+54%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:80 · 2026-10:302 · 2026-11:315 · 2026-12:355 |
+| 月度分布 | 2026-09:66 · 2026-10:302 · 2026-11:315 · 2026-12:358 |
 
 ## 为什么现在热
 
@@ -26,8 +26,8 @@
 | --- | ---: | ---: |
 | NeurIPS | 53 | 47.7% |
 | AAAI | 25 | 22.5% |
-| ICLR | 13 | 11.7% |
-| SIGGRAPH | 9 | 8.1% |
+| ICLR | 14 | 12.6% |
+| SIGGRAPH | 8 | 7.2% |
 | ACM MM | 3 | 2.7% |
 | WWW | 3 | 2.7% |
 | CVPR | 2 | 1.8% |
@@ -92,6 +92,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements](https://arxiv.org/abs/2612.40204) | — |
+| 2026-12-23 | [SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction](https://arxiv.org/abs/2612.39900) | — |
 | 2026-12-23 | [EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS](https://arxiv.org/abs/2612.39566) | — |
 | 2026-12-23 | [S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes](https://arxiv.org/abs/2612.39461) | AAAI 2027 |
 | 2026-12-23 | [VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.38456) | — |
@@ -101,9 +103,7 @@
 | 2026-12-23 | [ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://arxiv.org/abs/2612.38455) | — |
 | 2026-12-23 | [GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction](https://arxiv.org/abs/2612.38240) | — |
 | 2026-12-23 | [4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors](https://arxiv.org/abs/2612.38305) | — |
-| 2026-12-23 | [Spatial Supervision from Reference Masks for 3D Hippocampal Segmentation under Limited Training Budgets](https://arxiv.org/abs/2612.39278) | — |
-| 2026-12-23 | [Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting](https://arxiv.org/abs/2612.38309) | — |
-| 2026-12-22 | [3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis](https://arxiv.org/abs/2612.37198) | — |
+| 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](https://arxiv.org/abs/2612.39800) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

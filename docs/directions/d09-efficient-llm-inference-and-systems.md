@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,502** |
-| 近 30 天 / 前 30 天 | 513 / 419 |
-| 环比 | **+22%** |
+| 近 90 天论文数 | **1,488** |
+| 近 30 天 / 前 30 天 | 494 / 437 |
+| 环比 | **+13%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:158 · 2026-10:506 · 2026-11:435 · 2026-12:403 |
+| 月度分布 | 2026-09:140 · 2026-10:506 · 2026-11:435 · 2026-12:407 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 40 | 39.2% |
-| ICLR | 22 | 21.6% |
-| AAAI | 18 | 17.6% |
-| EMNLP | 12 | 11.8% |
+| NeurIPS | 40 | 39.6% |
+| ICLR | 21 | 20.8% |
+| AAAI | 18 | 17.8% |
+| EMNLP | 12 | 11.9% |
 | KDD | 2 | 2.0% |
 | ICML | 2 | 2.0% |
 | ACL | 2 | 2.0% |
@@ -90,6 +90,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Godwit: Burning Model Weights for KV Cache During a Single Generation](https://arxiv.org/abs/2612.40182) | — |
+| 2026-12-24 | [Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding](https://arxiv.org/abs/2612.40254) | — |
+| 2026-12-23 | [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](https://arxiv.org/abs/2612.40066) | — |
 | 2026-12-23 | [Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)](https://arxiv.org/abs/2612.38937) | — |
 | 2026-12-23 | [Locating the Errors That Matter in a Quantized KV Cache](https://arxiv.org/abs/2612.38796) | — |
 | 2026-12-23 | [Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding](https://arxiv.org/abs/2612.39087) | — |
@@ -99,9 +102,6 @@
 | 2026-12-23 | [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](https://arxiv.org/abs/2612.38926) | — |
 | 2026-12-23 | [ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models](https://arxiv.org/abs/2612.38535) | — |
 | 2026-12-23 | [DASH: Drafting from Activations and State of Hybrids](https://arxiv.org/abs/2612.38234) | — |
-| 2026-12-23 | [EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems](https://arxiv.org/abs/2612.38323) | — |
-| 2026-12-23 | [Agreeing on Allocation: Shared-Prefix Selective Adaptation for Frozen Speech Codecs](https://arxiv.org/abs/2612.38256) | ICLR 2027 |
-| 2026-12-22 | [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://arxiv.org/abs/2612.37607) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

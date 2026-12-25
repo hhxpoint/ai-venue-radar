@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,029** |
-| 近 30 天 / 前 30 天 | 430 / 247 |
-| 环比 | **+74%** |
+| 近 90 天论文数 | **1,022** |
+| 近 30 天 / 前 30 天 | 409 / 267 |
+| 环比 | **+53%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:111 · 2026-10:287 · 2026-11:325 · 2026-12:306 |
+| 月度分布 | 2026-09:102 · 2026-10:287 · 2026-11:325 · 2026-12:308 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 45 | 49.5% |
-| AAAI | 17 | 18.7% |
-| ICLR | 9 | 9.9% |
-| WWW | 7 | 7.7% |
-| ACM MM | 7 | 7.7% |
+| NeurIPS | 45 | 50.0% |
+| AAAI | 17 | 18.9% |
+| ICLR | 8 | 8.9% |
+| WWW | 7 | 7.8% |
+| ACM MM | 7 | 7.8% |
 | IJCV | 2 | 2.2% |
 | ECCV | 2 | 2.2% |
 | SIGGRAPH | 1 | 1.1% |
@@ -91,6 +91,8 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers](https://arxiv.org/abs/2612.40216) | — |
+| 2026-12-24 | [Confidence Inflation from RL Post-Training in Video Language Models](https://arxiv.org/abs/2612.40101) | — |
 | 2026-12-23 | [PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation](https://arxiv.org/abs/2612.38532) | ICLR 2027 |
 | 2026-12-23 | [CineRef: Cinematic Reference-Guided Video Generation](https://arxiv.org/abs/2612.39190) | — |
 | 2026-12-23 | [Anchor Frame Bridging for Coherent First-Last Frame Video Generation](https://arxiv.org/abs/2612.38254) | — |
@@ -101,8 +103,6 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 | 2026-12-22 | [EverMem: Online Updating and Evolving World States for Long Video Generation](https://arxiv.org/abs/2612.37775) | — |
 | 2026-12-22 | [POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation](https://arxiv.org/abs/2612.37429) | — |
 | 2026-12-22 | [VoxelMem: video generation with 4D voxel control and memory](https://arxiv.org/abs/2612.36479) | — |
-| 2026-12-22 | [vFedBench: An Auditable Manipulation-Resistant Leaderboard for Image-to-Video Models](https://arxiv.org/abs/2612.37224) | — |
-| 2026-12-22 | [VicoBenchmark: a routing benchmark for commercial video generation, built on large-scale real production tasks](https://arxiv.org/abs/2612.36772) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

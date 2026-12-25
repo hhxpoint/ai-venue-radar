@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **746** |
-| 近 30 天 / 前 30 天 | 235 / 216 |
-| 环比 | **+9%** |
+| 近 90 天论文数 | **739** |
+| 近 30 天 / 前 30 天 | 228 / 222 |
+| 环比 | **+3%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:80 · 2026-10:270 · 2026-11:213 · 2026-12:183 |
+| 月度分布 | 2026-09:71 · 2026-10:270 · 2026-11:213 · 2026-12:185 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 38 | 51.4% |
-| AAAI | 19 | 25.7% |
-| ICLR | 6 | 8.1% |
-| ICML | 4 | 5.4% |
+| NeurIPS | 37 | 50.7% |
+| AAAI | 19 | 26.0% |
+| ICLR | 6 | 8.2% |
+| ICML | 4 | 5.5% |
 | KDD | 2 | 2.7% |
 | WWW | 1 | 1.4% |
 | CIKM | 1 | 1.4% |
@@ -90,6 +90,8 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [What Really Changes When a Language Model Unlearns a Skill?](https://arxiv.org/abs/2612.40214) | — |
+| 2026-12-23 | [Retain-Forget Limits and Tradeoffs in Machine Unlearning with Partial Information](https://arxiv.org/abs/2612.40003) | — |
 | 2026-12-23 | [FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks](https://arxiv.org/abs/2612.38512) | — |
 | 2026-12-23 | [CCBA: Controllable Composite Backdoor Attack Against Face Recognition Systems](https://arxiv.org/abs/2612.38595) | — |
 | 2026-12-23 | [Integrating Heterogeneous Wearable Datasets for Fall Detection: An Empirical Evaluation with Federated Mobile Crowd Learning](https://arxiv.org/abs/2612.39575) | — |
@@ -100,8 +102,6 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-22 | [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502) | — |
 | 2026-12-22 | [Mode-Avoiding Unlearning via Negative-Order Rényi Divergence](https://arxiv.org/abs/2612.37178) | ICLR 2027 |
 | 2026-12-22 | [Erase Where It Matters: Spatially Targeted Concept Unlearning](https://arxiv.org/abs/2612.36844) | — |
-| 2026-12-22 | [A Geometric Theory of Class Subsetting in Neural Collapse with Applications to Machine Unlearning](https://arxiv.org/abs/2612.36393) | — |
-| 2026-12-22 | [FedSim: Topology-Aware Simulation of Geo-Distributed Federated Learning](https://arxiv.org/abs/2612.37848) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,929** |
-| 近 30 天 / 前 30 天 | 661 / 526 |
-| 环比 | **+26%** |
+| 近 90 天论文数 | **1,914** |
+| 近 30 天 / 前 30 天 | 641 / 542 |
+| 环比 | **+18%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:194 · 2026-10:661 · 2026-11:574 · 2026-12:500 |
+| 月度分布 | 2026-09:176 · 2026-10:661 · 2026-11:574 · 2026-12:503 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 113 | 57.4% |
-| AAAI | 28 | 14.2% |
-| ICLR | 23 | 11.7% |
-| TMLR | 7 | 3.6% |
+| NeurIPS | 113 | 57.1% |
+| AAAI | 28 | 14.1% |
+| ICLR | 24 | 12.1% |
+| TMLR | 7 | 3.5% |
 | ACM MM | 6 | 3.0% |
 | ECCV | 6 | 3.0% |
 | SIGGRAPH | 5 | 2.5% |
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps](https://arxiv.org/abs/2612.40150) | — |
 | 2026-12-23 | [DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging](https://arxiv.org/abs/2612.38550) | — |
 | 2026-12-23 | [Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease](https://arxiv.org/abs/2612.38638) | — |
 | 2026-12-23 | [RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching](https://arxiv.org/abs/2612.38131) | — |
 | 2026-12-23 | [Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost](https://arxiv.org/abs/2612.39266) | — |
+| 2026-12-23 | ["Draw Me the Moon that Looks Like a Boat": Evaluating Visual Simile Canonicity in Text-to-Image Models](https://arxiv.org/abs/2612.39991) | ICLR 2027 |
+| 2026-12-23 | [VineFuse: Diffusion-Synthesized Leaves for Label-Efficient Disease Recognition in Grapevine Canopies](https://arxiv.org/abs/2612.40080) | — |
+| 2026-12-23 | [MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference](https://arxiv.org/abs/2612.39913) | ICLR 2027 |
 | 2026-12-23 | [Least Squares for Robust Value Function Learning](https://arxiv.org/abs/2612.39376) | — |
 | 2026-12-23 | [Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning](https://arxiv.org/abs/2612.38970) | — |
 | 2026-12-23 | [CacheFlow: Unifying Step Distillation and Feature Caching for Few-Step Generation](https://arxiv.org/abs/2612.38695) | — |
 | 2026-12-23 | [AnticipSteer: Closed-Loop Anticipatory Steering of Motion Diffusion in Real Crowds](https://arxiv.org/abs/2612.38400) | — |
-| 2026-12-23 | [Residual Family Augmentation for Detecting Images from High-Fidelity Autoencoders](https://arxiv.org/abs/2612.38249) | ICLR 2027 |
-| 2026-12-23 | [NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking](https://arxiv.org/abs/2612.38113) | — |
-| 2026-12-22 | [Elastic Rank Allocation for Fine-Grained Quality-Latency Control in Diffusion Transformers](https://arxiv.org/abs/2612.36351) | — |
-| 2026-12-22 | [Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation](https://arxiv.org/abs/2612.37739) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

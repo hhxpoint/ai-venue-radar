@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,739** |
-| 近 30 天 / 前 30 天 | 577 / 461 |
-| 环比 | **+25%** |
+| 近 90 天论文数 | **1,730** |
+| 近 30 天 / 前 30 天 | 557 / 477 |
+| 环比 | **+17%** |
 | 占全部论文 | 7.0% |
-| 月度分布 | 2026-09:183 · 2026-10:619 · 2026-11:486 · 2026-12:451 |
+| 月度分布 | 2026-09:168 · 2026-10:619 · 2026-11:486 · 2026-12:457 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 102 | 51.5% |
-| AAAI | 44 | 22.2% |
-| EMNLP | 17 | 8.6% |
-| ICLR | 16 | 8.1% |
-| WWW | 5 | 2.5% |
+| NeurIPS | 100 | 51.0% |
+| AAAI | 44 | 22.4% |
+| EMNLP | 17 | 8.7% |
+| ICLR | 16 | 8.2% |
+| WWW | 5 | 2.6% |
 | ACM MM | 4 | 2.0% |
 | SIGGRAPH | 3 | 1.5% |
 | CVPR | 3 | 1.5% |
@@ -92,6 +92,7 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Recorded scores allow activation-based safety monitors to be maintained across language model updates](https://arxiv.org/abs/2612.40172) | — |
 | 2026-12-23 | [Multilingual LLM Judges Reward Agreement with the Prompt's Language](https://arxiv.org/abs/2612.39126) | — |
 | 2026-12-23 | [The Limits of PCA for Interpreting Binary Human Preferences](https://arxiv.org/abs/2612.38089) | — |
 | 2026-12-23 | [AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection](https://arxiv.org/abs/2612.39426) | — |
@@ -103,7 +104,6 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 | 2026-12-23 | [Zero Total Correlation Is Not Enough: Input Routing Complexity, Projected Prefix Learnability, and Blind MI-Block Decomposition for Few-Step Discrete Alignment](https://arxiv.org/abs/2612.38539) | — |
 | 2026-12-23 | [Rolling the Dice in Parameter Space: Backpropagation-Free Alignment of Flow Models](https://arxiv.org/abs/2612.38514) | — |
 | 2026-12-23 | [CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation](https://arxiv.org/abs/2612.38488) | ICLR 2027 |
-| 2026-12-23 | [Self-Distillation for Multi-Objective Alignment](https://arxiv.org/abs/2612.38087) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

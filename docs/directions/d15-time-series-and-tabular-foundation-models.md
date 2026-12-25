@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **705** |
-| 近 30 天 / 前 30 天 | 230 / 190 |
-| 环比 | **+21%** |
-| 占全部论文 | 2.9% |
-| 月度分布 | 2026-09:79 · 2026-10:248 · 2026-11:202 · 2026-12:176 |
+| 近 90 天论文数 | **697** |
+| 近 30 天 / 前 30 天 | 213 / 204 |
+| 环比 | **+4%** |
+| 占全部论文 | 2.8% |
+| 月度分布 | 2026-09:69 · 2026-10:248 · 2026-11:202 · 2026-12:178 |
 
 ## 为什么现在热
 
@@ -91,9 +91,11 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Physics-informed Anomaly Detection for Unmanned Aerial Vehicles](https://arxiv.org/abs/2612.40285) | — |
 | 2026-12-23 | [Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts](https://arxiv.org/abs/2612.38617) | ICLR 2027 |
 | 2026-12-23 | [Finding the Zeitgeist in Time Series Foundation Models](https://arxiv.org/abs/2612.39630) | ICLR 2027 |
 | 2026-12-23 | [SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting](https://arxiv.org/abs/2612.39054) | — |
+| 2026-12-23 | [Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning](https://arxiv.org/abs/2612.40043) | — |
 | 2026-12-23 | [Causal Zero-Shot State Estimation for Irregular Multivariate Time Series](https://arxiv.org/abs/2612.38200) | — |
 | 2026-12-23 | [ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration](https://arxiv.org/abs/2612.38336) | — |
 | 2026-12-23 | [SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection](https://arxiv.org/abs/2612.39027) | — |
@@ -101,8 +103,6 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 | 2026-12-22 | [Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design](https://arxiv.org/abs/2612.37870) | — |
 | 2026-12-22 | [Conformal Prediction for Multivariate Time Series over Graphs](https://arxiv.org/abs/2612.36762) | — |
 | 2026-12-22 | [Anomaly Detection in Industrial Settings: Are Autoencoders Still Enough?](https://arxiv.org/abs/2612.38447) | — |
-| 2026-12-22 | [FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection](https://arxiv.org/abs/2612.36502) | — |
-| 2026-12-22 | [KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination](https://arxiv.org/abs/2612.36355) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

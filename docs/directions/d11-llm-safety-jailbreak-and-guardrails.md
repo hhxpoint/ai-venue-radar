@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **596** |
-| 近 30 天 / 前 30 天 | 205 / 153 |
-| 环比 | **+34%** |
+| 近 90 天论文数 | **593** |
+| 近 30 天 / 前 30 天 | 196 / 164 |
+| 环比 | **+20%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:60 · 2026-10:222 · 2026-11:158 · 2026-12:156 |
+| 月度分布 | 2026-09:53 · 2026-10:222 · 2026-11:158 · 2026-12:160 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 21 | 40.4% |
-| AAAI | 7 | 13.5% |
-| ICLR | 6 | 11.5% |
-| EMNLP | 5 | 9.6% |
-| ICML | 4 | 7.7% |
-| ACM MM | 3 | 5.8% |
-| CVPR | 2 | 3.8% |
-| ACL | 2 | 3.8% |
+| NeurIPS | 19 | 38.0% |
+| ICLR | 7 | 14.0% |
+| AAAI | 7 | 14.0% |
+| ICML | 4 | 8.0% |
+| EMNLP | 4 | 8.0% |
+| ACM MM | 3 | 6.0% |
+| CVPR | 2 | 4.0% |
+| ACL | 2 | 4.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,7 +91,11 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277) | — |
+| 2026-12-23 | [Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053) | — |
 | 2026-12-23 | [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](https://arxiv.org/abs/2612.38785) | — |
+| 2026-12-23 | [A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937) | — |
+| 2026-12-23 | [Inference-Time Attention Manipulation](https://arxiv.org/abs/2612.39943) | ICLR 2027 |
 | 2026-12-23 | [Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models](https://arxiv.org/abs/2612.39070) | — |
 | 2026-12-23 | [HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs](https://arxiv.org/abs/2612.38990) | — |
 | 2026-12-23 | [IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines](https://arxiv.org/abs/2612.38423) | — |
@@ -99,10 +103,6 @@
 | 2026-12-22 | [Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks](https://arxiv.org/abs/2612.37759) | ICLR 2027 |
 | 2026-12-22 | [CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks](https://arxiv.org/abs/2612.36128) | — |
 | 2026-12-22 | [Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models](https://arxiv.org/abs/2612.36131) | — |
-| 2026-12-22 | [BASH@GermEval Shared Task 2026: Transformer Ensembles for German Harmful Content Detection in Social Media](https://arxiv.org/abs/2612.36733) | — |
-| 2026-12-22 | [Cross-provider Refusal of AI Agents: Lessons from Revocation in the Web PKI](https://arxiv.org/abs/2612.38116) | — |
-| 2026-12-22 | [Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.37946) | — |
-| 2026-12-22 | [DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs](https://arxiv.org/abs/2612.36208) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

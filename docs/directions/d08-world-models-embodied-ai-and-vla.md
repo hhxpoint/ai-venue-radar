@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,221** |
-| 近 30 天 / 前 30 天 | 1,321 / 801 |
-| 环比 | **+65%** |
+| 近 90 天论文数 | **3,192** |
+| 近 30 天 / 前 30 天 | 1,264 / 852 |
+| 环比 | **+48%** |
 | 占全部论文 | 13.0% |
-| 月度分布 | 2026-09:311 · 2026-10:955 · 2026-11:967 · 2026-12:988 |
+| 月度分布 | 2026-09:276 · 2026-10:955 · 2026-11:967 · 2026-12:994 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 69 | 46.9% |
-| AAAI | 38 | 25.9% |
-| ICLR | 21 | 14.3% |
-| WWW | 8 | 5.4% |
-| SIGGRAPH | 3 | 2.0% |
-| ECCV | 3 | 2.0% |
+| NeurIPS | 68 | 46.9% |
+| AAAI | 38 | 26.2% |
+| ICLR | 21 | 14.5% |
+| WWW | 8 | 5.5% |
+| SIGGRAPH | 3 | 2.1% |
+| ECCV | 2 | 1.4% |
 | CVPR | 2 | 1.4% |
 | TPAMI | 1 | 0.7% |
 
@@ -92,6 +92,11 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-24 | [Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving](https://arxiv.org/abs/2612.40282) | — |
+| 2026-12-24 | [Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2612.40207) | — |
+| 2026-12-24 | [UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking](https://arxiv.org/abs/2612.40159) | — |
+| 2026-12-24 | [MemAnchor: Memory-Anchored Denoising for Video World Models](https://arxiv.org/abs/2612.40151) | — |
+| 2026-12-24 | [The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming](https://arxiv.org/abs/2612.40286) | — |
 | 2026-12-23 | [Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](https://arxiv.org/abs/2612.38688) | — |
 | 2026-12-23 | [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048) | — |
 | 2026-12-23 | [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559) | ICLR 2027 |
@@ -99,11 +104,6 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 | 2026-12-23 | [SolarWM-Lite: Less Is More for Interactive World Models](https://arxiv.org/abs/2612.39765) | — |
 | 2026-12-23 | [Interpretable Speaker Verification via a Structured Speaker World Model](https://arxiv.org/abs/2612.39660) | — |
 | 2026-12-23 | [The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633) | — |
-| 2026-12-23 | [MV-JEPA: A World Model for Planning across Observation Conditions](https://arxiv.org/abs/2612.39254) | — |
-| 2026-12-23 | [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](https://arxiv.org/abs/2612.39173) | — |
-| 2026-12-23 | [CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking](https://arxiv.org/abs/2612.39117) | — |
-| 2026-12-23 | [Fine-Tuning World Models Without Losing Their Sense of External Forces](https://arxiv.org/abs/2612.38820) | — |
-| 2026-12-23 | [IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation](https://arxiv.org/abs/2612.38689) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
