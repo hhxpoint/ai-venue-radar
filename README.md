@@ -10,10 +10,10 @@
 
 ## 本期结论
 
-- **最热三方向**：LLM 智能体与工具调用（3,911 篇）、世界模型与具身智能（3,226 篇）、多模态大模型（2,657 篇）。
+- **最热三方向**：LLM 智能体与工具调用（3,912 篇）、世界模型与具身智能（3,227 篇）、多模态大模型（2,659 篇）。
 - **增速最快**：3D 视觉与 3DGS/NeRF（+58%）、视频生成与理解（+57%）、世界模型与具身智能（+52%）。
-- **顶会聚集**：NeurIPS（912）、AAAI（435）、ICLR（231）、EMNLP（129）、ACM MM（46）。
-- **样本规模**：2026-09-26 ~ 2026-12-24，共 52,912 篇 arXiv 论文，其中 3,910 篇带录用信息。
+- **顶会聚集**：NeurIPS（913）、AAAI（436）、ICLR（232）、EMNLP（129）、ACM MM（46）。
+- **样本规模**：2026-09-26 ~ 2026-12-24，共 52,918 篇 arXiv 论文，其中 3,918 篇带录用信息。
 
 > 统计窗口 2026-09-26 ~ 2026-12-24（90 天）。热度 = 被归入该方向为主标签的 arXiv 论文数。
 > 完整方法与局限见 [docs/methodology.md](docs/methodology.md)。
@@ -22,16 +22,16 @@
 
 | 方向 | 近90天 | 近30天 | 环比 | 主要会议 | 详情 |
 | --- | ---: | ---: | ---: | --- | --- |
-| **LLM 智能体与工具调用**<br><sub>LLM Agents & Tool Use</sub> | 3,911 | 1,254 | +16% | NeurIPS、AAAI、ICLR | [打开](docs/d02-llm-agents-and-tool-use.md) |
-| **世界模型与具身智能**<br><sub>World Models, Embodied AI & VLA</sub> | 3,226 | 1,298 | +52% | NeurIPS、AAAI、ICLR | [打开](docs/d08-world-models-embodied-ai-and-vla.md) |
-| **多模态大模型**<br><sub>Multimodal LLM / VLM</sub> | 2,657 | 1,053 | +39% | NeurIPS、AAAI、ICLR | [打开](docs/d04-multimodal-llm-vlm.md) |
-| **扩散与流匹配生成**<br><sub>Diffusion & Flow Matching</sub> | 1,922 | 649 | +20% | NeurIPS、AAAI、ICLR | [打开](docs/d06-diffusion-and-flow-matching.md) |
-| **后训练与对齐**<br><sub>Post-training & Alignment (RLHF/DPO)</sub> | 1,740 | 567 | +19% | NeurIPS、AAAI、ICLR | [打开](docs/d10-post-training-and-alignment-rlhf-dpo.md) |
+| **LLM 智能体与工具调用**<br><sub>LLM Agents & Tool Use</sub> | 3,912 | 1,255 | +16% | NeurIPS、AAAI、ICLR | [打开](docs/d02-llm-agents-and-tool-use.md) |
+| **世界模型与具身智能**<br><sub>World Models, Embodied AI & VLA</sub> | 3,227 | 1,299 | +52% | NeurIPS、AAAI、ICLR | [打开](docs/d08-world-models-embodied-ai-and-vla.md) |
+| **多模态大模型**<br><sub>Multimodal LLM / VLM</sub> | 2,659 | 1,055 | +39% | NeurIPS、AAAI、ICLR | [打开](docs/d04-multimodal-llm-vlm.md) |
+| **扩散与流匹配生成**<br><sub>Diffusion & Flow Matching</sub> | 1,923 | 650 | +20% | NeurIPS、AAAI、ICLR | [打开](docs/d06-diffusion-and-flow-matching.md) |
+| **后训练与对齐**<br><sub>Post-training & Alignment (RLHF/DPO)</sub> | 1,738 | 565 | +18% | NeurIPS、AAAI、ICLR | [打开](docs/d10-post-training-and-alignment-rlhf-dpo.md) |
 | **高效推理与系统**<br><sub>Efficient LLM Inference & Systems</sub> | 1,504 | 510 | +17% | NeurIPS、ICLR、AAAI | [打开](docs/d09-efficient-llm-inference-and-systems.md) |
-| **LLM 推理与测试时计算**<br><sub>LLM Reasoning & Test-time Compute</sub> | 1,263 | 398 | +15% | NeurIPS、ICLR、EMNLP | [打开](docs/d01-llm-reasoning-and-test-time-compute.md) |
-| **3D 视觉与 3DGS/NeRF**<br><sub>3D Vision, NeRF & Gaussian Splatting</sub> | 1,053 | 453 | +58% | NeurIPS、AAAI、ICLR | [打开](docs/d07-3d-vision-nerf-and-gaussian-splatting.md) |
+| **LLM 推理与测试时计算**<br><sub>LLM Reasoning & Test-time Compute</sub> | 1,266 | 401 | +16% | NeurIPS、ICLR、EMNLP | [打开](docs/d01-llm-reasoning-and-test-time-compute.md) |
+| **3D 视觉与 3DGS/NeRF**<br><sub>3D Vision, NeRF & Gaussian Splatting</sub> | 1,054 | 454 | +58% | NeurIPS、AAAI、ICLR | [打开](docs/d07-3d-vision-nerf-and-gaussian-splatting.md) |
 | **视频生成与理解**<br><sub>Video Generation & Understanding</sub> | 1,032 | 419 | +57% | NeurIPS、AAAI、ICLR | [打开](docs/d05-video-generation-and-understanding.md) |
-| **检索增强与长上下文**<br><sub>RAG & Long-Context Memory</sub> | 894 | 297 | +15% | NeurIPS、AAAI、EMNLP | [打开](docs/d03-rag-and-long-context-memory.md) |
+| **检索增强与长上下文**<br><sub>RAG & Long-Context Memory</sub> | 895 | 298 | +15% | NeurIPS、AAAI、EMNLP | [打开](docs/d03-rag-and-long-context-memory.md) |
 | **AI for Science**<br><sub>AI for Science</sub> | 882 | 267 | +2% | NeurIPS、AAAI、ICLR | [打开](docs/d14-ai-for-science.md) |
 | **隐私、遗忘与联邦学习**<br><sub>Privacy, Unlearning & Federated Learning</sub> | 740 | 229 | +3% | NeurIPS、AAAI、ICLR | [打开](docs/d19-privacy-unlearning-and-federated-learning.md) |
 | **时序与表格基础模型**<br><sub>Time Series & Tabular Foundation Models</sub> | 705 | 221 | +8% | NeurIPS、AAAI、ICLR | [打开](docs/d15-time-series-and-tabular-foundation-models.md) |
@@ -99,4 +99,4 @@ python scripts/charts.py             # 仅重绘图表
 
 ---
 
-<sub>最后更新：2026-12-26T10:14:32+08:00 · 由 [ai-venue-radar](https://github.com/hhxpoint/ai-venue-radar) 自动生成</sub>
+<sub>最后更新：2026-12-26T18:47:26+08:00 · 由 [ai-venue-radar](https://github.com/hhxpoint/ai-venue-radar) 自动生成</sub>

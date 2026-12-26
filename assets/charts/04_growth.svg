@@ -39,14 +39,14 @@ z
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
-      <path d="M 251.95737 474.804 
-L 251.95737 64.836 
+      <path d="M 253.174983 474.804 
+L 253.174983 64.836 
 " clip-path="url(#p9530b1bdee)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
       <!-- -60 -->
-      <g style="fill: #6b7280" transform="translate(245.40073 485.467438) scale(0.09 -0.09)">
+      <g style="fill: #6b7280" transform="translate(246.618342 485.467438) scale(0.09 -0.09)">
        <defs>
         <path id="NotoSansSC-Thin-2d" d="M 294 1568 
 L 294 2016 
@@ -133,14 +133,14 @@ z
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 311.01158 474.804 
-L 311.01158 64.836 
+      <path d="M 311.823322 474.804 
+L 311.823322 64.836 
 " clip-path="url(#p9530b1bdee)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
       <!-- -40 -->
-      <g style="fill: #6b7280" transform="translate(304.45494 485.467438) scale(0.09 -0.09)">
+      <g style="fill: #6b7280" transform="translate(305.266681 485.467438) scale(0.09 -0.09)">
        <defs>
         <path id="NotoSansSC-Thin-34" d="M 2176 0 
 L 2176 3200 
@@ -169,14 +169,14 @@ z
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 370.06579 474.804 
-L 370.06579 64.836 
+      <path d="M 370.471661 474.804 
+L 370.471661 64.836 
 " clip-path="url(#p9530b1bdee)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
       <!-- -20 -->
-      <g style="fill: #6b7280" transform="translate(363.509149 485.467438) scale(0.09 -0.09)">
+      <g style="fill: #6b7280" transform="translate(363.91502 485.467438) scale(0.09 -0.09)">
        <defs>
         <path id="NotoSansSC-Thin-32" d="M 282 0 
 L 282 346 
@@ -227,14 +227,14 @@ L 429.12 64.836
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
-      <path d="M 488.17421 474.804 
-L 488.17421 64.836 
+      <path d="M 487.768339 474.804 
+L 487.768339 64.836 
 " clip-path="url(#p9530b1bdee)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
       <!-- 20 -->
-      <g style="fill: #6b7280" transform="translate(483.17921 485.467438) scale(0.09 -0.09)">
+      <g style="fill: #6b7280" transform="translate(482.773339 485.467438) scale(0.09 -0.09)">
        <use xlink:href="#NotoSansSC-Thin-32"/>
        <use xlink:href="#NotoSansSC-Thin-30" transform="translate(55.499985 0)"/>
       </g>
@@ -242,14 +242,14 @@ L 488.17421 64.836
     </g>
     <g id="xtick_6">
      <g id="line2d_11">
-      <path d="M 547.22842 474.804 
-L 547.22842 64.836 
+      <path d="M 546.416678 474.804 
+L 546.416678 64.836 
 " clip-path="url(#p9530b1bdee)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_12"/>
      <g id="text_6">
       <!-- 40 -->
-      <g style="fill: #6b7280" transform="translate(542.23342 485.467438) scale(0.09 -0.09)">
+      <g style="fill: #6b7280" transform="translate(541.421678 485.467438) scale(0.09 -0.09)">
        <use xlink:href="#NotoSansSC-Thin-34"/>
        <use xlink:href="#NotoSansSC-Thin-30" transform="translate(55.499985 0)"/>
       </g>
@@ -257,14 +257,14 @@ L 547.22842 64.836
     </g>
     <g id="xtick_7">
      <g id="line2d_13">
-      <path d="M 606.28263 474.804 
-L 606.28263 64.836 
+      <path d="M 605.065017 474.804 
+L 605.065017 64.836 
 " clip-path="url(#p9530b1bdee)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_14"/>
      <g id="text_7">
       <!-- 60 -->
-      <g style="fill: #6b7280" transform="translate(601.28763 485.467438) scale(0.09 -0.09)">
+      <g style="fill: #6b7280" transform="translate(600.070017 485.467438) scale(0.09 -0.09)">
        <use xlink:href="#NotoSansSC-Thin-36"/>
        <use xlink:href="#NotoSansSC-Thin-30" transform="translate(55.499985 0)"/>
       </g>
@@ -6278,88 +6278,88 @@ z
    </g>
    <g id="patch_3">
     <path d="M 429.12 456.169091 
-L 377.152295 456.169091 
-L 377.152295 436.283302 
+L 377.509462 456.169091 
+L 377.509462 436.283302 
 L 429.12 436.283302 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #dc2626"/>
    </g>
    <g id="patch_4">
     <path d="M 429.12 424.095237 
-L 422.033495 424.095237 
-L 422.033495 404.209448 
+L 422.082199 424.095237 
+L 422.082199 404.209448 
 L 429.12 404.209448 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #dc2626"/>
    </g>
    <g id="patch_5">
     <path d="M 429.12 392.021383 
-L 434.73015 392.021383 
-L 434.73015 372.135594 
+L 434.691592 392.021383 
+L 434.691592 372.135594 
 L 429.12 372.135594 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
    </g>
    <g id="patch_6">
     <path d="M 429.12 359.947529 
-L 438.568674 359.947529 
-L 438.568674 340.06174 
+L 438.503734 359.947529 
+L 438.503734 340.06174 
 L 429.12 340.06174 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
    </g>
    <g id="patch_7">
     <path d="M 429.12 327.873675 
-L 440.930842 327.873675 
-L 440.930842 307.987886 
+L 440.849668 327.873675 
+L 440.849668 307.987886 
 L 429.12 307.987886 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
    </g>
    <g id="patch_8">
     <path d="M 429.12 295.799822 
-L 451.265329 295.799822 
-L 451.265329 275.914032 
+L 451.113127 295.799822 
+L 451.113127 275.914032 
 L 429.12 275.914032 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
    </g>
    <g id="patch_9">
     <path d="M 429.12 263.725968 
-L 492.603276 263.725968 
-L 492.603276 243.840178 
+L 492.166964 263.725968 
+L 492.166964 243.840178 
 L 429.12 243.840178 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
    </g>
    <g id="patch_10">
     <path d="M 429.12 231.652114 
-L 494.079631 231.652114 
-L 494.079631 211.766325 
+L 493.633173 231.652114 
+L 493.633173 211.766325 
 L 429.12 211.766325 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
    </g>
    <g id="patch_11">
     <path d="M 429.12 199.57826 
-L 543.980438 199.57826 
-L 543.980438 179.692471 
+L 544.070745 199.57826 
+L 544.070745 179.692471 
 L 429.12 179.692471 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
    </g>
    <g id="patch_12">
     <path d="M 429.12 167.504406 
-L 583.546759 167.504406 
-L 583.546759 147.618617 
+L 583.07189 167.504406 
+L 583.07189 147.618617 
 L 429.12 147.618617 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
    </g>
    <g id="patch_13">
     <path d="M 429.12 135.430552 
-L 597.129227 135.430552 
-L 597.129227 115.544763 
+L 595.974525 135.430552 
+L 595.974525 115.544763 
 L 429.12 115.544763 
 z
 " clip-path="url(#p9530b1bdee)" style="fill: #059669"/>
@@ -6389,7 +6389,7 @@ L 659.52 474.804
    </g>
    <g id="text_21">
     <!-- -18% -->
-    <g style="fill: #dc2626" transform="translate(352.207324 448.777134) scale(0.09 -0.09)">
+    <g style="fill: #dc2626" transform="translate(352.588843 448.777134) scale(0.09 -0.09)">
      <defs>
       <path id="NotoSansSC-Thin-31" d="M 563 0 
 L 563 486 
@@ -6524,7 +6524,7 @@ z
    </g>
    <g id="text_22">
     <!-- -2% -->
-    <g style="fill: #dc2626" transform="translate(402.083523 416.70328) scale(0.09 -0.09)">
+    <g style="fill: #dc2626" transform="translate(402.15658 416.70328) scale(0.09 -0.09)">
      <use xlink:href="#NotoSansSC-Thin-2d"/>
      <use xlink:href="#NotoSansSC-Thin-32" transform="translate(34.699997 0)"/>
      <use xlink:href="#NotoSansSC-Thin-25" transform="translate(90.199982 0)"/>
@@ -6532,7 +6532,7 @@ z
    </g>
    <g id="text_23">
     <!-- +2% -->
-    <g style="fill: #059669" transform="translate(438.273403 384.629426) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(438.210493 384.629426) scale(0.09 -0.09)">
      <defs>
       <path id="NotoSansSC-Thin-2b" d="M 1542 742 
 L 1542 2144 
@@ -6557,7 +6557,7 @@ z
    </g>
    <g id="text_24">
     <!-- +3% -->
-    <g style="fill: #059669" transform="translate(442.111926 352.555572) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(442.022635 352.555572) scale(0.09 -0.09)">
      <use xlink:href="#NotoSansSC-Thin-2b"/>
      <use xlink:href="#NotoSansSC-Thin-33" transform="translate(55.499985 0)"/>
      <use xlink:href="#NotoSansSC-Thin-25" transform="translate(110.999969 0)"/>
@@ -6565,7 +6565,7 @@ z
    </g>
    <g id="text_25">
     <!-- +4% -->
-    <g style="fill: #059669" transform="translate(444.474095 320.481718) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(444.368568 320.481718) scale(0.09 -0.09)">
      <use xlink:href="#NotoSansSC-Thin-2b"/>
      <use xlink:href="#NotoSansSC-Thin-34" transform="translate(55.499985 0)"/>
      <use xlink:href="#NotoSansSC-Thin-25" transform="translate(110.999969 0)"/>
@@ -6573,7 +6573,7 @@ z
    </g>
    <g id="text_26">
     <!-- +8% -->
-    <g style="fill: #059669" transform="translate(454.808581 288.407864) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(454.632027 288.407864) scale(0.09 -0.09)">
      <use xlink:href="#NotoSansSC-Thin-2b"/>
      <use xlink:href="#NotoSansSC-Thin-38" transform="translate(55.499985 0)"/>
      <use xlink:href="#NotoSansSC-Thin-25" transform="translate(110.999969 0)"/>
@@ -6581,7 +6581,7 @@ z
    </g>
    <g id="text_27">
     <!-- +22% -->
-    <g style="fill: #059669" transform="translate(496.146528 256.334011) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(495.685865 256.334011) scale(0.09 -0.09)">
      <use xlink:href="#NotoSansSC-Thin-2b"/>
      <use xlink:href="#NotoSansSC-Thin-32" transform="translate(55.499985 0)"/>
      <use xlink:href="#NotoSansSC-Thin-32" transform="translate(110.999969 0)"/>
@@ -6590,7 +6590,7 @@ z
    </g>
    <g id="text_28">
     <!-- +22% -->
-    <g style="fill: #059669" transform="translate(497.622884 224.260157) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(497.152073 224.260157) scale(0.09 -0.09)">
      <use xlink:href="#NotoSansSC-Thin-2b"/>
      <use xlink:href="#NotoSansSC-Thin-32" transform="translate(55.499985 0)"/>
      <use xlink:href="#NotoSansSC-Thin-32" transform="translate(110.999969 0)"/>
@@ -6599,7 +6599,7 @@ z
    </g>
    <g id="text_29">
     <!-- +39% -->
-    <g style="fill: #059669" transform="translate(547.523691 192.186303) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(547.589645 192.186303) scale(0.09 -0.09)">
      <defs>
       <path id="NotoSansSC-Thin-39" d="M 1504 -83 
 Q 1120 -83 841 54 
@@ -6651,7 +6651,7 @@ z
    </g>
    <g id="text_30">
     <!-- +52% -->
-    <g style="fill: #059669" transform="translate(587.090012 160.112449) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(586.59079 160.112449) scale(0.09 -0.09)">
      <defs>
       <path id="NotoSansSC-Thin-35" d="M 1677 -83 
 Q 1312 -83 1033 6 
@@ -6693,7 +6693,7 @@ z
    </g>
    <g id="text_31">
     <!-- +57% -->
-    <g style="fill: #059669" transform="translate(600.67248 128.038595) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(599.493425 128.038595) scale(0.09 -0.09)">
      <defs>
       <path id="NotoSansSC-Thin-37" d="M 1267 0 
 Q 1299 666 1379 1226 
@@ -6720,7 +6720,7 @@ z
    </g>
    <g id="text_32">
     <!-- +58% -->
-    <g style="fill: #059669" transform="translate(603.329919 95.964741) scale(0.09 -0.09)">
+    <g style="fill: #059669" transform="translate(603.305567 95.964741) scale(0.09 -0.09)">
      <use xlink:href="#NotoSansSC-Thin-2b"/>
      <use xlink:href="#NotoSansSC-Thin-35" transform="translate(55.499985 0)"/>
      <use xlink:href="#NotoSansSC-Thin-38" transform="translate(110.999969 0)"/>
