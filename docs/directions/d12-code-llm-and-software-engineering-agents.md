@@ -97,7 +97,7 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-22 | [Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios](https://arxiv.org/abs/2612.38031) | — |
 | 2026-12-22 | [PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science](https://arxiv.org/abs/2612.37372) | — |
 | 2026-12-22 | [Auditable Metric-Blind 3D Program Repair: Evaluator Leakage and Abstention Fragility under Group-Relative RL](https://arxiv.org/abs/2612.36324) | — |
-| 2026-12-22 | [AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | — |
+| 2026-12-22 | [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | — |
 | 2026-12-22 | [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](https://arxiv.org/abs/2612.37611) | — |
 | 2026-12-22 | [TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](https://arxiv.org/abs/2612.36513) | — |
 | 2026-12-21 | [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](https://arxiv.org/abs/2612.34655) | — |
