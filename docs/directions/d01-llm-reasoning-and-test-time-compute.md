@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,253** |
-| 近 30 天 / 前 30 天 | 392 / 343 |
-| 环比 | **+14%** |
+| 近 90 天论文数 | **1,193** |
+| 近 30 天 / 前 30 天 | 394 / 332 |
+| 环比 | **+19%** |
 | 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:129 · 2026-10:461 · 2026-11:333 · 2026-12:330 |
+| 月度分布 | 2026-09:35 · 2026-10:461 · 2026-11:333 · 2026-12:364 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 58 | 50.9% |
-| ICLR | 22 | 19.3% |
-| EMNLP | 14 | 12.3% |
-| AAAI | 12 | 10.5% |
+| NeurIPS | 52 | 47.7% |
+| ICLR | 23 | 21.1% |
+| AAAI | 13 | 11.9% |
+| EMNLP | 13 | 11.9% |
 | ACL | 2 | 1.8% |
 | ICML | 2 | 1.8% |
 | IJCAI | 1 | 0.9% |
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [FrameRA: Frame-Anchored Low-Rank Adaptation for RLVR](https://arxiv.org/abs/2612.41670) | — |
-| 2026-12-25 | [Rethinking Rubric-Based Reinforcement Learning through Process Supervision](https://arxiv.org/abs/2612.41847) | — |
-| 2026-12-25 | [APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale](https://arxiv.org/abs/2612.41873) | — |
-| 2026-12-25 | [Same Math, Different Paths? How Training Data Shapes Reasoning](https://arxiv.org/abs/2612.41943) | — |
-| 2026-12-25 | [EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation](https://arxiv.org/abs/2612.41846) | — |
-| 2026-12-24 | [Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices](https://arxiv.org/abs/2612.40754) | — |
-| 2026-12-24 | [DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing](https://arxiv.org/abs/2612.41054) | — |
-| 2026-12-24 | [Group Advantage-Invariance Policy Optimization](https://arxiv.org/abs/2612.40728) | — |
-| 2026-12-24 | [MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing](https://arxiv.org/abs/2612.40565) | — |
-| 2026-12-24 | [Emotion-o3: Thinking with Emotion Primitives for Multimodal Emotion Reasoning](https://arxiv.org/abs/2612.40256) | — |
-| 2026-12-24 | [Creating Music as a Go Player: a Process Reward Model of Music Generation](https://arxiv.org/abs/2612.41009) | — |
-| 2026-12-24 | [Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution](https://arxiv.org/abs/2612.40227) | — |
+| 2026-12-28 | [CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images](https://arxiv.org/abs/2612.45386) | — |
+| 2026-12-28 | [HAREES: Harness Optimization for On-Device Reasoning Models](https://arxiv.org/abs/2612.45020) | — |
+| 2026-12-28 | [ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397) | — |
+| 2026-12-28 | [Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2612.44752) | — |
+| 2026-12-28 | [When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling](https://arxiv.org/abs/2612.44885) | — |
+| 2026-12-28 | [Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries](https://arxiv.org/abs/2612.44839) | — |
+| 2026-12-28 | [Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery](https://arxiv.org/abs/2612.44312) | ICLR 2027 |
+| 2026-12-28 | [ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation](https://arxiv.org/abs/2612.44685) | — |
+| 2026-12-28 | [Correct, but All the Same: Reward-Tuned Image Models Lose Variety They Don't Have to Lose](https://arxiv.org/abs/2612.44956) | — |
+| 2026-12-28 | [SwitchPoint: Learning When an Autonomous Post-Training Agent Should Change Strategy](https://arxiv.org/abs/2612.44306) | — |
+| 2026-12-28 | [The First One Cycle: Language-Based Battery Cycle Life Prediction](https://arxiv.org/abs/2612.44447) | — |
+| 2026-12-28 | [Programmatic Reasoning with Structural Schema: A Unified Framework for Multi-Table Inference](https://arxiv.org/abs/2612.44086) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

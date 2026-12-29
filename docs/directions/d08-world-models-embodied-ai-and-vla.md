@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,198** |
-| 近 30 天 / 前 30 天 | 1,240 / 892 |
-| 环比 | **+39%** |
-| 占全部论文 | 13.0% |
-| 月度分布 | 2026-09:243 · 2026-10:955 · 2026-11:967 · 2026-12:1033 |
+| 近 90 天论文数 | **3,085** |
+| 近 30 天 / 前 30 天 | 1,208 / 898 |
+| 环比 | **+34%** |
+| 占全部论文 | 13.1% |
+| 月度分布 | 2026-09:60 · 2026-10:955 · 2026-11:967 · 2026-12:1103 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 45.3% |
-| AAAI | 39 | 26.0% |
-| ICLR | 24 | 16.0% |
-| WWW | 8 | 5.3% |
+| NeurIPS | 63 | 42.6% |
+| AAAI | 39 | 26.4% |
+| ICLR | 26 | 17.6% |
+| WWW | 9 | 6.1% |
 | CVPR | 3 | 2.0% |
 | SIGGRAPH | 3 | 2.0% |
-| ECCV | 2 | 1.3% |
+| ECCV | 2 | 1.4% |
 | TPAMI | 1 | 0.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement](https://arxiv.org/abs/2612.41909) | — |
-| 2026-12-25 | [Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents](https://arxiv.org/abs/2612.41960) | — |
-| 2026-12-25 | [Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback](https://arxiv.org/abs/2612.41867) | — |
-| 2026-12-25 | [3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics](https://arxiv.org/abs/2612.41623) | — |
-| 2026-12-24 | [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948) | AAAI 2027 |
-| 2026-12-24 | [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](https://arxiv.org/abs/2612.40834) | CVPR 2027 |
-| 2026-12-24 | [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) | — |
-| 2026-12-24 | [Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448) | — |
-| 2026-12-24 | [LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699) | — |
-| 2026-12-24 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) | — |
-| 2026-12-24 | [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587) | ICLR 2027 |
-| 2026-12-24 | [SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558) | — |
+| 2026-12-28 | [Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images](https://arxiv.org/abs/2612.44319) | — |
+| 2026-12-28 | [RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation](https://arxiv.org/abs/2612.44596) | — |
+| 2026-12-28 | [S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130) | — |
+| 2026-12-28 | [CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization](https://arxiv.org/abs/2612.44465) | — |
+| 2026-12-28 | [ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference](https://arxiv.org/abs/2612.44403) | — |
+| 2026-12-28 | [XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation](https://arxiv.org/abs/2612.44350) | — |
+| 2026-12-28 | [Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models](https://arxiv.org/abs/2612.45303) | — |
+| 2026-12-28 | [When Do World Models Get "What If" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE](https://arxiv.org/abs/2612.44547) | — |
+| 2026-12-28 | [CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518) | — |
+| 2026-12-28 | [Harnessing General Foundation Models as World Models](https://arxiv.org/abs/2612.44233) | — |
+| 2026-12-28 | [$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317) | — |
+| 2026-12-28 | [RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI](https://arxiv.org/abs/2612.44705) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

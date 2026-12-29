@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,909** |
-| 近 30 天 / 前 30 天 | 622 / 560 |
-| 环比 | **+11%** |
+| 近 90 天论文数 | **1,836** |
+| 近 30 天 / 前 30 天 | 614 / 560 |
+| 环比 | **+10%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:153 · 2026-10:661 · 2026-11:574 · 2026-12:521 |
+| 月度分布 | 2026-09:34 · 2026-10:661 · 2026-11:574 · 2026-12:567 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 113 | 57.4% |
-| AAAI | 28 | 14.2% |
-| ICLR | 23 | 11.7% |
+| NeurIPS | 105 | 54.4% |
+| AAAI | 32 | 16.6% |
+| ICLR | 28 | 14.5% |
 | TMLR | 7 | 3.6% |
-| ACM MM | 6 | 3.0% |
-| ECCV | 6 | 3.0% |
-| SIGGRAPH | 5 | 2.5% |
-| WWW | 4 | 2.0% |
+| ACM MM | 5 | 2.6% |
+| SIGGRAPH | 5 | 2.6% |
+| WWW | 4 | 2.1% |
+| TPAMI | 3 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching](https://arxiv.org/abs/2612.41938) | — |
-| 2026-12-25 | [StableCtrl: Residual Optimal Control for One-Step Image Editing](https://arxiv.org/abs/2612.41722) | ICLR 2027 |
-| 2026-12-25 | [Decoupled Annealing of Image and Operator with Diffusion Models for Blind Deconvolution](https://arxiv.org/abs/2612.41802) | — |
-| 2026-12-25 | [Listwise Preference Optimization for Diffusion Model-based Limited-angle CT Reconstruction](https://arxiv.org/abs/2612.41621) | — |
-| 2026-12-25 | [Spatial Localized Approach for LLM Watermarks Detection under Human Edits](https://arxiv.org/abs/2612.41934) | — |
-| 2026-12-25 | [Second Order Diffusion Sampling with Linear Dimension Dependence under Minimal Assumptions](https://arxiv.org/abs/2612.41754) | — |
-| 2026-12-25 | [How Much Must a Diffusion Network Amplify Its Input? Bounds and Measurements for Noise and Clean-Data Prediction](https://arxiv.org/abs/2612.41725) | — |
-| 2026-12-25 | [Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.41656) | — |
-| 2026-12-25 | [StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization](https://arxiv.org/abs/2612.41747) | — |
-| 2026-12-24 | [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](https://arxiv.org/abs/2612.41405) | — |
-| 2026-12-24 | [Correcting Stochastic Sampling in Coupled Flow Matching](https://arxiv.org/abs/2612.40989) | — |
-| 2026-12-24 | [Polarized Prior Guided Diffusion Model for Underwater Image Restoration](https://arxiv.org/abs/2612.40681) | — |
+| 2026-12-28 | [Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer](https://arxiv.org/abs/2612.44509) | — |
+| 2026-12-28 | [The Spectral Shortcut Trap: Why End-to-End Latent Diffusion Lowers Loss but Hurts Generation](https://arxiv.org/abs/2612.44225) | — |
+| 2026-12-28 | [Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG](https://arxiv.org/abs/2612.45194) | — |
+| 2026-12-28 | [Generalization through Bayesian Prediction in Diffusion Models](https://arxiv.org/abs/2612.45077) | — |
+| 2026-12-28 | [PACES: Probabilistic Amortized Completion via Energy-Score Guidance for Time Series with Frozen Diffusion Models](https://arxiv.org/abs/2612.44881) | AAAI 2027 |
+| 2026-12-28 | [Impact of zero terminal SNR and $v$-prediction on conditional 3D diffusion models trained with limited data for dose prediction in intensity-modulated radiotherapy](https://arxiv.org/abs/2612.44102) | — |
+| 2026-12-28 | [T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images](https://arxiv.org/abs/2612.45052) | — |
+| 2026-12-28 | [Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy](https://arxiv.org/abs/2612.45045) | — |
+| 2026-12-28 | [JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports](https://arxiv.org/abs/2612.44194) | — |
+| 2026-12-28 | [Generative Multi-Objective Inverse Design of Thin-Walled Structures](https://arxiv.org/abs/2612.44093) | — |
+| 2026-12-28 | [CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures](https://arxiv.org/abs/2612.44996) | — |
+| 2026-12-28 | [Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli](https://arxiv.org/abs/2612.45179) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

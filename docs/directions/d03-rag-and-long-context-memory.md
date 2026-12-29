@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **890** |
-| 近 30 天 / 前 30 天 | 293 / 249 |
-| 环比 | **+18%** |
+| 近 90 天论文数 | **852** |
+| 近 30 天 / 前 30 天 | 290 / 237 |
+| 环比 | **+22%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:71 · 2026-10:329 · 2026-11:242 · 2026-12:248 |
+| 月度分布 | 2026-09:15 · 2026-10:329 · 2026-11:242 · 2026-12:266 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 22 | 31.9% |
-| AAAI | 17 | 24.6% |
-| EMNLP | 14 | 20.3% |
-| ICLR | 4 | 5.8% |
-| SIGIR | 3 | 4.3% |
-| ACM MM | 2 | 2.9% |
-| WWW | 2 | 2.9% |
-| KDD | 2 | 2.9% |
+| NeurIPS | 20 | 29.9% |
+| AAAI | 17 | 25.4% |
+| EMNLP | 13 | 19.4% |
+| ICLR | 5 | 7.5% |
+| SIGIR | 3 | 4.5% |
+| ACM MM | 2 | 3.0% |
+| WWW | 2 | 3.0% |
+| KDD | 2 | 3.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -93,18 +93,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation](https://arxiv.org/abs/2612.41820) | — |
-| 2026-12-25 | [SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](https://arxiv.org/abs/2612.41824) | AAAI 2027 |
-| 2026-12-25 | [Rank-1 Fails First: Lower-Tail Margins in Dimension-Reduced Dense Retrieval](https://arxiv.org/abs/2612.41879) | — |
-| 2026-12-24 | [GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine](https://arxiv.org/abs/2612.40121) | — |
-| 2026-12-24 | [Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation](https://arxiv.org/abs/2612.40242) | ACM MM 2026 |
-| 2026-12-24 | [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](https://arxiv.org/abs/2612.40629) | — |
-| 2026-12-24 | [What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval](https://arxiv.org/abs/2612.40094) | — |
-| 2026-12-24 | [TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities](https://arxiv.org/abs/2612.40836) | — |
-| 2026-12-24 | [Reversing the Matthew Split in KV Retention](https://arxiv.org/abs/2612.41245) | — |
-| 2026-12-24 | [Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists](https://arxiv.org/abs/2612.40577) | — |
-| 2026-12-23 | [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](https://arxiv.org/abs/2612.39410) | — |
-| 2026-12-23 | [The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer](https://arxiv.org/abs/2612.39682) | — |
+| 2026-12-28 | [Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG](https://arxiv.org/abs/2612.45247) | — |
+| 2026-12-28 | [Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning](https://arxiv.org/abs/2612.44789) | — |
+| 2026-12-28 | [Weaving the Web at Scale: A Data Probing Study on Document Relations for Long-Context and Beyond](https://arxiv.org/abs/2612.44256) | — |
+| 2026-12-28 | [RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection](https://arxiv.org/abs/2612.45342) | ICLR 2027 |
+| 2026-12-28 | [Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs](https://arxiv.org/abs/2612.45291) | — |
+| 2026-12-28 | [An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support](https://arxiv.org/abs/2612.44854) | — |
+| 2026-12-28 | [QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement](https://arxiv.org/abs/2612.44536) | — |
+| 2026-12-28 | [Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention](https://arxiv.org/abs/2612.44477) | — |
+| 2026-12-28 | [Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting](https://arxiv.org/abs/2612.44150) | — |
+| 2026-12-28 | [Diagnosing and Mitigating Cross-Entity Binding Errors through Attention Head Interventions](https://arxiv.org/abs/2612.44462) | — |
+| 2026-12-28 | [Learning to Walk Knowledge Graphs for Long-Document Retrieval](https://arxiv.org/abs/2612.44061) | — |
+| 2026-12-27 | [Auditing RAG and Agent-Memory Evaluations with Measured Error Rates](https://arxiv.org/abs/2612.43880) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

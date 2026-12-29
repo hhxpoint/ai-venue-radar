@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,647** |
-| 近 30 天 / 前 30 天 | 1,017 / 774 |
-| 环比 | **+31%** |
+| 近 90 天论文数 | **2,550** |
+| 近 30 天 / 前 30 天 | 978 / 814 |
+| 环比 | **+20%** |
 | 占全部论文 | 10.8% |
-| 月度分布 | 2026-09:199 · 2026-10:747 · 2026-11:848 · 2026-12:853 |
+| 月度分布 | 2026-09:41 · 2026-10:747 · 2026-11:848 · 2026-12:914 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 112 | 44.8% |
-| AAAI | 69 | 27.6% |
-| ICLR | 20 | 8.0% |
-| EMNLP | 20 | 8.0% |
-| ACM MM | 11 | 4.4% |
-| ECCV | 9 | 3.6% |
-| KDD | 3 | 1.2% |
-| WWW | 2 | 0.8% |
+| NeurIPS | 103 | 41.7% |
+| AAAI | 70 | 28.3% |
+| ICLR | 27 | 10.9% |
+| EMNLP | 21 | 8.5% |
+| ACM MM | 10 | 4.0% |
+| ECCV | 7 | 2.8% |
+| KDD | 4 | 1.6% |
+| IJCV | 2 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [Personalizing Multimodal Large Language Models: Targets, Capabilities, and Mechanisms](https://arxiv.org/abs/2612.41901) | — |
-| 2026-12-25 | [MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708) | — |
-| 2026-12-25 | [Don't Lose the Reference: Preserving Visual Grounding under Token Compression](https://arxiv.org/abs/2612.41930) | — |
-| 2026-12-25 | [Materialist: From Baked Appearance to Editable 3D Assets](https://arxiv.org/abs/2612.41872) | — |
-| 2026-12-25 | [Decoupling High-Frequency Kinematics from Open-Vocabulary Semantics for Egocentric Temporal Action Captioning](https://arxiv.org/abs/2612.41830) | — |
-| 2026-12-24 | [Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models](https://arxiv.org/abs/2612.41550) | — |
-| 2026-12-24 | [Visual Vital Neurons: A Sparse Neuron Set Maintains Visual Viability in Large Vision-Language Models](https://arxiv.org/abs/2612.41491) | AAAI 2027 |
-| 2026-12-24 | [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283) | ICLR 2027 |
-| 2026-12-24 | [EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding](https://arxiv.org/abs/2612.40991) | — |
-| 2026-12-24 | [OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?](https://arxiv.org/abs/2612.40861) | — |
-| 2026-12-24 | [FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments](https://arxiv.org/abs/2612.40807) | — |
-| 2026-12-24 | [Measure, Then Decide: Small Vision-Language Models for Reading Charts](https://arxiv.org/abs/2612.40490) | — |
+| 2026-12-28 | [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) | — |
+| 2026-12-28 | [Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models](https://arxiv.org/abs/2612.45206) | — |
+| 2026-12-28 | [Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots](https://arxiv.org/abs/2612.44887) | — |
+| 2026-12-28 | [DASH: A Dual-Path Harness for Zero-Shot 3D Grounding with Small VLMs](https://arxiv.org/abs/2612.44838) | — |
+| 2026-12-28 | [Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding](https://arxiv.org/abs/2612.44750) | — |
+| 2026-12-28 | [HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings](https://arxiv.org/abs/2612.44630) | — |
+| 2026-12-28 | [LeGend: Towards 3D Lesion Grounding in Multimodal Large Language Models](https://arxiv.org/abs/2612.44471) | — |
+| 2026-12-28 | [AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search](https://arxiv.org/abs/2612.44292) | ICLR 2027 |
+| 2026-12-28 | [PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials](https://arxiv.org/abs/2612.44094) | — |
+| 2026-12-28 | [SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation](https://arxiv.org/abs/2612.45237) | — |
+| 2026-12-28 | [LoL-GPT: A Knowledge-Driven MLLM Framework for Teamfight Detection and Tactical Analysis in League of Legends](https://arxiv.org/abs/2612.45128) | — |
+| 2026-12-28 | [SIQ2-Long: Evaluating Evidence Retrieval for Long-Horizon Social Reasoning](https://arxiv.org/abs/2612.45089) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **240** |
-| 近 30 天 / 前 30 天 | 86 / 74 |
-| 环比 | **+16%** |
+| 近 90 天论文数 | **237** |
+| 近 30 天 / 前 30 天 | 83 / 77 |
+| 环比 | **+8%** |
 | 占全部论文 | 1.0% |
-| 月度分布 | 2026-09:11 · 2026-10:81 · 2026-11:78 · 2026-12:70 |
+| 月度分布 | 2026-09:2 · 2026-10:81 · 2026-11:78 · 2026-12:76 |
 
 ## 为什么现在热
 
@@ -24,12 +24,14 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 6 | 42.9% |
+| NeurIPS | 5 | 35.7% |
 | AAAI | 3 | 21.4% |
-| EMNLP | 2 | 14.3% |
+| WWW | 1 | 7.1% |
+| TMLR | 1 | 7.1% |
 | ICLR | 1 | 7.1% |
 | KDD | 1 | 7.1% |
 | CIKM | 1 | 7.1% |
+| EMNLP | 1 | 7.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -88,18 +90,18 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-28 | [An $H$-space structure on $S^7$ in homotopy type theory](https://arxiv.org/abs/2612.45268) | — |
+| 2026-12-28 | [Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL](https://arxiv.org/abs/2612.44904) | — |
+| 2026-12-28 | [PsyLib: A Formalized Library of Verifiable Psychological Findings for Large Language Models](https://arxiv.org/abs/2612.44179) | WWW |
+| 2026-12-27 | [Recursive Structure Discovery as an Inductive Bias for Symbolic Regression](https://arxiv.org/abs/2612.43955) | TMLR |
+| 2026-12-25 | [Understanding the NP-Completeness of ReLU Neural Network Verification: Unified Reductions and Lean 4 Formalization](https://arxiv.org/abs/2612.42414) | — |
 | 2026-12-25 | [The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models](https://arxiv.org/abs/2612.41707) | — |
 | 2026-12-24 | [An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel](https://arxiv.org/abs/2612.41536) | — |
 | 2026-12-24 | [PC-LeanQR: Partially Collapsed Lean Gibbs Sampling for High-Dimensional Quantile Regression](https://arxiv.org/abs/2612.40790) | — |
 | 2026-12-24 | [CoreCalc: A Core Sequent Calculus Tool](https://arxiv.org/abs/2612.41391) | — |
 | 2026-12-24 | [A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem](https://arxiv.org/abs/2612.40714) | — |
 | 2026-12-23 | [Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier](https://arxiv.org/abs/2612.38135) | — |
-| 2026-12-23 | [Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](https://arxiv.org/abs/2612.39085) | — |
-| 2026-12-22 | [FinLean: Towards Autonomous Discovery and Formal Verification of Financial Theories](https://arxiv.org/abs/2612.36966) | — |
-| 2026-12-22 | [Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4](https://arxiv.org/abs/2612.39772) | — |
-| 2026-12-21 | [Formal Theorem Proving with Lean World Models](https://arxiv.org/abs/2612.34760) | ICLR 2027 |
-| 2026-12-21 | [Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus](https://arxiv.org/abs/2612.35870) | — |
-| 2026-12-19 | [Theorem Reuse and the Language of a Formalization](https://arxiv.org/abs/2612.32601) | — |
+| 2026-12-23 | [A test suite for reconciling quantum theory and gravity](https://arxiv.org/abs/2612.45221) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

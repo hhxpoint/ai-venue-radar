@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **406** |
-| 近 30 天 / 前 30 天 | 118 / 142 |
-| 环比 | **-17%** |
-| 占全部论文 | 1.7% |
-| 月度分布 | 2026-09:34 · 2026-10:139 · 2026-11:136 · 2026-12:97 |
+| 近 90 天论文数 | **385** |
+| 近 30 天 / 前 30 天 | 112 / 132 |
+| 环比 | **-15%** |
+| 占全部论文 | 1.6% |
+| 月度分布 | 2026-09:8 · 2026-10:139 · 2026-11:136 · 2026-12:102 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| CIKM | 10 | 25.6% |
-| AAAI | 7 | 17.9% |
-| NeurIPS | 7 | 17.9% |
-| KDD | 5 | 12.8% |
-| ICLR | 3 | 7.7% |
-| EMNLP | 2 | 5.1% |
-| RecSys | 2 | 5.1% |
-| ICML | 1 | 2.6% |
+| CIKM | 9 | 24.3% |
+| AAAI | 7 | 18.9% |
+| NeurIPS | 6 | 16.2% |
+| KDD | 5 | 13.5% |
+| ICLR | 3 | 8.1% |
+| EMNLP | 2 | 5.4% |
+| RecSys | 2 | 5.4% |
+| ICML | 1 | 2.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-28 | [Guaranteed Adaptive-K in Recommendations](https://arxiv.org/abs/2612.45122) | — |
+| 2026-12-27 | [Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation](https://arxiv.org/abs/2612.44000) | — |
+| 2026-12-26 | [Preference-Based Food Recommendation Under Phenylketonuria Dietary Limits: An Offline Evaluation with Portion-Level Feasibility Checks](https://arxiv.org/abs/2612.43045) | — |
+| 2026-12-25 | [Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems](https://arxiv.org/abs/2612.42006) | — |
+| 2026-12-25 | [DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation](https://arxiv.org/abs/2612.42339) | — |
+| 2026-12-25 | [AdMuse Image: Image Ads Agent with Dual-Loop Optimisation](https://arxiv.org/abs/2612.42008) | — |
 | 2026-12-24 | [Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](https://arxiv.org/abs/2612.41137) | — |
 | 2026-12-24 | [Generalizable Generative Recommendation with Relationship-Aware Code Indices](https://arxiv.org/abs/2612.40566) | — |
 | 2026-12-24 | [SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback](https://arxiv.org/abs/2612.40880) | — |
-| 2026-12-24 | [A Progressively Compensated Linear Indexer for Sparse Attention](https://arxiv.org/abs/2612.41318) | — |
 | 2026-12-23 | [Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark](https://arxiv.org/abs/2612.38365) | — |
 | 2026-12-23 | [Adaptive Calibration for Reliable Recommendations](https://arxiv.org/abs/2612.38501) | ICML 2026 |
 | 2026-12-22 | [Large Decision Model and JEV as Recommender System: A Diagnostic Perspective](https://arxiv.org/abs/2612.36042) | — |
-| 2026-12-22 | [Scale-aware Identifiers for Generative Recommendation](https://arxiv.org/abs/2612.36146) | — |
-| 2026-12-22 | [MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters](https://arxiv.org/abs/2612.37124) | — |
-| 2026-12-22 | [BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking](https://arxiv.org/abs/2612.36574) | ICLR 2027 |
-| 2026-12-22 | [Beyond Semantic Relevance: Constraint-Aware Reranking for Industrial Product Matching](https://arxiv.org/abs/2612.36186) | — |
-| 2026-12-22 | [B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems](https://arxiv.org/abs/2612.36801) | KDD 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

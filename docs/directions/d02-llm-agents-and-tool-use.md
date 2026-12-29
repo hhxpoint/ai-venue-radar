@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,864** |
-| 近 30 天 / 前 30 天 | 1,216 / 1,065 |
+| 近 90 天论文数 | **3,704** |
+| 近 30 天 / 前 30 天 | 1,194 / 1,047 |
 | 环比 | **+14%** |
 | 占全部论文 | 15.7% |
-| 月度分布 | 2026-09:318 · 2026-10:1445 · 2026-11:1088 · 2026-12:1013 |
+| 月度分布 | 2026-09:70 · 2026-10:1445 · 2026-11:1088 · 2026-12:1101 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 79 | 40.1% |
-| AAAI | 54 | 27.4% |
-| ICLR | 22 | 11.2% |
-| EMNLP | 20 | 10.2% |
-| WWW | 6 | 3.0% |
-| ACL | 5 | 2.5% |
-| KDD | 4 | 2.0% |
-| ACM MM | 3 | 1.5% |
+| NeurIPS | 74 | 38.5% |
+| AAAI | 54 | 28.1% |
+| ICLR | 23 | 12.0% |
+| EMNLP | 18 | 9.4% |
+| WWW | 7 | 3.6% |
+| ACL | 5 | 2.6% |
+| KDD | 4 | 2.1% |
+| ACM MM | 3 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent](https://arxiv.org/abs/2612.41971) | — |
-| 2026-12-25 | [ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation](https://arxiv.org/abs/2612.41945) | — |
-| 2026-12-25 | [CADre: Agentic CAD Reverse Engineering via Programmatic Geometry Inspection](https://arxiv.org/abs/2612.41858) | — |
-| 2026-12-25 | [Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents](https://arxiv.org/abs/2612.41683) | — |
-| 2026-12-25 | [Real-Time Computer Use Agents with Asymmetric Self-Play](https://arxiv.org/abs/2612.41976) | — |
-| 2026-12-25 | [SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair](https://arxiv.org/abs/2612.41797) | — |
-| 2026-12-25 | [Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use](https://arxiv.org/abs/2612.41743) | — |
-| 2026-12-25 | [Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels](https://arxiv.org/abs/2612.41831) | — |
-| 2026-12-25 | [WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids](https://arxiv.org/abs/2612.41737) | — |
-| 2026-12-25 | [Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](https://arxiv.org/abs/2612.41890) | — |
-| 2026-12-24 | [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory](https://arxiv.org/abs/2612.40465) | — |
-| 2026-12-24 | [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869) | — |
+| 2026-12-28 | [AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization](https://arxiv.org/abs/2612.44590) | — |
+| 2026-12-28 | [Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation](https://arxiv.org/abs/2612.45392) | — |
+| 2026-12-28 | [SteMy: Designing Agentic AI to Support Biology Lab Workflows](https://arxiv.org/abs/2612.45214) | — |
+| 2026-12-28 | [Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments](https://arxiv.org/abs/2612.45209) | — |
+| 2026-12-28 | [Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM](https://arxiv.org/abs/2612.45199) | — |
+| 2026-12-28 | [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](https://arxiv.org/abs/2612.45092) | — |
+| 2026-12-28 | [A Framework for Assessing Agentic Software Development Environments](https://arxiv.org/abs/2612.44951) | — |
+| 2026-12-28 | [Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation](https://arxiv.org/abs/2612.44940) | — |
+| 2026-12-28 | [MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation](https://arxiv.org/abs/2612.44844) | — |
+| 2026-12-28 | [SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents](https://arxiv.org/abs/2612.44826) | — |
+| 2026-12-28 | [Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair](https://arxiv.org/abs/2612.44815) | — |
+| 2026-12-28 | [Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety](https://arxiv.org/abs/2612.44735) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

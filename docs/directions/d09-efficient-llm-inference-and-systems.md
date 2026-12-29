@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,499** |
-| 近 30 天 / 前 30 天 | 503 / 437 |
-| 环比 | **+15%** |
+| 近 90 天论文数 | **1,441** |
+| 近 30 天 / 前 30 天 | 509 / 425 |
+| 环比 | **+20%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:128 · 2026-10:506 · 2026-11:435 · 2026-12:430 |
+| 月度分布 | 2026-09:27 · 2026-10:506 · 2026-11:435 · 2026-12:473 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 39 | 38.6% |
-| ICLR | 22 | 21.8% |
-| AAAI | 18 | 17.8% |
-| EMNLP | 12 | 11.9% |
+| NeurIPS | 39 | 39.0% |
+| ICLR | 21 | 21.0% |
+| AAAI | 19 | 19.0% |
+| EMNLP | 11 | 11.0% |
 | KDD | 2 | 2.0% |
 | ICML | 2 | 2.0% |
 | ACL | 2 | 2.0% |
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [ReFrame: Elastic Expert-KV Memory Sharing for Mixture-of-Experts Serving](https://arxiv.org/abs/2612.41967) | — |
-| 2026-12-25 | [SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion](https://arxiv.org/abs/2612.41851) | — |
-| 2026-12-25 | [Distortion-Aware Quantization Index Modulation for Image Watermarking](https://arxiv.org/abs/2612.41750) | — |
-| 2026-12-25 | [Lightweight Audio Deepfake Detection with Robust Cross-Dataset Generalization](https://arxiv.org/abs/2612.41698) | — |
-| 2026-12-25 | [CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing](https://arxiv.org/abs/2612.41954) | — |
-| 2026-12-25 | [Where Does the Adapter Go? Disentangling Sub-Step Deletion from Group-Scale Collateral Damage in Quantized LoRA Merging via Subspace-Compensated Folding](https://arxiv.org/abs/2612.41870) | — |
-| 2026-12-24 | [KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models](https://arxiv.org/abs/2612.40477) | — |
-| 2026-12-24 | [The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache](https://arxiv.org/abs/2612.40502) | — |
-| 2026-12-24 | [TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving](https://arxiv.org/abs/2612.40534) | — |
-| 2026-12-24 | [MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization](https://arxiv.org/abs/2612.40738) | — |
-| 2026-12-24 | [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](https://arxiv.org/abs/2612.41143) | — |
-| 2026-12-24 | [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](https://arxiv.org/abs/2612.40458) | — |
+| 2026-12-28 | [Efficient Serving of LLM Agents on MoE Models](https://arxiv.org/abs/2612.44757) | — |
+| 2026-12-28 | [KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression](https://arxiv.org/abs/2612.44913) | — |
+| 2026-12-28 | [LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader](https://arxiv.org/abs/2612.45079) | — |
+| 2026-12-28 | [Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents](https://arxiv.org/abs/2612.44916) | — |
+| 2026-12-28 | [QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](https://arxiv.org/abs/2612.44586) | — |
+| 2026-12-28 | [QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference](https://arxiv.org/abs/2612.44512) | — |
+| 2026-12-28 | [DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding](https://arxiv.org/abs/2612.45354) | — |
+| 2026-12-28 | [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) | — |
+| 2026-12-28 | [Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers](https://arxiv.org/abs/2612.45023) | — |
+| 2026-12-28 | [Collective Modes of Expert Differentiation in Mixture-of-Experts Models](https://arxiv.org/abs/2612.45011) | — |
+| 2026-12-28 | [Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget](https://arxiv.org/abs/2612.44163) | — |
+| 2026-12-28 | [Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill](https://arxiv.org/abs/2612.44169) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

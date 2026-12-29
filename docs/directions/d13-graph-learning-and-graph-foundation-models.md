@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **566** |
-| 近 30 天 / 前 30 天 | 178 / 173 |
-| 环比 | **+3%** |
+| 近 90 天论文数 | **541** |
+| 近 30 天 / 前 30 天 | 172 / 165 |
+| 环比 | **+4%** |
 | 占全部论文 | 2.3% |
-| 月度分布 | 2026-09:43 · 2026-10:206 · 2026-11:167 · 2026-12:150 |
+| 月度分布 | 2026-09:8 · 2026-10:206 · 2026-11:167 · 2026-12:160 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 32 | 50.8% |
-| AAAI | 15 | 23.8% |
-| ICLR | 5 | 7.9% |
-| KDD | 4 | 6.3% |
-| CIKM | 3 | 4.8% |
+| NeurIPS | 30 | 49.2% |
+| AAAI | 15 | 24.6% |
+| ICLR | 6 | 9.8% |
+| KDD | 4 | 6.6% |
+| CIKM | 2 | 3.3% |
 | TPAMI | 1 | 1.6% |
 | TKDE | 1 | 1.6% |
 | ICML | 1 | 1.6% |
@@ -90,18 +90,18 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-28 | [PolyGCL: Graph Contrastive Learning via Learnable Spectral Polynomial Filters](https://arxiv.org/abs/2612.44376) | ICLR 2024 |
+| 2026-12-28 | [DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States](https://arxiv.org/abs/2612.44320) | — |
+| 2026-12-28 | [A Convex Gaussian Min-Max Theorem for Matrix Variables](https://arxiv.org/abs/2612.44434) | — |
+| 2026-12-27 | [Whole-Body Safety in Multiagent Manipulation via Reciprocal Barrier Allocation and Graph Neural Networks](https://arxiv.org/abs/2612.44017) | — |
+| 2026-12-27 | [Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection](https://arxiv.org/abs/2612.43697) | — |
+| 2026-12-27 | [3-WL in Depth: Universal Graph Identification via Iterated Line Graph Transformation](https://arxiv.org/abs/2612.43306) | — |
+| 2026-12-27 | [Beyond Two-Tower, Back to Local: Reproducing and Benchmarking ContextGNN for Top-K Recommendation](https://arxiv.org/abs/2612.43341) | — |
+| 2026-12-26 | [Structured Variational Message Passing for Online Identification and Uncertainty-Aware Control](https://arxiv.org/abs/2612.43065) | — |
+| 2026-12-26 | [When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels](https://arxiv.org/abs/2612.42836) | — |
+| 2026-12-25 | [SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion](https://arxiv.org/abs/2612.42098) | — |
 | 2026-12-25 | [Phased Norm-Gated Weight Decay for Faster Grokking](https://arxiv.org/abs/2612.41913) | — |
 | 2026-12-24 | [Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction](https://arxiv.org/abs/2612.40226) | — |
-| 2026-12-24 | [Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks](https://arxiv.org/abs/2612.41026) | — |
-| 2026-12-24 | [DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception](https://arxiv.org/abs/2612.40135) | — |
-| 2026-12-24 | [Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction](https://arxiv.org/abs/2612.40837) | — |
-| 2026-12-24 | [Explaining Large Entities in Entity Matching](https://arxiv.org/abs/2612.41038) | — |
-| 2026-12-24 | [PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence](https://arxiv.org/abs/2612.40773) | — |
-| 2026-12-23 | [Cluster Structure Predicts and Improves Transfer Across Graphs](https://arxiv.org/abs/2612.39367) | — |
-| 2026-12-22 | [Spatio-Temporal GraphSAGE Framework for Generalizable Power Grid Representations](https://arxiv.org/abs/2612.36724) | — |
-| 2026-12-22 | [Graph Neural Networks for Capturing System Structure in Surrogate Simulation Models](https://arxiv.org/abs/2612.36302) | — |
-| 2026-12-22 | [Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks](https://arxiv.org/abs/2612.38039) | — |
-| 2026-12-22 | [ORGANIC-BO: Learning a Non-Additive Coupling-Graph Representation of the Search Space for Chemical Reaction Planning](https://arxiv.org/abs/2612.37281) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

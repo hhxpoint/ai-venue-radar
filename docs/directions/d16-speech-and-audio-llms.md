@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **697** |
-| 近 30 天 / 前 30 天 | 208 / 175 |
-| 环比 | **+19%** |
+| 近 90 天论文数 | **666** |
+| 近 30 天 / 前 30 天 | 211 / 170 |
+| 环比 | **+24%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:71 · 2026-10:274 · 2026-11:173 · 2026-12:179 |
+| 月度分布 | 2026-09:22 · 2026-10:274 · 2026-11:173 · 2026-12:197 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| AAAI | 12 | 27.3% |
-| NeurIPS | 11 | 25.0% |
-| ICLR | 6 | 13.6% |
-| EMNLP | 6 | 13.6% |
-| ACL | 3 | 6.8% |
-| TMLR | 2 | 4.5% |
-| TPAMI | 1 | 2.3% |
-| NAACL | 1 | 2.3% |
+| AAAI | 13 | 32.5% |
+| NeurIPS | 10 | 25.0% |
+| ICLR | 4 | 10.0% |
+| EMNLP | 4 | 10.0% |
+| ACL | 3 | 7.5% |
+| TMLR | 2 | 5.0% |
+| TPAMI | 1 | 2.5% |
+| NAACL | 1 | 2.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603) | — |
-| 2026-12-24 | [Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting](https://arxiv.org/abs/2612.40611) | — |
-| 2026-12-24 | [RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction](https://arxiv.org/abs/2612.40614) | — |
-| 2026-12-24 | [Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast](https://arxiv.org/abs/2612.41034) | — |
-| 2026-12-24 | [SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue](https://arxiv.org/abs/2612.40932) | — |
-| 2026-12-24 | [Manushya-7B: Full-Duplex Spoken Dialogue in Hindi](https://arxiv.org/abs/2612.40799) | — |
-| 2026-12-24 | [Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction](https://arxiv.org/abs/2612.40543) | — |
-| 2026-12-24 | [AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents](https://arxiv.org/abs/2612.40235) | — |
-| 2026-12-24 | [InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents](https://arxiv.org/abs/2612.40251) | — |
-| 2026-12-23 | [Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot](https://arxiv.org/abs/2612.38800) | — |
-| 2026-12-23 | [Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition](https://arxiv.org/abs/2612.38649) | ICLR 2027 |
-| 2026-12-23 | [Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping](https://arxiv.org/abs/2612.39586) | — |
+| 2026-12-28 | [REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers](https://arxiv.org/abs/2612.44976) | — |
+| 2026-12-28 | [Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations](https://arxiv.org/abs/2612.44355) | — |
+| 2026-12-28 | [When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition](https://arxiv.org/abs/2612.45150) | — |
+| 2026-12-28 | [Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation](https://arxiv.org/abs/2612.44178) | — |
+| 2026-12-28 | [Bytes Are Not Loops: Detecting Repetition in Whisper by Compressing Character Patterns](https://arxiv.org/abs/2612.44174) | — |
+| 2026-12-28 | [OMNIVIA Technical Report](https://arxiv.org/abs/2612.45296) | — |
+| 2026-12-28 | [OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents](https://arxiv.org/abs/2612.45239) | — |
+| 2026-12-28 | [ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds](https://arxiv.org/abs/2612.44109) | — |
+| 2026-12-28 | [AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek](https://arxiv.org/abs/2612.44674) | — |
+| 2026-12-27 | [PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis](https://arxiv.org/abs/2612.43749) | — |
+| 2026-12-27 | [Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations](https://arxiv.org/abs/2612.43503) | AAAI |
+| 2026-12-27 | [Learning Progressive Frame Compression in Speech Encoders](https://arxiv.org/abs/2612.43485) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

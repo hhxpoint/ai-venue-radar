@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,723** |
-| 近 30 天 / 前 30 天 | 550 / 482 |
-| 环比 | **+14%** |
+| 近 90 天论文数 | **1,652** |
+| 近 30 天 / 前 30 天 | 541 / 469 |
+| 环比 | **+15%** |
 | 占全部论文 | 7.0% |
-| 月度分布 | 2026-09:144 · 2026-10:619 · 2026-11:486 · 2026-12:474 |
+| 月度分布 | 2026-09:45 · 2026-10:619 · 2026-11:486 · 2026-12:502 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 99 | 50.5% |
-| AAAI | 44 | 22.4% |
-| ICLR | 17 | 8.7% |
-| EMNLP | 17 | 8.7% |
-| WWW | 5 | 2.6% |
-| ACM MM | 4 | 2.0% |
-| SIGGRAPH | 3 | 1.5% |
-| CVPR | 3 | 1.5% |
+| NeurIPS | 95 | 49.0% |
+| AAAI | 46 | 23.7% |
+| ICLR | 19 | 9.8% |
+| EMNLP | 14 | 7.2% |
+| WWW | 4 | 2.1% |
+| ACM MM | 4 | 2.1% |
+| ACL | 3 | 1.5% |
+| ICML | 3 | 1.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives](https://arxiv.org/abs/2612.41622) | — |
-| 2026-12-25 | [Narrow Neurons Mediate Broad Misalignments](https://arxiv.org/abs/2612.41736) | — |
-| 2026-12-25 | [Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models](https://arxiv.org/abs/2612.41682) | — |
-| 2026-12-25 | [Understanding Visual Representations for Attribute Alignment](https://arxiv.org/abs/2612.41613) | — |
-| 2026-12-25 | [Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging](https://arxiv.org/abs/2612.41608) | — |
-| 2026-12-25 | [DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping](https://arxiv.org/abs/2612.41852) | — |
-| 2026-12-24 | [Data-Centric Reward Model Debiasing via Annotation Auditing](https://arxiv.org/abs/2612.40318) | — |
-| 2026-12-24 | [Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization](https://arxiv.org/abs/2612.40621) | — |
-| 2026-12-24 | [Trajectory-Adaptive UAV GPS Spoofing Detection via Unsupervised Domain Adaptation with a Learnable Alignment Matrix](https://arxiv.org/abs/2612.41504) | — |
-| 2026-12-24 | [UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs](https://arxiv.org/abs/2612.40750) | — |
-| 2026-12-24 | [Geometry Conditioning in Neural Operators through Representation Alignment](https://arxiv.org/abs/2612.40622) | ICLR 2027 |
-| 2026-12-24 | [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](https://arxiv.org/abs/2612.41132) | — |
+| 2026-12-28 | [Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference](https://arxiv.org/abs/2612.45136) | — |
+| 2026-12-28 | [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](https://arxiv.org/abs/2612.45238) | ACL 2026 |
+| 2026-12-28 | [Aligning LLMs with Human Response Distributions via Energy Score Post-Training](https://arxiv.org/abs/2612.44975) | — |
+| 2026-12-28 | [Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation](https://arxiv.org/abs/2612.44868) | — |
+| 2026-12-28 | [Cross-Cultural Understanding and Cultural Alignment in Large Language Models: Evaluation References, Adaptation Mechanisms, and Communication Outcomes](https://arxiv.org/abs/2612.44091) | — |
+| 2026-12-28 | [Gradient-Guided Fine-Tuning](https://arxiv.org/abs/2612.44613) | — |
+| 2026-12-28 | [FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms](https://arxiv.org/abs/2612.44648) | — |
+| 2026-12-28 | [Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles](https://arxiv.org/abs/2612.45350) | — |
+| 2026-12-28 | [How Conversations About Values Influence Choices in Language Models](https://arxiv.org/abs/2612.44708) | — |
+| 2026-12-28 | [FAME: Factorized Astronomical Multimodal Embeddings](https://arxiv.org/abs/2612.44525) | ICLR |
+| 2026-12-27 | [Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach](https://arxiv.org/abs/2612.43339) | ICML 2026 |
+| 2026-12-27 | [PhysAdapt: A Framework for Physiologically Adaptive Language Models](https://arxiv.org/abs/2612.43380) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,052** |
-| 近 30 天 / 前 30 天 | 437 / 292 |
-| 环比 | **+50%** |
-| 占全部论文 | 4.3% |
-| 月度分布 | 2026-09:59 · 2026-10:302 · 2026-11:315 · 2026-12:376 |
+| 近 90 天论文数 | **1,041** |
+| 近 30 天 / 前 30 天 | 433 / 300 |
+| 环比 | **+44%** |
+| 占全部论文 | 4.4% |
+| 月度分布 | 2026-09:16 · 2026-10:302 · 2026-11:315 · 2026-12:408 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 53 | 46.1% |
-| AAAI | 27 | 23.5% |
-| ICLR | 16 | 13.9% |
-| SIGGRAPH | 8 | 7.0% |
+| NeurIPS | 52 | 44.4% |
+| AAAI | 29 | 24.8% |
+| ICLR | 16 | 13.7% |
+| SIGGRAPH | 8 | 6.8% |
+| CVPR | 3 | 2.6% |
 | ACM MM | 3 | 2.6% |
 | WWW | 3 | 2.6% |
-| CVPR | 2 | 1.7% |
 | IJCAI | 1 | 0.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](https://arxiv.org/abs/2612.41929) | AAAI 2027 |
-| 2026-12-25 | [Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.41763) | — |
-| 2026-12-25 | [GaussTrace: Persistent 3D Trajectories for Dynamic Gaussian Reconstruction from Monocular Video](https://arxiv.org/abs/2612.41651) | ICLR 2027 |
-| 2026-12-25 | [Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory](https://arxiv.org/abs/2612.41628) | — |
-| 2026-12-25 | [HippoMapping: A Hippocampal-Inspired Cognitive Mapping](https://arxiv.org/abs/2612.41645) | — |
-| 2026-12-24 | [HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/abs/2612.41122) | — |
-| 2026-12-24 | [C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.41138) | — |
-| 2026-12-24 | [Compact and Unified Feed-Forward 4D Gaussian Splatting](https://arxiv.org/abs/2612.40687) | — |
-| 2026-12-24 | [Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes](https://arxiv.org/abs/2612.40339) | — |
-| 2026-12-24 | [Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857) | — |
-| 2026-12-24 | [PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.40650) | — |
-| 2026-12-24 | [DrivENVS: Generative Novel View Synthesis from Monocular Driving Videos](https://arxiv.org/abs/2612.41578) | ICLR 2027 |
+| 2026-12-28 | [SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting](https://arxiv.org/abs/2612.44729) | AAAI |
+| 2026-12-28 | [VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos](https://arxiv.org/abs/2612.45341) | — |
+| 2026-12-28 | [TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting](https://arxiv.org/abs/2612.44502) | — |
+| 2026-12-28 | [Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second](https://arxiv.org/abs/2612.45186) | — |
+| 2026-12-28 | [Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields](https://arxiv.org/abs/2612.44466) | — |
+| 2026-12-28 | [Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation](https://arxiv.org/abs/2612.44617) | — |
+| 2026-12-28 | [HiFiNVS: High-Fidelity Novel View Synthesis from Unposed Images](https://arxiv.org/abs/2612.44226) | — |
+| 2026-12-28 | [LFPV2: Adaptive Light Field Primitive for Generalized Novel View Synthesis](https://arxiv.org/abs/2612.44141) | — |
+| 2026-12-28 | [SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds](https://arxiv.org/abs/2612.45159) | — |
+| 2026-12-28 | [VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation](https://arxiv.org/abs/2612.45033) | — |
+| 2026-12-28 | [CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving](https://arxiv.org/abs/2612.44390) | — |
+| 2026-12-28 | [Reason, Complete, Verify: A Feedback-Driven Agent for One-to-Many Point Cloud Completion](https://arxiv.org/abs/2612.44773) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

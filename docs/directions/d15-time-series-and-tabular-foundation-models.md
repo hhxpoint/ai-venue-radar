@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **696** |
-| 近 30 天 / 前 30 天 | 217 / 202 |
-| 环比 | **+7%** |
+| 近 90 天论文数 | **671** |
+| 近 30 天 / 前 30 天 | 220 / 197 |
+| 环比 | **+12%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:58 · 2026-10:248 · 2026-11:202 · 2026-12:188 |
+| 月度分布 | 2026-09:15 · 2026-10:248 · 2026-11:202 · 2026-12:206 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 27 | 38.6% |
-| AAAI | 20 | 28.6% |
-| ICLR | 10 | 14.3% |
-| KDD | 5 | 7.1% |
-| ICML | 2 | 2.9% |
-| EMNLP | 2 | 2.9% |
+| NeurIPS | 26 | 36.6% |
+| AAAI | 20 | 28.2% |
+| ICLR | 12 | 16.9% |
+| KDD | 5 | 7.0% |
+| ICML | 2 | 2.8% |
+| EMNLP | 2 | 2.8% |
 | CIKM | 1 | 1.4% |
 | ACM MM | 1 | 1.4% |
 
@@ -91,18 +91,18 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-25 | [Agree to Trust, Disagree to Diffuse: Few-Shot Industrial Anomaly Detection Based on Multi-View Consensus Equilibrium](https://arxiv.org/abs/2612.41677) | — |
-| 2026-12-25 | [Inverse Propensity Weighting for In-Context Treatment Effect Estimation](https://arxiv.org/abs/2612.41970) | — |
-| 2026-12-24 | [Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction](https://arxiv.org/abs/2612.40842) | — |
-| 2026-12-24 | [CISE: Time Series Anomaly Detection as Constrained Initial State Estimation](https://arxiv.org/abs/2612.40863) | — |
-| 2026-12-24 | [ReMaTS: Residual Learning with History-Matched Difference Supervision for Text-Enhanced Time Series Forecasting](https://arxiv.org/abs/2612.40551) | — |
-| 2026-12-24 | [CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting](https://arxiv.org/abs/2612.40413) | — |
-| 2026-12-24 | [Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions](https://arxiv.org/abs/2612.40401) | — |
-| 2026-12-24 | [AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models](https://arxiv.org/abs/2612.40326) | — |
-| 2026-12-24 | [Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection](https://arxiv.org/abs/2612.40301) | ICLR 2027 |
-| 2026-12-24 | [Physics-informed Anomaly Detection for Unmanned Aerial Vehicles](https://arxiv.org/abs/2612.40285) | — |
-| 2026-12-24 | [Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting](https://arxiv.org/abs/2612.40352) | — |
-| 2026-12-23 | [Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts](https://arxiv.org/abs/2612.38617) | ICLR 2027 |
+| 2026-12-28 | [From Predictive Information to Intervention Value in Time Series Foundation Models](https://arxiv.org/abs/2612.44650) | — |
+| 2026-12-28 | [Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis](https://arxiv.org/abs/2612.44799) | — |
+| 2026-12-28 | [Limited Relative Precision in Time Series Foundation Models: A Diagnosis on Nearly Deterministic Series](https://arxiv.org/abs/2612.44540) | — |
+| 2026-12-28 | [CropYield-Bench: A Benchmark for Multivariate Time Series-Based Crop Yield Forecasting](https://arxiv.org/abs/2612.44768) | — |
+| 2026-12-28 | [CLOUDSPLAT: Distributional Contrastive Learning for Tabular Data](https://arxiv.org/abs/2612.44379) | — |
+| 2026-12-28 | [Understanding Tabular Foundation Model via Operator Learning](https://arxiv.org/abs/2612.44279) | — |
+| 2026-12-28 | [Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios](https://arxiv.org/abs/2612.44281) | — |
+| 2026-12-28 | [RuleBookAD: Learning Readable Rule Books for Logical Anomaly Detection](https://arxiv.org/abs/2612.44548) | — |
+| 2026-12-28 | [Implicit Thompson Sampling via Imagined Rewards](https://arxiv.org/abs/2612.44909) | — |
+| 2026-12-28 | [RefineICL-2: Thinking in Two Spaces](https://arxiv.org/abs/2612.44248) | — |
+| 2026-12-27 | [VarLagNet: Variable-Specific Lag Routing for Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.43224) | — |
+| 2026-12-27 | [Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models](https://arxiv.org/abs/2612.43553) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

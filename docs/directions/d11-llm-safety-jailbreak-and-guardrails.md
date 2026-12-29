@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **596** |
-| 近 30 天 / 前 30 天 | 196 / 161 |
-| 环比 | **+22%** |
+| 近 90 天论文数 | **573** |
+| 近 30 天 / 前 30 天 | 193 / 148 |
+| 环比 | **+30%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:50 · 2026-10:222 · 2026-11:158 · 2026-12:166 |
+| 月度分布 | 2026-09:15 · 2026-10:222 · 2026-11:158 · 2026-12:178 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 18 | 35.3% |
-| AAAI | 9 | 17.6% |
-| ICLR | 7 | 13.7% |
-| ICML | 4 | 7.8% |
-| EMNLP | 4 | 7.8% |
-| ACM MM | 3 | 5.9% |
-| CVPR | 2 | 3.9% |
-| ACL | 2 | 3.9% |
+| NeurIPS | 18 | 36.7% |
+| AAAI | 9 | 18.4% |
+| ICLR | 6 | 12.2% |
+| ICML | 4 | 8.2% |
+| ACM MM | 3 | 6.1% |
+| EMNLP | 3 | 6.1% |
+| CVPR | 2 | 4.1% |
+| ACL | 2 | 4.1% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-28 | [EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences](https://arxiv.org/abs/2612.45258) | — |
+| 2026-12-28 | [Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models](https://arxiv.org/abs/2612.45073) | — |
+| 2026-12-28 | [What AI Gives and Takes from Qualitative Researchers](https://arxiv.org/abs/2612.44937) | — |
+| 2026-12-28 | [Operations on concepts and their readers, Part 1: Compressing a representation or cutting its reader](https://arxiv.org/abs/2612.44393) | — |
+| 2026-12-27 | [AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model](https://arxiv.org/abs/2612.43401) | — |
+| 2026-12-27 | [Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs](https://arxiv.org/abs/2612.43355) | — |
+| 2026-12-27 | [Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling](https://arxiv.org/abs/2612.44038) | — |
+| 2026-12-27 | [CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees](https://arxiv.org/abs/2612.43636) | — |
+| 2026-12-27 | [Who Plays the Patient? Benchmarking LLMs for Patient Simulation](https://arxiv.org/abs/2612.43663) | — |
+| 2026-12-26 | [Do Adversarially Robust Models Produce Better Explanations? An Empirical Study of Spatial Grounding and Explanation Stability](https://arxiv.org/abs/2612.42755) | — |
+| 2026-12-26 | [Testing Safeguards in Claude and GPT](https://arxiv.org/abs/2612.42575) | — |
 | 2026-12-25 | [Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection](https://arxiv.org/abs/2612.41719) | — |
-| 2026-12-24 | [QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models](https://arxiv.org/abs/2612.40649) | AAAI 2027 |
-| 2026-12-24 | [Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277) | — |
-| 2026-12-24 | [Are Images Necessary for Visual Safety Alignment?](https://arxiv.org/abs/2612.40825) | — |
-| 2026-12-24 | [Refusal Erosion Predicts Which Individually Safe LoRA Adapters Become Unsafe When Merged](https://arxiv.org/abs/2612.41533) | — |
-| 2026-12-24 | [Calibrated Refusal Optimization for Multimodal Tool-Use Agents](https://arxiv.org/abs/2612.40753) | AAAI 2027 |
-| 2026-12-24 | [TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report](https://arxiv.org/abs/2612.40402) | — |
-| 2026-12-23 | [Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053) | — |
-| 2026-12-23 | [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](https://arxiv.org/abs/2612.38785) | — |
-| 2026-12-23 | [A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937) | — |
-| 2026-12-23 | [Inference-Time Attention Manipulation](https://arxiv.org/abs/2612.39943) | ICLR 2027 |
-| 2026-12-23 | [Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models](https://arxiv.org/abs/2612.39070) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
