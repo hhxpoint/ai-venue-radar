@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,266** |
-| 近 30 天 / 前 30 天 | 401 / 345 |
-| 环比 | **+16%** |
+| 近 90 天论文数 | **1,253** |
+| 近 30 天 / 前 30 天 | 392 / 343 |
+| 环比 | **+14%** |
 | 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:144 · 2026-10:461 · 2026-11:333 · 2026-12:328 |
+| 月度分布 | 2026-09:129 · 2026-10:461 · 2026-11:333 · 2026-12:330 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 59 | 50.9% |
-| ICLR | 23 | 19.8% |
-| EMNLP | 14 | 12.1% |
-| AAAI | 12 | 10.3% |
-| ACL | 2 | 1.7% |
-| ICML | 2 | 1.7% |
+| NeurIPS | 58 | 50.9% |
+| ICLR | 22 | 19.3% |
+| EMNLP | 14 | 12.3% |
+| AAAI | 12 | 10.5% |
+| ACL | 2 | 1.8% |
+| ICML | 2 | 1.8% |
 | IJCAI | 1 | 0.9% |
 | TMLR | 1 | 0.9% |
 
@@ -91,6 +91,11 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [FrameRA: Frame-Anchored Low-Rank Adaptation for RLVR](https://arxiv.org/abs/2612.41670) | — |
+| 2026-12-25 | [Rethinking Rubric-Based Reinforcement Learning through Process Supervision](https://arxiv.org/abs/2612.41847) | — |
+| 2026-12-25 | [APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale](https://arxiv.org/abs/2612.41873) | — |
+| 2026-12-25 | [Same Math, Different Paths? How Training Data Shapes Reasoning](https://arxiv.org/abs/2612.41943) | — |
+| 2026-12-25 | [EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation](https://arxiv.org/abs/2612.41846) | — |
 | 2026-12-24 | [Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices](https://arxiv.org/abs/2612.40754) | — |
 | 2026-12-24 | [DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing](https://arxiv.org/abs/2612.41054) | — |
 | 2026-12-24 | [Group Advantage-Invariance Policy Optimization](https://arxiv.org/abs/2612.40728) | — |
@@ -98,11 +103,6 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 | 2026-12-24 | [Emotion-o3: Thinking with Emotion Primitives for Multimodal Emotion Reasoning](https://arxiv.org/abs/2612.40256) | — |
 | 2026-12-24 | [Creating Music as a Go Player: a Process Reward Model of Music Generation](https://arxiv.org/abs/2612.41009) | — |
 | 2026-12-24 | [Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution](https://arxiv.org/abs/2612.40227) | — |
-| 2026-12-24 | [Predicting Chain-of-Thought Correctness from Trajectory Geometry](https://arxiv.org/abs/2612.40886) | — |
-| 2026-12-24 | [Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing](https://arxiv.org/abs/2612.40646) | — |
-| 2026-12-24 | [Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images](https://arxiv.org/abs/2612.40152) | — |
-| 2026-12-24 | [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) | — |
-| 2026-12-24 | [Nesterov Policy Optimization](https://arxiv.org/abs/2612.41057) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **580** |
-| 近 30 天 / 前 30 天 | 184 / 177 |
-| 环比 | **+4%** |
+| 近 90 天论文数 | **566** |
+| 近 30 天 / 前 30 天 | 178 / 173 |
+| 环比 | **+3%** |
 | 占全部论文 | 2.3% |
-| 月度分布 | 2026-09:58 · 2026-10:206 · 2026-11:167 · 2026-12:149 |
+| 月度分布 | 2026-09:43 · 2026-10:206 · 2026-11:167 · 2026-12:150 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 35 | 53.0% |
-| AAAI | 15 | 22.7% |
-| ICLR | 5 | 7.6% |
-| KDD | 4 | 6.1% |
-| CIKM | 3 | 4.5% |
-| TPAMI | 1 | 1.5% |
-| TKDE | 1 | 1.5% |
-| ICML | 1 | 1.5% |
+| NeurIPS | 32 | 50.8% |
+| AAAI | 15 | 23.8% |
+| ICLR | 5 | 7.9% |
+| KDD | 4 | 6.3% |
+| CIKM | 3 | 4.8% |
+| TPAMI | 1 | 1.6% |
+| TKDE | 1 | 1.6% |
+| ICML | 1 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,6 +90,7 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [Phased Norm-Gated Weight Decay for Faster Grokking](https://arxiv.org/abs/2612.41913) | — |
 | 2026-12-24 | [Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction](https://arxiv.org/abs/2612.40226) | — |
 | 2026-12-24 | [Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks](https://arxiv.org/abs/2612.41026) | — |
 | 2026-12-24 | [DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception](https://arxiv.org/abs/2612.40135) | — |
@@ -101,7 +102,6 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 2026-12-22 | [Graph Neural Networks for Capturing System Structure in Surrogate Simulation Models](https://arxiv.org/abs/2612.36302) | — |
 | 2026-12-22 | [Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks](https://arxiv.org/abs/2612.38039) | — |
 | 2026-12-22 | [ORGANIC-BO: Learning a Non-Additive Coupling-Graph Representation of the Search Space for Chemical Reaction Planning](https://arxiv.org/abs/2612.37281) | — |
-| 2026-12-22 | [Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map](https://arxiv.org/abs/2612.36061) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

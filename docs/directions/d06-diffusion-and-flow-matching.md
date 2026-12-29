@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,923** |
-| 近 30 天 / 前 30 天 | 650 / 542 |
-| 环比 | **+20%** |
+| 近 90 天论文数 | **1,909** |
+| 近 30 天 / 前 30 天 | 622 / 560 |
+| 环比 | **+11%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:176 · 2026-10:661 · 2026-11:574 · 2026-12:512 |
+| 月度分布 | 2026-09:153 · 2026-10:661 · 2026-11:574 · 2026-12:521 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 113 | 57.1% |
-| AAAI | 28 | 14.1% |
-| ICLR | 24 | 12.1% |
-| TMLR | 7 | 3.5% |
+| NeurIPS | 113 | 57.4% |
+| AAAI | 28 | 14.2% |
+| ICLR | 23 | 11.7% |
+| TMLR | 7 | 3.6% |
 | ACM MM | 6 | 3.0% |
 | ECCV | 6 | 3.0% |
 | SIGGRAPH | 5 | 2.5% |
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching](https://arxiv.org/abs/2612.41938) | — |
+| 2026-12-25 | [StableCtrl: Residual Optimal Control for One-Step Image Editing](https://arxiv.org/abs/2612.41722) | ICLR 2027 |
+| 2026-12-25 | [Decoupled Annealing of Image and Operator with Diffusion Models for Blind Deconvolution](https://arxiv.org/abs/2612.41802) | — |
+| 2026-12-25 | [Listwise Preference Optimization for Diffusion Model-based Limited-angle CT Reconstruction](https://arxiv.org/abs/2612.41621) | — |
+| 2026-12-25 | [Spatial Localized Approach for LLM Watermarks Detection under Human Edits](https://arxiv.org/abs/2612.41934) | — |
+| 2026-12-25 | [Second Order Diffusion Sampling with Linear Dimension Dependence under Minimal Assumptions](https://arxiv.org/abs/2612.41754) | — |
+| 2026-12-25 | [How Much Must a Diffusion Network Amplify Its Input? Bounds and Measurements for Noise and Clean-Data Prediction](https://arxiv.org/abs/2612.41725) | — |
+| 2026-12-25 | [Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.41656) | — |
+| 2026-12-25 | [StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization](https://arxiv.org/abs/2612.41747) | — |
 | 2026-12-24 | [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](https://arxiv.org/abs/2612.41405) | — |
 | 2026-12-24 | [Correcting Stochastic Sampling in Coupled Flow Matching](https://arxiv.org/abs/2612.40989) | — |
 | 2026-12-24 | [Polarized Prior Guided Diffusion Model for Underwater Image Restoration](https://arxiv.org/abs/2612.40681) | — |
-| 2026-12-24 | [Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees](https://arxiv.org/abs/2612.41004) | — |
-| 2026-12-24 | [Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps](https://arxiv.org/abs/2612.40150) | — |
-| 2026-12-24 | [DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation](https://arxiv.org/abs/2612.40975) | — |
-| 2026-12-24 | [Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration](https://arxiv.org/abs/2612.41124) | — |
-| 2026-12-24 | [Depth beats Breadth: Rethinking Data Curation for SSL](https://arxiv.org/abs/2612.40846) | — |
-| 2026-12-24 | [When Object Replacement Fails: Imaging-Aware Reference Editing for X-ray Security Images](https://arxiv.org/abs/2612.40782) | — |
-| 2026-12-23 | [DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging](https://arxiv.org/abs/2612.38550) | — |
-| 2026-12-23 | [Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease](https://arxiv.org/abs/2612.38638) | — |
-| 2026-12-23 | [RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching](https://arxiv.org/abs/2612.38131) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

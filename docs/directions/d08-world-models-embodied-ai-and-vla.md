@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,227** |
-| 近 30 天 / 前 30 天 | 1,299 / 852 |
-| 环比 | **+52%** |
+| 近 90 天论文数 | **3,198** |
+| 近 30 天 / 前 30 天 | 1,240 / 892 |
+| 环比 | **+39%** |
 | 占全部论文 | 13.0% |
-| 月度分布 | 2026-09:276 · 2026-10:955 · 2026-11:967 · 2026-12:1029 |
+| 月度分布 | 2026-09:243 · 2026-10:955 · 2026-11:967 · 2026-12:1033 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 45.9% |
-| AAAI | 39 | 26.4% |
-| ICLR | 22 | 14.9% |
-| WWW | 8 | 5.4% |
+| NeurIPS | 68 | 45.3% |
+| AAAI | 39 | 26.0% |
+| ICLR | 24 | 16.0% |
+| WWW | 8 | 5.3% |
 | CVPR | 3 | 2.0% |
 | SIGGRAPH | 3 | 2.0% |
-| ECCV | 2 | 1.4% |
+| ECCV | 2 | 1.3% |
 | TPAMI | 1 | 0.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,6 +92,10 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement](https://arxiv.org/abs/2612.41909) | — |
+| 2026-12-25 | [Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents](https://arxiv.org/abs/2612.41960) | — |
+| 2026-12-25 | [Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback](https://arxiv.org/abs/2612.41867) | — |
+| 2026-12-25 | [3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics](https://arxiv.org/abs/2612.41623) | — |
 | 2026-12-24 | [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948) | AAAI 2027 |
 | 2026-12-24 | [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](https://arxiv.org/abs/2612.40834) | CVPR 2027 |
 | 2026-12-24 | [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) | — |
@@ -100,10 +104,6 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 | 2026-12-24 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) | — |
 | 2026-12-24 | [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587) | ICLR 2027 |
 | 2026-12-24 | [SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558) | — |
-| 2026-12-24 | [Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving](https://arxiv.org/abs/2612.40282) | — |
-| 2026-12-24 | [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796) | — |
-| 2026-12-24 | [WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455) | — |
-| 2026-12-24 | [Strongly Language-Centric Causal World Models](https://arxiv.org/abs/2612.41447) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

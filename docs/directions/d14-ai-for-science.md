@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **882** |
-| 近 30 天 / 前 30 天 | 267 / 262 |
-| 环比 | **+2%** |
+| 近 90 天论文数 | **873** |
+| 近 30 天 / 前 30 天 | 261 / 266 |
+| 环比 | **-2%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:96 · 2026-10:309 · 2026-11:253 · 2026-12:224 |
+| 月度分布 | 2026-09:85 · 2026-10:309 · 2026-11:253 · 2026-12:226 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 47 | 57.3% |
-| AAAI | 14 | 17.1% |
-| ICLR | 8 | 9.8% |
+| NeurIPS | 46 | 56.8% |
+| AAAI | 14 | 17.3% |
+| ICLR | 8 | 9.9% |
 | ICML | 4 | 4.9% |
 | KDD | 3 | 3.7% |
-| CIKM | 2 | 2.4% |
-| EMNLP | 2 | 2.4% |
+| CIKM | 2 | 2.5% |
+| EMNLP | 2 | 2.5% |
 | TMLR | 1 | 1.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,6 +92,8 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction](https://arxiv.org/abs/2612.41916) | — |
+| 2026-12-25 | [Singularity-frozen extreme learning machine using auxiliary mapping technique for solving Poisson equation with corner singularities](https://arxiv.org/abs/2612.41860) | — |
 | 2026-12-24 | [Experimental design and scoring shape model rankings across biological AI benchmarks](https://arxiv.org/abs/2612.40659) | — |
 | 2026-12-24 | [Fisher-Informed Neural Operators for PDE-Constrained Inversion](https://arxiv.org/abs/2612.41307) | — |
 | 2026-12-24 | [Cohomology-Aware Randomized Trial Spaces for Structure-Preserving PDE Approximation](https://arxiv.org/abs/2612.41104) | — |
@@ -102,8 +104,6 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 2026-12-23 | [The additive illusion of artificial intelligence in scientific discovery](https://arxiv.org/abs/2612.40334) | — |
 | 2026-12-23 | [Explainable AI for Scientific Discovery](https://arxiv.org/abs/2612.39083) | — |
 | 2026-12-23 | [REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery](https://arxiv.org/abs/2612.38216) | — |
-| 2026-12-23 | [Multiparameter Persistent Topological Laplacians for Drug Discovery](https://arxiv.org/abs/2612.39413) | — |
-| 2026-12-23 | [Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation](https://arxiv.org/abs/2612.39875) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

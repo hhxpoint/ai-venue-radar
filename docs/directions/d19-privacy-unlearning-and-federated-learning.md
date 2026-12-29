@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **740** |
-| 近 30 天 / 前 30 天 | 229 / 222 |
-| 环比 | **+3%** |
+| 近 90 天论文数 | **735** |
+| 近 30 天 / 前 30 天 | 227 / 215 |
+| 环比 | **+6%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:71 · 2026-10:270 · 2026-11:213 · 2026-12:186 |
+| 月度分布 | 2026-09:63 · 2026-10:270 · 2026-11:213 · 2026-12:189 |
 
 ## 为什么现在热
 
@@ -90,8 +90,11 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [Doubly Robust Causal Inference in Vertically Federated Data](https://arxiv.org/abs/2612.41791) | — |
 | 2026-12-24 | [Robust LLM Unlearning against Multi-Turn Attacks via Test-Time Adaptation](https://arxiv.org/abs/2612.40435) | — |
+| 2026-12-24 | [Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations](https://arxiv.org/abs/2612.41523) | — |
 | 2026-12-24 | [What Really Changes When a Language Model Unlearns a Skill?](https://arxiv.org/abs/2612.40214) | — |
+| 2026-12-24 | [AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health](https://arxiv.org/abs/2612.41541) | — |
 | 2026-12-23 | [Retain-Forget Limits and Tradeoffs in Machine Unlearning with Partial Information](https://arxiv.org/abs/2612.40003) | — |
 | 2026-12-23 | [FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks](https://arxiv.org/abs/2612.38512) | — |
 | 2026-12-23 | [CCBA: Controllable Composite Backdoor Attack Against Face Recognition Systems](https://arxiv.org/abs/2612.38595) | — |
@@ -99,9 +102,6 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-23 | [Game-Theoretic Federated Aggregation for 6G Edge Intelligence Under Byzantine Attacks](https://arxiv.org/abs/2612.38202) | — |
 | 2026-12-23 | [Robust Federated Newton Methods via Convex Hull Search](https://arxiv.org/abs/2612.38183) | — |
 | 2026-12-23 | [With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay](https://arxiv.org/abs/2612.39364) | — |
-| 2026-12-22 | [SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning](https://arxiv.org/abs/2612.38117) | — |
-| 2026-12-22 | [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502) | — |
-| 2026-12-22 | [Mode-Avoiding Unlearning via Negative-Order Rényi Divergence](https://arxiv.org/abs/2612.37178) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

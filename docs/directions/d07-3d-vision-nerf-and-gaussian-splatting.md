@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,054** |
-| 近 30 天 / 前 30 天 | 454 / 287 |
-| 环比 | **+58%** |
+| 近 90 天论文数 | **1,052** |
+| 近 30 天 / 前 30 天 | 437 / 292 |
+| 环比 | **+50%** |
 | 占全部论文 | 4.3% |
-| 月度分布 | 2026-09:66 · 2026-10:302 · 2026-11:315 · 2026-12:371 |
+| 月度分布 | 2026-09:59 · 2026-10:302 · 2026-11:315 · 2026-12:376 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 53 | 47.3% |
-| AAAI | 26 | 23.2% |
-| ICLR | 14 | 12.5% |
-| SIGGRAPH | 8 | 7.1% |
-| ACM MM | 3 | 2.7% |
-| WWW | 3 | 2.7% |
-| CVPR | 2 | 1.8% |
+| NeurIPS | 53 | 46.1% |
+| AAAI | 27 | 23.5% |
+| ICLR | 16 | 13.9% |
+| SIGGRAPH | 8 | 7.0% |
+| ACM MM | 3 | 2.6% |
+| WWW | 3 | 2.6% |
+| CVPR | 2 | 1.7% |
 | IJCAI | 1 | 0.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](https://arxiv.org/abs/2612.41929) | AAAI 2027 |
+| 2026-12-25 | [Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.41763) | — |
+| 2026-12-25 | [GaussTrace: Persistent 3D Trajectories for Dynamic Gaussian Reconstruction from Monocular Video](https://arxiv.org/abs/2612.41651) | ICLR 2027 |
+| 2026-12-25 | [Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory](https://arxiv.org/abs/2612.41628) | — |
+| 2026-12-25 | [HippoMapping: A Hippocampal-Inspired Cognitive Mapping](https://arxiv.org/abs/2612.41645) | — |
 | 2026-12-24 | [HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/abs/2612.41122) | — |
 | 2026-12-24 | [C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.41138) | — |
 | 2026-12-24 | [Compact and Unified Feed-Forward 4D Gaussian Splatting](https://arxiv.org/abs/2612.40687) | — |
 | 2026-12-24 | [Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes](https://arxiv.org/abs/2612.40339) | — |
 | 2026-12-24 | [Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857) | — |
 | 2026-12-24 | [PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.40650) | — |
-| 2026-12-24 | [Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358) | AAAI 2027 |
-| 2026-12-24 | [AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping](https://arxiv.org/abs/2612.41073) | — |
-| 2026-12-24 | [Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864) | — |
-| 2026-12-24 | [GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation](https://arxiv.org/abs/2612.40445) | — |
-| 2026-12-24 | [NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements](https://arxiv.org/abs/2612.40204) | — |
-| 2026-12-24 | [PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation](https://arxiv.org/abs/2612.41213) | — |
+| 2026-12-24 | [DrivENVS: Generative Novel View Synthesis from Monocular Driving Videos](https://arxiv.org/abs/2612.41578) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

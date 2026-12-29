@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,659** |
-| 近 30 天 / 前 30 天 | 1,055 / 758 |
-| 环比 | **+39%** |
-| 占全部论文 | 10.7% |
-| 月度分布 | 2026-09:219 · 2026-10:747 · 2026-11:848 · 2026-12:845 |
+| 近 90 天论文数 | **2,647** |
+| 近 30 天 / 前 30 天 | 1,017 / 774 |
+| 环比 | **+31%** |
+| 占全部论文 | 10.8% |
+| 月度分布 | 2026-09:199 · 2026-10:747 · 2026-11:848 · 2026-12:853 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 112 | 44.6% |
-| AAAI | 68 | 27.1% |
-| ICLR | 21 | 8.4% |
+| NeurIPS | 112 | 44.8% |
+| AAAI | 69 | 27.6% |
+| ICLR | 20 | 8.0% |
 | EMNLP | 20 | 8.0% |
-| ACM MM | 12 | 4.8% |
+| ACM MM | 11 | 4.4% |
 | ECCV | 9 | 3.6% |
 | KDD | 3 | 1.2% |
 | WWW | 2 | 0.8% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [Personalizing Multimodal Large Language Models: Targets, Capabilities, and Mechanisms](https://arxiv.org/abs/2612.41901) | — |
+| 2026-12-25 | [MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708) | — |
+| 2026-12-25 | [Don't Lose the Reference: Preserving Visual Grounding under Token Compression](https://arxiv.org/abs/2612.41930) | — |
+| 2026-12-25 | [Materialist: From Baked Appearance to Editable 3D Assets](https://arxiv.org/abs/2612.41872) | — |
+| 2026-12-25 | [Decoupling High-Frequency Kinematics from Open-Vocabulary Semantics for Egocentric Temporal Action Captioning](https://arxiv.org/abs/2612.41830) | — |
+| 2026-12-24 | [Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models](https://arxiv.org/abs/2612.41550) | — |
+| 2026-12-24 | [Visual Vital Neurons: A Sparse Neuron Set Maintains Visual Viability in Large Vision-Language Models](https://arxiv.org/abs/2612.41491) | AAAI 2027 |
 | 2026-12-24 | [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283) | ICLR 2027 |
 | 2026-12-24 | [EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding](https://arxiv.org/abs/2612.40991) | — |
 | 2026-12-24 | [OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?](https://arxiv.org/abs/2612.40861) | — |
 | 2026-12-24 | [FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments](https://arxiv.org/abs/2612.40807) | — |
 | 2026-12-24 | [Measure, Then Decide: Small Vision-Language Models for Reading Charts](https://arxiv.org/abs/2612.40490) | — |
-| 2026-12-24 | [A Survey on Knowledge Distillation of Vision-Language Models](https://arxiv.org/abs/2612.40399) | EMNLP 2026 |
-| 2026-12-24 | [Attending Yet Hallucinating: Inhibitory Evidence Deficits in Vision-language Models](https://arxiv.org/abs/2612.40377) | — |
-| 2026-12-24 | [MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models](https://arxiv.org/abs/2612.40296) | — |
-| 2026-12-24 | [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456) | — |
-| 2026-12-24 | [Disease Foundation](https://arxiv.org/abs/2612.41372) | — |
-| 2026-12-24 | [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332) | — |
-| 2026-12-24 | [One-shot contact-rich manipulation via keypoint-anchored retargeting](https://arxiv.org/abs/2612.41192) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

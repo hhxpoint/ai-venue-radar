@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **895** |
-| 近 30 天 / 前 30 天 | 298 / 259 |
-| 环比 | **+15%** |
+| 近 90 天论文数 | **890** |
+| 近 30 天 / 前 30 天 | 293 / 249 |
+| 环比 | **+18%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:78 · 2026-10:329 · 2026-11:242 · 2026-12:246 |
+| 月度分布 | 2026-09:71 · 2026-10:329 · 2026-11:242 · 2026-12:248 |
 
 ## 为什么现在热
 
@@ -93,6 +93,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation](https://arxiv.org/abs/2612.41820) | — |
+| 2026-12-25 | [SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](https://arxiv.org/abs/2612.41824) | AAAI 2027 |
+| 2026-12-25 | [Rank-1 Fails First: Lower-Tail Margins in Dimension-Reduced Dense Retrieval](https://arxiv.org/abs/2612.41879) | — |
 | 2026-12-24 | [GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine](https://arxiv.org/abs/2612.40121) | — |
 | 2026-12-24 | [Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation](https://arxiv.org/abs/2612.40242) | ACM MM 2026 |
 | 2026-12-24 | [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](https://arxiv.org/abs/2612.40629) | — |
@@ -102,9 +105,6 @@
 | 2026-12-24 | [Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists](https://arxiv.org/abs/2612.40577) | — |
 | 2026-12-23 | [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](https://arxiv.org/abs/2612.39410) | — |
 | 2026-12-23 | [The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer](https://arxiv.org/abs/2612.39682) | — |
-| 2026-12-23 | [BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning](https://arxiv.org/abs/2612.39217) | — |
-| 2026-12-23 | [DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation](https://arxiv.org/abs/2612.38955) | — |
-| 2026-12-23 | [BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation](https://arxiv.org/abs/2612.38516) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

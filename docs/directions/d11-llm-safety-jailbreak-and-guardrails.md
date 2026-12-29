@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **597** |
-| 近 30 天 / 前 30 天 | 200 / 164 |
+| 近 90 天论文数 | **596** |
+| 近 30 天 / 前 30 天 | 196 / 161 |
 | 环比 | **+22%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-09:53 · 2026-10:222 · 2026-11:158 · 2026-12:164 |
+| 月度分布 | 2026-09:50 · 2026-10:222 · 2026-11:158 · 2026-12:166 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 19 | 36.5% |
-| AAAI | 9 | 17.3% |
-| ICLR | 7 | 13.5% |
-| ICML | 4 | 7.7% |
-| EMNLP | 4 | 7.7% |
-| ACM MM | 3 | 5.8% |
-| CVPR | 2 | 3.8% |
-| ACL | 2 | 3.8% |
+| NeurIPS | 18 | 35.3% |
+| AAAI | 9 | 17.6% |
+| ICLR | 7 | 13.7% |
+| ICML | 4 | 7.8% |
+| EMNLP | 4 | 7.8% |
+| ACM MM | 3 | 5.9% |
+| CVPR | 2 | 3.9% |
+| ACL | 2 | 3.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,9 +91,11 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection](https://arxiv.org/abs/2612.41719) | — |
 | 2026-12-24 | [QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models](https://arxiv.org/abs/2612.40649) | AAAI 2027 |
 | 2026-12-24 | [Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277) | — |
 | 2026-12-24 | [Are Images Necessary for Visual Safety Alignment?](https://arxiv.org/abs/2612.40825) | — |
+| 2026-12-24 | [Refusal Erosion Predicts Which Individually Safe LoRA Adapters Become Unsafe When Merged](https://arxiv.org/abs/2612.41533) | — |
 | 2026-12-24 | [Calibrated Refusal Optimization for Multimodal Tool-Use Agents](https://arxiv.org/abs/2612.40753) | AAAI 2027 |
 | 2026-12-24 | [TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report](https://arxiv.org/abs/2612.40402) | — |
 | 2026-12-23 | [Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053) | — |
@@ -101,8 +103,6 @@
 | 2026-12-23 | [A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937) | — |
 | 2026-12-23 | [Inference-Time Attention Manipulation](https://arxiv.org/abs/2612.39943) | ICLR 2027 |
 | 2026-12-23 | [Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models](https://arxiv.org/abs/2612.39070) | — |
-| 2026-12-23 | [HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs](https://arxiv.org/abs/2612.38990) | — |
-| 2026-12-23 | [IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines](https://arxiv.org/abs/2612.38423) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

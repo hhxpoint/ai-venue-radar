@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,738** |
-| 近 30 天 / 前 30 天 | 565 / 477 |
-| 环比 | **+18%** |
+| 近 90 天论文数 | **1,723** |
+| 近 30 天 / 前 30 天 | 550 / 482 |
+| 环比 | **+14%** |
 | 占全部论文 | 7.0% |
-| 月度分布 | 2026-09:168 · 2026-10:619 · 2026-11:486 · 2026-12:465 |
+| 月度分布 | 2026-09:144 · 2026-10:619 · 2026-11:486 · 2026-12:474 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 100 | 50.5% |
-| AAAI | 45 | 22.7% |
-| ICLR | 17 | 8.6% |
-| EMNLP | 17 | 8.6% |
-| WWW | 5 | 2.5% |
+| NeurIPS | 99 | 50.5% |
+| AAAI | 44 | 22.4% |
+| ICLR | 17 | 8.7% |
+| EMNLP | 17 | 8.7% |
+| WWW | 5 | 2.6% |
 | ACM MM | 4 | 2.0% |
 | SIGGRAPH | 3 | 1.5% |
 | CVPR | 3 | 1.5% |
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives](https://arxiv.org/abs/2612.41622) | — |
+| 2026-12-25 | [Narrow Neurons Mediate Broad Misalignments](https://arxiv.org/abs/2612.41736) | — |
+| 2026-12-25 | [Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models](https://arxiv.org/abs/2612.41682) | — |
+| 2026-12-25 | [Understanding Visual Representations for Attribute Alignment](https://arxiv.org/abs/2612.41613) | — |
+| 2026-12-25 | [Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging](https://arxiv.org/abs/2612.41608) | — |
+| 2026-12-25 | [DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping](https://arxiv.org/abs/2612.41852) | — |
 | 2026-12-24 | [Data-Centric Reward Model Debiasing via Annotation Auditing](https://arxiv.org/abs/2612.40318) | — |
 | 2026-12-24 | [Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization](https://arxiv.org/abs/2612.40621) | — |
+| 2026-12-24 | [Trajectory-Adaptive UAV GPS Spoofing Detection via Unsupervised Domain Adaptation with a Learnable Alignment Matrix](https://arxiv.org/abs/2612.41504) | — |
 | 2026-12-24 | [UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs](https://arxiv.org/abs/2612.40750) | — |
 | 2026-12-24 | [Geometry Conditioning in Neural Operators through Representation Alignment](https://arxiv.org/abs/2612.40622) | ICLR 2027 |
 | 2026-12-24 | [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](https://arxiv.org/abs/2612.41132) | — |
-| 2026-12-24 | [SGDG-MRE: Satellite-Guided Dual-Granularity Mixture of Radar Experts for Multi-Modal Precipitation Nowcasting](https://arxiv.org/abs/2612.40933) | — |
-| 2026-12-24 | [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://arxiv.org/abs/2612.40758) | — |
-| 2026-12-24 | [Evidence-Driven AI Decision-Making Under Uncertainty](https://arxiv.org/abs/2612.40569) | — |
-| 2026-12-24 | [Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence](https://arxiv.org/abs/2612.40468) | — |
-| 2026-12-24 | [Recorded scores allow activation-based safety monitors to be maintained across language model updates](https://arxiv.org/abs/2612.40172) | — |
-| 2026-12-23 | [Multilingual LLM Judges Reward Agreement with the Prompt's Language](https://arxiv.org/abs/2612.39126) | — |
-| 2026-12-23 | [The Limits of PCA for Interpreting Binary Human Preferences](https://arxiv.org/abs/2612.38089) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **705** |
-| 近 30 天 / 前 30 天 | 215 / 177 |
-| 环比 | **+22%** |
-| 占全部论文 | 2.9% |
-| 月度分布 | 2026-09:80 · 2026-10:274 · 2026-11:173 · 2026-12:178 |
+| 近 90 天论文数 | **697** |
+| 近 30 天 / 前 30 天 | 208 / 175 |
+| 环比 | **+19%** |
+| 占全部论文 | 2.8% |
+| 月度分布 | 2026-09:71 · 2026-10:274 · 2026-11:173 · 2026-12:179 |
 
 ## 为什么现在热
 
@@ -91,6 +91,7 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-25 | [CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603) | — |
 | 2026-12-24 | [Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting](https://arxiv.org/abs/2612.40611) | — |
 | 2026-12-24 | [RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction](https://arxiv.org/abs/2612.40614) | — |
 | 2026-12-24 | [Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast](https://arxiv.org/abs/2612.41034) | — |
@@ -102,7 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-23 | [Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot](https://arxiv.org/abs/2612.38800) | — |
 | 2026-12-23 | [Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition](https://arxiv.org/abs/2612.38649) | ICLR 2027 |
 | 2026-12-23 | [Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping](https://arxiv.org/abs/2612.39586) | — |
-| 2026-12-23 | [NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents](https://arxiv.org/abs/2612.39541) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
