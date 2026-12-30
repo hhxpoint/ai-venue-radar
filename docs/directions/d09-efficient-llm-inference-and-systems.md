@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,419** |
-| 近 30 天 / 前 30 天 | 496 / 427 |
-| 环比 | **+16%** |
-| 占全部论文 | 6.1% |
-| 月度分布 | 2026-10:506 · 2026-11:435 · 2026-12:478 |
+| 近 90 天论文数 | **1,436** |
+| 近 30 天 / 前 30 天 | 513 / 427 |
+| 环比 | **+20%** |
+| 占全部论文 | 6.2% |
+| 月度分布 | 2026-10:506 · 2026-11:435 · 2026-12:495 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 37 | 38.5% |
-| ICLR | 21 | 21.9% |
-| AAAI | 19 | 19.8% |
-| EMNLP | 10 | 10.4% |
-| KDD | 2 | 2.1% |
-| ICML | 2 | 2.1% |
-| ACL | 2 | 2.1% |
+| NeurIPS | 37 | 37.4% |
+| ICLR | 24 | 24.2% |
+| AAAI | 19 | 19.2% |
+| EMNLP | 10 | 10.1% |
+| KDD | 2 | 2.0% |
+| ICML | 2 | 2.0% |
+| ACL | 2 | 2.0% |
 | TMLR | 1 | 1.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding](https://arxiv.org/abs/2612.46042) | ICLR 2027 |
+| 2026-12-29 | [Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding](https://arxiv.org/abs/2612.47059) | — |
+| 2026-12-29 | [ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090](https://arxiv.org/abs/2612.47041) | — |
+| 2026-12-29 | [Draft Sparse Attention for Parallel Speculative Decoding](https://arxiv.org/abs/2612.46644) | — |
+| 2026-12-29 | [DStream: Parallel Speculative Decoding with Streaming Target Features](https://arxiv.org/abs/2612.46599) | — |
+| 2026-12-29 | [When Mismatches Overlap: Concurrent Verification for Speculative Decoding](https://arxiv.org/abs/2612.46503) | ICLR 2027 |
+| 2026-12-29 | [CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models](https://arxiv.org/abs/2612.46493) | — |
+| 2026-12-29 | [LAM++: Enhanced LocateAnything via High-Resolution Post-Training and Geometry-Aware Speculative Decoding](https://arxiv.org/abs/2612.46036) | ICLR 2027 |
+| 2026-12-29 | [Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization](https://arxiv.org/abs/2612.46560) | — |
+| 2026-12-29 | [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](https://arxiv.org/abs/2612.46551) | — |
+| 2026-12-29 | [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.46404) | — |
 | 2026-12-29 | [BaseQuant: High-Fidelity Quantisation for Local LLM Inference](https://arxiv.org/abs/2612.45785) | — |
-| 2026-12-29 | [TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training](https://arxiv.org/abs/2612.45839) | — |
-| 2026-12-28 | [Efficient Serving of LLM Agents on MoE Models](https://arxiv.org/abs/2612.44757) | — |
-| 2026-12-28 | [KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression](https://arxiv.org/abs/2612.44913) | — |
-| 2026-12-28 | [LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader](https://arxiv.org/abs/2612.45079) | — |
-| 2026-12-28 | [Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents](https://arxiv.org/abs/2612.44916) | — |
-| 2026-12-28 | [QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](https://arxiv.org/abs/2612.44586) | — |
-| 2026-12-28 | [QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference](https://arxiv.org/abs/2612.44512) | — |
-| 2026-12-28 | [BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression](https://arxiv.org/abs/2612.45573) | — |
-| 2026-12-28 | [DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding](https://arxiv.org/abs/2612.45354) | — |
-| 2026-12-28 | [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) | — |
-| 2026-12-28 | [CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference](https://arxiv.org/abs/2612.45583) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

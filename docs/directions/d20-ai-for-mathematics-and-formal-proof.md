@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **235** |
-| 近 30 天 / 前 30 天 | 82 / 73 |
-| 环比 | **+12%** |
+| 近 90 天论文数 | **238** |
+| 近 30 天 / 前 30 天 | 85 / 73 |
+| 环比 | **+16%** |
 | 占全部论文 | 1.0% |
-| 月度分布 | 2026-10:81 · 2026-11:78 · 2026-12:76 |
+| 月度分布 | 2026-10:81 · 2026-11:78 · 2026-12:79 |
 
 ## 为什么现在热
 
@@ -90,6 +90,9 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [BanglaGram: A Large-Scale Machine-Checked Resource for Bengali Grammar in Lean 4](https://arxiv.org/abs/2612.46343) | — |
+| 2026-12-29 | [Neural networks in contact geometry](https://arxiv.org/abs/2612.47119) | — |
+| 2026-12-29 | [Russian and Brazilian draughts are solved](https://arxiv.org/abs/2612.47009) | — |
 | 2026-12-28 | [An $H$-space structure on $S^7$ in homotopy type theory](https://arxiv.org/abs/2612.45268) | — |
 | 2026-12-28 | [Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL](https://arxiv.org/abs/2612.44904) | — |
 | 2026-12-28 | [PsyLib: A Formalized Library of Verifiable Psychological Findings for Large Language Models](https://arxiv.org/abs/2612.44179) | WWW |
@@ -99,9 +102,6 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 2026-12-24 | [An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel](https://arxiv.org/abs/2612.41536) | — |
 | 2026-12-24 | [PC-LeanQR: Partially Collapsed Lean Gibbs Sampling for High-Dimensional Quantile Regression](https://arxiv.org/abs/2612.40790) | — |
 | 2026-12-24 | [CoreCalc: A Core Sequent Calculus Tool](https://arxiv.org/abs/2612.41391) | — |
-| 2026-12-24 | [A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem](https://arxiv.org/abs/2612.40714) | — |
-| 2026-12-23 | [Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier](https://arxiv.org/abs/2612.38135) | — |
-| 2026-12-23 | [A test suite for reconciling quantum theory and gravity](https://arxiv.org/abs/2612.45221) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

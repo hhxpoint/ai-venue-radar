@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,649** |
-| 近 30 天 / 前 30 天 | 1,180 / 1,043 |
-| 环比 | **+13%** |
-| 占全部论文 | 15.8% |
-| 月度分布 | 2026-10:1445 · 2026-11:1088 · 2026-12:1116 |
+| 近 90 天论文数 | **3,675** |
+| 近 30 天 / 前 30 天 | 1,206 / 1,043 |
+| 环比 | **+16%** |
+| 占全部论文 | 15.7% |
+| 月度分布 | 2026-10:1445 · 2026-11:1088 · 2026-12:1142 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 73 | 38.2% |
-| AAAI | 54 | 28.3% |
-| ICLR | 24 | 12.6% |
-| EMNLP | 18 | 9.4% |
-| WWW | 7 | 3.7% |
+| NeurIPS | 73 | 37.6% |
+| AAAI | 56 | 28.9% |
+| ICLR | 25 | 12.9% |
+| EMNLP | 18 | 9.3% |
+| WWW | 7 | 3.6% |
 | ACL | 5 | 2.6% |
 | KDD | 4 | 2.1% |
 | CIKM | 2 | 1.0% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering](https://arxiv.org/abs/2612.46021) | — |
+| 2026-12-29 | [The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems](https://arxiv.org/abs/2612.46553) | — |
+| 2026-12-29 | [Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration](https://arxiv.org/abs/2612.46468) | — |
+| 2026-12-29 | [Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems](https://arxiv.org/abs/2612.46899) | AAAI 2027 |
+| 2026-12-29 | [Discovering explicit mechanics formulations with agentic AI](https://arxiv.org/abs/2612.46805) | — |
+| 2026-12-29 | [A Deep Dive into Privileged Critics for Agentic RL](https://arxiv.org/abs/2612.46772) | — |
+| 2026-12-29 | [VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds](https://arxiv.org/abs/2612.46643) | — |
+| 2026-12-29 | [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406) | — |
+| 2026-12-29 | [Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents](https://arxiv.org/abs/2612.46389) | — |
+| 2026-12-29 | [Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting](https://arxiv.org/abs/2612.46279) | — |
+| 2026-12-29 | [Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization](https://arxiv.org/abs/2612.45967) | — |
 | 2026-12-29 | [Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents](https://arxiv.org/abs/2612.45911) | — |
-| 2026-12-29 | [ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation](https://arxiv.org/abs/2612.45908) | ICLR 2027 |
-| 2026-12-29 | [HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents](https://arxiv.org/abs/2612.45906) | — |
-| 2026-12-29 | [ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation](https://arxiv.org/abs/2612.45895) | — |
-| 2026-12-29 | [Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents](https://arxiv.org/abs/2612.45789) | — |
-| 2026-12-29 | [Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL](https://arxiv.org/abs/2612.45716) | — |
-| 2026-12-29 | [AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement](https://arxiv.org/abs/2612.45715) | — |
-| 2026-12-29 | [Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction](https://arxiv.org/abs/2612.45903) | — |
-| 2026-12-29 | [TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft](https://arxiv.org/abs/2612.45869) | — |
-| 2026-12-29 | [Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange](https://arxiv.org/abs/2612.45723) | — |
-| 2026-12-29 | [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](https://arxiv.org/abs/2612.45943) | — |
-| 2026-12-29 | [Domain-Specific Attacks are Necessary for Measuring Agent Robustness](https://arxiv.org/abs/2612.45896) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

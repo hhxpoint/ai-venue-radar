@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,613** |
-| 近 30 天 / 前 30 天 | 539 / 465 |
-| 环比 | **+16%** |
-| 占全部论文 | 7.0% |
-| 月度分布 | 2026-10:619 · 2026-11:486 · 2026-12:508 |
+| 近 90 天论文数 | **1,620** |
+| 近 30 天 / 前 30 天 | 546 / 465 |
+| 环比 | **+17%** |
+| 占全部论文 | 6.9% |
+| 月度分布 | 2026-10:619 · 2026-11:486 · 2026-12:515 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 92 | 47.9% |
-| AAAI | 46 | 24.0% |
-| ICLR | 19 | 9.9% |
+| NeurIPS | 92 | 47.7% |
+| AAAI | 48 | 24.9% |
+| ICLR | 19 | 9.8% |
 | EMNLP | 14 | 7.3% |
-| WWW | 5 | 2.6% |
+| WWW | 4 | 2.1% |
 | ACM MM | 4 | 2.1% |
 | ACL | 3 | 1.6% |
 | ICML | 3 | 1.6% |
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [Zero-Shot Evaluation of Originality in Fluent Creative Writing](https://arxiv.org/abs/2612.46127) | — |
+| 2026-12-29 | [Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training](https://arxiv.org/abs/2612.46119) | — |
+| 2026-12-29 | [Bridging Perceptual and Analytic Dynamics via Function Alignment](https://arxiv.org/abs/2612.47187) | — |
+| 2026-12-29 | [More Information Can Worsen Alignment in Spectral JEPAs](https://arxiv.org/abs/2612.46358) | — |
+| 2026-12-29 | [MIGS: Moving-Image-Guided Synthesis for Robust Multi-Sequence MRI Alignment under Acquisition Mismatch and Image Corruptions](https://arxiv.org/abs/2612.46145) | AAAI 2027 |
 | 2026-12-29 | [Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog](https://arxiv.org/abs/2612.45732) | — |
+| 2026-12-29 | [Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients](https://arxiv.org/abs/2612.46176) | AAAI 2027 |
+| 2026-12-29 | [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture](https://arxiv.org/abs/2612.47086) | — |
+| 2026-12-29 | [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933) | — |
+| 2026-12-29 | [Reading Behavior from Frozen Video Tokens via Structured Slot Readouts](https://arxiv.org/abs/2612.46810) | — |
+| 2026-12-29 | [CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval](https://arxiv.org/abs/2612.46667) | — |
 | 2026-12-28 | [Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs](https://arxiv.org/abs/2612.45533) | — |
-| 2026-12-28 | [Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference](https://arxiv.org/abs/2612.45136) | — |
-| 2026-12-28 | [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](https://arxiv.org/abs/2612.45238) | ACL 2026 |
-| 2026-12-28 | [Aligning LLMs with Human Response Distributions via Energy Score Post-Training](https://arxiv.org/abs/2612.44975) | — |
-| 2026-12-28 | [Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation](https://arxiv.org/abs/2612.44868) | — |
-| 2026-12-28 | [Cross-Cultural Understanding and Cultural Alignment in Large Language Models: Evaluation References, Adaptation Mechanisms, and Communication Outcomes](https://arxiv.org/abs/2612.44091) | — |
-| 2026-12-28 | [Gradient-Guided Fine-Tuning](https://arxiv.org/abs/2612.44613) | — |
-| 2026-12-28 | [FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms](https://arxiv.org/abs/2612.44648) | — |
-| 2026-12-28 | [SWIRL: Isometry-Invariant Kernel Tests for Stochastic Trajectories](https://arxiv.org/abs/2612.45634) | — |
-| 2026-12-28 | [Steering with a Single Token Can Change a Language Model's Choice of Strategy](https://arxiv.org/abs/2612.45557) | — |
-| 2026-12-28 | [Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles](https://arxiv.org/abs/2612.45350) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

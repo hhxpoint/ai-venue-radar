@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,026** |
-| 近 30 天 / 前 30 天 | 427 / 301 |
-| 环比 | **+42%** |
+| 近 90 天论文数 | **1,035** |
+| 近 30 天 / 前 30 天 | 436 / 301 |
+| 环比 | **+45%** |
 | 占全部论文 | 4.4% |
-| 月度分布 | 2026-10:302 · 2026-11:315 · 2026-12:409 |
+| 月度分布 | 2026-10:302 · 2026-11:315 · 2026-12:418 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 52 | 44.4% |
-| AAAI | 29 | 24.8% |
-| ICLR | 16 | 13.7% |
-| SIGGRAPH | 8 | 6.8% |
-| CVPR | 3 | 2.6% |
-| ACM MM | 3 | 2.6% |
-| WWW | 3 | 2.6% |
-| IJCAI | 1 | 0.9% |
+| NeurIPS | 52 | 43.7% |
+| AAAI | 29 | 24.4% |
+| ICLR | 17 | 14.3% |
+| SIGGRAPH | 8 | 6.7% |
+| CVPR | 3 | 2.5% |
+| ACM MM | 3 | 2.5% |
+| WWW | 3 | 2.5% |
+| TPAMI | 2 | 1.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -93,17 +93,17 @@
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-29 | [SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing](https://arxiv.org/abs/2612.45777) | — |
+| 2026-12-29 | [Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.46116) | — |
 | 2026-12-29 | [Solver-Free Adaptive Mesh Generation via Solution-Aware Sizing](https://arxiv.org/abs/2612.45899) | — |
+| 2026-12-29 | [OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM](https://arxiv.org/abs/2612.46086) | — |
+| 2026-12-29 | [PASAR-3D: Skeleton-Guided Part-Level Reconstruction of Road Furniture from a Single Image](https://arxiv.org/abs/2612.46247) | — |
+| 2026-12-29 | [FlashLVSM: A Constant-Time View-Synthesis Transformer](https://arxiv.org/abs/2612.46632) | ICLR 2027 |
+| 2026-12-29 | [Obstacle Shape Optimization with Differentiable Voronoi Mesher](https://arxiv.org/abs/2612.46453) | — |
+| 2026-12-29 | [AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering](https://arxiv.org/abs/2612.46445) | — |
+| 2026-12-29 | [Event-based Optical Flow Using Spatio-temporal Registration](https://arxiv.org/abs/2612.46195) | TPAMI |
+| 2026-12-29 | [MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion](https://arxiv.org/abs/2612.46093) | — |
 | 2026-12-28 | [SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting](https://arxiv.org/abs/2612.44729) | AAAI |
 | 2026-12-28 | [VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos](https://arxiv.org/abs/2612.45341) | — |
-| 2026-12-28 | [TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting](https://arxiv.org/abs/2612.44502) | — |
-| 2026-12-28 | [Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second](https://arxiv.org/abs/2612.45186) | — |
-| 2026-12-28 | [Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields](https://arxiv.org/abs/2612.44466) | — |
-| 2026-12-28 | [Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation](https://arxiv.org/abs/2612.44617) | — |
-| 2026-12-28 | [HiFiNVS: High-Fidelity Novel View Synthesis from Unposed Images](https://arxiv.org/abs/2612.44226) | — |
-| 2026-12-28 | [LFPV2: Adaptive Light Field Primitive for Generalized Novel View Synthesis](https://arxiv.org/abs/2612.44141) | — |
-| 2026-12-28 | [SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds](https://arxiv.org/abs/2612.45159) | — |
-| 2026-12-28 | [VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation](https://arxiv.org/abs/2612.45033) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

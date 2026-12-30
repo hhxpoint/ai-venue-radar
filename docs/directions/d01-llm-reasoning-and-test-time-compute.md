@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,160** |
-| 近 30 天 / 前 30 天 | 387 / 324 |
-| 环比 | **+19%** |
+| 近 90 天论文数 | **1,176** |
+| 近 30 天 / 前 30 天 | 403 / 324 |
+| 环比 | **+24%** |
 | 占全部论文 | 5.0% |
-| 月度分布 | 2026-10:461 · 2026-11:333 · 2026-12:366 |
+| 月度分布 | 2026-10:461 · 2026-11:333 · 2026-12:382 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 49 | 46.2% |
-| ICLR | 23 | 21.7% |
-| AAAI | 13 | 12.3% |
-| EMNLP | 13 | 12.3% |
+| NeurIPS | 50 | 46.7% |
+| ICLR | 23 | 21.5% |
+| AAAI | 13 | 12.1% |
+| EMNLP | 13 | 12.1% |
 | ACL | 2 | 1.9% |
 | ICML | 2 | 1.9% |
 | IJCAI | 1 | 0.9% |
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation](https://arxiv.org/abs/2612.46268) | — |
+| 2026-12-29 | [Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input](https://arxiv.org/abs/2612.46915) | — |
+| 2026-12-29 | [What Models Leave Behind: Building Richer CoT Traces from Answers and Actions](https://arxiv.org/abs/2612.46337) | — |
+| 2026-12-29 | [InStep: Inline Non-intrusive Step Token for Error Prediction](https://arxiv.org/abs/2612.46940) | — |
 | 2026-12-29 | [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939) | — |
-| 2026-12-28 | [Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models](https://arxiv.org/abs/2612.45532) | — |
-| 2026-12-28 | [CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images](https://arxiv.org/abs/2612.45386) | — |
-| 2026-12-28 | [HAREES: Harness Optimization for On-Device Reasoning Models](https://arxiv.org/abs/2612.45020) | — |
-| 2026-12-28 | [ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397) | — |
-| 2026-12-28 | [Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2612.44752) | — |
-| 2026-12-28 | [When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling](https://arxiv.org/abs/2612.44885) | — |
-| 2026-12-28 | [Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries](https://arxiv.org/abs/2612.44839) | — |
-| 2026-12-28 | [Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery](https://arxiv.org/abs/2612.44312) | ICLR 2027 |
-| 2026-12-28 | [ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation](https://arxiv.org/abs/2612.44685) | — |
-| 2026-12-28 | [What Survives Preemption? Validating LLM Post-Training Recovery Across Accelerators](https://arxiv.org/abs/2612.45686) | — |
-| 2026-12-28 | [Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU](https://arxiv.org/abs/2612.45579) | — |
+| 2026-12-29 | [Continual Self-Improvement for Personal Agents](https://arxiv.org/abs/2612.46397) | — |
+| 2026-12-29 | [VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning](https://arxiv.org/abs/2612.46157) | — |
+| 2026-12-29 | [One BF16 Step Away: Why Model Merges Jump and Post-Training Updates Compress Well](https://arxiv.org/abs/2612.46812) | — |
+| 2026-12-29 | [When Faster Tokens Slow Down Reasoning: Exact-Decode Early Stopping Beyond Per-Token Approximation](https://arxiv.org/abs/2612.46492) | — |
+| 2026-12-29 | [Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective](https://arxiv.org/abs/2612.46804) | — |
+| 2026-12-29 | [Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis](https://arxiv.org/abs/2612.46587) | — |
+| 2026-12-29 | [Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning](https://arxiv.org/abs/2612.46050) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

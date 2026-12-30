@@ -92,6 +92,7 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity](https://arxiv.org/abs/2612.46741) | — |
 | 2026-12-28 | [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) | — |
 | 2026-12-28 | [Guaranteed Adaptive-K in Recommendations](https://arxiv.org/abs/2612.45122) | — |
 | 2026-12-27 | [Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation](https://arxiv.org/abs/2612.44000) | — |
@@ -102,7 +103,6 @@
 | 2026-12-24 | [Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](https://arxiv.org/abs/2612.41137) | — |
 | 2026-12-24 | [Generalizable Generative Recommendation with Relationship-Aware Code Indices](https://arxiv.org/abs/2612.40566) | — |
 | 2026-12-24 | [SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback](https://arxiv.org/abs/2612.40880) | — |
-| 2026-12-24 | [A Progressively Compensated Linear Indexer for Sparse Attention](https://arxiv.org/abs/2612.41318) | — |
 | 2026-12-23 | [Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark](https://arxiv.org/abs/2612.38365) | — |
 
 ---

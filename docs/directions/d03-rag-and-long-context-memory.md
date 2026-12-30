@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **838** |
-| 近 30 天 / 前 30 天 | 285 / 227 |
-| 环比 | **+26%** |
+| 近 90 天论文数 | **844** |
+| 近 30 天 / 前 30 天 | 291 / 227 |
+| 环比 | **+28%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-10:329 · 2026-11:242 · 2026-12:267 |
+| 月度分布 | 2026-10:329 · 2026-11:242 · 2026-12:273 |
 
 ## 为什么现在热
 
@@ -93,18 +93,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [FlipBack: Self-Cued Back-and-Forth Reading for Long-Context Understanding](https://arxiv.org/abs/2612.46736) | — |
 | 2026-12-29 | [Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection](https://arxiv.org/abs/2612.45860) | ICLR 2027 |
+| 2026-12-29 | [BFPS: A Bidirectional Folded Prefix Scan Context Parallelism for Linear Attention](https://arxiv.org/abs/2612.46190) | — |
+| 2026-12-29 | [TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations](https://arxiv.org/abs/2612.46241) | — |
+| 2026-12-29 | [Evaluation Targets, Source Composition, and Candidate Limits in FEVER Retrieval](https://arxiv.org/abs/2612.46836) | — |
+| 2026-12-29 | [PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings](https://arxiv.org/abs/2612.46361) | — |
 | 2026-12-28 | [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556) | — |
 | 2026-12-28 | [Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG](https://arxiv.org/abs/2612.45247) | — |
 | 2026-12-28 | [Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning](https://arxiv.org/abs/2612.44789) | — |
 | 2026-12-28 | [Weaving the Web at Scale: A Data Probing Study on Document Relations for Long-Context and Beyond](https://arxiv.org/abs/2612.44256) | — |
 | 2026-12-28 | [RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection](https://arxiv.org/abs/2612.45342) | ICLR 2027 |
 | 2026-12-28 | [Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs](https://arxiv.org/abs/2612.45291) | — |
-| 2026-12-28 | [An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support](https://arxiv.org/abs/2612.44854) | — |
-| 2026-12-28 | [QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement](https://arxiv.org/abs/2612.44536) | — |
-| 2026-12-28 | [Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention](https://arxiv.org/abs/2612.44477) | — |
-| 2026-12-28 | [Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting](https://arxiv.org/abs/2612.44150) | — |
-| 2026-12-28 | [Diagnosing and Mitigating Cross-Entity Binding Errors through Attention Head Interventions](https://arxiv.org/abs/2612.44462) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

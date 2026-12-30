@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,804** |
-| 近 30 天 / 前 30 天 | 596 / 556 |
-| 环比 | **+7%** |
+| 近 90 天论文数 | **1,825** |
+| 近 30 天 / 前 30 天 | 617 / 556 |
+| 环比 | **+11%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-10:661 · 2026-11:574 · 2026-12:569 |
+| 月度分布 | 2026-10:661 · 2026-11:574 · 2026-12:590 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 103 | 53.9% |
-| AAAI | 32 | 16.8% |
-| ICLR | 28 | 14.7% |
-| TMLR | 7 | 3.7% |
+| NeurIPS | 103 | 53.4% |
+| AAAI | 32 | 16.6% |
+| ICLR | 30 | 15.5% |
+| TMLR | 7 | 3.6% |
 | ACM MM | 5 | 2.6% |
 | SIGGRAPH | 5 | 2.6% |
 | WWW | 4 | 2.1% |
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](https://arxiv.org/abs/2612.47173) | — |
+| 2026-12-29 | [Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization](https://arxiv.org/abs/2612.47005) | — |
+| 2026-12-29 | [Towards Efficient Consistency Models via Variance-Reduced Distillation](https://arxiv.org/abs/2612.47028) | — |
+| 2026-12-29 | [OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing](https://arxiv.org/abs/2612.46507) | — |
+| 2026-12-29 | [Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation](https://arxiv.org/abs/2612.46439) | — |
+| 2026-12-29 | [Extra Dimensions, Simpler Flows: Accelerating Flow Matching Training with Pretrained Visual Representations](https://arxiv.org/abs/2612.46178) | — |
+| 2026-12-29 | [DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization](https://arxiv.org/abs/2612.46383) | — |
+| 2026-12-29 | [One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](https://arxiv.org/abs/2612.46793) | — |
+| 2026-12-29 | [Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing](https://arxiv.org/abs/2612.46362) | — |
 | 2026-12-29 | [FlowWriter: Online Handwritten Text Line Generation by Integrating Glyphs into Flow](https://arxiv.org/abs/2612.45811) | — |
-| 2026-12-28 | [Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer](https://arxiv.org/abs/2612.44509) | — |
-| 2026-12-28 | [The Spectral Shortcut Trap: Why End-to-End Latent Diffusion Lowers Loss but Hurts Generation](https://arxiv.org/abs/2612.44225) | — |
-| 2026-12-28 | [SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs](https://arxiv.org/abs/2612.45441) | — |
-| 2026-12-28 | [Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG](https://arxiv.org/abs/2612.45194) | — |
-| 2026-12-28 | [Generalization through Bayesian Prediction in Diffusion Models](https://arxiv.org/abs/2612.45077) | — |
-| 2026-12-28 | [PACES: Probabilistic Amortized Completion via Energy-Score Guidance for Time Series with Frozen Diffusion Models](https://arxiv.org/abs/2612.44881) | AAAI 2027 |
-| 2026-12-28 | [Impact of zero terminal SNR and $v$-prediction on conditional 3D diffusion models trained with limited data for dose prediction in intensity-modulated radiotherapy](https://arxiv.org/abs/2612.44102) | — |
-| 2026-12-28 | [T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images](https://arxiv.org/abs/2612.45052) | — |
-| 2026-12-28 | [Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy](https://arxiv.org/abs/2612.45045) | — |
-| 2026-12-28 | [JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports](https://arxiv.org/abs/2612.44194) | — |
-| 2026-12-28 | [Generative Multi-Objective Inverse Design of Thin-Walled Structures](https://arxiv.org/abs/2612.44093) | — |
+| 2026-12-29 | [Imagine a World with an Evolving Panoramic Memory](https://arxiv.org/abs/2612.47188) | — |
+| 2026-12-29 | [Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities](https://arxiv.org/abs/2612.47148) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **535** |
-| 近 30 天 / 前 30 天 | 171 / 162 |
-| 环比 | **+6%** |
+| 近 90 天论文数 | **541** |
+| 近 30 天 / 前 30 天 | 177 / 162 |
+| 环比 | **+9%** |
 | 占全部论文 | 2.3% |
-| 月度分布 | 2026-10:206 · 2026-11:167 · 2026-12:162 |
+| 月度分布 | 2026-10:206 · 2026-11:167 · 2026-12:168 |
 
 ## 为什么现在热
 
@@ -90,18 +90,18 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [Structural Neglect Matters: Overfitting and Its Mitigation in Graph Contrastive Learning](https://arxiv.org/abs/2612.46091) | — |
+| 2026-12-29 | [Unlocking Precomputation for Temporal Link Prediction](https://arxiv.org/abs/2612.47049) | — |
+| 2026-12-29 | [Global Virtual Node-Enhanced Graph Neural Networks for AC Power Flow Prediction](https://arxiv.org/abs/2612.45963) | — |
+| 2026-12-29 | [Bootstrap-driven graph learning for multivariate self-similarity analysis](https://arxiv.org/abs/2612.46528) | — |
+| 2026-12-29 | [GO-Flow: Positive-Only Graph Learning from Conditional Flow Fields](https://arxiv.org/abs/2612.46515) | — |
+| 2026-12-29 | [ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping](https://arxiv.org/abs/2612.46307) | — |
 | 2026-12-29 | [SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction](https://arxiv.org/abs/2612.45780) | — |
 | 2026-12-28 | [PolyGCL: Graph Contrastive Learning via Learnable Spectral Polynomial Filters](https://arxiv.org/abs/2612.44376) | ICLR 2024 |
 | 2026-12-28 | [Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://arxiv.org/abs/2612.45524) | ICLR 2027 |
 | 2026-12-28 | [DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States](https://arxiv.org/abs/2612.44320) | — |
 | 2026-12-28 | [A Convex Gaussian Min-Max Theorem for Matrix Variables](https://arxiv.org/abs/2612.44434) | — |
 | 2026-12-27 | [Whole-Body Safety in Multiagent Manipulation via Reciprocal Barrier Allocation and Graph Neural Networks](https://arxiv.org/abs/2612.44017) | — |
-| 2026-12-27 | [Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection](https://arxiv.org/abs/2612.43697) | — |
-| 2026-12-27 | [3-WL in Depth: Universal Graph Identification via Iterated Line Graph Transformation](https://arxiv.org/abs/2612.43306) | — |
-| 2026-12-27 | [Beyond Two-Tower, Back to Local: Reproducing and Benchmarking ContextGNN for Top-K Recommendation](https://arxiv.org/abs/2612.43341) | — |
-| 2026-12-26 | [Structured Variational Message Passing for Online Identification and Uncertainty-Aware Control](https://arxiv.org/abs/2612.43065) | — |
-| 2026-12-26 | [When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels](https://arxiv.org/abs/2612.42836) | — |
-| 2026-12-25 | [SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion](https://arxiv.org/abs/2612.42098) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **645** |
-| 近 30 天 / 前 30 天 | 207 / 171 |
-| 环比 | **+21%** |
+| 近 90 天论文数 | **650** |
+| 近 30 天 / 前 30 天 | 212 / 171 |
+| 环比 | **+24%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-10:274 · 2026-11:173 · 2026-12:198 |
+| 月度分布 | 2026-10:274 · 2026-11:173 · 2026-12:203 |
 
 ## 为什么现在热
 
@@ -91,6 +91,11 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi](https://arxiv.org/abs/2612.46332) | — |
+| 2026-12-29 | [ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition](https://arxiv.org/abs/2612.46020) | — |
+| 2026-12-29 | [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803) | — |
+| 2026-12-29 | [VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout](https://arxiv.org/abs/2612.46430) | — |
+| 2026-12-29 | [Flow-Based Target Speaker Extraction with Positive and Negative Enrollments](https://arxiv.org/abs/2612.45974) | — |
 | 2026-12-29 | [TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming](https://arxiv.org/abs/2612.45736) | — |
 | 2026-12-28 | [REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers](https://arxiv.org/abs/2612.44976) | — |
 | 2026-12-28 | [Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations](https://arxiv.org/abs/2612.44355) | — |
@@ -98,11 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-28 | [Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation](https://arxiv.org/abs/2612.44178) | — |
 | 2026-12-28 | [Bytes Are Not Loops: Detecting Repetition in Whisper by Compressing Character Patterns](https://arxiv.org/abs/2612.44174) | — |
 | 2026-12-28 | [OMNIVIA Technical Report](https://arxiv.org/abs/2612.45296) | — |
-| 2026-12-28 | [OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents](https://arxiv.org/abs/2612.45239) | — |
-| 2026-12-28 | [ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds](https://arxiv.org/abs/2612.44109) | — |
-| 2026-12-28 | [AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek](https://arxiv.org/abs/2612.44674) | — |
-| 2026-12-27 | [PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis](https://arxiv.org/abs/2612.43749) | — |
-| 2026-12-27 | [Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations](https://arxiv.org/abs/2612.43503) | AAAI |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

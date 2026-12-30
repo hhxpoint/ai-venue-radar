@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **656** |
-| 近 30 天 / 前 30 天 | 217 / 195 |
-| 环比 | **+11%** |
+| 近 90 天论文数 | **663** |
+| 近 30 天 / 前 30 天 | 224 / 195 |
+| 环比 | **+15%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-10:248 · 2026-11:202 · 2026-12:206 |
+| 月度分布 | 2026-10:248 · 2026-11:202 · 2026-12:213 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@ Chronos、TimesFM、Moirai 证明时序可以走 LLM 式预训练路线；TabPFN
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [TempusRADAR: Exploiting Multi-View Complementarity by Inferring Target-Forecast Geometry for Time Series Forecasting](https://arxiv.org/abs/2612.46635) | — |
+| 2026-12-29 | [Understanding the Role of History in Time Series Foundation Models](https://arxiv.org/abs/2612.46637) | — |
+| 2026-12-29 | [TabVeto: Overruling Missing Values That Switch Sides in TabPFN](https://arxiv.org/abs/2612.46917) | — |
+| 2026-12-29 | [Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk](https://arxiv.org/abs/2612.46775) | — |
+| 2026-12-29 | [TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models](https://arxiv.org/abs/2612.46070) | — |
+| 2026-12-29 | [OrbitTune: Input-Output Task-Orbit Symmetrization for Reliable Fine-Tuning of Tabular Foundation Models](https://arxiv.org/abs/2612.46040) | — |
+| 2026-12-29 | [Remove the Ambiguity: Few-shot Multimodal Anomaly Detection Using Crossmodal Feature Replacer](https://arxiv.org/abs/2612.46135) | — |
 | 2026-12-28 | [From Predictive Information to Intervention Value in Time Series Foundation Models](https://arxiv.org/abs/2612.44650) | — |
 | 2026-12-28 | [Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis](https://arxiv.org/abs/2612.44799) | — |
 | 2026-12-28 | [Limited Relative Precision in Time Series Foundation Models: A Diagnosis on Nearly Deterministic Series](https://arxiv.org/abs/2612.44540) | — |
 | 2026-12-28 | [CropYield-Bench: A Benchmark for Multivariate Time Series-Based Crop Yield Forecasting](https://arxiv.org/abs/2612.44768) | — |
 | 2026-12-28 | [CLOUDSPLAT: Distributional Contrastive Learning for Tabular Data](https://arxiv.org/abs/2612.44379) | — |
-| 2026-12-28 | [Understanding Tabular Foundation Model via Operator Learning](https://arxiv.org/abs/2612.44279) | — |
-| 2026-12-28 | [Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios](https://arxiv.org/abs/2612.44281) | — |
-| 2026-12-28 | [RuleBookAD: Learning Readable Rule Books for Logical Anomaly Detection](https://arxiv.org/abs/2612.44548) | — |
-| 2026-12-28 | [Implicit Thompson Sampling via Imagined Rewards](https://arxiv.org/abs/2612.44909) | — |
-| 2026-12-28 | [RefineICL-2: Thinking in Two Spaces](https://arxiv.org/abs/2612.44248) | — |
-| 2026-12-27 | [VarLagNet: Variable-Specific Lag Routing for Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.43224) | — |
-| 2026-12-27 | [Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models](https://arxiv.org/abs/2612.43553) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,038** |
-| 近 30 天 / 前 30 天 | 1,197 / 899 |
-| 环比 | **+33%** |
+| 近 90 天论文数 | **3,069** |
+| 近 30 天 / 前 30 天 | 1,228 / 899 |
+| 环比 | **+37%** |
 | 占全部论文 | 13.1% |
-| 月度分布 | 2026-10:955 · 2026-11:967 · 2026-12:1116 |
+| 月度分布 | 2026-10:955 · 2026-11:967 · 2026-12:1147 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 62 | 41.6% |
-| AAAI | 39 | 26.2% |
-| ICLR | 28 | 18.8% |
+| NeurIPS | 63 | 42.0% |
+| AAAI | 39 | 26.0% |
+| ICLR | 28 | 18.7% |
 | WWW | 9 | 6.0% |
 | CVPR | 3 | 2.0% |
 | SIGGRAPH | 3 | 2.0% |
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [CompWorld: Compositional Action Control for Video World Models](https://arxiv.org/abs/2612.46951) | ICLR 2027 |
+| 2026-12-29 | [RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574) | — |
 | 2026-12-29 | [ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay](https://arxiv.org/abs/2612.45857) | — |
+| 2026-12-29 | [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896) | — |
+| 2026-12-29 | [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774) | — |
+| 2026-12-29 | [DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding](https://arxiv.org/abs/2612.46521) | — |
+| 2026-12-29 | [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](https://arxiv.org/abs/2612.46477) | — |
+| 2026-12-29 | [AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving](https://arxiv.org/abs/2612.46243) | — |
+| 2026-12-29 | [Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning](https://arxiv.org/abs/2612.46019) | — |
 | 2026-12-29 | [Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies](https://arxiv.org/abs/2612.45862) | — |
 | 2026-12-29 | [LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining](https://arxiv.org/abs/2612.45830) | — |
-| 2026-12-29 | [World Models as Version Spaces: Safe Tool Use under Hidden Rules](https://arxiv.org/abs/2612.45800) | ICLR 2027 |
-| 2026-12-29 | [JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models](https://arxiv.org/abs/2612.45727) | — |
-| 2026-12-29 | [From Goal Competence to Predictive World Models in POMDPs](https://arxiv.org/abs/2612.45693) | — |
-| 2026-12-29 | [RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents](https://arxiv.org/abs/2612.45889) | — |
-| 2026-12-29 | [Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation](https://arxiv.org/abs/2612.45925) | — |
-| 2026-12-29 | [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878) | — |
-| 2026-12-28 | [Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images](https://arxiv.org/abs/2612.44319) | — |
-| 2026-12-28 | [RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation](https://arxiv.org/abs/2612.44596) | — |
-| 2026-12-28 | [S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130) | — |
+| 2026-12-29 | [PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State](https://arxiv.org/abs/2612.47118) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
