@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **541** |
-| 近 30 天 / 前 30 天 | 172 / 165 |
-| 环比 | **+4%** |
+| 近 90 天论文数 | **535** |
+| 近 30 天 / 前 30 天 | 171 / 162 |
+| 环比 | **+6%** |
 | 占全部论文 | 2.3% |
-| 月度分布 | 2026-09:8 · 2026-10:206 · 2026-11:167 · 2026-12:160 |
+| 月度分布 | 2026-10:206 · 2026-11:167 · 2026-12:162 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 30 | 49.2% |
-| AAAI | 15 | 24.6% |
-| ICLR | 6 | 9.8% |
-| KDD | 4 | 6.6% |
-| CIKM | 2 | 3.3% |
+| NeurIPS | 30 | 48.4% |
+| AAAI | 15 | 24.2% |
+| ICLR | 7 | 11.3% |
+| KDD | 4 | 6.5% |
+| CIKM | 2 | 3.2% |
 | TPAMI | 1 | 1.6% |
 | TKDE | 1 | 1.6% |
 | ICML | 1 | 1.6% |
@@ -90,7 +90,9 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction](https://arxiv.org/abs/2612.45780) | — |
 | 2026-12-28 | [PolyGCL: Graph Contrastive Learning via Learnable Spectral Polynomial Filters](https://arxiv.org/abs/2612.44376) | ICLR 2024 |
+| 2026-12-28 | [Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://arxiv.org/abs/2612.45524) | ICLR 2027 |
 | 2026-12-28 | [DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States](https://arxiv.org/abs/2612.44320) | — |
 | 2026-12-28 | [A Convex Gaussian Min-Max Theorem for Matrix Variables](https://arxiv.org/abs/2612.44434) | — |
 | 2026-12-27 | [Whole-Body Safety in Multiagent Manipulation via Reciprocal Barrier Allocation and Graph Neural Networks](https://arxiv.org/abs/2612.44017) | — |
@@ -100,8 +102,6 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 2026-12-26 | [Structured Variational Message Passing for Online Identification and Uncertainty-Aware Control](https://arxiv.org/abs/2612.43065) | — |
 | 2026-12-26 | [When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels](https://arxiv.org/abs/2612.42836) | — |
 | 2026-12-25 | [SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion](https://arxiv.org/abs/2612.42098) | — |
-| 2026-12-25 | [Phased Norm-Gated Weight Decay for Faster Grokking](https://arxiv.org/abs/2612.41913) | — |
-| 2026-12-24 | [Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction](https://arxiv.org/abs/2612.40226) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

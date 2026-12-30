@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **852** |
-| 近 30 天 / 前 30 天 | 290 / 237 |
-| 环比 | **+22%** |
+| 近 90 天论文数 | **838** |
+| 近 30 天 / 前 30 天 | 285 / 227 |
+| 环比 | **+26%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-09:15 · 2026-10:329 · 2026-11:242 · 2026-12:266 |
+| 月度分布 | 2026-10:329 · 2026-11:242 · 2026-12:267 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 20 | 29.9% |
+| NeurIPS | 19 | 28.4% |
 | AAAI | 17 | 25.4% |
 | EMNLP | 13 | 19.4% |
-| ICLR | 5 | 7.5% |
+| ICLR | 6 | 9.0% |
 | SIGIR | 3 | 4.5% |
 | ACM MM | 2 | 3.0% |
 | WWW | 2 | 3.0% |
@@ -93,6 +93,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection](https://arxiv.org/abs/2612.45860) | ICLR 2027 |
+| 2026-12-28 | [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556) | — |
 | 2026-12-28 | [Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG](https://arxiv.org/abs/2612.45247) | — |
 | 2026-12-28 | [Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning](https://arxiv.org/abs/2612.44789) | — |
 | 2026-12-28 | [Weaving the Web at Scale: A Data Probing Study on Document Relations for Long-Context and Beyond](https://arxiv.org/abs/2612.44256) | — |
@@ -103,8 +105,6 @@
 | 2026-12-28 | [Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention](https://arxiv.org/abs/2612.44477) | — |
 | 2026-12-28 | [Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting](https://arxiv.org/abs/2612.44150) | — |
 | 2026-12-28 | [Diagnosing and Mitigating Cross-Entity Binding Errors through Attention Head Interventions](https://arxiv.org/abs/2612.44462) | — |
-| 2026-12-28 | [Learning to Walk Knowledge Graphs for Long-Document Retrieval](https://arxiv.org/abs/2612.44061) | — |
-| 2026-12-27 | [Auditing RAG and Agent-Memory Evaluations with Measured Error Rates](https://arxiv.org/abs/2612.43880) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

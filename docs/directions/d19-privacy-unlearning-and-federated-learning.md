@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **710** |
-| 近 30 天 / 前 30 天 | 218 / 214 |
+| 近 90 天论文数 | **685** |
+| 近 30 天 / 前 30 天 | 213 / 209 |
 | 环比 | **+2%** |
 | 占全部论文 | 3.0% |
-| 月度分布 | 2026-09:26 · 2026-10:270 · 2026-11:213 · 2026-12:201 |
+| 月度分布 | 2026-10:270 · 2026-11:213 · 2026-12:202 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 35 | 47.9% |
-| AAAI | 19 | 26.0% |
-| ICLR | 8 | 11.0% |
-| ICML | 4 | 5.5% |
-| KDD | 2 | 2.7% |
+| NeurIPS | 33 | 47.1% |
+| AAAI | 19 | 27.1% |
+| ICLR | 8 | 11.4% |
+| ICML | 3 | 4.3% |
+| KDD | 2 | 2.9% |
 | WWW | 1 | 1.4% |
 | CIKM | 1 | 1.4% |
 | EMNLP | 1 | 1.4% |
@@ -98,10 +98,10 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-27 | [Statistical Inference for Federated Learning with Compressed Communication and Decayed Error Feedback](https://arxiv.org/abs/2612.43280) | — |
 | 2026-12-27 | [Few-Shot Backdoors in Radiology Report Generation](https://arxiv.org/abs/2612.43089) | — |
 | 2026-12-27 | [MedMAP: A Medically Grounded Multi-Modal Benchmark for Modality-Asymmetric Privacy](https://arxiv.org/abs/2612.43870) | — |
+| 2026-12-27 | [Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges](https://arxiv.org/abs/2612.45402) | — |
 | 2026-12-27 | [DopplerJEPA: Doppler-Informed Joint-Embedding Predictive Architecture for mmWave-Based Human Pose Estimation](https://arxiv.org/abs/2612.43888) | — |
 | 2026-12-26 | [Long-Run Covariance in Federated Learning: Quadratic Invariance, Singular Limits, and Higher-Order Nonlinear Corrections](https://arxiv.org/abs/2612.42841) | — |
 | 2026-12-25 | [LIFT: Feature Transport for Utility-Preserving CLIP Unlearning](https://arxiv.org/abs/2612.42126) | — |
-| 2026-12-25 | [Doubly Robust Causal Inference in Vertically Federated Data](https://arxiv.org/abs/2612.41791) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

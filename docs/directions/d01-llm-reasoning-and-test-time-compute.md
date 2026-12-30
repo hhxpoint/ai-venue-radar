@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,193** |
-| 近 30 天 / 前 30 天 | 394 / 332 |
+| 近 90 天论文数 | **1,160** |
+| 近 30 天 / 前 30 天 | 387 / 324 |
 | 环比 | **+19%** |
-| 占全部论文 | 5.1% |
-| 月度分布 | 2026-09:35 · 2026-10:461 · 2026-11:333 · 2026-12:364 |
+| 占全部论文 | 5.0% |
+| 月度分布 | 2026-10:461 · 2026-11:333 · 2026-12:366 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 52 | 47.7% |
-| ICLR | 23 | 21.1% |
-| AAAI | 13 | 11.9% |
-| EMNLP | 13 | 11.9% |
-| ACL | 2 | 1.8% |
-| ICML | 2 | 1.8% |
+| NeurIPS | 49 | 46.2% |
+| ICLR | 23 | 21.7% |
+| AAAI | 13 | 12.3% |
+| EMNLP | 13 | 12.3% |
+| ACL | 2 | 1.9% |
+| ICML | 2 | 1.9% |
 | IJCAI | 1 | 0.9% |
 | TMLR | 1 | 0.9% |
 
@@ -91,6 +91,8 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939) | — |
+| 2026-12-28 | [Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models](https://arxiv.org/abs/2612.45532) | — |
 | 2026-12-28 | [CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images](https://arxiv.org/abs/2612.45386) | — |
 | 2026-12-28 | [HAREES: Harness Optimization for On-Device Reasoning Models](https://arxiv.org/abs/2612.45020) | — |
 | 2026-12-28 | [ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397) | — |
@@ -99,10 +101,8 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 | 2026-12-28 | [Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries](https://arxiv.org/abs/2612.44839) | — |
 | 2026-12-28 | [Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery](https://arxiv.org/abs/2612.44312) | ICLR 2027 |
 | 2026-12-28 | [ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation](https://arxiv.org/abs/2612.44685) | — |
-| 2026-12-28 | [Correct, but All the Same: Reward-Tuned Image Models Lose Variety They Don't Have to Lose](https://arxiv.org/abs/2612.44956) | — |
-| 2026-12-28 | [SwitchPoint: Learning When an Autonomous Post-Training Agent Should Change Strategy](https://arxiv.org/abs/2612.44306) | — |
-| 2026-12-28 | [The First One Cycle: Language-Based Battery Cycle Life Prediction](https://arxiv.org/abs/2612.44447) | — |
-| 2026-12-28 | [Programmatic Reasoning with Structural Schema: A Unified Framework for Multi-Table Inference](https://arxiv.org/abs/2612.44086) | — |
+| 2026-12-28 | [What Survives Preemption? Validating LLM Post-Training Recovery Across Accelerators](https://arxiv.org/abs/2612.45686) | — |
+| 2026-12-28 | [Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU](https://arxiv.org/abs/2612.45579) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **830** |
-| 近 30 天 / 前 30 天 | 262 / 254 |
-| 环比 | **+3%** |
+| 近 90 天论文数 | **814** |
+| 近 30 天 / 前 30 天 | 262 / 253 |
+| 环比 | **+4%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-09:24 · 2026-10:309 · 2026-11:253 · 2026-12:244 |
+| 月度分布 | 2026-10:309 · 2026-11:253 · 2026-12:252 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 42 | 54.5% |
-| AAAI | 14 | 18.2% |
-| ICLR | 9 | 11.7% |
-| ICML | 4 | 5.2% |
-| KDD | 3 | 3.9% |
-| EMNLP | 2 | 2.6% |
+| NeurIPS | 40 | 53.3% |
+| AAAI | 14 | 18.7% |
+| ICLR | 9 | 12.0% |
+| ICML | 4 | 5.3% |
+| KDD | 3 | 4.0% |
+| EMNLP | 2 | 2.7% |
 | CIKM | 1 | 1.3% |
 | TMLR | 1 | 1.3% |
 
@@ -92,18 +92,18 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer](https://arxiv.org/abs/2612.45890) | — |
+| 2026-12-29 | [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710) | — |
+| 2026-12-29 | [Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction](https://arxiv.org/abs/2612.45901) | — |
+| 2026-12-29 | [Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis](https://arxiv.org/abs/2612.45877) | — |
+| 2026-12-28 | [Parsimonious Bounded-Spectrum Diffusion for Graph Generation](https://arxiv.org/abs/2612.45481) | — |
+| 2026-12-28 | [A two-level graph-kernel Fourier neural operator for multiscale operator learning](https://arxiv.org/abs/2612.45564) | — |
 | 2026-12-28 | [Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator](https://arxiv.org/abs/2612.44902) | — |
+| 2026-12-28 | [Latent Twins for Delay Differential Equations](https://arxiv.org/abs/2612.45654) | — |
 | 2026-12-28 | [ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis](https://arxiv.org/abs/2612.44748) | — |
 | 2026-12-28 | [Unifying seismic measurements reveals computational plasticity in a large language model](https://arxiv.org/abs/2612.44155) | — |
 | 2026-12-28 | [LiveTrainBench: Evaluating AI Agents as Online Training Supervisors](https://arxiv.org/abs/2612.44999) | — |
 | 2026-12-27 | [Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery](https://arxiv.org/abs/2612.43635) | — |
-| 2026-12-27 | [MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?](https://arxiv.org/abs/2612.43443) | — |
-| 2026-12-27 | [Crystal Topology as a Prior for Generative Materials Design](https://arxiv.org/abs/2612.43229) | — |
-| 2026-12-27 | [Graph Fourier Enhancement and Dual Attention for Spatial Transcriptomics Clustering](https://arxiv.org/abs/2612.43254) | — |
-| 2026-12-27 | [CASAGE: Cell-Adaptive Spatial Aggregation for Single-Cell Gene Expression Prediction from Histology](https://arxiv.org/abs/2612.43165) | — |
-| 2026-12-27 | [CAGE: Neural Density Functionals for Adsorption in Porous Materials](https://arxiv.org/abs/2612.43937) | — |
-| 2026-12-27 | [Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions](https://arxiv.org/abs/2612.43235) | — |
-| 2026-12-26 | [Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models](https://arxiv.org/abs/2612.43002) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

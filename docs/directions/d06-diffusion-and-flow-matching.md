@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,836** |
-| 近 30 天 / 前 30 天 | 614 / 560 |
-| 环比 | **+10%** |
+| 近 90 天论文数 | **1,804** |
+| 近 30 天 / 前 30 天 | 596 / 556 |
+| 环比 | **+7%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-09:34 · 2026-10:661 · 2026-11:574 · 2026-12:567 |
+| 月度分布 | 2026-10:661 · 2026-11:574 · 2026-12:569 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 105 | 54.4% |
-| AAAI | 32 | 16.6% |
-| ICLR | 28 | 14.5% |
-| TMLR | 7 | 3.6% |
+| NeurIPS | 103 | 53.9% |
+| AAAI | 32 | 16.8% |
+| ICLR | 28 | 14.7% |
+| TMLR | 7 | 3.7% |
 | ACM MM | 5 | 2.6% |
 | SIGGRAPH | 5 | 2.6% |
 | WWW | 4 | 2.1% |
@@ -91,8 +91,10 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [FlowWriter: Online Handwritten Text Line Generation by Integrating Glyphs into Flow](https://arxiv.org/abs/2612.45811) | — |
 | 2026-12-28 | [Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer](https://arxiv.org/abs/2612.44509) | — |
 | 2026-12-28 | [The Spectral Shortcut Trap: Why End-to-End Latent Diffusion Lowers Loss but Hurts Generation](https://arxiv.org/abs/2612.44225) | — |
+| 2026-12-28 | [SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs](https://arxiv.org/abs/2612.45441) | — |
 | 2026-12-28 | [Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG](https://arxiv.org/abs/2612.45194) | — |
 | 2026-12-28 | [Generalization through Bayesian Prediction in Diffusion Models](https://arxiv.org/abs/2612.45077) | — |
 | 2026-12-28 | [PACES: Probabilistic Amortized Completion via Energy-Score Guidance for Time Series with Frozen Diffusion Models](https://arxiv.org/abs/2612.44881) | AAAI 2027 |
@@ -101,8 +103,6 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 | 2026-12-28 | [Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy](https://arxiv.org/abs/2612.45045) | — |
 | 2026-12-28 | [JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports](https://arxiv.org/abs/2612.44194) | — |
 | 2026-12-28 | [Generative Multi-Objective Inverse Design of Thin-Walled Structures](https://arxiv.org/abs/2612.44093) | — |
-| 2026-12-28 | [CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures](https://arxiv.org/abs/2612.44996) | — |
-| 2026-12-28 | [Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli](https://arxiv.org/abs/2612.45179) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

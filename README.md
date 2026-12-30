@@ -10,38 +10,38 @@
 
 ## 本期结论
 
-- **最热三方向**：LLM 智能体与工具调用（3,704 篇）、世界模型与具身智能（3,085 篇）、多模态大模型（2,550 篇）。
-- **增速最快**：3D 视觉与 3DGS/NeRF（+44%）、世界模型与具身智能（+34%）、安全、越狱与护栏（+30%）。
-- **顶会聚集**：NeurIPS（847）、AAAI（452）、ICLR（257）、EMNLP（113）、WWW（45）。
-- **样本规模**：2026-09-30 ~ 2026-12-28，共 50,693 篇 arXiv 论文，其中 3,822 篇带录用信息。
+- **最热三方向**：LLM 智能体与工具调用（3,649 篇）、世界模型与具身智能（3,038 篇）、多模态大模型（2,513 篇）。
+- **增速最快**：3D 视觉与 3DGS/NeRF（+42%）、世界模型与具身智能（+33%）、安全、越狱与护栏（+27%）。
+- **顶会聚集**：NeurIPS（818）、AAAI（451）、ICLR（259）、EMNLP（111）、WWW（44）。
+- **样本规模**：2026-10-01 ~ 2026-12-29，共 49,814 篇 arXiv 论文，其中 3,765 篇带录用信息。
 
-> 统计窗口 2026-09-30 ~ 2026-12-28（90 天）。热度 = 被归入该方向为主标签的 arXiv 论文数。
+> 统计窗口 2026-10-01 ~ 2026-12-29（90 天）。热度 = 被归入该方向为主标签的 arXiv 论文数。
 > 完整方法与局限见 [docs/methodology.md](docs/methodology.md)。
 
 ## 方向总览
 
 | 方向 | 近90天 | 近30天 | 环比 | 主要会议 | 详情 |
 | --- | ---: | ---: | ---: | --- | --- |
-| **LLM 智能体与工具调用**<br><sub>LLM Agents & Tool Use</sub> | 3,704 | 1,194 | +14% | NeurIPS、AAAI、ICLR | [打开](docs/d02-llm-agents-and-tool-use.md) |
-| **世界模型与具身智能**<br><sub>World Models, Embodied AI & VLA</sub> | 3,085 | 1,208 | +34% | NeurIPS、AAAI、ICLR | [打开](docs/d08-world-models-embodied-ai-and-vla.md) |
-| **多模态大模型**<br><sub>Multimodal LLM / VLM</sub> | 2,550 | 978 | +20% | NeurIPS、AAAI、ICLR | [打开](docs/d04-multimodal-llm-vlm.md) |
-| **扩散与流匹配生成**<br><sub>Diffusion & Flow Matching</sub> | 1,836 | 614 | +10% | NeurIPS、AAAI、ICLR | [打开](docs/d06-diffusion-and-flow-matching.md) |
-| **后训练与对齐**<br><sub>Post-training & Alignment (RLHF/DPO)</sub> | 1,652 | 541 | +15% | NeurIPS、AAAI、ICLR | [打开](docs/d10-post-training-and-alignment-rlhf-dpo.md) |
-| **高效推理与系统**<br><sub>Efficient LLM Inference & Systems</sub> | 1,441 | 509 | +20% | NeurIPS、ICLR、AAAI | [打开](docs/d09-efficient-llm-inference-and-systems.md) |
-| **LLM 推理与测试时计算**<br><sub>LLM Reasoning & Test-time Compute</sub> | 1,193 | 394 | +19% | NeurIPS、ICLR、AAAI | [打开](docs/d01-llm-reasoning-and-test-time-compute.md) |
-| **3D 视觉与 3DGS/NeRF**<br><sub>3D Vision, NeRF & Gaussian Splatting</sub> | 1,041 | 433 | +44% | NeurIPS、AAAI、ICLR | [打开](docs/d07-3d-vision-nerf-and-gaussian-splatting.md) |
-| **视频生成与理解**<br><sub>Video Generation & Understanding</sub> | 990 | 387 | +28% | NeurIPS、AAAI、ICLR | [打开](docs/d05-video-generation-and-understanding.md) |
-| **检索增强与长上下文**<br><sub>RAG & Long-Context Memory</sub> | 852 | 290 | +22% | NeurIPS、AAAI、EMNLP | [打开](docs/d03-rag-and-long-context-memory.md) |
-| **AI for Science**<br><sub>AI for Science</sub> | 830 | 262 | +3% | NeurIPS、AAAI、ICLR | [打开](docs/d14-ai-for-science.md) |
-| **隐私、遗忘与联邦学习**<br><sub>Privacy, Unlearning & Federated Learning</sub> | 710 | 218 | +2% | NeurIPS、AAAI、ICLR | [打开](docs/d19-privacy-unlearning-and-federated-learning.md) |
-| **时序与表格基础模型**<br><sub>Time Series & Tabular Foundation Models</sub> | 671 | 220 | +12% | NeurIPS、AAAI、ICLR | [打开](docs/d15-time-series-and-tabular-foundation-models.md) |
-| **语音与音频大模型**<br><sub>Speech & Audio LLMs</sub> | 666 | 211 | +24% | AAAI、NeurIPS、ICLR | [打开](docs/d16-speech-and-audio-llms.md) |
-| **安全、越狱与护栏**<br><sub>LLM Safety, Jailbreak & Guardrails</sub> | 573 | 193 | +30% | NeurIPS、AAAI、ICLR | [打开](docs/d11-llm-safety-jailbreak-and-guardrails.md) |
-| **图学习与图基础模型**<br><sub>Graph Learning & Graph Foundation Models</sub> | 541 | 172 | +4% | NeurIPS、AAAI、ICLR | [打开](docs/d13-graph-learning-and-graph-foundation-models.md) |
-| **推荐与信息检索**<br><sub>Recommendation & Retrieval</sub> | 385 | 112 | -15% | CIKM、AAAI、NeurIPS | [打开](docs/d17-recommendation-and-retrieval.md) |
-| **可解释性与机制分析**<br><sub>Interpretability & Mechanistic Analysis</sub> | 370 | 106 | -13% | NeurIPS、AAAI、ICLR | [打开](docs/d18-interpretability-and-mechanistic-analysis.md) |
-| **代码大模型与 SWE 智能体**<br><sub>Code LLM & Software Engineering Agents</sub> | 273 | 78 | -7% | AAAI、NeurIPS、EMNLP | [打开](docs/d12-code-llm-and-software-engineering-agents.md) |
-| **AI for Math 与形式化证明**<br><sub>AI for Mathematics & Formal Proof</sub> | 237 | 83 | +8% | NeurIPS、AAAI、WWW | [打开](docs/d20-ai-for-mathematics-and-formal-proof.md) |
+| **LLM 智能体与工具调用**<br><sub>LLM Agents & Tool Use</sub> | 3,649 | 1,180 | +13% | NeurIPS、AAAI、ICLR | [打开](docs/d02-llm-agents-and-tool-use.md) |
+| **世界模型与具身智能**<br><sub>World Models, Embodied AI & VLA</sub> | 3,038 | 1,197 | +33% | NeurIPS、AAAI、ICLR | [打开](docs/d08-world-models-embodied-ai-and-vla.md) |
+| **多模态大模型**<br><sub>Multimodal LLM / VLM</sub> | 2,513 | 966 | +18% | NeurIPS、AAAI、ICLR | [打开](docs/d04-multimodal-llm-vlm.md) |
+| **扩散与流匹配生成**<br><sub>Diffusion & Flow Matching</sub> | 1,804 | 596 | +7% | NeurIPS、AAAI、ICLR | [打开](docs/d06-diffusion-and-flow-matching.md) |
+| **后训练与对齐**<br><sub>Post-training & Alignment (RLHF/DPO)</sub> | 1,613 | 539 | +16% | NeurIPS、AAAI、ICLR | [打开](docs/d10-post-training-and-alignment-rlhf-dpo.md) |
+| **高效推理与系统**<br><sub>Efficient LLM Inference & Systems</sub> | 1,419 | 496 | +16% | NeurIPS、ICLR、AAAI | [打开](docs/d09-efficient-llm-inference-and-systems.md) |
+| **LLM 推理与测试时计算**<br><sub>LLM Reasoning & Test-time Compute</sub> | 1,160 | 387 | +19% | NeurIPS、ICLR、AAAI | [打开](docs/d01-llm-reasoning-and-test-time-compute.md) |
+| **3D 视觉与 3DGS/NeRF**<br><sub>3D Vision, NeRF & Gaussian Splatting</sub> | 1,026 | 427 | +42% | NeurIPS、AAAI、ICLR | [打开](docs/d07-3d-vision-nerf-and-gaussian-splatting.md) |
+| **视频生成与理解**<br><sub>Video Generation & Understanding</sub> | 965 | 379 | +23% | NeurIPS、AAAI、ICLR | [打开](docs/d05-video-generation-and-understanding.md) |
+| **检索增强与长上下文**<br><sub>RAG & Long-Context Memory</sub> | 838 | 285 | +26% | NeurIPS、AAAI、EMNLP | [打开](docs/d03-rag-and-long-context-memory.md) |
+| **AI for Science**<br><sub>AI for Science</sub> | 814 | 262 | +4% | NeurIPS、AAAI、ICLR | [打开](docs/d14-ai-for-science.md) |
+| **隐私、遗忘与联邦学习**<br><sub>Privacy, Unlearning & Federated Learning</sub> | 685 | 213 | +2% | NeurIPS、AAAI、ICLR | [打开](docs/d19-privacy-unlearning-and-federated-learning.md) |
+| **时序与表格基础模型**<br><sub>Time Series & Tabular Foundation Models</sub> | 656 | 217 | +11% | NeurIPS、AAAI、ICLR | [打开](docs/d15-time-series-and-tabular-foundation-models.md) |
+| **语音与音频大模型**<br><sub>Speech & Audio LLMs</sub> | 645 | 207 | +21% | AAAI、NeurIPS、ICLR | [打开](docs/d16-speech-and-audio-llms.md) |
+| **安全、越狱与护栏**<br><sub>LLM Safety, Jailbreak & Guardrails</sub> | 562 | 191 | +27% | NeurIPS、AAAI、ICLR | [打开](docs/d11-llm-safety-jailbreak-and-guardrails.md) |
+| **图学习与图基础模型**<br><sub>Graph Learning & Graph Foundation Models</sub> | 535 | 171 | +6% | NeurIPS、AAAI、ICLR | [打开](docs/d13-graph-learning-and-graph-foundation-models.md) |
+| **推荐与信息检索**<br><sub>Recommendation & Retrieval</sub> | 379 | 111 | -16% | CIKM、AAAI、KDD | [打开](docs/d17-recommendation-and-retrieval.md) |
+| **可解释性与机制分析**<br><sub>Interpretability & Mechanistic Analysis</sub> | 365 | 102 | -16% | NeurIPS、AAAI、ICLR | [打开](docs/d18-interpretability-and-mechanistic-analysis.md) |
+| **代码大模型与 SWE 智能体**<br><sub>Code LLM & Software Engineering Agents</sub> | 266 | 76 | -10% | NeurIPS、AAAI、EMNLP | [打开](docs/d12-code-llm-and-software-engineering-agents.md) |
+| **AI for Math 与形式化证明**<br><sub>AI for Mathematics & Formal Proof</sub> | 235 | 82 | +12% | NeurIPS、AAAI、WWW | [打开](docs/d20-ai-for-mathematics-and-formal-proof.md) |
 
 ## 趋势与结构
 
@@ -99,4 +99,4 @@ python scripts/charts.py             # 仅重绘图表
 
 ---
 
-<sub>最后更新：2026-12-29T19:54:06+08:00 · 由 [ai-venue-radar](https://github.com/hhxpoint/ai-venue-radar) 自动生成</sub>
+<sub>最后更新：2026-12-30T10:18:34+08:00 · 由 [ai-venue-radar](https://github.com/hhxpoint/ai-venue-radar) 自动生成</sub>

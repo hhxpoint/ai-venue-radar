@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **273** |
-| 近 30 天 / 前 30 天 | 78 / 84 |
-| 环比 | **-7%** |
-| 占全部论文 | 1.2% |
-| 月度分布 | 2026-09:7 · 2026-10:107 · 2026-11:88 · 2026-12:71 |
+| 近 90 天论文数 | **266** |
+| 近 30 天 / 前 30 天 | 76 / 84 |
+| 环比 | **-10%** |
+| 占全部论文 | 1.1% |
+| 月度分布 | 2026-10:107 · 2026-11:88 · 2026-12:71 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| AAAI | 5 | 31.2% |
-| NeurIPS | 5 | 31.2% |
-| EMNLP | 3 | 18.8% |
-| ICLR | 2 | 12.5% |
-| ICML | 1 | 6.2% |
+| NeurIPS | 5 | 33.3% |
+| AAAI | 4 | 26.7% |
+| EMNLP | 3 | 20.0% |
+| ICLR | 2 | 13.3% |
+| ICML | 1 | 6.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -100,7 +100,7 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-22 | [Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios](https://arxiv.org/abs/2612.38031) | — |
 | 2026-12-22 | [PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science](https://arxiv.org/abs/2612.37372) | — |
 | 2026-12-22 | [Auditable Metric-Blind 3D Program Repair: Evaluator Leakage and Abstention Fragility under Group-Relative RL](https://arxiv.org/abs/2612.36324) | — |
-| 2026-12-22 | [AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | — |
+| 2026-12-22 | [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | — |
 | 2026-12-22 | [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](https://arxiv.org/abs/2612.37611) | — |
 
 ---

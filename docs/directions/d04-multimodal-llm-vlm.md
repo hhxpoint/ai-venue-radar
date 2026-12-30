@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,550** |
-| 近 30 天 / 前 30 天 | 978 / 814 |
-| 环比 | **+20%** |
+| 近 90 天论文数 | **2,513** |
+| 近 30 天 / 前 30 天 | 966 / 817 |
+| 环比 | **+18%** |
 | 占全部论文 | 10.8% |
-| 月度分布 | 2026-09:41 · 2026-10:747 · 2026-11:848 · 2026-12:914 |
+| 月度分布 | 2026-10:747 · 2026-11:848 · 2026-12:918 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 103 | 41.7% |
-| AAAI | 70 | 28.3% |
-| ICLR | 27 | 10.9% |
-| EMNLP | 21 | 8.5% |
-| ACM MM | 10 | 4.0% |
-| ECCV | 7 | 2.8% |
-| KDD | 4 | 1.6% |
-| IJCV | 2 | 0.8% |
+| NeurIPS | 97 | 40.9% |
+| AAAI | 70 | 29.5% |
+| ICLR | 25 | 10.5% |
+| EMNLP | 20 | 8.4% |
+| ACM MM | 9 | 3.8% |
+| ECCV | 6 | 2.5% |
+| KDD | 4 | 1.7% |
+| TMLR | 2 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,6 +92,10 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [PanGlyph: Expanding VLMs to the long tail of writing systems](https://arxiv.org/abs/2612.45915) | — |
+| 2026-12-29 | [Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging](https://arxiv.org/abs/2612.45919) | — |
+| 2026-12-29 | [Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification](https://arxiv.org/abs/2612.45802) | — |
+| 2026-12-28 | [MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps](https://arxiv.org/abs/2612.45578) | — |
 | 2026-12-28 | [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) | — |
 | 2026-12-28 | [Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models](https://arxiv.org/abs/2612.45206) | — |
 | 2026-12-28 | [Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots](https://arxiv.org/abs/2612.44887) | — |
@@ -100,10 +104,6 @@
 | 2026-12-28 | [HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings](https://arxiv.org/abs/2612.44630) | — |
 | 2026-12-28 | [LeGend: Towards 3D Lesion Grounding in Multimodal Large Language Models](https://arxiv.org/abs/2612.44471) | — |
 | 2026-12-28 | [AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search](https://arxiv.org/abs/2612.44292) | ICLR 2027 |
-| 2026-12-28 | [PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials](https://arxiv.org/abs/2612.44094) | — |
-| 2026-12-28 | [SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation](https://arxiv.org/abs/2612.45237) | — |
-| 2026-12-28 | [LoL-GPT: A Knowledge-Driven MLLM Framework for Teamfight Detection and Tactical Analysis in League of Legends](https://arxiv.org/abs/2612.45128) | — |
-| 2026-12-28 | [SIQ2-Long: Evaluating Evidence Retrieval for Long-Horizon Social Reasoning](https://arxiv.org/abs/2612.45089) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

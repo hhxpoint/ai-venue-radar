@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **666** |
-| 近 30 天 / 前 30 天 | 211 / 170 |
-| 环比 | **+24%** |
+| 近 90 天论文数 | **645** |
+| 近 30 天 / 前 30 天 | 207 / 171 |
+| 环比 | **+21%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-09:22 · 2026-10:274 · 2026-11:173 · 2026-12:197 |
+| 月度分布 | 2026-10:274 · 2026-11:173 · 2026-12:198 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| AAAI | 13 | 32.5% |
-| NeurIPS | 10 | 25.0% |
-| ICLR | 4 | 10.0% |
-| EMNLP | 4 | 10.0% |
-| ACL | 3 | 7.5% |
-| TMLR | 2 | 5.0% |
-| TPAMI | 1 | 2.5% |
-| NAACL | 1 | 2.5% |
+| AAAI | 13 | 33.3% |
+| NeurIPS | 10 | 25.6% |
+| ICLR | 4 | 10.3% |
+| EMNLP | 4 | 10.3% |
+| ACL | 3 | 7.7% |
+| TMLR | 2 | 5.1% |
+| TPAMI | 1 | 2.6% |
+| NAACL | 1 | 2.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,6 +91,7 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming](https://arxiv.org/abs/2612.45736) | — |
 | 2026-12-28 | [REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers](https://arxiv.org/abs/2612.44976) | — |
 | 2026-12-28 | [Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations](https://arxiv.org/abs/2612.44355) | — |
 | 2026-12-28 | [When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition](https://arxiv.org/abs/2612.45150) | — |
@@ -102,7 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-28 | [AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek](https://arxiv.org/abs/2612.44674) | — |
 | 2026-12-27 | [PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis](https://arxiv.org/abs/2612.43749) | — |
 | 2026-12-27 | [Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations](https://arxiv.org/abs/2612.43503) | AAAI |
-| 2026-12-27 | [Learning Progressive Frame Compression in Speech Encoders](https://arxiv.org/abs/2612.43485) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

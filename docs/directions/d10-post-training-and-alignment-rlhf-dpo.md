@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,652** |
-| 近 30 天 / 前 30 天 | 541 / 469 |
-| 环比 | **+15%** |
+| 近 90 天论文数 | **1,613** |
+| 近 30 天 / 前 30 天 | 539 / 465 |
+| 环比 | **+16%** |
 | 占全部论文 | 7.0% |
-| 月度分布 | 2026-09:45 · 2026-10:619 · 2026-11:486 · 2026-12:502 |
+| 月度分布 | 2026-10:619 · 2026-11:486 · 2026-12:508 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 95 | 49.0% |
-| AAAI | 46 | 23.7% |
-| ICLR | 19 | 9.8% |
-| EMNLP | 14 | 7.2% |
-| WWW | 4 | 2.1% |
+| NeurIPS | 92 | 47.9% |
+| AAAI | 46 | 24.0% |
+| ICLR | 19 | 9.9% |
+| EMNLP | 14 | 7.3% |
+| WWW | 5 | 2.6% |
 | ACM MM | 4 | 2.1% |
-| ACL | 3 | 1.5% |
-| ICML | 3 | 1.5% |
+| ACL | 3 | 1.6% |
+| ICML | 3 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,6 +92,8 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog](https://arxiv.org/abs/2612.45732) | — |
+| 2026-12-28 | [Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs](https://arxiv.org/abs/2612.45533) | — |
 | 2026-12-28 | [Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference](https://arxiv.org/abs/2612.45136) | — |
 | 2026-12-28 | [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](https://arxiv.org/abs/2612.45238) | ACL 2026 |
 | 2026-12-28 | [Aligning LLMs with Human Response Distributions via Energy Score Post-Training](https://arxiv.org/abs/2612.44975) | — |
@@ -99,11 +101,9 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 | 2026-12-28 | [Cross-Cultural Understanding and Cultural Alignment in Large Language Models: Evaluation References, Adaptation Mechanisms, and Communication Outcomes](https://arxiv.org/abs/2612.44091) | — |
 | 2026-12-28 | [Gradient-Guided Fine-Tuning](https://arxiv.org/abs/2612.44613) | — |
 | 2026-12-28 | [FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms](https://arxiv.org/abs/2612.44648) | — |
+| 2026-12-28 | [SWIRL: Isometry-Invariant Kernel Tests for Stochastic Trajectories](https://arxiv.org/abs/2612.45634) | — |
+| 2026-12-28 | [Steering with a Single Token Can Change a Language Model's Choice of Strategy](https://arxiv.org/abs/2612.45557) | — |
 | 2026-12-28 | [Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles](https://arxiv.org/abs/2612.45350) | — |
-| 2026-12-28 | [How Conversations About Values Influence Choices in Language Models](https://arxiv.org/abs/2612.44708) | — |
-| 2026-12-28 | [FAME: Factorized Astronomical Multimodal Embeddings](https://arxiv.org/abs/2612.44525) | ICLR |
-| 2026-12-27 | [Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach](https://arxiv.org/abs/2612.43339) | ICML 2026 |
-| 2026-12-27 | [PhysAdapt: A Framework for Physiologically Adaptive Language Models](https://arxiv.org/abs/2612.43380) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

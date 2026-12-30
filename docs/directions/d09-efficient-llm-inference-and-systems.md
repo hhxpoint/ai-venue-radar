@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,441** |
-| 近 30 天 / 前 30 天 | 509 / 425 |
-| 环比 | **+20%** |
+| 近 90 天论文数 | **1,419** |
+| 近 30 天 / 前 30 天 | 496 / 427 |
+| 环比 | **+16%** |
 | 占全部论文 | 6.1% |
-| 月度分布 | 2026-09:27 · 2026-10:506 · 2026-11:435 · 2026-12:473 |
+| 月度分布 | 2026-10:506 · 2026-11:435 · 2026-12:478 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 39 | 39.0% |
-| ICLR | 21 | 21.0% |
-| AAAI | 19 | 19.0% |
-| EMNLP | 11 | 11.0% |
-| KDD | 2 | 2.0% |
-| ICML | 2 | 2.0% |
-| ACL | 2 | 2.0% |
-| WWW | 2 | 2.0% |
+| NeurIPS | 37 | 38.5% |
+| ICLR | 21 | 21.9% |
+| AAAI | 19 | 19.8% |
+| EMNLP | 10 | 10.4% |
+| KDD | 2 | 2.1% |
+| ICML | 2 | 2.1% |
+| ACL | 2 | 2.1% |
+| TMLR | 1 | 1.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [BaseQuant: High-Fidelity Quantisation for Local LLM Inference](https://arxiv.org/abs/2612.45785) | — |
+| 2026-12-29 | [TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training](https://arxiv.org/abs/2612.45839) | — |
 | 2026-12-28 | [Efficient Serving of LLM Agents on MoE Models](https://arxiv.org/abs/2612.44757) | — |
 | 2026-12-28 | [KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression](https://arxiv.org/abs/2612.44913) | — |
 | 2026-12-28 | [LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader](https://arxiv.org/abs/2612.45079) | — |
 | 2026-12-28 | [Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents](https://arxiv.org/abs/2612.44916) | — |
 | 2026-12-28 | [QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](https://arxiv.org/abs/2612.44586) | — |
 | 2026-12-28 | [QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference](https://arxiv.org/abs/2612.44512) | — |
+| 2026-12-28 | [BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression](https://arxiv.org/abs/2612.45573) | — |
 | 2026-12-28 | [DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding](https://arxiv.org/abs/2612.45354) | — |
 | 2026-12-28 | [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) | — |
-| 2026-12-28 | [Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers](https://arxiv.org/abs/2612.45023) | — |
-| 2026-12-28 | [Collective Modes of Expert Differentiation in Mixture-of-Experts Models](https://arxiv.org/abs/2612.45011) | — |
-| 2026-12-28 | [Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget](https://arxiv.org/abs/2612.44163) | — |
-| 2026-12-28 | [Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill](https://arxiv.org/abs/2612.44169) | — |
+| 2026-12-28 | [CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference](https://arxiv.org/abs/2612.45583) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

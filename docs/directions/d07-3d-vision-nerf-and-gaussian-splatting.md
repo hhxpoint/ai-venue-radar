@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,041** |
-| 近 30 天 / 前 30 天 | 433 / 300 |
-| 环比 | **+44%** |
+| 近 90 天论文数 | **1,026** |
+| 近 30 天 / 前 30 天 | 427 / 301 |
+| 环比 | **+42%** |
 | 占全部论文 | 4.4% |
-| 月度分布 | 2026-09:16 · 2026-10:302 · 2026-11:315 · 2026-12:408 |
+| 月度分布 | 2026-10:302 · 2026-11:315 · 2026-12:409 |
 
 ## 为什么现在热
 
@@ -92,6 +92,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing](https://arxiv.org/abs/2612.45777) | — |
+| 2026-12-29 | [Solver-Free Adaptive Mesh Generation via Solution-Aware Sizing](https://arxiv.org/abs/2612.45899) | — |
 | 2026-12-28 | [SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting](https://arxiv.org/abs/2612.44729) | AAAI |
 | 2026-12-28 | [VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos](https://arxiv.org/abs/2612.45341) | — |
 | 2026-12-28 | [TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting](https://arxiv.org/abs/2612.44502) | — |
@@ -102,8 +104,6 @@
 | 2026-12-28 | [LFPV2: Adaptive Light Field Primitive for Generalized Novel View Synthesis](https://arxiv.org/abs/2612.44141) | — |
 | 2026-12-28 | [SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds](https://arxiv.org/abs/2612.45159) | — |
 | 2026-12-28 | [VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation](https://arxiv.org/abs/2612.45033) | — |
-| 2026-12-28 | [CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving](https://arxiv.org/abs/2612.44390) | — |
-| 2026-12-28 | [Reason, Complete, Verify: A Feedback-Driven Agent for One-to-Many Point Cloud Completion](https://arxiv.org/abs/2612.44773) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

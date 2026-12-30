@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,085** |
-| 近 30 天 / 前 30 天 | 1,208 / 898 |
-| 环比 | **+34%** |
+| 近 90 天论文数 | **3,038** |
+| 近 30 天 / 前 30 天 | 1,197 / 899 |
+| 环比 | **+33%** |
 | 占全部论文 | 13.1% |
-| 月度分布 | 2026-09:60 · 2026-10:955 · 2026-11:967 · 2026-12:1103 |
+| 月度分布 | 2026-10:955 · 2026-11:967 · 2026-12:1116 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 63 | 42.6% |
-| AAAI | 39 | 26.4% |
-| ICLR | 26 | 17.6% |
-| WWW | 9 | 6.1% |
+| NeurIPS | 62 | 41.6% |
+| AAAI | 39 | 26.2% |
+| ICLR | 28 | 18.8% |
+| WWW | 9 | 6.0% |
 | CVPR | 3 | 2.0% |
 | SIGGRAPH | 3 | 2.0% |
-| ECCV | 2 | 1.4% |
+| ECCV | 2 | 1.3% |
 | TPAMI | 1 | 0.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay](https://arxiv.org/abs/2612.45857) | — |
+| 2026-12-29 | [Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies](https://arxiv.org/abs/2612.45862) | — |
+| 2026-12-29 | [LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining](https://arxiv.org/abs/2612.45830) | — |
+| 2026-12-29 | [World Models as Version Spaces: Safe Tool Use under Hidden Rules](https://arxiv.org/abs/2612.45800) | ICLR 2027 |
+| 2026-12-29 | [JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models](https://arxiv.org/abs/2612.45727) | — |
+| 2026-12-29 | [From Goal Competence to Predictive World Models in POMDPs](https://arxiv.org/abs/2612.45693) | — |
+| 2026-12-29 | [RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents](https://arxiv.org/abs/2612.45889) | — |
+| 2026-12-29 | [Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation](https://arxiv.org/abs/2612.45925) | — |
+| 2026-12-29 | [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878) | — |
 | 2026-12-28 | [Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images](https://arxiv.org/abs/2612.44319) | — |
 | 2026-12-28 | [RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation](https://arxiv.org/abs/2612.44596) | — |
 | 2026-12-28 | [S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130) | — |
-| 2026-12-28 | [CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization](https://arxiv.org/abs/2612.44465) | — |
-| 2026-12-28 | [ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference](https://arxiv.org/abs/2612.44403) | — |
-| 2026-12-28 | [XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation](https://arxiv.org/abs/2612.44350) | — |
-| 2026-12-28 | [Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models](https://arxiv.org/abs/2612.45303) | — |
-| 2026-12-28 | [When Do World Models Get "What If" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE](https://arxiv.org/abs/2612.44547) | — |
-| 2026-12-28 | [CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518) | — |
-| 2026-12-28 | [Harnessing General Foundation Models as World Models](https://arxiv.org/abs/2612.44233) | — |
-| 2026-12-28 | [$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317) | — |
-| 2026-12-28 | [RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI](https://arxiv.org/abs/2612.44705) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

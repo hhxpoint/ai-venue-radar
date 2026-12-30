@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **990** |
-| 近 30 天 / 前 30 天 | 387 / 303 |
-| 环比 | **+28%** |
+| 近 90 天论文数 | **965** |
+| 近 30 天 / 前 30 天 | 379 / 308 |
+| 环比 | **+23%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-09:30 · 2026-10:287 · 2026-11:325 · 2026-12:348 |
+| 月度分布 | 2026-10:287 · 2026-11:325 · 2026-12:353 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 44 | 46.3% |
-| AAAI | 21 | 22.1% |
-| ICLR | 12 | 12.6% |
-| WWW | 7 | 7.4% |
-| ACM MM | 6 | 6.3% |
-| ECCV | 2 | 2.1% |
+| NeurIPS | 42 | 47.2% |
+| AAAI | 21 | 23.6% |
+| ICLR | 11 | 12.4% |
+| WWW | 7 | 7.9% |
+| ACM MM | 4 | 4.5% |
+| ECCV | 2 | 2.2% |
 | IJCV | 1 | 1.1% |
 | SIGGRAPH | 1 | 1.1% |
 
@@ -91,7 +91,10 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-29 | [Compile, Don't Render: Direct Code-to-Video Generation Without 3D Proxy](https://arxiv.org/abs/2612.45812) | — |
 | 2026-12-28 | [Does Representation Alignment Make Video Diffusion Models Understand Intuitive Physics Better?](https://arxiv.org/abs/2612.44044) | — |
+| 2026-12-28 | [Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation](https://arxiv.org/abs/2612.45446) | — |
+| 2026-12-28 | [HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors](https://arxiv.org/abs/2612.45443) | — |
 | 2026-12-28 | [CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis](https://arxiv.org/abs/2612.45348) | — |
 | 2026-12-28 | [WanDrive: Factorized Conditioning for Multi-View Driving Video Generation](https://arxiv.org/abs/2612.44723) | — |
 | 2026-12-28 | [PaceKV: Progressive Coding of Shared Activations for Autoregressive Video Diffusion](https://arxiv.org/abs/2612.44317) | — |
@@ -99,10 +102,7 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 | 2026-12-28 | [Grounding is Not Evidence: Measuring Evidence Support in Grounded Video Question Answering](https://arxiv.org/abs/2612.44986) | — |
 | 2026-12-28 | [Video LLMs Can Read a Wall Clock but Cannot Run a Stopwatch: How Duration Priors Override Timestamp Grounding](https://arxiv.org/abs/2612.44445) | — |
 | 2026-12-28 | [SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding](https://arxiv.org/abs/2612.44131) | — |
-| 2026-12-28 | [CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects](https://arxiv.org/abs/2612.44984) | — |
-| 2026-12-28 | [Hearing Where It Is Seen: Training-free Joint Generation of 360-degree Video and Object-level Spatial Audio for Virtual Reality](https://arxiv.org/abs/2612.44450) | — |
-| 2026-12-28 | [Demystifying Spatiotemporal Scaling Laws of Multimodal Video Embeddings](https://arxiv.org/abs/2612.44878) | — |
-| 2026-12-27 | [ReCollage: Self-Supervised Token Collages as Memory for Controllable Video Generation](https://arxiv.org/abs/2612.43692) | — |
+| 2026-12-28 | [YiMu: Direct Your Avatar in Real Time with Versatile Control](https://arxiv.org/abs/2612.45409) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

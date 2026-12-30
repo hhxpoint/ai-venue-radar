@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,704** |
-| 近 30 天 / 前 30 天 | 1,194 / 1,047 |
-| 环比 | **+14%** |
-| 占全部论文 | 15.7% |
-| 月度分布 | 2026-09:70 · 2026-10:1445 · 2026-11:1088 · 2026-12:1101 |
+| 近 90 天论文数 | **3,649** |
+| 近 30 天 / 前 30 天 | 1,180 / 1,043 |
+| 环比 | **+13%** |
+| 占全部论文 | 15.8% |
+| 月度分布 | 2026-10:1445 · 2026-11:1088 · 2026-12:1116 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 74 | 38.5% |
-| AAAI | 54 | 28.1% |
-| ICLR | 23 | 12.0% |
+| NeurIPS | 73 | 38.2% |
+| AAAI | 54 | 28.3% |
+| ICLR | 24 | 12.6% |
 | EMNLP | 18 | 9.4% |
-| WWW | 7 | 3.6% |
+| WWW | 7 | 3.7% |
 | ACL | 5 | 2.6% |
 | KDD | 4 | 2.1% |
-| ACM MM | 3 | 1.6% |
+| CIKM | 2 | 1.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-28 | [AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization](https://arxiv.org/abs/2612.44590) | — |
-| 2026-12-28 | [Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation](https://arxiv.org/abs/2612.45392) | — |
-| 2026-12-28 | [SteMy: Designing Agentic AI to Support Biology Lab Workflows](https://arxiv.org/abs/2612.45214) | — |
-| 2026-12-28 | [Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments](https://arxiv.org/abs/2612.45209) | — |
-| 2026-12-28 | [Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM](https://arxiv.org/abs/2612.45199) | — |
-| 2026-12-28 | [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](https://arxiv.org/abs/2612.45092) | — |
-| 2026-12-28 | [A Framework for Assessing Agentic Software Development Environments](https://arxiv.org/abs/2612.44951) | — |
-| 2026-12-28 | [Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation](https://arxiv.org/abs/2612.44940) | — |
-| 2026-12-28 | [MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation](https://arxiv.org/abs/2612.44844) | — |
-| 2026-12-28 | [SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents](https://arxiv.org/abs/2612.44826) | — |
-| 2026-12-28 | [Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair](https://arxiv.org/abs/2612.44815) | — |
-| 2026-12-28 | [Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety](https://arxiv.org/abs/2612.44735) | — |
+| 2026-12-29 | [Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents](https://arxiv.org/abs/2612.45911) | — |
+| 2026-12-29 | [ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation](https://arxiv.org/abs/2612.45908) | ICLR 2027 |
+| 2026-12-29 | [HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents](https://arxiv.org/abs/2612.45906) | — |
+| 2026-12-29 | [ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation](https://arxiv.org/abs/2612.45895) | — |
+| 2026-12-29 | [Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents](https://arxiv.org/abs/2612.45789) | — |
+| 2026-12-29 | [Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL](https://arxiv.org/abs/2612.45716) | — |
+| 2026-12-29 | [AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement](https://arxiv.org/abs/2612.45715) | — |
+| 2026-12-29 | [Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction](https://arxiv.org/abs/2612.45903) | — |
+| 2026-12-29 | [TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft](https://arxiv.org/abs/2612.45869) | — |
+| 2026-12-29 | [Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange](https://arxiv.org/abs/2612.45723) | — |
+| 2026-12-29 | [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](https://arxiv.org/abs/2612.45943) | — |
+| 2026-12-29 | [Domain-Specific Attacks are Necessary for Measuring Agent Robustness](https://arxiv.org/abs/2612.45896) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
