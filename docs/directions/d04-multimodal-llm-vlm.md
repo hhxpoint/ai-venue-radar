@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,533** |
-| 近 30 天 / 前 30 天 | 986 / 817 |
-| 环比 | **+21%** |
-| 占全部论文 | 10.8% |
-| 月度分布 | 2026-10:747 · 2026-11:848 · 2026-12:938 |
+| 近 90 天论文数 | **2,504** |
+| 近 30 天 / 前 30 天 | 945 / 848 |
+| 环比 | **+11%** |
+| 占全部论文 | 10.9% |
+| 月度分布 | 2026-10:711 · 2026-11:848 · 2026-12:945 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 97 | 40.8% |
-| AAAI | 70 | 29.4% |
-| ICLR | 27 | 11.3% |
-| EMNLP | 20 | 8.4% |
+| NeurIPS | 96 | 40.9% |
+| AAAI | 70 | 29.8% |
+| ICLR | 26 | 11.1% |
+| EMNLP | 19 | 8.1% |
 | ACM MM | 9 | 3.8% |
-| ECCV | 6 | 2.5% |
+| ECCV | 5 | 2.1% |
 | KDD | 4 | 1.7% |
-| IJCV | 2 | 0.8% |
+| TMLR | 2 | 0.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge](https://arxiv.org/abs/2612.47743) | — |
+| 2026-12-30 | [Distilling vision-language models into satellite classifiers without expert labels as training targets](https://arxiv.org/abs/2612.47679) | — |
+| 2026-12-30 | [SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference](https://arxiv.org/abs/2612.47735) | — |
+| 2026-12-30 | [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722) | — |
+| 2026-12-30 | [ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images](https://arxiv.org/abs/2612.47583) | — |
 | 2026-12-29 | [Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It](https://arxiv.org/abs/2612.46242) | — |
 | 2026-12-29 | [Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](https://arxiv.org/abs/2612.47157) | — |
 | 2026-12-29 | [PanGlyph: Expanding VLMs to the long tail of writing systems](https://arxiv.org/abs/2612.45915) | — |
+| 2026-12-29 | [View-to-Reason: Endowing Unified Multimodal Models with 3D Geometric Awareness](https://arxiv.org/abs/2612.47273) | — |
+| 2026-12-29 | [ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models](https://arxiv.org/abs/2612.47350) | — |
+| 2026-12-29 | [GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models](https://arxiv.org/abs/2612.47241) | — |
 | 2026-12-29 | [Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution](https://arxiv.org/abs/2612.47016) | — |
-| 2026-12-29 | [Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation](https://arxiv.org/abs/2612.46155) | — |
-| 2026-12-29 | [REVEAL: Vision-Language Models Encode More Graph Information Than Their Answers Suggest](https://arxiv.org/abs/2612.46100) | — |
-| 2026-12-29 | [PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models](https://arxiv.org/abs/2612.47191) | — |
-| 2026-12-29 | [FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning](https://arxiv.org/abs/2612.46762) | — |
-| 2026-12-29 | [From Pixels to Sounds -- Towards Native Omni-Modal Understanding](https://arxiv.org/abs/2612.46057) | — |
-| 2026-12-29 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164) | — |
-| 2026-12-29 | [Hidden in the Picture: Can Agents Secretly Communicate Through Images?](https://arxiv.org/abs/2612.46990) | — |
-| 2026-12-29 | [TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps](https://arxiv.org/abs/2612.46826) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **368** |
-| 近 30 天 / 前 30 天 | 105 / 122 |
-| 环比 | **-14%** |
+| 近 90 天论文数 | **358** |
+| 近 30 天 / 前 30 天 | 98 / 125 |
+| 环比 | **-22%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-10:146 · 2026-11:125 · 2026-12:97 |
+| 月度分布 | 2026-10:135 · 2026-11:125 · 2026-12:98 |
 
 ## 为什么现在热
 
@@ -24,10 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 23 | 57.5% |
+| NeurIPS | 22 | 55.0% |
 | AAAI | 7 | 17.5% |
 | ICLR | 6 | 15.0% |
 | EMNLP | 3 | 7.5% |
+| SIGIR | 1 | 2.5% |
 | WWW | 1 | 2.5% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -87,6 +88,7 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers](https://arxiv.org/abs/2612.47634) | SIGIR 2027 |
 | 2026-12-29 | [Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations](https://arxiv.org/abs/2612.46852) | — |
 | 2026-12-29 | [From Training to Formulas: Rethinking Linear Probing](https://arxiv.org/abs/2612.46473) | — |
 | 2026-12-28 | [Early Data Order Shifts Induction Attention Between Layers in Small Transformers](https://arxiv.org/abs/2612.45995) | — |
@@ -98,7 +100,6 @@
 | 2026-12-24 | [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](https://arxiv.org/abs/2612.41268) | — |
 | 2026-12-24 | [Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models](https://arxiv.org/abs/2612.41252) | — |
 | 2026-12-23 | [Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)](https://arxiv.org/abs/2612.39595) | — |
-| 2026-12-22 | [Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

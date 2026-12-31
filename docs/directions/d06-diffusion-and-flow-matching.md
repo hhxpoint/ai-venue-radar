@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,825** |
-| 近 30 天 / 前 30 天 | 617 / 556 |
-| 环比 | **+11%** |
+| 近 90 天论文数 | **1,793** |
+| 近 30 天 / 前 30 天 | 594 / 574 |
+| 环比 | **+4%** |
 | 占全部论文 | 7.8% |
-| 月度分布 | 2026-10:661 · 2026-11:574 · 2026-12:590 |
+| 月度分布 | 2026-10:625 · 2026-11:574 · 2026-12:594 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 103 | 53.4% |
-| AAAI | 32 | 16.6% |
-| ICLR | 30 | 15.5% |
-| TMLR | 7 | 3.6% |
-| ACM MM | 5 | 2.6% |
-| SIGGRAPH | 5 | 2.6% |
+| NeurIPS | 100 | 53.2% |
+| AAAI | 32 | 17.0% |
+| ICLR | 29 | 15.4% |
+| TMLR | 7 | 3.7% |
+| ACM MM | 5 | 2.7% |
 | WWW | 4 | 2.1% |
+| SIGGRAPH | 4 | 2.1% |
 | TPAMI | 3 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -91,6 +91,11 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.47654) | — |
+| 2026-12-30 | [When Do Spatial Relations Become Predictable in Diffusion Models?](https://arxiv.org/abs/2612.47597) | — |
+| 2026-12-30 | [VEIL: Visual-State Early-Anchor Stabilization for Identity Leakage Suppression](https://arxiv.org/abs/2612.47676) | — |
+| 2026-12-30 | [PATCH: Patch Attacks, Transfer, Controls, and Hardening](https://arxiv.org/abs/2612.47746) | — |
+| 2026-12-30 | [AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing](https://arxiv.org/abs/2612.47605) | — |
 | 2026-12-29 | [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](https://arxiv.org/abs/2612.47173) | — |
 | 2026-12-29 | [Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization](https://arxiv.org/abs/2612.47005) | — |
 | 2026-12-29 | [Towards Efficient Consistency Models via Variance-Reduced Distillation](https://arxiv.org/abs/2612.47028) | — |
@@ -98,11 +103,6 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 | 2026-12-29 | [Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation](https://arxiv.org/abs/2612.46439) | — |
 | 2026-12-29 | [Extra Dimensions, Simpler Flows: Accelerating Flow Matching Training with Pretrained Visual Representations](https://arxiv.org/abs/2612.46178) | — |
 | 2026-12-29 | [DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization](https://arxiv.org/abs/2612.46383) | — |
-| 2026-12-29 | [One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](https://arxiv.org/abs/2612.46793) | — |
-| 2026-12-29 | [Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing](https://arxiv.org/abs/2612.46362) | — |
-| 2026-12-29 | [FlowWriter: Online Handwritten Text Line Generation by Integrating Glyphs into Flow](https://arxiv.org/abs/2612.45811) | — |
-| 2026-12-29 | [Imagine a World with an Evolving Panoramic Memory](https://arxiv.org/abs/2612.47188) | — |
-| 2026-12-29 | [Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities](https://arxiv.org/abs/2612.47148) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **567** |
-| 近 30 天 / 前 30 天 | 196 / 150 |
-| 环比 | **+31%** |
+| 近 90 天论文数 | **562** |
+| 近 30 天 / 前 30 天 | 191 / 158 |
+| 环比 | **+21%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-10:222 · 2026-11:158 · 2026-12:187 |
+| 月度分布 | 2026-10:213 · 2026-11:158 · 2026-12:191 |
 
 ## 为什么现在热
 
@@ -91,6 +91,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content](https://arxiv.org/abs/2612.47668) | — |
+| 2026-12-30 | [Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](https://arxiv.org/abs/2612.47747) | — |
+| 2026-12-30 | [Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?](https://arxiv.org/abs/2612.47707) | — |
 | 2026-12-29 | [CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection](https://arxiv.org/abs/2612.46006) | — |
 | 2026-12-29 | [Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models](https://arxiv.org/abs/2612.47121) | — |
 | 2026-12-29 | [Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models](https://arxiv.org/abs/2612.45750) | — |
@@ -100,9 +103,6 @@
 | 2026-12-29 | [Diffusion Language Models Can Align as Well with Less Faithful Replay: Evidence from Preference Gradients and Policy Returns](https://arxiv.org/abs/2612.46174) | — |
 | 2026-12-28 | [EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences](https://arxiv.org/abs/2612.45258) | — |
 | 2026-12-28 | [Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity](https://arxiv.org/abs/2612.45480) | — |
-| 2026-12-28 | [Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models](https://arxiv.org/abs/2612.45073) | — |
-| 2026-12-28 | [Physics-Informed Randomly Masked Observers for CBF-Based UAV Control Under Continuous Measurement Loss and Model Mismatch](https://arxiv.org/abs/2612.45453) | — |
-| 2026-12-28 | [What AI Gives and Takes from Qualitative Researchers](https://arxiv.org/abs/2612.44937) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

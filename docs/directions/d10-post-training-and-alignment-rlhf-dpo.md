@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,620** |
-| 近 30 天 / 前 30 天 | 546 / 465 |
-| 环比 | **+17%** |
-| 占全部论文 | 6.9% |
-| 月度分布 | 2026-10:619 · 2026-11:486 · 2026-12:515 |
+| 近 90 天论文数 | **1,607** |
+| 近 30 天 / 前 30 天 | 523 / 486 |
+| 环比 | **+8%** |
+| 占全部论文 | 7.0% |
+| 月度分布 | 2026-10:598 · 2026-11:486 · 2026-12:523 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 92 | 47.7% |
-| AAAI | 48 | 24.9% |
-| ICLR | 19 | 9.8% |
-| EMNLP | 14 | 7.3% |
-| WWW | 4 | 2.1% |
+| NeurIPS | 92 | 47.9% |
+| AAAI | 49 | 25.5% |
+| ICLR | 18 | 9.4% |
+| EMNLP | 13 | 6.8% |
+| WWW | 5 | 2.6% |
 | ACM MM | 4 | 2.1% |
 | ACL | 3 | 1.6% |
 | ICML | 3 | 1.6% |
@@ -92,6 +92,10 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings](https://arxiv.org/abs/2612.47643) | — |
+| 2026-12-30 | [Scale3DVG: Progressive Cross-Scale Visual-Language Alignment for Zero-Shot 3D Visual Grounding](https://arxiv.org/abs/2612.47580) | AAAI 2027 |
+| 2026-12-30 | [DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation](https://arxiv.org/abs/2612.47762) | — |
+| 2026-12-30 | [CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence](https://arxiv.org/abs/2612.47637) | — |
 | 2026-12-29 | [Zero-Shot Evaluation of Originality in Fluent Creative Writing](https://arxiv.org/abs/2612.46127) | — |
 | 2026-12-29 | [Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training](https://arxiv.org/abs/2612.46119) | — |
 | 2026-12-29 | [Bridging Perceptual and Analytic Dynamics via Function Alignment](https://arxiv.org/abs/2612.47187) | — |
@@ -99,11 +103,7 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 | 2026-12-29 | [MIGS: Moving-Image-Guided Synthesis for Robust Multi-Sequence MRI Alignment under Acquisition Mismatch and Image Corruptions](https://arxiv.org/abs/2612.46145) | AAAI 2027 |
 | 2026-12-29 | [Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog](https://arxiv.org/abs/2612.45732) | — |
 | 2026-12-29 | [Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients](https://arxiv.org/abs/2612.46176) | AAAI 2027 |
-| 2026-12-29 | [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture](https://arxiv.org/abs/2612.47086) | — |
-| 2026-12-29 | [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933) | — |
-| 2026-12-29 | [Reading Behavior from Frozen Video Tokens via Structured Slot Readouts](https://arxiv.org/abs/2612.46810) | — |
-| 2026-12-29 | [CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval](https://arxiv.org/abs/2612.46667) | — |
-| 2026-12-28 | [Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs](https://arxiv.org/abs/2612.45533) | — |
+| 2026-12-29 | [Propagate Till You Make It: Fine Shape Registration via Horizontal Random Walks in Shape Space](https://arxiv.org/abs/2612.47479) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

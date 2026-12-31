@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,436** |
-| 近 30 天 / 前 30 天 | 513 / 427 |
-| 环比 | **+20%** |
+| 近 90 天论文数 | **1,421** |
+| 近 30 天 / 前 30 天 | 500 / 435 |
+| 环比 | **+15%** |
 | 占全部论文 | 6.2% |
-| 月度分布 | 2026-10:506 · 2026-11:435 · 2026-12:495 |
+| 月度分布 | 2026-10:486 · 2026-11:435 · 2026-12:500 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 37 | 37.4% |
-| ICLR | 24 | 24.2% |
-| AAAI | 19 | 19.2% |
-| EMNLP | 10 | 10.1% |
-| KDD | 2 | 2.0% |
-| ICML | 2 | 2.0% |
-| ACL | 2 | 2.0% |
+| NeurIPS | 36 | 37.1% |
+| ICLR | 24 | 24.7% |
+| AAAI | 19 | 19.6% |
+| EMNLP | 9 | 9.3% |
+| KDD | 2 | 2.1% |
+| ICML | 2 | 2.1% |
+| ACL | 2 | 2.1% |
 | TMLR | 1 | 1.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [How Much Speedup Is Left for Speculative Decoding on MoE Models?](https://arxiv.org/abs/2612.47734) | — |
+| 2026-12-30 | [Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets](https://arxiv.org/abs/2612.47674) | — |
+| 2026-12-30 | [PA-Tree: Sparse CDF Distillation for Sampling-Aware Speculative Decoding](https://arxiv.org/abs/2612.47627) | — |
+| 2026-12-30 | [Train Short, Draft Long: Extending the Prediction Horizon of Block Diffusion Drafters](https://arxiv.org/abs/2612.47706) | — |
+| 2026-12-30 | [Block Recurrent Full-Bandwidth Transformer](https://arxiv.org/abs/2612.47666) | — |
+| 2026-12-30 | [Recovering Pruned MoEs by Adapting Expert Outputs](https://arxiv.org/abs/2612.47585) | — |
 | 2026-12-29 | [FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding](https://arxiv.org/abs/2612.46042) | ICLR 2027 |
 | 2026-12-29 | [Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding](https://arxiv.org/abs/2612.47059) | — |
 | 2026-12-29 | [ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090](https://arxiv.org/abs/2612.47041) | — |
 | 2026-12-29 | [Draft Sparse Attention for Parallel Speculative Decoding](https://arxiv.org/abs/2612.46644) | — |
 | 2026-12-29 | [DStream: Parallel Speculative Decoding with Streaming Target Features](https://arxiv.org/abs/2612.46599) | — |
 | 2026-12-29 | [When Mismatches Overlap: Concurrent Verification for Speculative Decoding](https://arxiv.org/abs/2612.46503) | ICLR 2027 |
-| 2026-12-29 | [CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models](https://arxiv.org/abs/2612.46493) | — |
-| 2026-12-29 | [LAM++: Enhanced LocateAnything via High-Resolution Post-Training and Geometry-Aware Speculative Decoding](https://arxiv.org/abs/2612.46036) | ICLR 2027 |
-| 2026-12-29 | [Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization](https://arxiv.org/abs/2612.46560) | — |
-| 2026-12-29 | [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](https://arxiv.org/abs/2612.46551) | — |
-| 2026-12-29 | [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.46404) | — |
-| 2026-12-29 | [BaseQuant: High-Fidelity Quantisation for Local LLM Inference](https://arxiv.org/abs/2612.45785) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

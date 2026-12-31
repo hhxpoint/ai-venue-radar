@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **844** |
-| 近 30 天 / 前 30 天 | 291 / 227 |
-| 环比 | **+28%** |
+| 近 90 天论文数 | **829** |
+| 近 30 天 / 前 30 天 | 275 / 242 |
+| 环比 | **+14%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-10:329 · 2026-11:242 · 2026-12:273 |
+| 月度分布 | 2026-10:312 · 2026-11:242 · 2026-12:275 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 19 | 28.4% |
-| AAAI | 17 | 25.4% |
-| EMNLP | 13 | 19.4% |
-| ICLR | 6 | 9.0% |
+| NeurIPS | 19 | 28.8% |
+| AAAI | 17 | 25.8% |
+| EMNLP | 12 | 18.2% |
+| ICLR | 6 | 9.1% |
 | SIGIR | 3 | 4.5% |
 | ACM MM | 2 | 3.0% |
 | WWW | 2 | 3.0% |
@@ -93,8 +93,11 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models](https://arxiv.org/abs/2612.47513) | — |
 | 2026-12-29 | [FlipBack: Self-Cued Back-and-Forth Reading for Long-Context Understanding](https://arxiv.org/abs/2612.46736) | — |
 | 2026-12-29 | [Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection](https://arxiv.org/abs/2612.45860) | ICLR 2027 |
+| 2026-12-29 | [Reason2Vec: Dense Retrievers Can Teach Themselves with LLM Reasoning](https://arxiv.org/abs/2612.47471) | — |
+| 2026-12-29 | [Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](https://arxiv.org/abs/2612.47207) | — |
 | 2026-12-29 | [BFPS: A Bidirectional Folded Prefix Scan Context Parallelism for Linear Attention](https://arxiv.org/abs/2612.46190) | — |
 | 2026-12-29 | [TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations](https://arxiv.org/abs/2612.46241) | — |
 | 2026-12-29 | [Evaluation Targets, Source Composition, and Candidate Limits in FEVER Retrieval](https://arxiv.org/abs/2612.46836) | — |
@@ -102,9 +105,6 @@
 | 2026-12-28 | [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556) | — |
 | 2026-12-28 | [Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG](https://arxiv.org/abs/2612.45247) | — |
 | 2026-12-28 | [Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning](https://arxiv.org/abs/2612.44789) | — |
-| 2026-12-28 | [Weaving the Web at Scale: A Data Probing Study on Document Relations for Long-Context and Beyond](https://arxiv.org/abs/2612.44256) | — |
-| 2026-12-28 | [RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection](https://arxiv.org/abs/2612.45342) | ICLR 2027 |
-| 2026-12-28 | [Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs](https://arxiv.org/abs/2612.45291) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **267** |
-| 近 30 天 / 前 30 天 | 77 / 84 |
-| 环比 | **-8%** |
+| 近 90 天论文数 | **259** |
+| 近 30 天 / 前 30 天 | 74 / 88 |
+| 环比 | **-16%** |
 | 占全部论文 | 1.1% |
-| 月度分布 | 2026-10:107 · 2026-11:88 · 2026-12:72 |
+| 月度分布 | 2026-10:97 · 2026-11:88 · 2026-12:74 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 5 | 33.3% |
-| AAAI | 4 | 26.7% |
-| EMNLP | 3 | 20.0% |
-| ICLR | 2 | 13.3% |
-| ICML | 1 | 6.7% |
+| NeurIPS | 5 | 31.2% |
+| AAAI | 4 | 25.0% |
+| ICLR | 3 | 18.8% |
+| EMNLP | 3 | 18.8% |
+| ICML | 1 | 6.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -90,7 +90,9 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Impossible Requests: Eliciting Library Hallucinations in Python Code](https://arxiv.org/abs/2612.47694) | — |
 | 2026-12-29 | [Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments](https://arxiv.org/abs/2612.46058) | — |
+| 2026-12-29 | [QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software](https://arxiv.org/abs/2612.47351) | ICLR 2027 |
 | 2026-12-28 | [SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search](https://arxiv.org/abs/2612.44936) | — |
 | 2026-12-28 | [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](https://arxiv.org/abs/2612.45180) | ICLR 2027 |
 | 2026-12-25 | [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](https://arxiv.org/abs/2612.41927) | — |
@@ -100,8 +102,6 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-22 | [When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair](https://arxiv.org/abs/2612.37761) | — |
 | 2026-12-22 | [Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios](https://arxiv.org/abs/2612.38031) | — |
 | 2026-12-22 | [PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science](https://arxiv.org/abs/2612.37372) | — |
-| 2026-12-22 | [Auditable Metric-Blind 3D Program Repair: Evaluator Leakage and Abstention Fragility under Group-Relative RL](https://arxiv.org/abs/2612.36324) | — |
-| 2026-12-22 | [AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

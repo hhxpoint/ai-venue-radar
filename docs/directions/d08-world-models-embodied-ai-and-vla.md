@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,069** |
-| 近 30 天 / 前 30 天 | 1,228 / 899 |
-| 环比 | **+37%** |
-| 占全部论文 | 13.1% |
-| 月度分布 | 2026-10:955 · 2026-11:967 · 2026-12:1147 |
+| 近 90 天论文数 | **3,038** |
+| 近 30 天 / 前 30 天 | 1,155 / 967 |
+| 环比 | **+19%** |
+| 占全部论文 | 13.2% |
+| 月度分布 | 2026-10:916 · 2026-11:967 · 2026-12:1155 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 63 | 42.0% |
-| AAAI | 39 | 26.0% |
-| ICLR | 28 | 18.7% |
+| NeurIPS | 62 | 41.1% |
+| AAAI | 39 | 25.8% |
+| ICLR | 30 | 19.9% |
 | WWW | 9 | 6.0% |
 | CVPR | 3 | 2.0% |
 | SIGGRAPH | 3 | 2.0% |
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching](https://arxiv.org/abs/2612.47505) | ICLR 2027 |
+| 2026-12-30 | [SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models](https://arxiv.org/abs/2612.47561) | — |
+| 2026-12-30 | [Learning the dynamics of clinical trajectories during hospitalization](https://arxiv.org/abs/2612.47620) | — |
+| 2026-12-30 | [AirDive: Selective Corrections for Frozen Robot Policies](https://arxiv.org/abs/2612.47757) | — |
+| 2026-12-30 | [A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot](https://arxiv.org/abs/2612.47760) | — |
+| 2026-12-29 | [Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO](https://arxiv.org/abs/2612.47436) | — |
 | 2026-12-29 | [CompWorld: Compositional Action Control for Video World Models](https://arxiv.org/abs/2612.46951) | ICLR 2027 |
 | 2026-12-29 | [RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574) | — |
 | 2026-12-29 | [ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay](https://arxiv.org/abs/2612.45857) | — |
 | 2026-12-29 | [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896) | — |
 | 2026-12-29 | [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774) | — |
 | 2026-12-29 | [DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding](https://arxiv.org/abs/2612.46521) | — |
-| 2026-12-29 | [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](https://arxiv.org/abs/2612.46477) | — |
-| 2026-12-29 | [AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving](https://arxiv.org/abs/2612.46243) | — |
-| 2026-12-29 | [Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning](https://arxiv.org/abs/2612.46019) | — |
-| 2026-12-29 | [Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies](https://arxiv.org/abs/2612.45862) | — |
-| 2026-12-29 | [LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining](https://arxiv.org/abs/2612.45830) | — |
-| 2026-12-29 | [PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State](https://arxiv.org/abs/2612.47118) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

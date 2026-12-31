@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **379** |
-| 近 30 天 / 前 30 天 | 111 / 132 |
-| 环比 | **-16%** |
+| 近 90 天论文数 | **376** |
+| 近 30 天 / 前 30 天 | 105 / 136 |
+| 环比 | **-23%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-10:139 · 2026-11:136 · 2026-12:104 |
+| 月度分布 | 2026-10:135 · 2026-11:136 · 2026-12:105 |
 
 ## 为什么现在热
 
@@ -103,7 +103,7 @@
 | 2026-12-24 | [Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](https://arxiv.org/abs/2612.41137) | — |
 | 2026-12-24 | [Generalizable Generative Recommendation with Relationship-Aware Code Indices](https://arxiv.org/abs/2612.40566) | — |
 | 2026-12-24 | [SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback](https://arxiv.org/abs/2612.40880) | — |
-| 2026-12-23 | [Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark](https://arxiv.org/abs/2612.38365) | — |
+| 2026-12-24 | [A Progressively Compensated Linear Indexer for Sparse Attention](https://arxiv.org/abs/2612.41318) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **689** |
-| 近 30 天 / 前 30 天 | 217 / 209 |
-| 环比 | **+4%** |
+| 近 90 天论文数 | **676** |
+| 近 30 天 / 前 30 天 | 207 / 213 |
+| 环比 | **-3%** |
 | 占全部论文 | 2.9% |
-| 月度分布 | 2026-10:270 · 2026-11:213 · 2026-12:206 |
+| 月度分布 | 2026-10:256 · 2026-11:213 · 2026-12:207 |
 
 ## 为什么现在热
 
@@ -90,6 +90,7 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs](https://arxiv.org/abs/2612.47714) | — |
 | 2026-12-29 | [Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning](https://arxiv.org/abs/2612.45970) | — |
 | 2026-12-29 | [uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting](https://arxiv.org/abs/2612.47137) | — |
 | 2026-12-29 | [Investigating Memorization of Training Data in Large Language Models for Personalized Federated Learning](https://arxiv.org/abs/2612.46765) | — |
@@ -101,7 +102,6 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-27 | [Privacy-Preserving Adaptive-Regularized Federated Latent Factorization of Tensors for Large-Scale Dynamic Weighted Directed Networks](https://arxiv.org/abs/2612.43684) | — |
 | 2026-12-27 | [Statistical Inference for Federated Learning with Compressed Communication and Decayed Error Feedback](https://arxiv.org/abs/2612.43280) | — |
 | 2026-12-27 | [Few-Shot Backdoors in Radiology Report Generation](https://arxiv.org/abs/2612.43089) | — |
-| 2026-12-27 | [MedMAP: A Medically Grounded Multi-Modal Benchmark for Modality-Asymmetric Privacy](https://arxiv.org/abs/2612.43870) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

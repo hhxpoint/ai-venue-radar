@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,675** |
-| 近 30 天 / 前 30 天 | 1,206 / 1,043 |
-| 环比 | **+16%** |
+| 近 90 天论文数 | **3,618** |
+| 近 30 天 / 前 30 天 | 1,151 / 1,088 |
+| 环比 | **+6%** |
 | 占全部论文 | 15.7% |
-| 月度分布 | 2026-10:1445 · 2026-11:1088 · 2026-12:1142 |
+| 月度分布 | 2026-10:1379 · 2026-11:1088 · 2026-12:1151 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 73 | 37.6% |
-| AAAI | 56 | 28.9% |
-| ICLR | 25 | 12.9% |
-| EMNLP | 18 | 9.3% |
-| WWW | 7 | 3.6% |
+| NeurIPS | 71 | 37.2% |
+| AAAI | 55 | 28.8% |
+| ICLR | 26 | 13.6% |
+| EMNLP | 17 | 8.9% |
+| WWW | 7 | 3.7% |
 | ACL | 5 | 2.6% |
 | KDD | 4 | 2.1% |
 | CIKM | 2 | 1.0% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [LLM Agents Recover from Silent Tool Failures When Told or When They Know Better](https://arxiv.org/abs/2612.47719) | — |
+| 2026-12-30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](https://arxiv.org/abs/2612.47575) | — |
+| 2026-12-30 | [DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints](https://arxiv.org/abs/2612.47551) | ICLR 2027 |
+| 2026-12-30 | [SQLAct: SQL as the Action Space for Web Agents](https://arxiv.org/abs/2612.47759) | — |
+| 2026-12-30 | [Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560) | — |
 | 2026-12-29 | [PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering](https://arxiv.org/abs/2612.46021) | — |
 | 2026-12-29 | [The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems](https://arxiv.org/abs/2612.46553) | — |
 | 2026-12-29 | [Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration](https://arxiv.org/abs/2612.46468) | — |
-| 2026-12-29 | [Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems](https://arxiv.org/abs/2612.46899) | AAAI 2027 |
-| 2026-12-29 | [Discovering explicit mechanics formulations with agentic AI](https://arxiv.org/abs/2612.46805) | — |
-| 2026-12-29 | [A Deep Dive into Privileged Critics for Agentic RL](https://arxiv.org/abs/2612.46772) | — |
-| 2026-12-29 | [VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds](https://arxiv.org/abs/2612.46643) | — |
-| 2026-12-29 | [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406) | — |
-| 2026-12-29 | [Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents](https://arxiv.org/abs/2612.46389) | — |
-| 2026-12-29 | [Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting](https://arxiv.org/abs/2612.46279) | — |
-| 2026-12-29 | [Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization](https://arxiv.org/abs/2612.45967) | — |
-| 2026-12-29 | [Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents](https://arxiv.org/abs/2612.45911) | — |
+| 2026-12-29 | [SignoffBench: What Do LLM Agents Say When They Ask for Approval?](https://arxiv.org/abs/2612.47438) | — |
+| 2026-12-29 | [Multi-Hop Memory Propagation Attacks in Multi-Agent Systems](https://arxiv.org/abs/2612.47304) | — |
+| 2026-12-29 | [Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277) | — |
+| 2026-12-29 | [Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
