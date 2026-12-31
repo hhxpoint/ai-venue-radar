@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **358** |
-| 近 30 天 / 前 30 天 | 98 / 125 |
-| 环比 | **-22%** |
+| 近 90 天论文数 | **361** |
+| 近 30 天 / 前 30 天 | 101 / 125 |
+| 环比 | **-19%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-10:135 · 2026-11:125 · 2026-12:98 |
+| 月度分布 | 2026-10:135 · 2026-11:125 · 2026-12:101 |
 
 ## 为什么现在热
 
@@ -88,7 +88,10 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374) | — |
+| 2026-12-30 | [ShotAlign: Improving Prompt Format Robustness with Activation Steering](https://arxiv.org/abs/2612.48282) | — |
 | 2026-12-30 | [Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers](https://arxiv.org/abs/2612.47634) | SIGIR 2027 |
+| 2026-12-30 | [Beyond Prompt Activations: Steering Language Models with Completion Trajectories](https://arxiv.org/abs/2612.48826) | — |
 | 2026-12-29 | [Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations](https://arxiv.org/abs/2612.46852) | — |
 | 2026-12-29 | [From Training to Formulas: Rethinking Linear Probing](https://arxiv.org/abs/2612.46473) | — |
 | 2026-12-28 | [Early Data Order Shifts Induction Attention Between Layers in Small Transformers](https://arxiv.org/abs/2612.45995) | — |
@@ -97,9 +100,6 @@
 | 2026-12-25 | [Sparse Autoencoders Reveal Temporally Stable Medical Semantics During Diffusion Recovery](https://arxiv.org/abs/2612.42127) | — |
 | 2026-12-24 | [Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation](https://arxiv.org/abs/2612.41246) | NeurIPS 2026 |
 | 2026-12-24 | [Does Sparse Attention Fail the Heads That Copy?](https://arxiv.org/abs/2612.40731) | — |
-| 2026-12-24 | [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](https://arxiv.org/abs/2612.41268) | — |
-| 2026-12-24 | [Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models](https://arxiv.org/abs/2612.41252) | — |
-| 2026-12-23 | [Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)](https://arxiv.org/abs/2612.39595) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

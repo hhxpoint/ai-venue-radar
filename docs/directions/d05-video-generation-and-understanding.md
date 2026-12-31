@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **968** |
-| 近 30 天 / 前 30 天 | 368 / 325 |
-| 环比 | **+13%** |
+| 近 90 天论文数 | **973** |
+| 近 30 天 / 前 30 天 | 373 / 325 |
+| 环比 | **+15%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-10:275 · 2026-11:325 · 2026-12:368 |
+| 月度分布 | 2026-10:275 · 2026-11:325 · 2026-12:373 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 42 | 46.7% |
-| AAAI | 22 | 24.4% |
-| ICLR | 12 | 13.3% |
-| WWW | 6 | 6.7% |
-| ACM MM | 4 | 4.4% |
+| NeurIPS | 42 | 45.2% |
+| AAAI | 22 | 23.7% |
+| ICLR | 15 | 16.1% |
+| WWW | 6 | 6.5% |
+| ACM MM | 4 | 4.3% |
 | ECCV | 2 | 2.2% |
 | IJCV | 1 | 1.1% |
 | SIGGRAPH | 1 | 1.1% |
@@ -91,18 +91,18 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation](https://arxiv.org/abs/2612.48955) | ICLR 2027 |
+| 2026-12-30 | [CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation](https://arxiv.org/abs/2612.48447) | — |
+| 2026-12-30 | [DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory](https://arxiv.org/abs/2612.48156) | — |
+| 2026-12-30 | [Teaching Video Agents When and Where to Look with Counterfactual Information Gain](https://arxiv.org/abs/2612.48290) | ICLR 2027 |
 | 2026-12-30 | [Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback](https://arxiv.org/abs/2612.47764) | — |
 | 2026-12-30 | [IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner](https://arxiv.org/abs/2612.47745) | — |
 | 2026-12-30 | [Empowering Video Generators with High Dynamic Range via Decoupled Diffusion](https://arxiv.org/abs/2612.47711) | — |
 | 2026-12-30 | [Learning Motion Correspondence for Generative Line-Art Inbetweening](https://arxiv.org/abs/2612.47616) | — |
+| 2026-12-30 | [SCAR-Net: Style-agnostic Cinematic Action Recognition and Shot Retrieval via Augmented Stylization](https://arxiv.org/abs/2612.48049) | — |
+| 2026-12-30 | [Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions](https://arxiv.org/abs/2612.48287) | — |
 | 2026-12-29 | [SignDiT: Hand-Faithful Pose-Guided Video Generation for Sign Language](https://arxiv.org/abs/2612.47450) | — |
 | 2026-12-29 | [PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147) | — |
-| 2026-12-29 | [StreamingR2V: Towards Long and Interactive Reference-to-Video Generation](https://arxiv.org/abs/2612.46912) | — |
-| 2026-12-29 | [GuideStar: Architecture-Native Spatial Guidance for Space-Time Autoregression Video Generation](https://arxiv.org/abs/2612.46257) | AAAI 2027 |
-| 2026-12-29 | [Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion](https://arxiv.org/abs/2612.46189) | — |
-| 2026-12-29 | [Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation](https://arxiv.org/abs/2612.46015) | — |
-| 2026-12-29 | [Compile, Don't Render: Direct Code-to-Video Generation Without 3D Proxy](https://arxiv.org/abs/2612.45812) | — |
-| 2026-12-29 | [Grounding Video Understanding in 4D Motion Evidence](https://arxiv.org/abs/2612.47136) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

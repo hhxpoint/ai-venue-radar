@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,618** |
-| 近 30 天 / 前 30 天 | 1,151 / 1,088 |
-| 环比 | **+6%** |
+| 近 90 天论文数 | **3,658** |
+| 近 30 天 / 前 30 天 | 1,191 / 1,088 |
+| 环比 | **+10%** |
 | 占全部论文 | 15.7% |
-| 月度分布 | 2026-10:1379 · 2026-11:1088 · 2026-12:1151 |
+| 月度分布 | 2026-10:1379 · 2026-11:1088 · 2026-12:1191 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 71 | 37.2% |
-| AAAI | 55 | 28.8% |
-| ICLR | 26 | 13.6% |
-| EMNLP | 17 | 8.9% |
-| WWW | 7 | 3.7% |
+| NeurIPS | 71 | 36.6% |
+| AAAI | 55 | 28.4% |
+| ICLR | 28 | 14.4% |
+| EMNLP | 18 | 9.3% |
+| WWW | 7 | 3.6% |
 | ACL | 5 | 2.6% |
 | KDD | 4 | 2.1% |
 | CIKM | 2 | 1.0% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-30 | [LLM Agents Recover from Silent Tool Failures When Told or When They Know Better](https://arxiv.org/abs/2612.47719) | — |
-| 2026-12-30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](https://arxiv.org/abs/2612.47575) | — |
-| 2026-12-30 | [DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints](https://arxiv.org/abs/2612.47551) | ICLR 2027 |
-| 2026-12-30 | [SQLAct: SQL as the Action Space for Web Agents](https://arxiv.org/abs/2612.47759) | — |
-| 2026-12-30 | [Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560) | — |
-| 2026-12-29 | [PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering](https://arxiv.org/abs/2612.46021) | — |
-| 2026-12-29 | [The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems](https://arxiv.org/abs/2612.46553) | — |
-| 2026-12-29 | [Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration](https://arxiv.org/abs/2612.46468) | — |
-| 2026-12-29 | [SignoffBench: What Do LLM Agents Say When They Ask for Approval?](https://arxiv.org/abs/2612.47438) | — |
-| 2026-12-29 | [Multi-Hop Memory Propagation Attacks in Multi-Agent Systems](https://arxiv.org/abs/2612.47304) | — |
-| 2026-12-29 | [Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277) | — |
-| 2026-12-29 | [Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202) | — |
+| 2026-12-30 | [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](https://arxiv.org/abs/2612.49133) | — |
+| 2026-12-30 | [RestoreJev: Learning Agentic Image Restoration with System One Decisions](https://arxiv.org/abs/2612.49100) | — |
+| 2026-12-30 | [Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View](https://arxiv.org/abs/2612.48975) | — |
+| 2026-12-30 | [ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols](https://arxiv.org/abs/2612.48936) | ICLR 2027 |
+| 2026-12-30 | [EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses](https://arxiv.org/abs/2612.48915) | — |
+| 2026-12-30 | [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](https://arxiv.org/abs/2612.48894) | — |
+| 2026-12-30 | [Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations](https://arxiv.org/abs/2612.48794) | — |
+| 2026-12-30 | [Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System](https://arxiv.org/abs/2612.48596) | — |
+| 2026-12-30 | [Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games](https://arxiv.org/abs/2612.48435) | — |
+| 2026-12-30 | [Can LLM agents collaborate rationally under a budget?](https://arxiv.org/abs/2612.48433) | — |
+| 2026-12-30 | [Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?](https://arxiv.org/abs/2612.48328) | — |
+| 2026-12-30 | [AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](https://arxiv.org/abs/2612.48312) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

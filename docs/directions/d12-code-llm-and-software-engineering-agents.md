@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **259** |
-| 近 30 天 / 前 30 天 | 74 / 88 |
-| 环比 | **-16%** |
+| 近 90 天论文数 | **261** |
+| 近 30 天 / 前 30 天 | 76 / 88 |
+| 环比 | **-14%** |
 | 占全部论文 | 1.1% |
-| 月度分布 | 2026-10:97 · 2026-11:88 · 2026-12:74 |
+| 月度分布 | 2026-10:97 · 2026-11:88 · 2026-12:76 |
 
 ## 为什么现在热
 
@@ -90,6 +90,8 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks](https://arxiv.org/abs/2612.48121) | — |
+| 2026-12-30 | [SketchFactory: A Unified Framework for Learning and Evaluating Sketch-to-Code Generation](https://arxiv.org/abs/2612.47949) | — |
 | 2026-12-30 | [Impossible Requests: Eliciting Library Hallucinations in Python Code](https://arxiv.org/abs/2612.47694) | — |
 | 2026-12-29 | [Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments](https://arxiv.org/abs/2612.46058) | — |
 | 2026-12-29 | [QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software](https://arxiv.org/abs/2612.47351) | ICLR 2027 |
@@ -100,8 +102,6 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-23 | [TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State](https://arxiv.org/abs/2612.39669) | — |
 | 2026-12-22 | [Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation](https://arxiv.org/abs/2612.37932) | — |
 | 2026-12-22 | [When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair](https://arxiv.org/abs/2612.37761) | — |
-| 2026-12-22 | [Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios](https://arxiv.org/abs/2612.38031) | — |
-| 2026-12-22 | [PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science](https://arxiv.org/abs/2612.37372) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

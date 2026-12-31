@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,157** |
-| 近 30 天 / 前 30 天 | 384 / 333 |
-| 环比 | **+15%** |
+| 近 90 天论文数 | **1,171** |
+| 近 30 天 / 前 30 天 | 398 / 333 |
+| 环比 | **+20%** |
 | 占全部论文 | 5.0% |
-| 月度分布 | 2026-10:440 · 2026-11:333 · 2026-12:384 |
+| 月度分布 | 2026-10:440 · 2026-11:333 · 2026-12:398 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 49 | 46.7% |
-| ICLR | 23 | 21.9% |
-| AAAI | 13 | 12.4% |
-| EMNLP | 12 | 11.4% |
+| NeurIPS | 51 | 47.2% |
+| ICLR | 24 | 22.2% |
+| AAAI | 13 | 12.0% |
+| EMNLP | 12 | 11.1% |
 | ACL | 2 | 1.9% |
 | ICML | 2 | 1.9% |
-| IJCAI | 1 | 1.0% |
-| TMLR | 1 | 1.0% |
+| IJCAI | 1 | 0.9% |
+| TMLR | 1 | 0.9% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Reprise: Adapting Post-Trained Reasoning Language Models for Looping](https://arxiv.org/abs/2612.48999) | — |
+| 2026-12-30 | [BeyondHit: Training a Reference-Guided Agent for Product Grid Advertising with DC-GRPO](https://arxiv.org/abs/2612.48115) | — |
+| 2026-12-30 | [Can Deliberative Thinking Replace Ground-Truth Verifiers? Compiling Verification Compute into Weights for Zero-Label Self-Evolution](https://arxiv.org/abs/2612.48423) | — |
+| 2026-12-30 | [What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions](https://arxiv.org/abs/2612.48528) | — |
+| 2026-12-30 | [LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing](https://arxiv.org/abs/2612.48787) | — |
+| 2026-12-30 | [DS-TFCNet: style-invariant temporal reasoning under domain shift](https://arxiv.org/abs/2612.48380) | — |
+| 2026-12-30 | [Unsure or Undecided?](https://arxiv.org/abs/2612.47999) | ICLR 2027 |
 | 2026-12-30 | [Foresighter: Thinking Beyond the Next Token](https://arxiv.org/abs/2612.47510) | — |
-| 2026-12-30 | [Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent](https://arxiv.org/abs/2612.47702) | — |
-| 2026-12-29 | [Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation](https://arxiv.org/abs/2612.46268) | — |
-| 2026-12-29 | [Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input](https://arxiv.org/abs/2612.46915) | — |
-| 2026-12-29 | [What Models Leave Behind: Building Richer CoT Traces from Answers and Actions](https://arxiv.org/abs/2612.46337) | — |
-| 2026-12-29 | [SUTRA: Sound Upstream Trajectories Reinforce Accuracy](https://arxiv.org/abs/2612.47325) | — |
-| 2026-12-29 | [InStep: Inline Non-intrusive Step Token for Error Prediction](https://arxiv.org/abs/2612.46940) | — |
-| 2026-12-29 | [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939) | — |
-| 2026-12-29 | [Continual Self-Improvement for Personal Agents](https://arxiv.org/abs/2612.46397) | — |
-| 2026-12-29 | [VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning](https://arxiv.org/abs/2612.46157) | — |
-| 2026-12-29 | [One BF16 Step Away: Why Model Merges Jump and Post-Training Updates Compress Well](https://arxiv.org/abs/2612.46812) | — |
-| 2026-12-29 | [When Faster Tokens Slow Down Reasoning: Exact-Decode Early Stopping Beyond Per-Token Approximation](https://arxiv.org/abs/2612.46492) | — |
+| 2026-12-30 | [Replay-Consistent Is Not Correct: A Case Study and a Ground-Truth Test for Decision-Certificate Verifiers](https://arxiv.org/abs/2612.48620) | — |
+| 2026-12-30 | [Trust, Override, or Refine? Rethinking Actor-Verifier Collaboration for GUI Grounding](https://arxiv.org/abs/2612.48395) | — |
+| 2026-12-30 | [Better Pass@k, Worse Decisions: Identifiability and Auditing of Verifier-Guided Selection](https://arxiv.org/abs/2612.48338) | — |
+| 2026-12-30 | [CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models](https://arxiv.org/abs/2612.48746) | NeurIPS 2026 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

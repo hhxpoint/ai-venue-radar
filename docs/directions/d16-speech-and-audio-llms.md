@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **646** |
-| 近 30 天 / 前 30 天 | 203 / 173 |
-| 环比 | **+17%** |
+| 近 90 天论文数 | **649** |
+| 近 30 天 / 前 30 天 | 206 / 173 |
+| 环比 | **+19%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-10:270 · 2026-11:173 · 2026-12:203 |
+| 月度分布 | 2026-10:270 · 2026-11:173 · 2026-12:206 |
 
 ## 为什么现在热
 
@@ -91,6 +91,9 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French](https://arxiv.org/abs/2612.48413) | — |
+| 2026-12-30 | [Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR](https://arxiv.org/abs/2612.48071) | — |
+| 2026-12-30 | [Listen Deep, Speak Fast: Folding Looped Language Models for Full-Duplex Spoken Dialogue](https://arxiv.org/abs/2612.48807) | — |
 | 2026-12-29 | [NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi](https://arxiv.org/abs/2612.46332) | — |
 | 2026-12-29 | [ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition](https://arxiv.org/abs/2612.46020) | — |
 | 2026-12-29 | [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803) | — |
@@ -100,9 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-28 | [REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers](https://arxiv.org/abs/2612.44976) | — |
 | 2026-12-28 | [Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations](https://arxiv.org/abs/2612.44355) | — |
 | 2026-12-28 | [When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition](https://arxiv.org/abs/2612.45150) | — |
-| 2026-12-28 | [Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation](https://arxiv.org/abs/2612.44178) | — |
-| 2026-12-28 | [Bytes Are Not Loops: Detecting Repetition in Whisper by Compressing Character Patterns](https://arxiv.org/abs/2612.44174) | — |
-| 2026-12-28 | [OMNIVIA Technical Report](https://arxiv.org/abs/2612.45296) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

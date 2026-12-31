@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **562** |
-| 近 30 天 / 前 30 天 | 191 / 158 |
-| 环比 | **+21%** |
+| 近 90 天论文数 | **569** |
+| 近 30 天 / 前 30 天 | 198 / 158 |
+| 环比 | **+25%** |
 | 占全部论文 | 2.4% |
-| 月度分布 | 2026-10:213 · 2026-11:158 · 2026-12:191 |
+| 月度分布 | 2026-10:213 · 2026-11:158 · 2026-12:198 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 16 | 34.0% |
-| AAAI | 9 | 19.1% |
-| ICLR | 6 | 12.8% |
-| ICML | 4 | 8.5% |
-| ACM MM | 3 | 6.4% |
-| EMNLP | 3 | 6.4% |
-| CVPR | 2 | 4.3% |
-| ACL | 2 | 4.3% |
+| NeurIPS | 16 | 33.3% |
+| AAAI | 10 | 20.8% |
+| ICLR | 6 | 12.5% |
+| ICML | 4 | 8.3% |
+| ACM MM | 3 | 6.2% |
+| EMNLP | 3 | 6.2% |
+| CVPR | 2 | 4.2% |
+| ACL | 2 | 4.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,17 +92,17 @@
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-30 | [ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content](https://arxiv.org/abs/2612.47668) | — |
+| 2026-12-30 | [Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense](https://arxiv.org/abs/2612.48416) | — |
+| 2026-12-30 | [Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil](https://arxiv.org/abs/2612.48804) | — |
+| 2026-12-30 | [Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads](https://arxiv.org/abs/2612.47859) | — |
+| 2026-12-30 | [SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala](https://arxiv.org/abs/2612.48917) | — |
+| 2026-12-30 | [How Robust are Diffusion Classifiers to Data Poisoning Attacks?](https://arxiv.org/abs/2612.48958) | — |
 | 2026-12-30 | [Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](https://arxiv.org/abs/2612.47747) | — |
+| 2026-12-30 | [Viability Is Not Enough: Performance-Bounded Residual Safety Contracts for Cooperative Autonomous Storage](https://arxiv.org/abs/2612.47810) | — |
+| 2026-12-30 | [Language Models Remember What They Are Trained to Hide](https://arxiv.org/abs/2612.48449) | — |
 | 2026-12-30 | [Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?](https://arxiv.org/abs/2612.47707) | — |
 | 2026-12-29 | [CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection](https://arxiv.org/abs/2612.46006) | — |
 | 2026-12-29 | [Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models](https://arxiv.org/abs/2612.47121) | — |
-| 2026-12-29 | [Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models](https://arxiv.org/abs/2612.45750) | — |
-| 2026-12-29 | [ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes](https://arxiv.org/abs/2612.46545) | — |
-| 2026-12-29 | [Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them](https://arxiv.org/abs/2612.46372) | — |
-| 2026-12-29 | [Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors](https://arxiv.org/abs/2612.45942) | — |
-| 2026-12-29 | [Diffusion Language Models Can Align as Well with Less Faithful Replay: Evidence from Preference Gradients and Policy Returns](https://arxiv.org/abs/2612.46174) | — |
-| 2026-12-28 | [EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences](https://arxiv.org/abs/2612.45258) | — |
-| 2026-12-28 | [Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity](https://arxiv.org/abs/2612.45480) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

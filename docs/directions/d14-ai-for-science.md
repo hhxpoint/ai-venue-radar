@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **805** |
-| 近 30 天 / 前 30 天 | 257 / 253 |
-| 环比 | **+2%** |
+| 近 90 天论文数 | **812** |
+| 近 30 天 / 前 30 天 | 264 / 253 |
+| 环比 | **+4%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-10:295 · 2026-11:253 · 2026-12:257 |
+| 月度分布 | 2026-10:295 · 2026-11:253 · 2026-12:264 |
 
 ## 为什么现在热
 
@@ -92,18 +92,18 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models](https://arxiv.org/abs/2612.48044) | — |
+| 2026-12-30 | [General-purpose LLMs outperform protein foundation models in designing protein circular permutation](https://arxiv.org/abs/2612.48402) | — |
+| 2026-12-30 | [Loocas: a skillful small looped neural network for global weather forecasting](https://arxiv.org/abs/2612.49145) | — |
+| 2026-12-30 | [An AI Emulator of State-of-the-Art Climate Models with Increased Agilities](https://arxiv.org/abs/2612.48496) | — |
+| 2026-12-30 | [FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers](https://arxiv.org/abs/2612.48820) | — |
+| 2026-12-30 | [Self-evolving AI agents acquire and transfer experimental know-how](https://arxiv.org/abs/2612.48797) | — |
+| 2026-12-30 | [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](https://arxiv.org/abs/2612.48995) | — |
 | 2026-12-29 | [Stronger Baselines for Text-Guided Protein Design](https://arxiv.org/abs/2612.46659) | — |
 | 2026-12-29 | [SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer](https://arxiv.org/abs/2612.45890) | — |
 | 2026-12-29 | [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710) | — |
 | 2026-12-29 | [Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction](https://arxiv.org/abs/2612.45901) | — |
 | 2026-12-29 | [Adaptive Worlds for Walk on Spheres: See Only What Matters by On-demand Level of Details](https://arxiv.org/abs/2612.46517) | — |
-| 2026-12-29 | [Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases](https://arxiv.org/abs/2612.46479) | — |
-| 2026-12-29 | [Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis](https://arxiv.org/abs/2612.45877) | — |
-| 2026-12-28 | [Parsimonious Bounded-Spectrum Diffusion for Graph Generation](https://arxiv.org/abs/2612.45481) | — |
-| 2026-12-28 | [A two-level graph-kernel Fourier neural operator for multiscale operator learning](https://arxiv.org/abs/2612.45564) | — |
-| 2026-12-28 | [Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator](https://arxiv.org/abs/2612.44902) | — |
-| 2026-12-28 | [Latent Twins for Delay Differential Equations](https://arxiv.org/abs/2612.45654) | — |
-| 2026-12-28 | [ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis](https://arxiv.org/abs/2612.44748) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,421** |
-| 近 30 天 / 前 30 天 | 500 / 435 |
-| 环比 | **+15%** |
+| 近 90 天论文数 | **1,433** |
+| 近 30 天 / 前 30 天 | 512 / 435 |
+| 环比 | **+18%** |
 | 占全部论文 | 6.2% |
-| 月度分布 | 2026-10:486 · 2026-11:435 · 2026-12:500 |
+| 月度分布 | 2026-10:486 · 2026-11:435 · 2026-12:512 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 36 | 37.1% |
-| ICLR | 24 | 24.7% |
-| AAAI | 19 | 19.6% |
-| EMNLP | 9 | 9.3% |
-| KDD | 2 | 2.1% |
-| ICML | 2 | 2.1% |
-| ACL | 2 | 2.1% |
+| NeurIPS | 36 | 36.7% |
+| ICLR | 25 | 25.5% |
+| AAAI | 19 | 19.4% |
+| EMNLP | 9 | 9.2% |
+| KDD | 2 | 2.0% |
+| ICML | 2 | 2.0% |
+| ACL | 2 | 2.0% |
 | TMLR | 1 | 1.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention](https://arxiv.org/abs/2612.48034) | — |
 | 2026-12-30 | [How Much Speedup Is Left for Speculative Decoding on MoE Models?](https://arxiv.org/abs/2612.47734) | — |
+| 2026-12-30 | [InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains](https://arxiv.org/abs/2612.48839) | — |
+| 2026-12-30 | [GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs](https://arxiv.org/abs/2612.48743) | — |
+| 2026-12-30 | [MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference](https://arxiv.org/abs/2612.48579) | — |
+| 2026-12-30 | [PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting](https://arxiv.org/abs/2612.48432) | — |
+| 2026-12-30 | [CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.49068) | — |
 | 2026-12-30 | [Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets](https://arxiv.org/abs/2612.47674) | — |
 | 2026-12-30 | [PA-Tree: Sparse CDF Distillation for Sampling-Aware Speculative Decoding](https://arxiv.org/abs/2612.47627) | — |
+| 2026-12-30 | [Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache](https://arxiv.org/abs/2612.49014) | — |
 | 2026-12-30 | [Train Short, Draft Long: Extending the Prediction Horizon of Block Diffusion Drafters](https://arxiv.org/abs/2612.47706) | — |
 | 2026-12-30 | [Block Recurrent Full-Bandwidth Transformer](https://arxiv.org/abs/2612.47666) | — |
-| 2026-12-30 | [Recovering Pruned MoEs by Adapting Expert Outputs](https://arxiv.org/abs/2612.47585) | — |
-| 2026-12-29 | [FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding](https://arxiv.org/abs/2612.46042) | ICLR 2027 |
-| 2026-12-29 | [Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding](https://arxiv.org/abs/2612.47059) | — |
-| 2026-12-29 | [ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090](https://arxiv.org/abs/2612.47041) | — |
-| 2026-12-29 | [Draft Sparse Attention for Parallel Speculative Decoding](https://arxiv.org/abs/2612.46644) | — |
-| 2026-12-29 | [DStream: Parallel Speculative Decoding with Streaming Target Features](https://arxiv.org/abs/2612.46599) | — |
-| 2026-12-29 | [When Mismatches Overlap: Concurrent Verification for Speculative Decoding](https://arxiv.org/abs/2612.46503) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

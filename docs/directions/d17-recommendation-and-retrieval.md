@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **376** |
-| 近 30 天 / 前 30 天 | 105 / 136 |
-| 环比 | **-23%** |
+| 近 90 天论文数 | **377** |
+| 近 30 天 / 前 30 天 | 106 / 136 |
+| 环比 | **-22%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-10:135 · 2026-11:136 · 2026-12:105 |
+| 月度分布 | 2026-10:135 · 2026-11:136 · 2026-12:106 |
 
 ## 为什么现在热
 
@@ -92,6 +92,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation](https://arxiv.org/abs/2612.48268) | — |
+| 2026-12-30 | [Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory](https://arxiv.org/abs/2612.48768) | — |
 | 2026-12-29 | [A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity](https://arxiv.org/abs/2612.46741) | — |
 | 2026-12-28 | [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) | — |
 | 2026-12-28 | [Guaranteed Adaptive-K in Recommendations](https://arxiv.org/abs/2612.45122) | — |
@@ -102,8 +104,6 @@
 | 2026-12-25 | [AdMuse Image: Image Ads Agent with Dual-Loop Optimisation](https://arxiv.org/abs/2612.42008) | — |
 | 2026-12-24 | [Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](https://arxiv.org/abs/2612.41137) | — |
 | 2026-12-24 | [Generalizable Generative Recommendation with Relationship-Aware Code Indices](https://arxiv.org/abs/2612.40566) | — |
-| 2026-12-24 | [SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback](https://arxiv.org/abs/2612.40880) | — |
-| 2026-12-24 | [A Progressively Compensated Linear Indexer for Sparse Attention](https://arxiv.org/abs/2612.41318) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

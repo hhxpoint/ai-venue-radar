@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,504** |
-| 近 30 天 / 前 30 天 | 945 / 848 |
-| 环比 | **+11%** |
+| 近 90 天论文数 | **2,532** |
+| 近 30 天 / 前 30 天 | 973 / 848 |
+| 环比 | **+15%** |
 | 占全部论文 | 10.9% |
-| 月度分布 | 2026-10:711 · 2026-11:848 · 2026-12:945 |
+| 月度分布 | 2026-10:711 · 2026-11:848 · 2026-12:973 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 96 | 40.9% |
-| AAAI | 70 | 29.8% |
-| ICLR | 26 | 11.1% |
-| EMNLP | 19 | 8.1% |
+| NeurIPS | 96 | 40.2% |
+| AAAI | 72 | 30.1% |
+| ICLR | 29 | 12.1% |
+| EMNLP | 19 | 7.9% |
 | ACM MM | 9 | 3.8% |
 | ECCV | 5 | 2.1% |
 | KDD | 4 | 1.7% |
-| TMLR | 2 | 0.9% |
+| IJCV | 2 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-30 | [ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge](https://arxiv.org/abs/2612.47743) | — |
-| 2026-12-30 | [Distilling vision-language models into satellite classifiers without expert labels as training targets](https://arxiv.org/abs/2612.47679) | — |
-| 2026-12-30 | [SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference](https://arxiv.org/abs/2612.47735) | — |
-| 2026-12-30 | [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722) | — |
-| 2026-12-30 | [ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images](https://arxiv.org/abs/2612.47583) | — |
-| 2026-12-29 | [Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It](https://arxiv.org/abs/2612.46242) | — |
-| 2026-12-29 | [Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](https://arxiv.org/abs/2612.47157) | — |
-| 2026-12-29 | [PanGlyph: Expanding VLMs to the long tail of writing systems](https://arxiv.org/abs/2612.45915) | — |
-| 2026-12-29 | [View-to-Reason: Endowing Unified Multimodal Models with 3D Geometric Awareness](https://arxiv.org/abs/2612.47273) | — |
-| 2026-12-29 | [ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models](https://arxiv.org/abs/2612.47350) | — |
-| 2026-12-29 | [GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models](https://arxiv.org/abs/2612.47241) | — |
-| 2026-12-29 | [Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution](https://arxiv.org/abs/2612.47016) | — |
+| 2026-12-30 | [Compiling Omni-Modality via Unified Programmatic Representation](https://arxiv.org/abs/2612.48314) | — |
+| 2026-12-30 | [Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges](https://arxiv.org/abs/2612.49023) | — |
+| 2026-12-30 | [ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction](https://arxiv.org/abs/2612.48539) | — |
+| 2026-12-30 | [InterChartQA: Benchmarking Multimodal Large Language Models for Interaction-Driven Chart Analysis](https://arxiv.org/abs/2612.48365) | — |
+| 2026-12-30 | [Momentum Visual Margin for Mitigating Hallucinations in Diffusion Multimodal Large Language Models](https://arxiv.org/abs/2612.48331) | — |
+| 2026-12-30 | [Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs](https://arxiv.org/abs/2612.48193) | — |
+| 2026-12-30 | [The Visibility Trap: Visual Decoys Amplify Sycophancy in Vision-Language Models](https://arxiv.org/abs/2612.48087) | — |
+| 2026-12-30 | [Zero- and Multi-Event Temporal Grounding with Multimodal Large Language Model](https://arxiv.org/abs/2612.48006) | ICLR 2027 |
+| 2026-12-30 | [Does Zooming In Move the Camera? Testing the Focal-Length Invariance of Metric Spatial Answers in Vision-Language Models](https://arxiv.org/abs/2612.47983) | — |
+| 2026-12-30 | [Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game](https://arxiv.org/abs/2612.47971) | — |
+| 2026-12-30 | [PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation](https://arxiv.org/abs/2612.47921) | — |
+| 2026-12-30 | [SpatialStream: Internal Structure-Guided Adaptive Spatial Injection for Vision-Language Models](https://arxiv.org/abs/2612.47836) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
