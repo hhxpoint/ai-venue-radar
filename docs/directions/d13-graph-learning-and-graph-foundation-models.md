@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **537** |
-| 近 30 天 / 前 30 天 | 169 / 173 |
-| 环比 | **-2%** |
+| 近 90 天论文数 | **540** |
+| 近 30 天 / 前 30 天 | 172 / 173 |
+| 环比 | **-1%** |
 | 占全部论文 | 2.3% |
-| 月度分布 | 2026-10:191 · 2026-11:167 · 2026-12:179 |
+| 月度分布 | 2026-10:191 · 2026-11:167 · 2026-12:182 |
 
 ## 为什么现在热
 
@@ -90,6 +90,9 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models](https://arxiv.org/abs/2612.49730) | — |
+| 2026-12-31 | [Adapt, Then Certify: Stage-Decoupled Selective Prediction with Knowledge Graph Foundation Models on Unseen Graphs](https://arxiv.org/abs/2612.50418) | — |
+| 2026-12-31 | [CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs](https://arxiv.org/abs/2612.50890) | — |
 | 2026-12-30 | [Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers](https://arxiv.org/abs/2612.48782) | — |
 | 2026-12-30 | [MultiGraph-PA: Morphology-Aware Hierarchical Graph Learning for Whole-Slide Image Survival Prediction](https://arxiv.org/abs/2612.49459) | — |
 | 2026-12-30 | [PRISM: A Progressive Disentanglement Framework for Robust Subgraph Learning in Alzheimer's Disease Diagnosis](https://arxiv.org/abs/2612.47923) | — |
@@ -99,9 +102,6 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 2026-12-30 | [DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation](https://arxiv.org/abs/2612.48082) | — |
 | 2026-12-30 | [Graph Neural Diffusion as the Prior for In-Context Node Classification](https://arxiv.org/abs/2612.47843) | ICLR 2027 |
 | 2026-12-30 | [Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363) | — |
-| 2026-12-29 | [Structural Neglect Matters: Overfitting and Its Mitigation in Graph Contrastive Learning](https://arxiv.org/abs/2612.46091) | — |
-| 2026-12-29 | [Augmented Graph Neural Networks for chemical classification](https://arxiv.org/abs/2612.47896) | — |
-| 2026-12-29 | [Unlocking Precomputation for Temporal Link Prediction](https://arxiv.org/abs/2612.47049) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

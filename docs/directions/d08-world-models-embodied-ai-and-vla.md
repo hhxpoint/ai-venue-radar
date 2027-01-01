@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,023** |
-| 近 30 天 / 前 30 天 | 1,118 / 1,015 |
-| 环比 | **+10%** |
+| 近 90 天论文数 | **3,047** |
+| 近 30 天 / 前 30 天 | 1,142 / 1,015 |
+| 环比 | **+12%** |
 | 占全部论文 | 13.1% |
-| 月度分布 | 2026-10:875 · 2026-11:967 · 2026-12:1181 |
+| 月度分布 | 2026-10:875 · 2026-11:967 · 2026-12:1205 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 61 | 40.9% |
-| AAAI | 39 | 26.2% |
-| ICLR | 30 | 20.1% |
+| NeurIPS | 61 | 41.2% |
+| AAAI | 39 | 26.4% |
+| ICLR | 29 | 19.6% |
 | WWW | 8 | 5.4% |
 | CVPR | 3 | 2.0% |
 | SIGGRAPH | 3 | 2.0% |
-| ECCV | 2 | 1.3% |
+| ECCV | 2 | 1.4% |
 | TPAMI | 1 | 0.7% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -92,18 +92,18 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera](https://arxiv.org/abs/2612.49995) | — |
+| 2026-12-31 | [StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies](https://arxiv.org/abs/2612.50662) | — |
+| 2026-12-31 | [SnakeVLA: A Vision-Language-Action Model for Snake Robots](https://arxiv.org/abs/2612.50583) | — |
+| 2026-12-31 | [FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift](https://arxiv.org/abs/2612.50536) | — |
+| 2026-12-31 | [ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies](https://arxiv.org/abs/2612.50263) | — |
+| 2026-12-31 | [Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving](https://arxiv.org/abs/2612.49912) | — |
 | 2026-12-31 | [A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision](https://arxiv.org/abs/2612.49644) | — |
-| 2026-12-31 | [DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.49599) | — |
-| 2026-12-30 | [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308) | — |
-| 2026-12-30 | [Interject: Measuring the Value of Interrupting a Robot Policy](https://arxiv.org/abs/2612.48327) | — |
-| 2026-12-30 | [CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment](https://arxiv.org/abs/2612.48262) | — |
-| 2026-12-30 | [BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872) | — |
-| 2026-12-30 | [Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching](https://arxiv.org/abs/2612.47505) | ICLR 2027 |
-| 2026-12-30 | [Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling](https://arxiv.org/abs/2612.48805) | — |
-| 2026-12-30 | [COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy](https://arxiv.org/abs/2612.48739) | — |
-| 2026-12-30 | [Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling](https://arxiv.org/abs/2612.48626) | — |
-| 2026-12-30 | [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619) | — |
-| 2026-12-30 | [S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](https://arxiv.org/abs/2612.48468) | — |
+| 2026-12-31 | [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122) | — |
+| 2026-12-31 | [Modeling Longitudinal Patient States with an EHR World Model](https://arxiv.org/abs/2612.51114) | — |
+| 2026-12-31 | [When Does Prediction Help Planning? A Survey of World Models for Language Agents](https://arxiv.org/abs/2612.51004) | — |
+| 2026-12-31 | [Reversed Action Effects in Driving World Models](https://arxiv.org/abs/2612.50937) | — |
+| 2026-12-31 | [Ontology World Models](https://arxiv.org/abs/2612.50332) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

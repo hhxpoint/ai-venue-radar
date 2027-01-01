@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **257** |
-| 近 30 天 / 前 30 天 | 71 / 90 |
-| 环比 | **-21%** |
+| 近 90 天论文数 | **260** |
+| 近 30 天 / 前 30 天 | 74 / 90 |
+| 环比 | **-18%** |
 | 占全部论文 | 1.1% |
-| 月度分布 | 2026-10:93 · 2026-11:88 · 2026-12:76 |
+| 月度分布 | 2026-10:93 · 2026-11:88 · 2026-12:79 |
 
 ## 为什么现在热
 
@@ -90,6 +90,9 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [Cross-solver multibody modelling and verification with language-model agents](https://arxiv.org/abs/2612.51172) | — |
+| 2026-12-31 | [Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity](https://arxiv.org/abs/2612.50924) | — |
+| 2026-12-31 | [Activation Programming for Reasoning Repair in Language Models](https://arxiv.org/abs/2612.50108) | — |
 | 2026-12-30 | [Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks](https://arxiv.org/abs/2612.48121) | — |
 | 2026-12-30 | [SketchFactory: A Unified Framework for Learning and Evaluating Sketch-to-Code Generation](https://arxiv.org/abs/2612.47949) | — |
 | 2026-12-30 | [Impossible Requests: Eliciting Library Hallucinations in Python Code](https://arxiv.org/abs/2612.47694) | — |
@@ -99,9 +102,6 @@ SWE-bench 把「修真实 issue」变成可量化任务，两年内从 2% 提到
 | 2026-12-28 | [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](https://arxiv.org/abs/2612.45180) | ICLR 2027 |
 | 2026-12-25 | [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](https://arxiv.org/abs/2612.41927) | — |
 | 2026-12-24 | [Patch-Conditioned Regression Recovery from Partial Success in Coding Agents](https://arxiv.org/abs/2612.41320) | — |
-| 2026-12-23 | [TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State](https://arxiv.org/abs/2612.39669) | — |
-| 2026-12-22 | [Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation](https://arxiv.org/abs/2612.37932) | — |
-| 2026-12-22 | [When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair](https://arxiv.org/abs/2612.37761) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

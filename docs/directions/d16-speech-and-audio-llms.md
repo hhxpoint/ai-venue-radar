@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **644** |
-| 近 30 天 / 前 30 天 | 192 / 184 |
-| 环比 | **+4%** |
+| 近 90 天论文数 | **646** |
+| 近 30 天 / 前 30 天 | 194 / 184 |
+| 环比 | **+5%** |
 | 占全部论文 | 2.8% |
-| 月度分布 | 2026-10:264 · 2026-11:173 · 2026-12:207 |
+| 月度分布 | 2026-10:264 · 2026-11:173 · 2026-12:209 |
 
 ## 为什么现在热
 
@@ -91,6 +91,8 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling](https://arxiv.org/abs/2612.50550) | — |
+| 2026-12-31 | [DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models](https://arxiv.org/abs/2612.50494) | — |
 | 2026-12-30 | [Robust Streaming ASR with Decoupled Separation and Recognition](https://arxiv.org/abs/2612.49410) | — |
 | 2026-12-30 | [Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French](https://arxiv.org/abs/2612.48413) | — |
 | 2026-12-30 | [Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR](https://arxiv.org/abs/2612.48071) | — |
@@ -101,8 +103,6 @@ Whisper 之后开源 ASR 进入「够用」阶段，研究重心转向语音 LLM
 | 2026-12-29 | [VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout](https://arxiv.org/abs/2612.46430) | — |
 | 2026-12-29 | [Flow-Based Target Speaker Extraction with Positive and Negative Enrollments](https://arxiv.org/abs/2612.45974) | — |
 | 2026-12-29 | [TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming](https://arxiv.org/abs/2612.45736) | — |
-| 2026-12-28 | [REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers](https://arxiv.org/abs/2612.44976) | — |
-| 2026-12-28 | [Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations](https://arxiv.org/abs/2612.44355) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

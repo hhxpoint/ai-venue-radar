@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,778** |
-| 近 30 天 / 前 30 天 | 574 / 602 |
-| 环比 | **-5%** |
+| 近 90 天论文数 | **1,797** |
+| 近 30 天 / 前 30 天 | 593 / 602 |
+| 环比 | **-2%** |
 | 占全部论文 | 7.7% |
-| 月度分布 | 2026-10:591 · 2026-11:574 · 2026-12:613 |
+| 月度分布 | 2026-10:591 · 2026-11:574 · 2026-12:632 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 97 | 52.4% |
-| AAAI | 32 | 17.3% |
-| ICLR | 29 | 15.7% |
-| TMLR | 7 | 3.8% |
+| NeurIPS | 97 | 51.9% |
+| AAAI | 32 | 17.1% |
+| ICLR | 29 | 15.5% |
+| TMLR | 7 | 3.7% |
+| SIGGRAPH | 5 | 2.7% |
 | ACM MM | 5 | 2.7% |
-| WWW | 4 | 2.2% |
-| SIGGRAPH | 4 | 2.2% |
-| TPAMI | 3 | 1.6% |
+| WWW | 4 | 2.1% |
+| ECCV | 3 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-31 | [PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing](https://arxiv.org/abs/2612.49669) | — |
-| 2026-12-30 | [LoopEdit: Towards Training-free Looped Image Editing](https://arxiv.org/abs/2612.48609) | — |
-| 2026-12-30 | [DS-Edit: Attribute Disentanglement and Semantic Steering for Image Editing](https://arxiv.org/abs/2612.47819) | — |
-| 2026-12-30 | [Physics Shaped by Loss: Learning and Using Physical Representations under Flow Matching and Noise Prediction](https://arxiv.org/abs/2612.49493) | — |
-| 2026-12-30 | [Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery](https://arxiv.org/abs/2612.48191) | — |
-| 2026-12-30 | [Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching](https://arxiv.org/abs/2612.48177) | — |
-| 2026-12-30 | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.47654) | — |
-| 2026-12-30 | [Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control](https://arxiv.org/abs/2612.49391) | — |
-| 2026-12-30 | [R-DiT: Recursive Diffusion Transformers](https://arxiv.org/abs/2612.48479) | — |
-| 2026-12-30 | [Scores Are Not Selections: Sampling Regimes of Score-Based Data Selection](https://arxiv.org/abs/2612.47955) | — |
-| 2026-12-30 | [When Do Spatial Relations Become Predictable in Diffusion Models?](https://arxiv.org/abs/2612.47597) | — |
-| 2026-12-30 | [FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation](https://arxiv.org/abs/2612.48368) | — |
+| 2026-12-31 | [Forgedit-XL: Selective Cross-Attention Forgetting from Noised Latents for Text-Guided Image Editing](https://arxiv.org/abs/2612.50970) | — |
+| 2026-12-31 | [More Steps Do Not Help: Overcoming Sampling Bias in Time-Series Diffusion Models](https://arxiv.org/abs/2612.50395) | — |
+| 2026-12-31 | [Understanding Generalization and Memorization in Diffusion Models through Feature Learning](https://arxiv.org/abs/2612.49947) | — |
+| 2026-12-31 | [TETHER: Robust Watermarking for Diffusion Models via Latent Synchronization and Content Binding](https://arxiv.org/abs/2612.49905) | — |
+| 2026-12-31 | [Generative Energy-Based Models via Attractor Modeling](https://arxiv.org/abs/2612.50291) | — |
+| 2026-12-31 | [GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics](https://arxiv.org/abs/2612.50112) | — |
+| 2026-12-31 | [Accurate imputations can yield biased statistical estimates](https://arxiv.org/abs/2612.50444) | — |
+| 2026-12-31 | [Direct generation of stable catalyst surfaces from target reaction energetics](https://arxiv.org/abs/2612.50338) | — |
+| 2026-12-31 | [TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion](https://arxiv.org/abs/2612.50274) | SIGGRAPH 2026 |
+| 2026-12-31 | [Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach](https://arxiv.org/abs/2612.50269) | — |
+| 2026-12-31 | [SparkVSR++: Interactive Video Super-Resolution via Adaptive Keyframe Propagation](https://arxiv.org/abs/2612.49794) | ECCV 2026 |
+| 2026-12-31 | [CulturalScenes: Do Image Generators Respect Local Cultural Norms?](https://arxiv.org/abs/2612.50873) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

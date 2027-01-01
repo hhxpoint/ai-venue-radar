@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **564** |
-| 近 30 天 / 前 30 天 | 187 / 169 |
-| 环比 | **+11%** |
-| 占全部论文 | 2.5% |
-| 月度分布 | 2026-10:206 · 2026-11:158 · 2026-12:200 |
+| 近 90 天论文数 | **566** |
+| 近 30 天 / 前 30 天 | 189 / 169 |
+| 环比 | **+12%** |
+| 占全部论文 | 2.4% |
+| 月度分布 | 2026-10:206 · 2026-11:158 · 2026-12:202 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 16 | 34.0% |
-| AAAI | 9 | 19.1% |
-| ICLR | 6 | 12.8% |
-| ICML | 4 | 8.5% |
-| ACM MM | 3 | 6.4% |
-| EMNLP | 3 | 6.4% |
-| CVPR | 2 | 4.3% |
-| ACL | 2 | 4.3% |
+| NeurIPS | 16 | 33.3% |
+| AAAI | 10 | 20.8% |
+| ICLR | 6 | 12.5% |
+| ICML | 4 | 8.3% |
+| ACM MM | 3 | 6.2% |
+| EMNLP | 3 | 6.2% |
+| CVPR | 2 | 4.2% |
+| ACL | 2 | 4.2% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -91,6 +91,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](https://arxiv.org/abs/2612.51060) | — |
+| 2026-12-31 | [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.50113) | — |
 | 2026-12-31 | [Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility](https://arxiv.org/abs/2612.49577) | — |
 | 2026-12-30 | [ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content](https://arxiv.org/abs/2612.47668) | — |
 | 2026-12-30 | [Failed Jailbreaks Can Still Break Your LLM](https://arxiv.org/abs/2612.49454) | — |
@@ -98,11 +100,9 @@
 | 2026-12-30 | [Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil](https://arxiv.org/abs/2612.48804) | — |
 | 2026-12-30 | [Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads](https://arxiv.org/abs/2612.47859) | — |
 | 2026-12-30 | [SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala](https://arxiv.org/abs/2612.48917) | — |
+| 2026-12-30 | [What Survives Learned Censorship? Recovering Prior Associations After Refusal and Factual Replacement](https://arxiv.org/abs/2612.48449) | — |
 | 2026-12-30 | [How Robust are Diffusion Classifiers to Data Poisoning Attacks?](https://arxiv.org/abs/2612.48958) | — |
 | 2026-12-30 | [Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](https://arxiv.org/abs/2612.47747) | — |
-| 2026-12-30 | [Viability Is Not Enough: Performance-Bounded Residual Safety Contracts for Cooperative Autonomous Storage](https://arxiv.org/abs/2612.47810) | — |
-| 2026-12-30 | [Language Models Remember What They Are Trained to Hide](https://arxiv.org/abs/2612.48449) | — |
-| 2026-12-30 | [Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?](https://arxiv.org/abs/2612.47707) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

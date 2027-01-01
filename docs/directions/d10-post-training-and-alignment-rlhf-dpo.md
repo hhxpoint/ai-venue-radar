@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,601** |
-| 近 30 天 / 前 30 天 | 508 / 506 |
-| 环比 | **+0%** |
-| 占全部论文 | 7.0% |
-| 月度分布 | 2026-10:578 · 2026-11:486 · 2026-12:537 |
+| 近 90 天论文数 | **1,612** |
+| 近 30 天 / 前 30 天 | 519 / 506 |
+| 环比 | **+3%** |
+| 占全部论文 | 6.9% |
+| 月度分布 | 2026-10:578 · 2026-11:486 · 2026-12:548 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 91 | 47.6% |
-| AAAI | 49 | 25.7% |
-| ICLR | 18 | 9.4% |
-| EMNLP | 13 | 6.8% |
-| WWW | 5 | 2.6% |
+| NeurIPS | 91 | 47.2% |
+| AAAI | 51 | 26.4% |
+| ICLR | 19 | 9.8% |
+| EMNLP | 13 | 6.7% |
+| WWW | 4 | 2.1% |
 | ACM MM | 4 | 2.1% |
 | ACL | 3 | 1.6% |
 | ICML | 3 | 1.6% |
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents](https://arxiv.org/abs/2612.49975) | — |
+| 2026-12-31 | [State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation](https://arxiv.org/abs/2612.50570) | AAAI 2026 |
+| 2026-12-31 | [From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies](https://arxiv.org/abs/2612.49918) | — |
+| 2026-12-31 | [Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs](https://arxiv.org/abs/2612.49913) | — |
 | 2026-12-31 | [The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents](https://arxiv.org/abs/2612.49639) | — |
-| 2026-12-30 | [Discrete Optimization, Continuous Proxies and Machine Learning Best Practice for RLHF and Fast Indexes](https://arxiv.org/abs/2612.48056) | — |
-| 2026-12-30 | [How Many Comparisons Does Self-Play Need? Sparse Tournaments for Preference Optimization](https://arxiv.org/abs/2612.48333) | — |
-| 2026-12-30 | [AGAM: Alignment-Gated Momentum For Deep Learning Optimization](https://arxiv.org/abs/2612.49043) | — |
-| 2026-12-30 | [Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment](https://arxiv.org/abs/2612.47884) | — |
-| 2026-12-30 | [Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings](https://arxiv.org/abs/2612.47643) | — |
-| 2026-12-30 | [Scale3DVG: Progressive Cross-Scale Visual-Language Alignment for Zero-Shot 3D Visual Grounding](https://arxiv.org/abs/2612.47580) | AAAI 2027 |
-| 2026-12-30 | [Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation](https://arxiv.org/abs/2612.49345) | — |
-| 2026-12-30 | [DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation](https://arxiv.org/abs/2612.47762) | — |
-| 2026-12-30 | [Design, Modeling, and Experimental Characterization of a Robotic Transcatheter Delivery System for Aortic Valve Replacement](https://arxiv.org/abs/2612.49455) | — |
-| 2026-12-30 | [ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure](https://arxiv.org/abs/2612.49453) | — |
-| 2026-12-30 | [Generalized Edit Flows Beyond Single-Token Edits](https://arxiv.org/abs/2612.49356) | — |
+| 2026-12-31 | [EchoAlign: Learning Personalized Style from Parts to Whole](https://arxiv.org/abs/2612.50284) | — |
+| 2026-12-31 | [AutoStriking: Agile and Autonomous Robot Tennis with Onboard Perception](https://arxiv.org/abs/2612.50881) | — |
+| 2026-12-31 | [PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction](https://arxiv.org/abs/2612.50817) | — |
+| 2026-12-31 | [Linear graph optimal transport: theoretical guarantees and applications to graph comparison](https://arxiv.org/abs/2612.50630) | — |
+| 2026-12-31 | [Differentiable Integer Linear Programming](https://arxiv.org/abs/2612.50582) | ICLR 2025 |
+| 2026-12-31 | [How Close-Up Framing and Hold Time Constrain Anticipatory Motion in Robotic Endoscopy](https://arxiv.org/abs/2612.50073) | — |
+| 2026-12-31 | [Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba](https://arxiv.org/abs/2612.49810) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,621** |
-| 近 30 天 / 前 30 天 | 1,138 / 1,118 |
-| 环比 | **+2%** |
+| 近 90 天论文数 | **3,655** |
+| 近 30 天 / 前 30 天 | 1,172 / 1,118 |
+| 环比 | **+5%** |
 | 占全部论文 | 15.7% |
-| 月度分布 | 2026-10:1333 · 2026-11:1088 · 2026-12:1200 |
+| 月度分布 | 2026-10:1333 · 2026-11:1088 · 2026-12:1234 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 68 | 35.6% |
-| AAAI | 55 | 28.8% |
-| ICLR | 29 | 15.2% |
-| EMNLP | 17 | 8.9% |
-| WWW | 7 | 3.7% |
+| NeurIPS | 68 | 34.9% |
+| AAAI | 55 | 28.2% |
+| ICLR | 33 | 16.9% |
+| EMNLP | 17 | 8.7% |
+| WWW | 7 | 3.6% |
 | ACL | 5 | 2.6% |
 | KDD | 4 | 2.1% |
 | CIKM | 2 | 1.0% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-31 | [SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials](https://arxiv.org/abs/2612.49673) | — |
-| 2026-12-31 | [PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving](https://arxiv.org/abs/2612.49614) | — |
-| 2026-12-31 | [Progress-Aware Action Generation and Selection for Web Agents](https://arxiv.org/abs/2612.49652) | — |
-| 2026-12-31 | [Newtonometry: Benchmarking AI Agents on Applied Science](https://arxiv.org/abs/2612.49532) | — |
-| 2026-12-31 | [Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions](https://arxiv.org/abs/2612.49521) | — |
-| 2026-12-30 | [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](https://arxiv.org/abs/2612.49133) | — |
-| 2026-12-30 | [How Little Does a Frozen Video Generator Need to Reconstruct a Real Video? An Agentic Method for Video Inversion](https://arxiv.org/abs/2612.49467) | — |
-| 2026-12-30 | [Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335) | — |
-| 2026-12-30 | [Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns](https://arxiv.org/abs/2612.49295) | — |
-| 2026-12-30 | [MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://arxiv.org/abs/2612.49288) | ICLR 2027 |
-| 2026-12-30 | [Verifiable State-Machine Plans for Small Language Model Agents](https://arxiv.org/abs/2612.49260) | — |
-| 2026-12-30 | [RestoreJev: Learning Agentic Image Restoration with System One Decisions](https://arxiv.org/abs/2612.49100) | — |
+| 2026-12-31 | [FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control](https://arxiv.org/abs/2612.49909) | — |
+| 2026-12-31 | [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](https://arxiv.org/abs/2612.51000) | ICLR 2027 |
+| 2026-12-31 | [Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents](https://arxiv.org/abs/2612.49914) | — |
+| 2026-12-31 | [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](https://arxiv.org/abs/2612.50992) | ICLR 2027 |
+| 2026-12-31 | [Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents](https://arxiv.org/abs/2612.50913) | — |
+| 2026-12-31 | [Reading CT Like a Radiologist: Agentic Discovery of Interpretable CT Findings](https://arxiv.org/abs/2612.50501) | — |
+| 2026-12-31 | [Agentic Data Quality Control for Geospatial In-Situ Time Series](https://arxiv.org/abs/2612.50152) | — |
+| 2026-12-31 | [ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce](https://arxiv.org/abs/2612.50030) | — |
+| 2026-12-31 | [SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents](https://arxiv.org/abs/2612.50002) | — |
+| 2026-12-31 | [StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents](https://arxiv.org/abs/2612.49931) | — |
+| 2026-12-31 | [Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization](https://arxiv.org/abs/2612.49805) | — |
+| 2026-12-31 | [Timetable: Serving LLM Agents with Efficiency Contexts](https://arxiv.org/abs/2612.49771) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

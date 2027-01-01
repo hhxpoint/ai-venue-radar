@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,031** |
-| 近 30 天 / 前 30 天 | 418 / 330 |
-| 环比 | **+27%** |
+| 近 90 天论文数 | **1,044** |
+| 近 30 天 / 前 30 天 | 431 / 330 |
+| 环比 | **+31%** |
 | 占全部论文 | 4.5% |
-| 月度分布 | 2026-10:272 · 2026-11:315 · 2026-12:444 |
+| 月度分布 | 2026-10:272 · 2026-11:315 · 2026-12:457 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 48 | 41.0% |
-| AAAI | 31 | 26.5% |
-| ICLR | 18 | 15.4% |
+| NeurIPS | 48 | 40.7% |
+| AAAI | 31 | 26.3% |
+| ICLR | 19 | 16.1% |
 | SIGGRAPH | 8 | 6.8% |
-| CVPR | 3 | 2.6% |
-| ACM MM | 3 | 2.6% |
+| CVPR | 3 | 2.5% |
+| ACM MM | 3 | 2.5% |
 | TPAMI | 2 | 1.7% |
 | WWW | 2 | 1.7% |
 
@@ -93,17 +93,17 @@
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-31 | [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](https://arxiv.org/abs/2612.49609) | — |
-| 2026-12-30 | [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](https://arxiv.org/abs/2612.47553) | — |
-| 2026-12-30 | [Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis](https://arxiv.org/abs/2612.48734) | — |
-| 2026-12-30 | [Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.48688) | — |
-| 2026-12-30 | [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](https://arxiv.org/abs/2612.49141) | — |
-| 2026-12-30 | [ChartSplat: Local Geometry from Correspondences for Feedforward Gaussian Splatting](https://arxiv.org/abs/2612.48076) | AAAI 2027 |
-| 2026-12-30 | [Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images](https://arxiv.org/abs/2612.47945) | — |
-| 2026-12-30 | [HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting](https://arxiv.org/abs/2612.47900) | — |
-| 2026-12-30 | [MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting](https://arxiv.org/abs/2612.47768) | — |
-| 2026-12-30 | [Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting](https://arxiv.org/abs/2612.47729) | — |
-| 2026-12-30 | [Monotone Camera Response Calibration for HDR 3D Reconstruction](https://arxiv.org/abs/2612.49401) | — |
-| 2026-12-30 | [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085) | — |
+| 2026-12-31 | [WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](https://arxiv.org/abs/2612.51197) | — |
+| 2026-12-31 | [CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting](https://arxiv.org/abs/2612.51075) | — |
+| 2026-12-31 | [PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting](https://arxiv.org/abs/2612.51054) | — |
+| 2026-12-31 | [The Next Step in 3D Generation Post-Training](https://arxiv.org/abs/2612.50153) | ICLR 2027 |
+| 2026-12-31 | [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](https://arxiv.org/abs/2612.49943) | — |
+| 2026-12-31 | [STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis](https://arxiv.org/abs/2612.50024) | — |
+| 2026-12-31 | [Heterogeneous Multi-Robot Air-Ground Collaborative SLAM](https://arxiv.org/abs/2612.50084) | — |
+| 2026-12-31 | [Revisiting spherical SIFT](https://arxiv.org/abs/2612.50864) | — |
+| 2026-12-31 | [Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching](https://arxiv.org/abs/2612.50547) | — |
+| 2026-12-31 | [I-Init: IMU-Only Initialization for Learning Inertial Odometry](https://arxiv.org/abs/2612.51123) | — |
+| 2026-12-31 | [Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook](https://arxiv.org/abs/2612.49991) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

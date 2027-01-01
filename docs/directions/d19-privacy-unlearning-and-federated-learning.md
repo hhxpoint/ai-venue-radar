@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **668** |
-| 近 30 天 / 前 30 天 | 198 / 219 |
-| 环比 | **-10%** |
+| 近 90 天论文数 | **670** |
+| 近 30 天 / 前 30 天 | 200 / 219 |
+| 环比 | **-9%** |
 | 占全部论文 | 2.9% |
-| 月度分布 | 2026-10:243 · 2026-11:213 · 2026-12:212 |
+| 月度分布 | 2026-10:243 · 2026-11:213 · 2026-12:214 |
 
 ## 为什么现在热
 
@@ -90,9 +90,11 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [ReCarve: Exact Unlearning When Shards Are Carved from the Data](https://arxiv.org/abs/2612.50250) | — |
+| 2026-12-31 | [Fiber-wise Wasserstein Gradient Flow Distillation for One-step Generation with Concept Unlearning](https://arxiv.org/abs/2612.49851) | — |
 | 2026-12-30 | [TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning](https://arxiv.org/abs/2612.47826) | — |
 | 2026-12-30 | [Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models](https://arxiv.org/abs/2612.49111) | — |
-| 2026-12-30 | [Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI](https://arxiv.org/abs/2612.48861) | — |
+| 2026-12-30 | [From Explainability to Information Control: Feature Unlearning with Tensor Networks](https://arxiv.org/abs/2612.48861) | — |
 | 2026-12-30 | [P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs](https://arxiv.org/abs/2612.47714) | — |
 | 2026-12-30 | [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](https://arxiv.org/abs/2612.49124) | — |
 | 2026-12-30 | [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216) | ICLR 2027 |
@@ -100,8 +102,6 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-29 | [uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting](https://arxiv.org/abs/2612.47137) | — |
 | 2026-12-29 | [Investigating Memorization of Training Data in Large Language Models for Personalized Federated Learning](https://arxiv.org/abs/2612.46765) | — |
 | 2026-12-29 | [Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning](https://arxiv.org/abs/2612.46395) | — |
-| 2026-12-28 | [Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning](https://arxiv.org/abs/2612.44629) | ICLR 2027 |
-| 2026-12-28 | [The Price of Joint Differential Privacy in Bandits](https://arxiv.org/abs/2612.44592) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

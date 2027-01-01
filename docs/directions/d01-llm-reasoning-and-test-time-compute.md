@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,159** |
-| 近 30 天 / 前 30 天 | 380 / 345 |
-| 环比 | **+10%** |
+| 近 90 天论文数 | **1,171** |
+| 近 30 天 / 前 30 天 | 392 / 345 |
+| 环比 | **+14%** |
 | 占全部论文 | 5.0% |
-| 月度分布 | 2026-10:425 · 2026-11:333 · 2026-12:401 |
+| 月度分布 | 2026-10:425 · 2026-11:333 · 2026-12:413 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 50 | 46.7% |
-| ICLR | 24 | 22.4% |
-| AAAI | 13 | 12.1% |
-| EMNLP | 12 | 11.2% |
+| NeurIPS | 51 | 47.2% |
+| ICLR | 24 | 22.2% |
+| AAAI | 13 | 12.0% |
+| EMNLP | 12 | 11.1% |
 | ACL | 2 | 1.9% |
 | ICML | 2 | 1.9% |
 | IJCAI | 1 | 0.9% |
@@ -91,18 +91,18 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer](https://arxiv.org/abs/2612.51096) | — |
+| 2026-12-31 | [Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading](https://arxiv.org/abs/2612.51113) | — |
+| 2026-12-31 | [PAREX: Gold-Free Answer-Preserving Early Exit for Reasoning Models](https://arxiv.org/abs/2612.50363) | — |
+| 2026-12-31 | [Supervise What You Certify: Stop-Harm Prediction for Early Stopping in Reasoning Models](https://arxiv.org/abs/2612.50663) | — |
+| 2026-12-31 | [Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps](https://arxiv.org/abs/2612.50211) | — |
+| 2026-12-31 | [StickRUA: From Mind to Humanoid Motion with Stick Figures](https://arxiv.org/abs/2612.50021) | — |
+| 2026-12-31 | [Score Centering Beyond The First Step](https://arxiv.org/abs/2612.50712) | — |
+| 2026-12-31 | [Credit Assignment When Rollouts Share a Prefix](https://arxiv.org/abs/2612.50673) | — |
+| 2026-12-31 | [ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://arxiv.org/abs/2612.49973) | — |
+| 2026-12-30 | [BB-GRPO: An Uncentered Brevity Bonus for Chain-of-Thought Compression](https://arxiv.org/abs/2612.50540) | — |
 | 2026-12-30 | [Reprise: Adapting Post-Trained Reasoning Language Models for Looping](https://arxiv.org/abs/2612.48999) | — |
 | 2026-12-30 | [When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models](https://arxiv.org/abs/2612.49359) | — |
-| 2026-12-30 | [Manina-4B-HD-2.0: Pure Native GUI Grounding with Coordinate GRPO and Foveated Refinement](https://arxiv.org/abs/2612.49343) | — |
-| 2026-12-30 | [BeyondHit: Training a Reference-Guided Agent for Product Grid Advertising with DC-GRPO](https://arxiv.org/abs/2612.48115) | — |
-| 2026-12-30 | [Can Deliberative Thinking Replace Ground-Truth Verifiers? Compiling Verification Compute into Weights for Zero-Label Self-Evolution](https://arxiv.org/abs/2612.48423) | — |
-| 2026-12-30 | [What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions](https://arxiv.org/abs/2612.48528) | — |
-| 2026-12-30 | [LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing](https://arxiv.org/abs/2612.48787) | — |
-| 2026-12-30 | [DS-TFCNet: style-invariant temporal reasoning under domain shift](https://arxiv.org/abs/2612.48380) | — |
-| 2026-12-30 | [Unsure or Undecided?](https://arxiv.org/abs/2612.47999) | ICLR 2027 |
-| 2026-12-30 | [Foresighter: Thinking Beyond the Next Token](https://arxiv.org/abs/2612.47510) | — |
-| 2026-12-30 | [Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models](https://arxiv.org/abs/2612.49352) | — |
-| 2026-12-30 | [Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift](https://arxiv.org/abs/2612.49380) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

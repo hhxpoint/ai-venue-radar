@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,412** |
-| 近 30 天 / 前 30 天 | 483 / 452 |
-| 环比 | **+7%** |
-| 占全部论文 | 6.1% |
-| 月度分布 | 2026-10:466 · 2026-11:435 · 2026-12:511 |
+| 近 90 天论文数 | **1,437** |
+| 近 30 天 / 前 30 天 | 508 / 452 |
+| 环比 | **+12%** |
+| 占全部论文 | 6.2% |
+| 月度分布 | 2026-10:466 · 2026-11:435 · 2026-12:536 |
 
 ## 为什么现在热
 
@@ -90,18 +90,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
-| 2026-12-30 | [WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention](https://arxiv.org/abs/2612.48034) | — |
-| 2026-12-30 | [How Much Speedup Is Left for Speculative Decoding on MoE Models?](https://arxiv.org/abs/2612.47734) | — |
-| 2026-12-30 | [InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains](https://arxiv.org/abs/2612.48839) | — |
-| 2026-12-30 | [GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs](https://arxiv.org/abs/2612.48743) | — |
-| 2026-12-30 | [MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference](https://arxiv.org/abs/2612.48579) | — |
-| 2026-12-30 | [PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting](https://arxiv.org/abs/2612.48432) | — |
-| 2026-12-30 | [CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.49068) | — |
-| 2026-12-30 | [Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets](https://arxiv.org/abs/2612.47674) | — |
-| 2026-12-30 | [PA-Tree: Sparse CDF Distillation for Sampling-Aware Speculative Decoding](https://arxiv.org/abs/2612.47627) | — |
-| 2026-12-30 | [Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache](https://arxiv.org/abs/2612.49014) | — |
-| 2026-12-30 | [Verified and Learned State Writing for Few-Step Flow-Map Language Models](https://arxiv.org/abs/2612.49495) | — |
-| 2026-12-30 | [Train Short, Draft Long: Extending the Prediction Horizon of Block Diffusion Drafters](https://arxiv.org/abs/2612.47706) | — |
+| 2026-12-31 | [Does Calibration Data Matter for Static Key-Channel Selection in Mixed-Precision KV Cache Quantization?](https://arxiv.org/abs/2612.50015) | — |
+| 2026-12-31 | [OARS-KV: Output-Aware Ranking with Query-Aware Static Allocation for Mixed-Precision KV Cache Quantization](https://arxiv.org/abs/2612.50003) | — |
+| 2026-12-31 | [Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving](https://arxiv.org/abs/2612.50965) | — |
+| 2026-12-31 | [Understanding the Principles and Techniques of Efficient LLM Inference](https://arxiv.org/abs/2612.51084) | — |
+| 2026-12-31 | [LoopDive: Cross-Depth Coupling for Speculative Decoding in Looped Transformers](https://arxiv.org/abs/2612.50820) | — |
+| 2026-12-31 | [DChord: Schema-Aware Speculative Decoding for Structured Generation](https://arxiv.org/abs/2612.49951) | — |
+| 2026-12-31 | [DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval](https://arxiv.org/abs/2612.49871) | — |
+| 2026-12-31 | [PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting](https://arxiv.org/abs/2612.50731) | — |
+| 2026-12-31 | [STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization](https://arxiv.org/abs/2612.50427) | — |
+| 2026-12-31 | [Two Vectors per Token: Exact Gradient Accumulation for Mixture-of-Experts](https://arxiv.org/abs/2612.50278) | — |
+| 2026-12-31 | [What Does a Compressed AI Safeguard Miss? Counting the Detections Lost After Quantization](https://arxiv.org/abs/2612.49790) | — |
+| 2026-12-31 | [The Weight of Intelligence: How Many Experts Does a Robot Need?](https://arxiv.org/abs/2612.51082) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

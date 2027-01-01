@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **800** |
-| 近 30 天 / 前 30 天 | 254 / 260 |
-| 环比 | **-2%** |
+| 近 90 天论文数 | **805** |
+| 近 30 天 / 前 30 天 | 259 / 260 |
+| 环比 | **-0%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-10:281 · 2026-11:253 · 2026-12:266 |
+| 月度分布 | 2026-10:281 · 2026-11:253 · 2026-12:271 |
 
 ## 为什么现在热
 
@@ -92,7 +92,11 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks](https://arxiv.org/abs/2612.50677) | — |
+| 2026-12-31 | [HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs](https://arxiv.org/abs/2612.49831) | — |
 | 2026-12-31 | [Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory](https://arxiv.org/abs/2612.49561) | — |
+| 2026-12-31 | [CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks](https://arxiv.org/abs/2612.49864) | — |
+| 2026-12-31 | [Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport](https://arxiv.org/abs/2612.49772) | — |
 | 2026-12-30 | [Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models](https://arxiv.org/abs/2612.48044) | — |
 | 2026-12-30 | [General-purpose LLMs outperform protein foundation models in designing protein circular permutation](https://arxiv.org/abs/2612.48402) | — |
 | 2026-12-30 | [Loocas: a skillful small looped neural network for global weather forecasting](https://arxiv.org/abs/2612.49145) | — |
@@ -100,10 +104,6 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 2026-12-30 | [FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers](https://arxiv.org/abs/2612.48820) | — |
 | 2026-12-30 | [Self-evolving AI agents acquire and transfer experimental know-how](https://arxiv.org/abs/2612.48797) | — |
 | 2026-12-30 | [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](https://arxiv.org/abs/2612.48995) | — |
-| 2026-12-30 | [Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions](https://arxiv.org/abs/2612.49379) | — |
-| 2026-12-29 | [Stronger Baselines for Text-Guided Protein Design](https://arxiv.org/abs/2612.46659) | — |
-| 2026-12-29 | [SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer](https://arxiv.org/abs/2612.45890) | — |
-| 2026-12-29 | [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

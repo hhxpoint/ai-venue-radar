@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **355** |
-| 近 30 天 / 前 30 天 | 102 / 124 |
-| 环比 | **-18%** |
+| 近 90 天论文数 | **357** |
+| 近 30 天 / 前 30 天 | 104 / 124 |
+| 环比 | **-16%** |
 | 占全部论文 | 1.5% |
-| 月度分布 | 2026-10:126 · 2026-11:125 · 2026-12:104 |
+| 月度分布 | 2026-10:126 · 2026-11:125 · 2026-12:106 |
 
 ## 为什么现在热
 
@@ -88,6 +88,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety](https://arxiv.org/abs/2612.49823) | — |
+| 2026-12-31 | [Many Heads, One Pass: When Are Calibrated LLM Probes Worth Their Cost?](https://arxiv.org/abs/2612.50433) | — |
 | 2026-12-31 | [How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R](https://arxiv.org/abs/2612.49651) | — |
 | 2026-12-30 | [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374) | — |
 | 2026-12-30 | [ShotAlign: Improving Prompt Format Robustness with Activation Steering](https://arxiv.org/abs/2612.48282) | — |
@@ -98,8 +100,6 @@
 | 2026-12-29 | [Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations](https://arxiv.org/abs/2612.46852) | — |
 | 2026-12-29 | [From Training to Formulas: Rethinking Linear Probing](https://arxiv.org/abs/2612.46473) | — |
 | 2026-12-28 | [Early Data Order Shifts Induction Attention Between Layers in Small Transformers](https://arxiv.org/abs/2612.45995) | — |
-| 2026-12-26 | [Beyond Known-Class Prompts: Sparse Factor Objectness for Open-World Object Detection](https://arxiv.org/abs/2612.42671) | — |
-| 2026-12-26 | [Do RWKV Models Pivot Through English? A Calibrated and Causal Study](https://arxiv.org/abs/2612.43057) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

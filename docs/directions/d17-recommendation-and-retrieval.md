@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **378** |
-| 近 30 天 / 前 30 天 | 103 / 138 |
+| 近 90 天论文数 | **379** |
+| 近 30 天 / 前 30 天 | 104 / 138 |
 | 环比 | **-25%** |
 | 占全部论文 | 1.6% |
-| 月度分布 | 2026-10:132 · 2026-11:136 · 2026-12:110 |
+| 月度分布 | 2026-10:132 · 2026-11:136 · 2026-12:111 |
 
 ## 为什么现在热
 
@@ -92,6 +92,8 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems](https://arxiv.org/abs/2612.50459) | — |
+| 2026-12-31 | [Across the Beam, Along the Path: Learning to Survive Beam Search in Generative Recommendation](https://arxiv.org/abs/2612.49878) | — |
 | 2026-12-31 | [Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects](https://arxiv.org/abs/2612.49600) | — |
 | 2026-12-31 | [Eliciting User Intent through Adaptive Multiple-Choice Questions for Interactive Recommendation](https://arxiv.org/abs/2612.49707) | — |
 | 2026-12-30 | [Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation](https://arxiv.org/abs/2612.48268) | — |
@@ -102,8 +104,6 @@
 | 2026-12-28 | [Guaranteed Adaptive-K in Recommendations](https://arxiv.org/abs/2612.45122) | — |
 | 2026-12-27 | [Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation](https://arxiv.org/abs/2612.44000) | — |
 | 2026-12-26 | [Preference-Based Food Recommendation Under Phenylketonuria Dietary Limits: An Offline Evaluation with Portion-Level Feasibility Checks](https://arxiv.org/abs/2612.43045) | — |
-| 2026-12-25 | [Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems](https://arxiv.org/abs/2612.42006) | — |
-| 2026-12-25 | [DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation](https://arxiv.org/abs/2612.42339) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

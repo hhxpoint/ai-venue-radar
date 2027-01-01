@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **962** |
-| 近 30 天 / 前 30 天 | 352 / 343 |
-| 环比 | **+3%** |
+| 近 90 天论文数 | **968** |
+| 近 30 天 / 前 30 天 | 358 / 343 |
+| 环比 | **+4%** |
 | 占全部论文 | 4.2% |
-| 月度分布 | 2026-10:261 · 2026-11:325 · 2026-12:376 |
+| 月度分布 | 2026-10:261 · 2026-11:325 · 2026-12:382 |
 
 ## 为什么现在热
 
@@ -91,18 +91,18 @@ Sora 之后开源迅速跟进：CogVideoX、HunyuanVideo、Wan2.1 让 720p/5s �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [Clio: Long Video Generation with Memory Caching](https://arxiv.org/abs/2612.51179) | — |
+| 2026-12-31 | [Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing](https://arxiv.org/abs/2612.50053) | — |
 | 2026-12-31 | [StageDraft: A Stage-Wise Planning-Guided 2D Drafting Framework for Physical Video Generation](https://arxiv.org/abs/2612.49567) | — |
+| 2026-12-31 | [TraceForcing: Learning from Persistent Interaction Traces for Fine-Grained Hand-Object Interaction Video Understanding](https://arxiv.org/abs/2612.49989) | — |
+| 2026-12-31 | [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192) | — |
+| 2026-12-31 | [ShadowFiend: HDR Lighting Tokens for Shadow-Consistent Vehicle Insertion in Driving Videos](https://arxiv.org/abs/2612.50313) | — |
+| 2026-12-31 | [KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models](https://arxiv.org/abs/2612.49933) | — |
+| 2026-12-31 | [Blind Drift: Visual Token Compression Pushes Video-LLMs Toward Answering Without Seeing](https://arxiv.org/abs/2612.50011) | — |
 | 2026-12-30 | [Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation](https://arxiv.org/abs/2612.49296) | — |
 | 2026-12-30 | [ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation](https://arxiv.org/abs/2612.48955) | ICLR 2027 |
 | 2026-12-30 | [CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation](https://arxiv.org/abs/2612.48447) | — |
 | 2026-12-30 | [DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory](https://arxiv.org/abs/2612.48156) | — |
-| 2026-12-30 | [Teaching Video Agents When and Where to Look with Counterfactual Information Gain](https://arxiv.org/abs/2612.48290) | ICLR 2027 |
-| 2026-12-30 | [Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback](https://arxiv.org/abs/2612.47764) | — |
-| 2026-12-30 | [IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner](https://arxiv.org/abs/2612.47745) | — |
-| 2026-12-30 | [Empowering Video Generators with High Dynamic Range via Decoupled Diffusion](https://arxiv.org/abs/2612.47711) | — |
-| 2026-12-30 | [Learning Motion Correspondence for Generative Line-Art Inbetweening](https://arxiv.org/abs/2612.47616) | — |
-| 2026-12-30 | [SCAR-Net: Style-agnostic Cinematic Action Recognition and Shot Retrieval via Augmented Stylization](https://arxiv.org/abs/2612.48049) | — |
-| 2026-12-30 | [Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions](https://arxiv.org/abs/2612.48287) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

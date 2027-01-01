@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **834** |
-| 近 30 天 / 前 30 天 | 266 / 257 |
-| 环比 | **+4%** |
+| 近 90 天论文数 | **845** |
+| 近 30 天 / 前 30 天 | 277 / 257 |
+| 环比 | **+8%** |
 | 占全部论文 | 3.6% |
-| 月度分布 | 2026-10:302 · 2026-11:242 · 2026-12:290 |
+| 月度分布 | 2026-10:302 · 2026-11:242 · 2026-12:301 |
 
 ## 为什么现在热
 
@@ -93,18 +93,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [RAGossip: Inferring Document Membership in RAG through Target Fact Recovery](https://arxiv.org/abs/2612.50902) | — |
+| 2026-12-31 | [Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation](https://arxiv.org/abs/2612.50090) | — |
+| 2026-12-31 | [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](https://arxiv.org/abs/2612.51130) | — |
+| 2026-12-31 | [LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study](https://arxiv.org/abs/2612.49969) | — |
+| 2026-12-31 | [Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](https://arxiv.org/abs/2612.51072) | — |
+| 2026-12-31 | [EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models](https://arxiv.org/abs/2612.50633) | — |
+| 2026-12-31 | [When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory](https://arxiv.org/abs/2612.50226) | — |
+| 2026-12-31 | [Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes](https://arxiv.org/abs/2612.50801) | — |
+| 2026-12-31 | [GRADE: Relevance-Aligned Grassmannian Subspace Compression for Dense Retrieval](https://arxiv.org/abs/2612.50340) | — |
+| 2026-12-31 | [From Adjacency to Similarity: Mitigating Periodic Weak Spots in Compressed Sparse Attention Indexers](https://arxiv.org/abs/2612.50290) | — |
 | 2026-12-31 | [Information-Constrained Memory Evolution for Self-Improving Language Agents](https://arxiv.org/abs/2612.49604) | ICLR 2027 |
 | 2026-12-30 | [Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios](https://arxiv.org/abs/2612.48147) | — |
-| 2026-12-30 | [RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](https://arxiv.org/abs/2612.48582) | — |
-| 2026-12-30 | [xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models](https://arxiv.org/abs/2612.47513) | — |
-| 2026-12-30 | [An Empirical Study of Hybrid Retrieval Gains under Conformal Filtering](https://arxiv.org/abs/2612.49484) | — |
-| 2026-12-30 | [ScoutNVS: Learning Where to Look for Long-Context Real-Time View Synthesis](https://arxiv.org/abs/2612.49472) | — |
-| 2026-12-30 | [Ora: Real-Time, Long-Context Robot Intelligence](https://arxiv.org/abs/2612.49210) | — |
-| 2026-12-30 | [Learning When to Forget at Long Contexts](https://arxiv.org/abs/2612.49109) | — |
-| 2026-12-30 | [Learning Robust Long-Context Reasoning from Competitive Evidence](https://arxiv.org/abs/2612.48128) | — |
-| 2026-12-30 | [S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning over Long Task Sequences](https://arxiv.org/abs/2612.48083) | AAAI 2027 |
-| 2026-12-30 | [Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding](https://arxiv.org/abs/2612.48742) | — |
-| 2026-12-30 | [TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System](https://arxiv.org/abs/2612.48712) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
