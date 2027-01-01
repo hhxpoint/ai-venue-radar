@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **680** |
-| 近 30 天 / 前 30 天 | 211 / 213 |
-| 环比 | **-1%** |
+| 近 90 天论文数 | **668** |
+| 近 30 天 / 前 30 天 | 198 / 219 |
+| 环比 | **-10%** |
 | 占全部论文 | 2.9% |
-| 月度分布 | 2026-10:256 · 2026-11:213 · 2026-12:211 |
+| 月度分布 | 2026-10:243 · 2026-11:213 · 2026-12:212 |
 
 ## 为什么现在热
 
@@ -24,9 +24,9 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 33 | 47.1% |
+| NeurIPS | 32 | 45.7% |
 | AAAI | 19 | 27.1% |
-| ICLR | 8 | 11.4% |
+| ICLR | 9 | 12.9% |
 | ICML | 3 | 4.3% |
 | KDD | 2 | 2.9% |
 | WWW | 1 | 1.4% |
@@ -95,13 +95,13 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-30 | [Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI](https://arxiv.org/abs/2612.48861) | — |
 | 2026-12-30 | [P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs](https://arxiv.org/abs/2612.47714) | — |
 | 2026-12-30 | [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](https://arxiv.org/abs/2612.49124) | — |
+| 2026-12-30 | [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216) | ICLR 2027 |
 | 2026-12-29 | [Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning](https://arxiv.org/abs/2612.45970) | — |
 | 2026-12-29 | [uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting](https://arxiv.org/abs/2612.47137) | — |
 | 2026-12-29 | [Investigating Memorization of Training Data in Large Language Models for Personalized Federated Learning](https://arxiv.org/abs/2612.46765) | — |
 | 2026-12-29 | [Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning](https://arxiv.org/abs/2612.46395) | — |
 | 2026-12-28 | [Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning](https://arxiv.org/abs/2612.44629) | ICLR 2027 |
 | 2026-12-28 | [The Price of Joint Differential Privacy in Bandits](https://arxiv.org/abs/2612.44592) | — |
-| 2026-12-28 | [InvFace: Privacy-Preserving Face Recognition Using Identity-Distilling Inversion](https://arxiv.org/abs/2612.44538) | ICLR 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

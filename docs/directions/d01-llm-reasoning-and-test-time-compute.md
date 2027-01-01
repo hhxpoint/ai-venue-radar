@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,171** |
-| 近 30 天 / 前 30 天 | 398 / 333 |
-| 环比 | **+20%** |
+| 近 90 天论文数 | **1,159** |
+| 近 30 天 / 前 30 天 | 380 / 345 |
+| 环比 | **+10%** |
 | 占全部论文 | 5.0% |
-| 月度分布 | 2026-10:440 · 2026-11:333 · 2026-12:398 |
+| 月度分布 | 2026-10:425 · 2026-11:333 · 2026-12:401 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 51 | 47.2% |
-| ICLR | 24 | 22.2% |
-| AAAI | 13 | 12.0% |
-| EMNLP | 12 | 11.1% |
+| NeurIPS | 50 | 46.7% |
+| ICLR | 24 | 22.4% |
+| AAAI | 13 | 12.1% |
+| EMNLP | 12 | 11.2% |
 | ACL | 2 | 1.9% |
 | ICML | 2 | 1.9% |
 | IJCAI | 1 | 0.9% |
@@ -92,6 +92,8 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-30 | [Reprise: Adapting Post-Trained Reasoning Language Models for Looping](https://arxiv.org/abs/2612.48999) | — |
+| 2026-12-30 | [When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models](https://arxiv.org/abs/2612.49359) | — |
+| 2026-12-30 | [Manina-4B-HD-2.0: Pure Native GUI Grounding with Coordinate GRPO and Foveated Refinement](https://arxiv.org/abs/2612.49343) | — |
 | 2026-12-30 | [BeyondHit: Training a Reference-Guided Agent for Product Grid Advertising with DC-GRPO](https://arxiv.org/abs/2612.48115) | — |
 | 2026-12-30 | [Can Deliberative Thinking Replace Ground-Truth Verifiers? Compiling Verification Compute into Weights for Zero-Label Self-Evolution](https://arxiv.org/abs/2612.48423) | — |
 | 2026-12-30 | [What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions](https://arxiv.org/abs/2612.48528) | — |
@@ -99,10 +101,8 @@ DeepSeek-R1 证明了「纯强化学习 + 可验证奖励」可以在没有人�
 | 2026-12-30 | [DS-TFCNet: style-invariant temporal reasoning under domain shift](https://arxiv.org/abs/2612.48380) | — |
 | 2026-12-30 | [Unsure or Undecided?](https://arxiv.org/abs/2612.47999) | ICLR 2027 |
 | 2026-12-30 | [Foresighter: Thinking Beyond the Next Token](https://arxiv.org/abs/2612.47510) | — |
-| 2026-12-30 | [Replay-Consistent Is Not Correct: A Case Study and a Ground-Truth Test for Decision-Certificate Verifiers](https://arxiv.org/abs/2612.48620) | — |
-| 2026-12-30 | [Trust, Override, or Refine? Rethinking Actor-Verifier Collaboration for GUI Grounding](https://arxiv.org/abs/2612.48395) | — |
-| 2026-12-30 | [Better Pass@k, Worse Decisions: Identifiability and Auditing of Verifier-Guided Selection](https://arxiv.org/abs/2612.48338) | — |
-| 2026-12-30 | [CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models](https://arxiv.org/abs/2612.48746) | NeurIPS 2026 |
+| 2026-12-30 | [Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models](https://arxiv.org/abs/2612.49352) | — |
+| 2026-12-30 | [Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift](https://arxiv.org/abs/2612.49380) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

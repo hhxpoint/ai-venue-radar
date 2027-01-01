@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **812** |
-| 近 30 天 / 前 30 天 | 264 / 253 |
-| 环比 | **+4%** |
+| 近 90 天论文数 | **800** |
+| 近 30 天 / 前 30 天 | 254 / 260 |
+| 环比 | **-2%** |
 | 占全部论文 | 3.5% |
-| 月度分布 | 2026-10:295 · 2026-11:253 · 2026-12:264 |
+| 月度分布 | 2026-10:281 · 2026-11:253 · 2026-12:266 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 39 | 52.0% |
-| AAAI | 15 | 20.0% |
-| ICLR | 9 | 12.0% |
-| ICML | 4 | 5.3% |
-| KDD | 3 | 4.0% |
-| EMNLP | 2 | 2.7% |
-| CIKM | 1 | 1.3% |
-| TMLR | 1 | 1.3% |
+| NeurIPS | 38 | 52.1% |
+| AAAI | 15 | 20.5% |
+| ICLR | 9 | 12.3% |
+| ICML | 4 | 5.5% |
+| KDD | 3 | 4.1% |
+| CIKM | 1 | 1.4% |
+| TMLR | 1 | 1.4% |
+| IJCAI | 1 | 1.4% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,6 +92,7 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory](https://arxiv.org/abs/2612.49561) | — |
 | 2026-12-30 | [Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models](https://arxiv.org/abs/2612.48044) | — |
 | 2026-12-30 | [General-purpose LLMs outperform protein foundation models in designing protein circular permutation](https://arxiv.org/abs/2612.48402) | — |
 | 2026-12-30 | [Loocas: a skillful small looped neural network for global weather forecasting](https://arxiv.org/abs/2612.49145) | — |
@@ -99,11 +100,10 @@ AlphaFold3 把结构预测扩展到复合物；ESM-3 做生成式蛋白设计；
 | 2026-12-30 | [FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers](https://arxiv.org/abs/2612.48820) | — |
 | 2026-12-30 | [Self-evolving AI agents acquire and transfer experimental know-how](https://arxiv.org/abs/2612.48797) | — |
 | 2026-12-30 | [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](https://arxiv.org/abs/2612.48995) | — |
+| 2026-12-30 | [Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions](https://arxiv.org/abs/2612.49379) | — |
 | 2026-12-29 | [Stronger Baselines for Text-Guided Protein Design](https://arxiv.org/abs/2612.46659) | — |
 | 2026-12-29 | [SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer](https://arxiv.org/abs/2612.45890) | — |
 | 2026-12-29 | [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710) | — |
-| 2026-12-29 | [Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction](https://arxiv.org/abs/2612.45901) | — |
-| 2026-12-29 | [Adaptive Worlds for Walk on Spheres: See Only What Matters by On-demand Level of Details](https://arxiv.org/abs/2612.46517) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

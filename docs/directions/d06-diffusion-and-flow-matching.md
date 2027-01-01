@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,811** |
-| 近 30 天 / 前 30 天 | 612 / 574 |
-| 环比 | **+7%** |
-| 占全部论文 | 7.8% |
-| 月度分布 | 2026-10:625 · 2026-11:574 · 2026-12:612 |
+| 近 90 天论文数 | **1,778** |
+| 近 30 天 / 前 30 天 | 574 / 602 |
+| 环比 | **-5%** |
+| 占全部论文 | 7.7% |
+| 月度分布 | 2026-10:591 · 2026-11:574 · 2026-12:613 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 100 | 52.9% |
-| AAAI | 32 | 16.9% |
-| ICLR | 30 | 15.9% |
-| TMLR | 7 | 3.7% |
-| ACM MM | 5 | 2.6% |
-| WWW | 4 | 2.1% |
-| SIGGRAPH | 4 | 2.1% |
+| NeurIPS | 97 | 52.4% |
+| AAAI | 32 | 17.3% |
+| ICLR | 29 | 15.7% |
+| TMLR | 7 | 3.8% |
+| ACM MM | 5 | 2.7% |
+| WWW | 4 | 2.2% |
+| SIGGRAPH | 4 | 2.2% |
 | TPAMI | 3 | 1.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -91,18 +91,18 @@ Flow matching 与 rectified flow 让训练更简单、采样更少步，SD3、FL
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing](https://arxiv.org/abs/2612.49669) | — |
 | 2026-12-30 | [LoopEdit: Towards Training-free Looped Image Editing](https://arxiv.org/abs/2612.48609) | — |
 | 2026-12-30 | [DS-Edit: Attribute Disentanglement and Semantic Steering for Image Editing](https://arxiv.org/abs/2612.47819) | — |
+| 2026-12-30 | [Physics Shaped by Loss: Learning and Using Physical Representations under Flow Matching and Noise Prediction](https://arxiv.org/abs/2612.49493) | — |
 | 2026-12-30 | [Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery](https://arxiv.org/abs/2612.48191) | — |
 | 2026-12-30 | [Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching](https://arxiv.org/abs/2612.48177) | — |
 | 2026-12-30 | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.47654) | — |
+| 2026-12-30 | [Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control](https://arxiv.org/abs/2612.49391) | — |
 | 2026-12-30 | [R-DiT: Recursive Diffusion Transformers](https://arxiv.org/abs/2612.48479) | — |
 | 2026-12-30 | [Scores Are Not Selections: Sampling Regimes of Score-Based Data Selection](https://arxiv.org/abs/2612.47955) | — |
 | 2026-12-30 | [When Do Spatial Relations Become Predictable in Diffusion Models?](https://arxiv.org/abs/2612.47597) | — |
 | 2026-12-30 | [FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation](https://arxiv.org/abs/2612.48368) | — |
-| 2026-12-30 | [Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation](https://arxiv.org/abs/2612.47972) | — |
-| 2026-12-30 | [VEIL: Visual-State Early-Anchor Stabilization for Identity Leakage Suppression](https://arxiv.org/abs/2612.47676) | — |
-| 2026-12-30 | [FlashIn: Fast and Accurate Image Inversion for Real-time Image Editing](https://arxiv.org/abs/2612.48538) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

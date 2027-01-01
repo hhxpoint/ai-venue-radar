@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,059** |
-| 近 30 天 / 前 30 天 | 1,176 / 967 |
-| 环比 | **+22%** |
+| 近 90 天论文数 | **3,023** |
+| 近 30 天 / 前 30 天 | 1,118 / 1,015 |
+| 环比 | **+10%** |
 | 占全部论文 | 13.1% |
-| 月度分布 | 2026-10:916 · 2026-11:967 · 2026-12:1176 |
+| 月度分布 | 2026-10:875 · 2026-11:967 · 2026-12:1181 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 62 | 41.3% |
-| AAAI | 39 | 26.0% |
-| ICLR | 29 | 19.3% |
-| WWW | 9 | 6.0% |
+| NeurIPS | 61 | 40.9% |
+| AAAI | 39 | 26.2% |
+| ICLR | 30 | 20.1% |
+| WWW | 8 | 5.4% |
 | CVPR | 3 | 2.0% |
 | SIGGRAPH | 3 | 2.0% |
 | ECCV | 2 | 1.3% |
@@ -92,6 +92,9 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision](https://arxiv.org/abs/2612.49644) | — |
+| 2026-12-31 | [DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.49599) | — |
+| 2026-12-30 | [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308) | — |
 | 2026-12-30 | [Interject: Measuring the Value of Interrupting a Robot Policy](https://arxiv.org/abs/2612.48327) | — |
 | 2026-12-30 | [CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment](https://arxiv.org/abs/2612.48262) | — |
 | 2026-12-30 | [BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872) | — |
@@ -101,9 +104,6 @@ VLA（Vision-Language-Action）模型把 VLM 直接改造成策略：RT-2、Open
 | 2026-12-30 | [Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling](https://arxiv.org/abs/2612.48626) | — |
 | 2026-12-30 | [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619) | — |
 | 2026-12-30 | [S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](https://arxiv.org/abs/2612.48468) | — |
-| 2026-12-30 | [Successor Targets for Representation Alignment in Decoder-Free World Models](https://arxiv.org/abs/2612.48464) | — |
-| 2026-12-30 | [LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models](https://arxiv.org/abs/2612.48061) | — |
-| 2026-12-30 | [SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models](https://arxiv.org/abs/2612.47561) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **2,532** |
-| 近 30 天 / 前 30 天 | 973 / 848 |
-| 环比 | **+15%** |
+| 近 90 天论文数 | **2,514** |
+| 近 30 天 / 前 30 天 | 913 / 889 |
+| 环比 | **+3%** |
 | 占全部论文 | 10.9% |
-| 月度分布 | 2026-10:711 · 2026-11:848 · 2026-12:973 |
+| 月度分布 | 2026-10:690 · 2026-11:848 · 2026-12:976 |
 
 ## 为什么现在热
 
@@ -24,14 +24,14 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 96 | 40.2% |
-| AAAI | 72 | 30.1% |
-| ICLR | 29 | 12.1% |
-| EMNLP | 19 | 7.9% |
+| NeurIPS | 94 | 39.7% |
+| AAAI | 72 | 30.4% |
+| ICLR | 28 | 11.8% |
+| EMNLP | 19 | 8.0% |
 | ACM MM | 9 | 3.8% |
 | ECCV | 5 | 2.1% |
 | KDD | 4 | 1.7% |
-| IJCV | 2 | 0.8% |
+| TMLR | 2 | 0.8% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -92,6 +92,9 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [Video PageIndex: Deciding Where to Look in Video Understandin](https://arxiv.org/abs/2612.49580) | — |
+| 2026-12-31 | [RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents](https://arxiv.org/abs/2612.49571) | — |
+| 2026-12-31 | [When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection](https://arxiv.org/abs/2612.49553) | — |
 | 2026-12-30 | [Compiling Omni-Modality via Unified Programmatic Representation](https://arxiv.org/abs/2612.48314) | — |
 | 2026-12-30 | [Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges](https://arxiv.org/abs/2612.49023) | — |
 | 2026-12-30 | [ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction](https://arxiv.org/abs/2612.48539) | — |
@@ -101,9 +104,6 @@
 | 2026-12-30 | [The Visibility Trap: Visual Decoys Amplify Sycophancy in Vision-Language Models](https://arxiv.org/abs/2612.48087) | — |
 | 2026-12-30 | [Zero- and Multi-Event Temporal Grounding with Multimodal Large Language Model](https://arxiv.org/abs/2612.48006) | ICLR 2027 |
 | 2026-12-30 | [Does Zooming In Move the Camera? Testing the Focal-Length Invariance of Metric Spatial Answers in Vision-Language Models](https://arxiv.org/abs/2612.47983) | — |
-| 2026-12-30 | [Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game](https://arxiv.org/abs/2612.47971) | — |
-| 2026-12-30 | [PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation](https://arxiv.org/abs/2612.47921) | — |
-| 2026-12-30 | [SpatialStream: Internal Structure-Guided Adaptive Spatial Injection for Vision-Language Models](https://arxiv.org/abs/2612.47836) | AAAI 2027 |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

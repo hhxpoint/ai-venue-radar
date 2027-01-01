@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,613** |
-| 近 30 天 / 前 30 天 | 529 / 486 |
-| 环比 | **+9%** |
-| 占全部论文 | 6.9% |
-| 月度分布 | 2026-10:598 · 2026-11:486 · 2026-12:529 |
+| 近 90 天论文数 | **1,601** |
+| 近 30 天 / 前 30 天 | 508 / 506 |
+| 环比 | **+0%** |
+| 占全部论文 | 7.0% |
+| 月度分布 | 2026-10:578 · 2026-11:486 · 2026-12:537 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 92 | 48.2% |
+| NeurIPS | 91 | 47.6% |
 | AAAI | 49 | 25.7% |
 | ICLR | 18 | 9.4% |
 | EMNLP | 13 | 6.8% |
-| WWW | 4 | 2.1% |
+| WWW | 5 | 2.6% |
 | ACM MM | 4 | 2.1% |
 | ACL | 3 | 1.6% |
 | ICML | 3 | 1.6% |
@@ -92,18 +92,18 @@ DPO 及其变体（IPO/KTO/ORPO/SimPO）以极低成本取代部分 RLHF 流程�
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents](https://arxiv.org/abs/2612.49639) | — |
 | 2026-12-30 | [Discrete Optimization, Continuous Proxies and Machine Learning Best Practice for RLHF and Fast Indexes](https://arxiv.org/abs/2612.48056) | — |
 | 2026-12-30 | [How Many Comparisons Does Self-Play Need? Sparse Tournaments for Preference Optimization](https://arxiv.org/abs/2612.48333) | — |
 | 2026-12-30 | [AGAM: Alignment-Gated Momentum For Deep Learning Optimization](https://arxiv.org/abs/2612.49043) | — |
 | 2026-12-30 | [Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment](https://arxiv.org/abs/2612.47884) | — |
 | 2026-12-30 | [Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings](https://arxiv.org/abs/2612.47643) | — |
 | 2026-12-30 | [Scale3DVG: Progressive Cross-Scale Visual-Language Alignment for Zero-Shot 3D Visual Grounding](https://arxiv.org/abs/2612.47580) | AAAI 2027 |
+| 2026-12-30 | [Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation](https://arxiv.org/abs/2612.49345) | — |
 | 2026-12-30 | [DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation](https://arxiv.org/abs/2612.47762) | — |
-| 2026-12-30 | [Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions](https://arxiv.org/abs/2612.49032) | — |
-| 2026-12-30 | [TetrisDog XR: Evidence-Based Human Supervision for Physical AI and Embodied Robots](https://arxiv.org/abs/2612.48208) | — |
-| 2026-12-30 | [Flow Map Credit Assignment for Diffusion Reinforcement Learning](https://arxiv.org/abs/2612.48168) | — |
-| 2026-12-30 | [Self-Localization and Relative Obstacle Pose Estimation During Underwater Supermaneuvers](https://arxiv.org/abs/2612.48138) | — |
-| 2026-12-30 | [Cross-Modal Mixture for Knowledge Transfer in Spiking Neural Networks](https://arxiv.org/abs/2612.47881) | — |
+| 2026-12-30 | [Design, Modeling, and Experimental Characterization of a Robotic Transcatheter Delivery System for Aortic Valve Replacement](https://arxiv.org/abs/2612.49455) | — |
+| 2026-12-30 | [ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure](https://arxiv.org/abs/2612.49453) | — |
+| 2026-12-30 | [Generalized Edit Flows Beyond Single-Token Edits](https://arxiv.org/abs/2612.49356) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

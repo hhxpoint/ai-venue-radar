@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,433** |
-| 近 30 天 / 前 30 天 | 512 / 435 |
-| 环比 | **+18%** |
-| 占全部论文 | 6.2% |
-| 月度分布 | 2026-10:486 · 2026-11:435 · 2026-12:512 |
+| 近 90 天论文数 | **1,412** |
+| 近 30 天 / 前 30 天 | 483 / 452 |
+| 环比 | **+7%** |
+| 占全部论文 | 6.1% |
+| 月度分布 | 2026-10:466 · 2026-11:435 · 2026-12:511 |
 
 ## 为什么现在热
 
@@ -24,13 +24,13 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 36 | 36.7% |
-| ICLR | 25 | 25.5% |
-| AAAI | 19 | 19.4% |
-| EMNLP | 9 | 9.2% |
-| KDD | 2 | 2.0% |
-| ICML | 2 | 2.0% |
-| ACL | 2 | 2.0% |
+| NeurIPS | 36 | 37.1% |
+| ICLR | 25 | 25.8% |
+| AAAI | 19 | 19.6% |
+| EMNLP | 8 | 8.2% |
+| KDD | 2 | 2.1% |
+| ICML | 2 | 2.1% |
+| ACL | 2 | 2.1% |
 | TMLR | 1 | 1.0% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
@@ -100,8 +100,8 @@
 | 2026-12-30 | [Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets](https://arxiv.org/abs/2612.47674) | — |
 | 2026-12-30 | [PA-Tree: Sparse CDF Distillation for Sampling-Aware Speculative Decoding](https://arxiv.org/abs/2612.47627) | — |
 | 2026-12-30 | [Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache](https://arxiv.org/abs/2612.49014) | — |
+| 2026-12-30 | [Verified and Learned State Writing for Few-Step Flow-Map Language Models](https://arxiv.org/abs/2612.49495) | — |
 | 2026-12-30 | [Train Short, Draft Long: Extending the Prediction Horizon of Block Diffusion Drafters](https://arxiv.org/abs/2612.47706) | — |
-| 2026-12-30 | [Block Recurrent Full-Bandwidth Transformer](https://arxiv.org/abs/2612.47666) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

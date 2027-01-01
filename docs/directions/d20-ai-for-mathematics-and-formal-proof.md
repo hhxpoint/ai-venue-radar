@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **238** |
-| 近 30 天 / 前 30 天 | 82 / 78 |
-| 环比 | **+5%** |
+| 近 90 天论文数 | **237** |
+| 近 30 天 / 前 30 天 | 81 / 79 |
+| 环比 | **+2%** |
 | 占全部论文 | 1.0% |
-| 月度分布 | 2026-10:78 · 2026-11:78 · 2026-12:82 |
+| 月度分布 | 2026-10:76 · 2026-11:78 · 2026-12:83 |
 
 ## 为什么现在热
 
@@ -90,6 +90,7 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-30 | [How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks](https://arxiv.org/abs/2612.49496) | — |
 | 2026-12-30 | [OrganicBench: Can Large Language Models Reason Like Chemists?](https://arxiv.org/abs/2612.48086) | ICLR 2027 |
 | 2026-12-30 | [Canopy Gradient Descent Achieves a $T^{-27/20}$ Rate with Randomized Step Lengths](https://arxiv.org/abs/2612.48042) | — |
 | 2026-12-29 | [SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification](https://arxiv.org/abs/2612.47360) | — |
@@ -101,7 +102,6 @@ DeepSeek-Prover、Goedel-Prover 在 miniF2F 上把通过率推到 60%+；Lean �
 | 2026-12-28 | [PsyLib: A Formalized Library of Verifiable Psychological Findings for Large Language Models](https://arxiv.org/abs/2612.44179) | WWW |
 | 2026-12-27 | [Recursive Structure Discovery as an Inductive Bias for Symbolic Regression](https://arxiv.org/abs/2612.43955) | TMLR |
 | 2026-12-25 | [Understanding the NP-Completeness of ReLU Neural Network Verification: Unified Reductions and Lean 4 Formalization](https://arxiv.org/abs/2612.42414) | — |
-| 2026-12-25 | [The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models](https://arxiv.org/abs/2612.41707) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

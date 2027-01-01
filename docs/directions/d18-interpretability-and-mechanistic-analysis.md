@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **361** |
-| 近 30 天 / 前 30 天 | 101 / 125 |
-| 环比 | **-19%** |
-| 占全部论文 | 1.6% |
-| 月度分布 | 2026-10:135 · 2026-11:125 · 2026-12:101 |
+| 近 90 天论文数 | **355** |
+| 近 30 天 / 前 30 天 | 102 / 124 |
+| 环比 | **-18%** |
+| 占全部论文 | 1.5% |
+| 月度分布 | 2026-10:126 · 2026-11:125 · 2026-12:104 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 22 | 55.0% |
-| AAAI | 7 | 17.5% |
-| ICLR | 6 | 15.0% |
-| EMNLP | 3 | 7.5% |
-| SIGIR | 1 | 2.5% |
-| WWW | 1 | 2.5% |
+| NeurIPS | 22 | 56.4% |
+| AAAI | 7 | 17.9% |
+| ICLR | 6 | 15.4% |
+| EMNLP | 2 | 5.1% |
+| SIGIR | 1 | 2.6% |
+| WWW | 1 | 2.6% |
 
 > 统计口径：近 90 天、arXiv comment/journal_ref 中明确标注录用的论文。
 
@@ -88,18 +88,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R](https://arxiv.org/abs/2612.49651) | — |
 | 2026-12-30 | [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374) | — |
 | 2026-12-30 | [ShotAlign: Improving Prompt Format Robustness with Activation Steering](https://arxiv.org/abs/2612.48282) | — |
 | 2026-12-30 | [Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers](https://arxiv.org/abs/2612.47634) | SIGIR 2027 |
+| 2026-12-30 | [CIMA: Toolkit for Circuit Investigation and Model Analysis](https://arxiv.org/abs/2612.49266) | — |
 | 2026-12-30 | [Beyond Prompt Activations: Steering Language Models with Completion Trajectories](https://arxiv.org/abs/2612.48826) | — |
+| 2026-12-30 | [Akili: Recognition of Prior Exposure Under Bounded Language Model Memory](https://arxiv.org/abs/2612.49257) | — |
 | 2026-12-29 | [Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations](https://arxiv.org/abs/2612.46852) | — |
 | 2026-12-29 | [From Training to Formulas: Rethinking Linear Probing](https://arxiv.org/abs/2612.46473) | — |
 | 2026-12-28 | [Early Data Order Shifts Induction Attention Between Layers in Small Transformers](https://arxiv.org/abs/2612.45995) | — |
 | 2026-12-26 | [Beyond Known-Class Prompts: Sparse Factor Objectness for Open-World Object Detection](https://arxiv.org/abs/2612.42671) | — |
 | 2026-12-26 | [Do RWKV Models Pivot Through English? A Calibrated and Causal Study](https://arxiv.org/abs/2612.43057) | — |
-| 2026-12-25 | [Sparse Autoencoders Reveal Temporally Stable Medical Semantics During Diffusion Recovery](https://arxiv.org/abs/2612.42127) | — |
-| 2026-12-24 | [Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation](https://arxiv.org/abs/2612.41246) | NeurIPS 2026 |
-| 2026-12-24 | [Does Sparse Attention Fail the Heads That Copy?](https://arxiv.org/abs/2612.40731) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **543** |
-| 近 30 天 / 前 30 天 | 175 / 167 |
-| 环比 | **+5%** |
+| 近 90 天论文数 | **537** |
+| 近 30 天 / 前 30 天 | 169 / 173 |
+| 环比 | **-2%** |
 | 占全部论文 | 2.3% |
-| 月度分布 | 2026-10:201 · 2026-11:167 · 2026-12:175 |
+| 月度分布 | 2026-10:191 · 2026-11:167 · 2026-12:179 |
 
 ## 为什么现在热
 
@@ -24,10 +24,10 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 30 | 47.6% |
-| AAAI | 15 | 23.8% |
-| ICLR | 8 | 12.7% |
-| KDD | 4 | 6.3% |
+| NeurIPS | 28 | 45.2% |
+| AAAI | 15 | 24.2% |
+| ICLR | 9 | 14.5% |
+| KDD | 4 | 6.5% |
 | CIKM | 2 | 3.2% |
 | TPAMI | 1 | 1.6% |
 | TKDE | 1 | 1.6% |
@@ -91,17 +91,17 @@ GNN 在分子、推荐、知识图谱上是标配，但泛化差；「图基础�
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
 | 2026-12-30 | [Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers](https://arxiv.org/abs/2612.48782) | — |
+| 2026-12-30 | [MultiGraph-PA: Morphology-Aware Hierarchical Graph Learning for Whole-Slide Image Survival Prediction](https://arxiv.org/abs/2612.49459) | — |
 | 2026-12-30 | [PRISM: A Progressive Disentanglement Framework for Robust Subgraph Learning in Alzheimer's Disease Diagnosis](https://arxiv.org/abs/2612.47923) | — |
+| 2026-12-30 | [Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces](https://arxiv.org/abs/2612.49433) | ICLR 2027 |
+| 2026-12-30 | [GNNs: Interpolation at depth](https://arxiv.org/abs/2612.49365) | — |
 | 2026-12-30 | [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](https://arxiv.org/abs/2612.49119) | — |
 | 2026-12-30 | [DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation](https://arxiv.org/abs/2612.48082) | — |
 | 2026-12-30 | [Graph Neural Diffusion as the Prior for In-Context Node Classification](https://arxiv.org/abs/2612.47843) | ICLR 2027 |
+| 2026-12-30 | [Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363) | — |
 | 2026-12-29 | [Structural Neglect Matters: Overfitting and Its Mitigation in Graph Contrastive Learning](https://arxiv.org/abs/2612.46091) | — |
 | 2026-12-29 | [Augmented Graph Neural Networks for chemical classification](https://arxiv.org/abs/2612.47896) | — |
 | 2026-12-29 | [Unlocking Precomputation for Temporal Link Prediction](https://arxiv.org/abs/2612.47049) | — |
-| 2026-12-29 | [Global Virtual Node-Enhanced Graph Neural Networks for AC Power Flow Prediction](https://arxiv.org/abs/2612.45963) | — |
-| 2026-12-29 | [Bootstrap-driven graph learning for multivariate self-similarity analysis](https://arxiv.org/abs/2612.46528) | — |
-| 2026-12-29 | [GO-Flow: Positive-Only Graph Learning from Conditional Flow Fields](https://arxiv.org/abs/2612.46515) | — |
-| 2026-12-29 | [GeoModRank: A Controlled Study of Self-Supervised Spatial Embeddings for Multimodal Geospatial Interpolation](https://arxiv.org/abs/2612.47387) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

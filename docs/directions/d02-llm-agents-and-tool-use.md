@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **3,658** |
-| 近 30 天 / 前 30 天 | 1,191 / 1,088 |
-| 环比 | **+10%** |
+| 近 90 天论文数 | **3,621** |
+| 近 30 天 / 前 30 天 | 1,138 / 1,118 |
+| 环比 | **+2%** |
 | 占全部论文 | 15.7% |
-| 月度分布 | 2026-10:1379 · 2026-11:1088 · 2026-12:1191 |
+| 月度分布 | 2026-10:1333 · 2026-11:1088 · 2026-12:1200 |
 
 ## 为什么现在热
 
@@ -24,11 +24,11 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 71 | 36.6% |
-| AAAI | 55 | 28.4% |
-| ICLR | 28 | 14.4% |
-| EMNLP | 18 | 9.3% |
-| WWW | 7 | 3.6% |
+| NeurIPS | 68 | 35.6% |
+| AAAI | 55 | 28.8% |
+| ICLR | 29 | 15.2% |
+| EMNLP | 17 | 8.9% |
+| WWW | 7 | 3.7% |
 | ACL | 5 | 2.6% |
 | KDD | 4 | 2.1% |
 | CIKM | 2 | 1.0% |
@@ -92,18 +92,18 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials](https://arxiv.org/abs/2612.49673) | — |
+| 2026-12-31 | [PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving](https://arxiv.org/abs/2612.49614) | — |
+| 2026-12-31 | [Progress-Aware Action Generation and Selection for Web Agents](https://arxiv.org/abs/2612.49652) | — |
+| 2026-12-31 | [Newtonometry: Benchmarking AI Agents on Applied Science](https://arxiv.org/abs/2612.49532) | — |
+| 2026-12-31 | [Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions](https://arxiv.org/abs/2612.49521) | — |
 | 2026-12-30 | [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](https://arxiv.org/abs/2612.49133) | — |
+| 2026-12-30 | [How Little Does a Frozen Video Generator Need to Reconstruct a Real Video? An Agentic Method for Video Inversion](https://arxiv.org/abs/2612.49467) | — |
+| 2026-12-30 | [Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335) | — |
+| 2026-12-30 | [Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns](https://arxiv.org/abs/2612.49295) | — |
+| 2026-12-30 | [MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://arxiv.org/abs/2612.49288) | ICLR 2027 |
+| 2026-12-30 | [Verifiable State-Machine Plans for Small Language Model Agents](https://arxiv.org/abs/2612.49260) | — |
 | 2026-12-30 | [RestoreJev: Learning Agentic Image Restoration with System One Decisions](https://arxiv.org/abs/2612.49100) | — |
-| 2026-12-30 | [Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View](https://arxiv.org/abs/2612.48975) | — |
-| 2026-12-30 | [ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols](https://arxiv.org/abs/2612.48936) | ICLR 2027 |
-| 2026-12-30 | [EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses](https://arxiv.org/abs/2612.48915) | — |
-| 2026-12-30 | [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](https://arxiv.org/abs/2612.48894) | — |
-| 2026-12-30 | [Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations](https://arxiv.org/abs/2612.48794) | — |
-| 2026-12-30 | [Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System](https://arxiv.org/abs/2612.48596) | — |
-| 2026-12-30 | [Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games](https://arxiv.org/abs/2612.48435) | — |
-| 2026-12-30 | [Can LLM agents collaborate rationally under a budget?](https://arxiv.org/abs/2612.48433) | — |
-| 2026-12-30 | [Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?](https://arxiv.org/abs/2612.48328) | — |
-| 2026-12-30 | [AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](https://arxiv.org/abs/2612.48312) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>

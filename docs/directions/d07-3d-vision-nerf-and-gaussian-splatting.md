@@ -8,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 近 90 天论文数 | **1,043** |
-| 近 30 天 / 前 30 天 | 443 / 315 |
-| 环比 | **+41%** |
+| 近 90 天论文数 | **1,031** |
+| 近 30 天 / 前 30 天 | 418 / 330 |
+| 环比 | **+27%** |
 | 占全部论文 | 4.5% |
-| 月度分布 | 2026-10:285 · 2026-11:315 · 2026-12:443 |
+| 月度分布 | 2026-10:272 · 2026-11:315 · 2026-12:444 |
 
 ## 为什么现在热
 
@@ -24,12 +24,12 @@
 
 | 会议/期刊 | 论文数 | 占该方向有会议标记论文 |
 | --- | ---: | ---: |
-| NeurIPS | 49 | 41.5% |
-| AAAI | 31 | 26.3% |
-| ICLR | 18 | 15.3% |
+| NeurIPS | 48 | 41.0% |
+| AAAI | 31 | 26.5% |
+| ICLR | 18 | 15.4% |
 | SIGGRAPH | 8 | 6.8% |
-| CVPR | 3 | 2.5% |
-| ACM MM | 3 | 2.5% |
+| CVPR | 3 | 2.6% |
+| ACM MM | 3 | 2.6% |
 | TPAMI | 2 | 1.7% |
 | WWW | 2 | 1.7% |
 
@@ -92,6 +92,7 @@
 
 | 日期 | 论文 | 会议 |
 | --- | --- | --- |
+| 2026-12-31 | [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](https://arxiv.org/abs/2612.49609) | — |
 | 2026-12-30 | [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](https://arxiv.org/abs/2612.47553) | — |
 | 2026-12-30 | [Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis](https://arxiv.org/abs/2612.48734) | — |
 | 2026-12-30 | [Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.48688) | — |
@@ -101,9 +102,8 @@
 | 2026-12-30 | [HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting](https://arxiv.org/abs/2612.47900) | — |
 | 2026-12-30 | [MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting](https://arxiv.org/abs/2612.47768) | — |
 | 2026-12-30 | [Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting](https://arxiv.org/abs/2612.47729) | — |
+| 2026-12-30 | [Monotone Camera Response Calibration for HDR 3D Reconstruction](https://arxiv.org/abs/2612.49401) | — |
 | 2026-12-30 | [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085) | — |
-| 2026-12-30 | [Raster-Free View Synthesis with Point-Anchored Geometric Embeddings](https://arxiv.org/abs/2612.47825) | ICLR 2027 |
-| 2026-12-30 | [City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction](https://arxiv.org/abs/2612.48892) | — |
 
 ---
 <sub>本页「自动」区块随每日更新重算；人工区块（基线/bench/路线）来自 `content/`，欢迎提 PR 修正。</sub>
