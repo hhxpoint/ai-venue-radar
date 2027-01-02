@@ -94,7 +94,7 @@ GDPR/EU AI Act 赋予「被遗忘权」，机器遗忘从学术走向合规需�
 | 2026-12-31 | [Fiber-wise Wasserstein Gradient Flow Distillation for One-step Generation with Concept Unlearning](https://arxiv.org/abs/2612.49851) | — |
 | 2026-12-30 | [TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning](https://arxiv.org/abs/2612.47826) | — |
 | 2026-12-30 | [Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models](https://arxiv.org/abs/2612.49111) | — |
-| 2026-12-30 | [Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI](https://arxiv.org/abs/2612.48861) | — |
+| 2026-12-30 | [From Explainability to Information Control: Feature Unlearning with Tensor Networks](https://arxiv.org/abs/2612.48861) | — |
 | 2026-12-30 | [P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs](https://arxiv.org/abs/2612.47714) | — |
 | 2026-12-30 | [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](https://arxiv.org/abs/2612.49124) | — |
 | 2026-12-30 | [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216) | ICLR 2027 |
